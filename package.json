@@ -56,7 +56,7 @@
     "format": "eslint --fix . && dprint fmt"
   },
   "devDependencies": {
-    "@stylistic/eslint-plugin": "^5.10.0",
+    "@stylistic/eslint-plugin": "^6.0.1",
     "@types/node": "^24.19.2",
     "@typescript-eslint/parser": "^8.72.1",
     "dprint": "^0.65.0",
