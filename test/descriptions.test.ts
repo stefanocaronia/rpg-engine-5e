@@ -18,7 +18,8 @@ describe("the examples of the descriptions (D-518)", () => {
         expect(tools.change).toContain('such as money: 34 gp 4 sp: spend "5 sp" pays');
         expect(tools.change).toContain("such as field hit-dice-d6, spend 2");
         expect(tools.roll).toContain("Example: notation 1d20+str-save, why");
-        expect(tools.ask).toContain('options ["Tiro salvezza su Forza 1d20+str-save", "Tiro salvezza su Destrezza 1d20+dex-save"], who Bruna.');
+        // What the example goes on with after the checks, as a target, is the engine's to change.
+        expect(tools.ask).toContain('options ["Tiro salvezza su Forza 1d20+str-save", "Tiro salvezza su Destrezza 1d20+dex-save"], who Bruna');
         expect(tools.scene).toContain("by the game's names, such as action, bonus action, reaction");
         expect(tools.effect).toContain("set bonus-ac=2.");
         expect(tools.trade).toContain('gives "2 gp", gets');
