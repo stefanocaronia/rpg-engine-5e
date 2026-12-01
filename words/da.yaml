@@ -28,13 +28,13 @@ fields:
   ideal: Ideal
   bond: Bånd
   flaw: Fejl
-  age: alder
-  height: højde
-  weight: vægt
-  eyes: øjne
-  skin: hud
-  hair: hår
-  factions: fraktioner
+  age: Alder
+  height: Højde
+  weight: Vægt
+  eyes: Øjne
+  skin: Hud
+  hair: Hår
+  factions: Fraktioner
   str: STY
   dex: BEH
   con: KON
@@ -85,10 +85,10 @@ fields:
   high-jump: Højdespring
   push-drag: Skubbe og trække (lb)
   hold-breath: Holde vejret (minutter)
-  lifestyle: livsstil
-  legendary-actions: legendariske handlinger
-  legendary-resistance: legendarisk modstand
-  invocations: invokationer
+  lifestyle: Livsstil
+  legendary-actions: Legendariske handlinger
+  legendary-resistance: Legendarisk modstand
+  invocations: Invokationer
   equipped: Udstyret
   hp-base: LP fra terninger
   hp: LP
@@ -120,7 +120,7 @@ fields:
   languages: Sprog
   features: Særtræk
   fighting-styles: Kampstile
-  extra-attacks: ekstra angreb
+  extra-attacks: Ekstra angreb
   attack: Angreb
   damage-roll: Skadesslag
   caster-level: Magikerniveau
@@ -186,48 +186,48 @@ fields:
   skills: Færdigheder
   cr: Udfordring
   xp-value: XP-værdi
-  money: penge
-  quantity: antal
+  money: Penge
+  quantity: Antal
   load: Last
-  attuned: tunet
-  days-without-food: dage uden mad
-  image: billede
-  spell-level: besværgelsesniveau
-  school: skole
-  ritual: ritual
-  casting-time: kasttid
-  range: rækkevidde
-  components: komponenter
-  duration: varighed
-  concentration: koncentration
-  spell-lists: besværgelseslister
-  cost: pris
-  armor-class: rustningsklasse
-  armor-class-bonus: bonus til rustningsklasse
-  strength-required: krævet styrke
-  stealth-disadvantage: ulempe på snig
-  speed-slowed: hastighed nedsat
-  damage: skade
-  properties: egenskaber
-  length: længde
-  bundle: bundt
-  uses: anvendelser
-  extradimensional: ekstradimensionelt rum
-  rarity: sjældenhed
-  attunement: tuning
-  charges: ladninger
-  bonus: bonus
-  bonus-ac: bonus til RK
-  bonus-saves: bonus til redningskast
-  bonus-skills: bonus til færdigheder
-  bonus-initiative: bonus til initiativ
-  bonus-spell-attack: bonus til besværgelsesangreb
-  bonus-spell-dc: bonus til besværgelsesvanskelighed
+  attuned: Tunet
+  days-without-food: Dage uden mad
+  image: Billede
+  spell-level: Besværgelsesniveau
+  school: Skole
+  ritual: Ritual
+  casting-time: Kasttid
+  range: Rækkevidde
+  components: Komponenter
+  duration: Varighed
+  concentration: Koncentration
+  spell-lists: Besværgelseslister
+  cost: Pris
+  armor-class: Rustningsklasse
+  armor-class-bonus: Bonus til rustningsklasse
+  strength-required: Krævet styrke
+  stealth-disadvantage: Ulempe på snig
+  speed-slowed: Hastighed nedsat
+  damage: Skade
+  properties: Egenskaber
+  length: Længde
+  bundle: Bundt
+  uses: Anvendelser
+  extradimensional: Ekstradimensionelt rum
+  rarity: Sjældenhed
+  attunement: Tuning
+  charges: Ladninger
+  bonus: Bonus
+  bonus-ac: Bonus til RK
+  bonus-saves: Bonus til redningskast
+  bonus-skills: Bonus til færdigheder
+  bonus-initiative: Bonus til initiativ
+  bonus-spell-attack: Bonus til besværgelsesangreb
+  bonus-spell-dc: Bonus til besværgelsesvanskelighed
   hp-per-level: LP pr. niveau
-  armor-unhindered: upåvirket af rustning
-  class: klasse
-  hit-die: livsterning
-  spellcasting: besværgelseskasting
+  armor-unhindered: Upåvirket af rustning
+  class: Klasse
+  hit-die: Livsterning
+  spellcasting: Besværgelseskasting
   unarmored-ac: RK uden rustning
 words:
   unhurt: uskadt
@@ -270,11 +270,11 @@ words:
   ep: em
   gp: gm
   pp: pm
-  action: handling
-  bonus action: bonushandling
-  reaction: reaktion
-  sneak attack: snigangreb
-  legendary action: legendarisk handling
+  action: Handling
+  bonus action: Bonushandling
+  reaction: Reaktion
+  sneak attack: Snigangreb
+  legendary action: Legendarisk handling
   Dragonborn: Dragonborn
   Dwarf: Dværg
   Hill Dwarf: Bakkedværg
