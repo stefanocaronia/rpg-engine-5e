@@ -327,7 +327,7 @@ describe("what a character has equipped (CON-12)", () => {
     it("tells the system's name of an item the campaign names in its own language", async () => {
         await ok("config", "language", "it");
         expect(await ok("write", "Lama", "--type", "item", "--set", "item=[[Spada lunga]]")).toContain(
-            "No page for [[Spada lunga]] yet: create it with write if it belongs to this world, or link a page that exists. The system 5e names its pages in English: find looks them up.",
+            "[[Spada lunga]] leads to no page: Spada lunga is the name in the campaign's language of the item Longsword, and a link takes a page's own name, such as [[Longsword|Spada lunga]].",
         );
     });
 });

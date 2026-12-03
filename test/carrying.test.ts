@@ -202,11 +202,17 @@ describe("the 5e's goods", () => {
         expect(await refused("write", "Lena", "--add", "inventory=[[Arrows (20)]] 1")).toBe(
             'There is no page named Arrows (20), but it is a name of Arrows, counted in pieces, 20 for each bought: write Lena, add inventory="[[Arrows]] 20". Nothing changed.',
         );
-        expect(await refused("write", "Lena", "--add", "inventory=[[Torcia]] 3")).toContain('write the one it has with your word as its label, such as write Lena, add inventory="[[Torch|torcia]] 3"');
+        // A link takes the page's own name, never its name in the campaign's language (SYS-13).
+        expect(await refused("write", "Lena", "--add", "inventory=[[Torcia]] 3")).toContain(
+            "There is no page named Torcia, but it is the name in the campaign's language of Torch, and a link takes a page's own name: "
+                + 'write Lena, add inventory="[[Torch|Torcia]] 3".',
+        );
         // The system's goods whose names hold the word, which saves a find (Code tab game of 17 October).
         expect(await refused("write", "Lena", "--add", "inventory=[[Arrow]] 20")).toBe(
-            'There is no page named Arrow, so [[Arrow]] 20 counts nothing. The system has Arrows, Arrow of Slaying, Arrow-Catching Shield: if it is one of them, write Lena, add inventory="[[Arrows]] 20". '
-                + 'Only what the system lacks becomes a kind of the campaign, written first: write "Arrow", type item. Nothing changed.',
+            'No page for Arrow. Goods the system has go by the name find shows, or by their name in the campaign\'s language written as text, such as write Lena, add inventory="<name> 20", '
+                + 'and it is written as its link. For Arrow the system has Arrows, Arrow of Slaying, Arrow-Catching Shield: if it is one of them, inventory="[[Arrows]] 20". '
+                + 'What it lacks: goods counted in pieces get their page first (write "<name>", type item), then this again; one thing with a story is written in the hands of who holds it: '
+                + 'write "<name>", type item, in Lena. Nothing changed.',
         );
     });
 

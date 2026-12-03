@@ -114,16 +114,22 @@ describe("SYS-2, SYS-3: the system's pages, found after the campaign's", () => {
         expect(await ok("find", "wolf")).toBe(wolves);
         await ok("write", "Lupo della valle", "--type", "creature", "--set", "creature=[[Wolf]]");
         expect(await ok("find", "wol")).toBe(`Lupo della valle (creature): creature: [[Wolf]]\n${wolves}`);
-        expect(await ok("find", "lupo")).toBe("Lupo della valle (creature)\n\nfind looks for the pages of the system 5e in their names and fields, in English.");
+        // And by their names in the campaign's language (SYS-13).
+        expect(await ok("find", "lupo")).toBe(
+            "Lupo della valle (creature)\nWolf «Lupo» (creature, system 5e)\nDire Wolf «Lupo feroce» (creature, system 5e)\nWerewolf «Lupo mannaro» (creature, system 5e)\n"
+                + "Winter Wolf «Lupo invernale» (creature, system 5e)\nGiant Wolf Spider «Ragno lupo gigante» (creature, system 5e)",
+        );
     });
 
     it("counts the system's pages when find has no text, and names the language they are in", async () => {
         const creatures = systemPageCount("creatures");
-        expect(await ok("find", "--type", "creature")).toBe(`No page of the campaign matches.\n\nThe system 5e has ${creatures} creatures, named in English: give part of a name, in English, to find them.`);
+        const named = "named in English or Italian: give part of a name, in English or Italian, to find them.";
+        expect(await ok("find", "--type", "creature")).toBe(`No page of the campaign matches.\n\nThe system 5e has ${creatures} creatures, ${named}`);
         await ok("write", "Annegato", "--type", "creature", "--set", "creature=[[Zombie]]");
-        expect(await ok("find", "--type", "creature")).toBe(`Annegato (creature)\n\nThe system 5e has ${creatures} more creatures, named in English: give part of a name, in English, to find them.`);
-        // The engine's own words before the system's are the engine's to change.
-        expect(await ok("find", "basilisco")).toMatch(/^No page matches\..*\n\nfind looks for the pages of the system 5e in their names and fields, in English\.$/s);
+        expect(await ok("find", "--type", "creature")).toBe(`Annegato (creature)\n\nThe system 5e has ${creatures} more creatures, ${named}`);
+        // A name in the campaign's language finds the page (SYS-13); a word of none says where find looks.
+        expect(await ok("find", "basilisco")).toBe("Basilisk «Basilisco» (creature, system 5e)");
+        expect(await ok("find", "nientedituttoquesto")).toMatch(/^No page matches\..*\n\nfind looks for the pages of the system 5e in their names, in English and in Italian, and in their fields\.$/s);
     });
 
     it("never puts a page of the system anywhere, nor teaches it: anyone may know it", async () => {
@@ -177,8 +183,8 @@ describe("SYS-6: the system's pages are read-only, and in no place", () => {
                 + 'set creature=[[Wolf]], hp=15/15; for one in particular, a character with creature=[[Wolf]]. To change Wolf itself for the whole campaign, write it with layer: write "Wolf", layer, set hp=15/15. Nothing changed.',
         );
         expect(await refused("write", "Longsword", "--set", "cost=10 gp")).toBe(
-            'Longsword is an item of the system 5e: read-only. For one that someone has, create an item that derives from it, under a name in the campaign\'s language: write "<name>", type item, '
-                + 'set item=[[Longsword]], cost=10 gp, then move it to them. To change Longsword itself for the whole campaign, write it with layer: write "Longsword", layer, set cost=10 gp. Nothing changed.',
+            'Longsword is an item of the system 5e: read-only. For one that someone has, create an item that derives from it, under a name of its own, such as "<name> of <whose>": write "<name>", type item, '
+                + 'set item=[[Longsword]], cost=10 gp, in who holds it. To change Longsword itself for the whole campaign, write it with layer: write "Longsword", layer, set cost=10 gp. Nothing changed.',
         );
     });
 
@@ -199,8 +205,8 @@ describe("SYS-6: the system's pages are read-only, and in no place", () => {
         expect(await refused("move", "Longsword", "--to", "Ennio")).toContain("Longsword is a kind, counted in stacks in many places: give from");
         const uses = "Healer's Kit has uses 10/10 of its own, which goes with one thing: such a thing is an item of the campaign derived from it";
         expect(await refused("write", "Ennio", "--add", "inventory=[[Healer's Kit]]")).toBe(
-            `Healer's Kit is an item of the system 5e, and ${uses}. To give Ennio one, create it under a name in the campaign's language: write "<name>", type item, `
-                + `set item=[[Healer's Kit]]; then move, page "<name>", to Ennio. Nothing changed.`,
+            `Healer's Kit is an item of the system 5e, and ${uses}. To give Ennio one, create it under a name of its own, such as "<name> of <whose>": write "<name>", type item, `
+                + `set item=[[Healer's Kit]], in Ennio. Nothing changed.`,
         );
         expect(await refused("write", "Ennio", "--add", "inventory=[[Healer's Kit]] 2")).toBe(`Healer's Kit is no kind to count: ${uses}. Nothing changed.`);
         await ok("write", "Ennio", "--remove", "inventory=[[Longsword]]");
@@ -278,9 +284,9 @@ describe("SYS-8: the fields the system declares", () => {
 
 describe("the names of the system's pages, in a campaign in another language (D-165)", () => {
     it("says a name not found may be the system's in its language, and that a new creature or item may be a kind of one", async () => {
-        expect(await refused("scene", "open", "--title", "Palude", "--type", "combat", "--creatures", "Lupo")).toBe(
-            `There is no creature named Lupo. The campaign has no creature pages yet. The system 5e has ${systemPageCount("creatures")} creatures, named in English: `
-                + "find one with find, type creature and part of its name in English, then give its name here.",
+        expect(await refused("scene", "open", "--title", "Palude", "--type", "combat", "--creatures", "Lupaccio")).toBe(
+            `There is no creature named Lupaccio. The campaign has no creature pages yet. The system 5e has ${systemPageCount("creatures")} creatures, named in English and in Italian: `
+                + "find one with find, type creature and part of its name, in either, then give its name here.",
         );
         expect(await ok("write", "Lupo", "--type", "creature", "--text", "Lupi grigi.")).toBe(
             "Created Lupo (creature, world/creatures/Lupo.md): wrote the introduction.\nLupo derives from no creature: if it is a kind of one of the system 5e "
@@ -289,7 +295,9 @@ describe("the names of the system's pages, in a campaign in another language (D-
         expect(await ok("write", "Spada", "--type", "item", "--set", "base=[[Longsword]]")).toBe(
             'Created Spada (item, world/items/Spada.md): set base.\nSpada links to Longsword, an item of the system 5e, in base: if it is a kind of it, the field is item, such as write "Spada", set item=[[Longsword]], unset base.',
         );
-        expect(await refused("write", "Spadone", "--set", "x=1")).toContain("find looks for the pages of the system 5e in their names and fields, in English.");
+        expect(await refused("write", "Spadone", "--set", "x=1")).toContain("find looks for the pages of the system 5e in their names, in English and in Italian, and in their fields.");
+        // A creature of the system enters by its name in the campaign's language too, copied by its own (SYS-13).
+        expect(await ok("scene", "open", "--title", "Palude", "--type", "combat", "--creatures", "Lupo feroce")).toContain("Dire Wolf 1: hp");
     });
 });
 
@@ -335,7 +343,7 @@ describe("after the round on the code: the system missing, and the remedies (SYS
         expect(await refused("write", "Ennio", "--add", "knows=[[Wolf]]")).toBe(
             "Wolf is a creature of the system 5e, whose numbers are the master's, never shown in the player's view (what a character learns of it goes in a secret of a page of the campaign): knows lists pages and secrets of the campaign. Nothing changed.",
         );
-        expect(await refused("write", "Ossario", "--add", "contains=[[Healer's Kit]]")).toContain(`To give Ossario one, create it under a name in the campaign's language: write "<name>", type item`);
+        expect(await refused("write", "Ossario", "--add", "contains=[[Healer's Kit]]")).toContain(`To give Ossario one, create it under a name of its own, such as "<name> of <whose>": write "<name>", type item`);
     });
 
     it("never takes a field the system declares for money when the coins change", async () => {
@@ -352,10 +360,11 @@ describe("after the round on the code: the system missing, and the remedies (SYS
     });
 
     it("names an item as the base that others derive from, when its type would change", async () => {
-        await ok("write", "Spada lunga", "--type", "item");
-        await ok("write", "Spada di Bruna", "--type", "item", "--set", "item=[[Spada lunga]]");
-        expect(await refused("write", "Spada lunga", "--type", "creature")).toBe(
-            "Spada lunga is the item that Spada di Bruna derives from: as a creature it would leave them deriving from nothing. Give them another item first.",
+        // Not Spada lunga, the name in Italian of Longsword, which a new item never takes (CON-13).
+        await ok("write", "Spada del nonno", "--type", "item");
+        await ok("write", "Spada di Bruna", "--type", "item", "--set", "item=[[Spada del nonno]]");
+        expect(await refused("write", "Spada del nonno", "--type", "creature")).toBe(
+            "Spada del nonno is the item that Spada di Bruna derives from: as a creature it would leave them deriving from nothing. Give them another item first.",
         );
     });
 
