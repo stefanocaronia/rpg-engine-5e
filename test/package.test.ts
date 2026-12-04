@@ -392,7 +392,8 @@ describe("the 5e system", () => {
         });
         expect(creatures).toHaveLength(317);
         expect(differences).toEqual([]);
-    });
+        // A show for each of 317 creatures, one command each: on a slow CI runner past the default limit.
+    }, 120_000);
 
     it("gives each class a table of twenty levels whose features are its sections, and each subclass its class and its features by level (D-219)", async () => {
         const pages = written();
