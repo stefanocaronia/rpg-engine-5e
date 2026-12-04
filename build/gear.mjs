@@ -26,15 +26,26 @@ const describedBy = { Saddle: "Saddles", Keelboat: "Rowed Vessels", Rowboat: "Ro
 const counters = { "Healer's Kit": { uses: "10/10" } };
 // What a pack's page tells the master, after the SRD's text: write what it holds.
 const packLine = "On a sheet, a pack is what it holds: write each kind with how many, never the pack itself.";
-// What each pack opens into (p. 70, STK-14), read from its text: only what has a page, as a string, incense or a small knife has none.
+// What each pack opens into (p. 70, STK-14), read from its text, in its order.
 const packContents = {
-    "Burglar's Pack": ["Backpack", "Ball Bearings", "Bell", "Candle 5", "Crowbar", "Hammer", "Piton 10", "Hooded Lantern", "Oil 2", "Rations 5", "Tinderbox", "Waterskin", "Hempen Rope"],
+    "Burglar's Pack": ["Backpack", "Ball Bearings", "String", "Bell", "Candle 5", "Crowbar", "Hammer", "Piton 10", "Hooded Lantern", "Oil 2", "Rations 5", "Tinderbox", "Waterskin", "Hempen Rope"],
     "Diplomat's Pack": ["Chest", "Map or Scroll Case 2", "Fine Clothes", "Ink", "Ink Pen", "Lamp", "Oil 2", "Paper 5", "Perfume", "Sealing Wax", "Soap"],
     "Dungeoneer's Pack": ["Backpack", "Crowbar", "Hammer", "Piton 10", "Torch 10", "Tinderbox", "Rations 10", "Waterskin", "Hempen Rope"],
     "Entertainer's Pack": ["Backpack", "Bedroll", "Costume Clothes 2", "Candle 5", "Rations 5", "Waterskin", "Disguise Kit"],
     "Explorer's Pack": ["Backpack", "Bedroll", "Mess Kit", "Tinderbox", "Torch 10", "Rations 10", "Waterskin", "Hempen Rope"],
-    "Priest's Pack": ["Backpack", "Blanket", "Candle 10", "Tinderbox", "Rations 2", "Waterskin"],
-    "Scholar's Pack": ["Backpack", "Book", "Ink", "Ink Pen", "Parchment 10"],
+    "Priest's Pack": ["Backpack", "Blanket", "Candle 10", "Tinderbox", "Alms Box", "Incense 2", "Censer", "Vestments", "Rations 2", "Waterskin"],
+    "Scholar's Pack": ["Backpack", "Book", "Ink", "Ink Pen", "Parchment 10", "Bag of Sand", "Small Knife"],
+};
+// Our own pages, not from the SRD's tables: the things the packs' texts name that the Adventuring Gear table lacks, each with our line on what it is. The
+// SRD gives them no cost or weight, so neither do we; the translations give their names in languages/<code>.mjs, ourPages.
+const ourGear = {
+    String: { fields: { length: "10 feet" }, body: "A length of thin cord, for tying, hanging or marking a way." },
+    "Alms Box": { body: "A small box with a slot, in which the faithful leave their offerings." },
+    Incense: { body: "A block of incense, which gives a fragrant smoke when burned, as at a rite." },
+    Censer: { body: "A metal vessel, often hung on a chain, in which incense is burned." },
+    Vestments: { body: "The robes a priest wears for rites and services." },
+    "Bag of Sand": { body: "A little bag of fine sand, scattered on fresh ink to dry it." },
+    "Small Knife": { body: "A small blade for trimming quills and cutting paper or parchment." },
 };
 // The words a name keeps in lower case, but at its start.
 const smallWords = new Set(["a", "an", "and", "in", "of", "or", "the", "to"]);
@@ -56,7 +67,8 @@ if (blocks[0].kind !== "heading" || blocks[0].text !== "Adventuring Gear") {
 
 writeChapter(markdown(blocks));
 const descriptions = descriptionsOf(blocks);
-const pages = [...Object.entries(tables).flatMap(([caption, spec]) => tablePages(tableOf(blocks, caption), spec, descriptions)), ...packPages(blocks)];
+const ourPages = Object.entries(ourGear).map(([name, page]) => ({ name, fields: { category: "adventuring gear", ...page.fields }, body: page.body }));
+const pages = [...Object.entries(tables).flatMap(([caption, spec]) => tablePages(tableOf(blocks, caption), spec, descriptions)), ...packPages(blocks), ...ourPages];
 const categories = new Set(pages.map((page) => page.fields.category));
 const written = writePages("items", pages, (page) => categories.has(page.fields.category));
 console.log(`${written.length} pages written: ${written.map((page) => page.name).join(", ")}.`);

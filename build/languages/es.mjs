@@ -204,4 +204,14 @@ export default {
         "world/items/Padded Armor.md": ["armadura acolchada"],
         "world/items/Studded Leather Armor.md": ["armadura de cuero tachonado"],
     },
+    // Our own pages, which no SRD holds (gear.mjs, ourGear): their names and lines in Spanish.
+    ourPages: {
+        "world/items/String.md": { name: "Cordel", body: "Un trozo de cordel fino, para atar, colgar o marcar un camino." },
+        "world/items/Alms Box.md": { name: "Caja para limosnas", body: "Una pequeña caja con una ranura, en la que los fieles dejan sus ofrendas." },
+        "world/items/Incense.md": { name: "Incienso", body: "Una barra de incienso, que al arder desprende un humo fragante, como en un rito." },
+        "world/items/Censer.md": { name: "Incensario", body: "Un recipiente de metal, a menudo colgado de una cadena, en el que se quema incienso." },
+        "world/items/Vestments.md": { name: "Vestiduras", body: "Las vestiduras que lleva un sacerdote en los ritos y oficios." },
+        "world/items/Bag of Sand.md": { name: "Bolsita con arena", body: "Una bolsita de arena fina, que se esparce sobre la tinta fresca para secarla." },
+        "world/items/Small Knife.md": { name: "Cuchillo pequeño", body: "Una pequeña hoja para afilar plumas y cortar papel o pergamino." },
+    },
 };

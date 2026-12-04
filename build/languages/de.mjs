@@ -228,6 +228,16 @@ export default {
         "world/items/Padded Armor.md": ["Gepolsterte Rüstung"],
         "world/items/Studded Leather Armor.md": ["Beschlagene Lederrüstung"],
     },
+    // Our own pages, which no SRD holds (gear.mjs, ourGear): their names and lines in German.
+    ourPages: {
+        "world/items/String.md": { name: "Schnur", body: "Ein Stück dünne Schnur, zum Binden, Aufhängen oder Markieren eines Weges." },
+        "world/items/Alms Box.md": { name: "Klingelbeutel", body: "Ein kleines Kästchen mit einem Schlitz, in das die Gläubigen ihre Gaben legen." },
+        "world/items/Incense.md": { name: "Weihrauch", body: "Ein Block Weihrauch, der beim Verbrennen duftenden Rauch gibt, etwa bei einem Ritus." },
+        "world/items/Censer.md": { name: "Räuchergefäß", body: "Ein Metallgefäß, oft an einer Kette hängend, in dem Weihrauch verbrannt wird." },
+        "world/items/Vestments.md": { name: "Gewand", body: "Die Gewänder, die ein Priester bei Riten und Gottesdiensten trägt." },
+        "world/items/Bag of Sand.md": { name: "Beutel mit Sand", body: "Ein kleiner Beutel feinen Sandes, der auf frische Tinte gestreut wird, um sie zu trocknen." },
+        "world/items/Small Knife.md": { name: "Kleines Messer", body: "Eine kleine Klinge, um Federkiele zu schneiden und Papier oder Pergament zu zerteilen." },
+    },
 };
 
 /** "Zauber des Barden", "Zauber des Magiers": a class's spell list, as the SRD names it. */

@@ -254,5 +254,16 @@ export default {
         "world/items/Potion of Healing.md": ["pozioni di guarigione"],
         "world/items/Shield.md": ["scudo di legno"],
         "world/items/Explorer's Pack.md": ["zaino da esploratore"],
+        "world/items/Vestments.md": ["paramenti"],
+    },
+    // Our own pages, which no SRD holds (gear.mjs, ourGear): their names and lines in Italian.
+    ourPages: {
+        "world/items/String.md": { name: "Spago", body: "Un tratto di cordicella sottile, per legare, appendere o segnare una strada." },
+        "world/items/Alms Box.md": { name: "Cassetta per le offerte", body: "Una piccola cassetta con una fessura, in cui i fedeli lasciano le loro offerte." },
+        "world/items/Incense.md": { name: "Incenso", body: "Un cubetto d'incenso, che bruciando dà un fumo profumato, come durante un rito." },
+        "world/items/Censer.md": { name: "Incensiere", body: "Un recipiente di metallo, spesso appeso a una catenella, in cui si brucia l'incenso." },
+        "world/items/Vestments.md": { name: "Veste sacerdotale", body: "Le vesti che un sacerdote indossa per i riti e le funzioni." },
+        "world/items/Bag of Sand.md": { name: "Sacchetto di sabbia", body: "Un sacchetto di sabbia fine, da spargere sull'inchiostro fresco per asciugarlo." },
+        "world/items/Small Knife.md": { name: "Coltellino", body: "Una piccola lama per temperare le penne e tagliare carta o pergamena." },
     },
 };

@@ -200,6 +200,16 @@ export default {
         "world/items/Padded Armor.md": ["armure matelassée"],
         "world/items/Studded Leather Armor.md": ["armure de cuir clouté"],
     },
+    // Our own pages, which no SRD holds (gear.mjs, ourGear): their names and lines in French.
+    ourPages: {
+        "world/items/String.md": { name: "Ficelle", body: "Un bout de ficelle fine, pour attacher, suspendre ou marquer un chemin." },
+        "world/items/Alms Box.md": { name: "Tronc à offrandes", body: "Une petite boîte percée d’une fente, où les fidèles déposent leurs offrandes." },
+        "world/items/Incense.md": { name: "Encens", body: "Un bloc d’encens, qui dégage en brûlant une fumée parfumée, comme lors d’un rite." },
+        "world/items/Censer.md": { name: "Encensoir", body: "Un récipient de métal, souvent suspendu à une chaîne, où l’on brûle l’encens." },
+        "world/items/Vestments.md": { name: "Habits liturgiques", body: "Les habits qu’un prêtre porte pour les rites et les offices." },
+        "world/items/Bag of Sand.md": { name: "Petit sac de sable", body: "Un petit sac de sable fin, à répandre sur l’encre fraîche pour la sécher." },
+        "world/items/Small Knife.md": { name: "Petit couteau", body: "Une petite lame pour tailler les plumes et couper le papier ou le parchemin." },
+    },
 };
 
 /** "de barde", "d’ensorceleur": a class's name after de, as the SRD writes it. */

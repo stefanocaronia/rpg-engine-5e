@@ -1,7 +1,7 @@
 ---
 category: equipment pack
 cost: 16 gp
-opens: ["[[Backpack]] 1", "[[Ball Bearings]] 1", "[[Bell]] 1", "[[Candle]] 5", "[[Crowbar]] 1", "[[Hammer]] 1", "[[Piton]] 10", "[[Hooded Lantern]] 1", "[[Oil]] 2", "[[Rations]] 5", "[[Tinderbox]] 1", "[[Waterskin]] 1", "[[Hempen Rope]] 1"]
+opens: ["[[Backpack]] 1", "[[Ball Bearings]] 1", "[[String]] 1", "[[Bell]] 1", "[[Candle]] 5", "[[Crowbar]] 1", "[[Hammer]] 1", "[[Piton]] 10", "[[Hooded Lantern]] 1", "[[Oil]] 2", "[[Rations]] 5", "[[Tinderbox]] 1", "[[Waterskin]] 1", "[[Hempen Rope]] 1"]
 image: "[[knapsack.svg]]"
 ---
 

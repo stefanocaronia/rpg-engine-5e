@@ -71,6 +71,7 @@ describe("the 5e system", () => {
             "Crystal",
             "Burglar's Pack",
             "Explorer's Pack",
+            "Incense",
             "Alchemist's Supplies",
             "Disguise Kit",
             "Thieves' Tools",
@@ -82,8 +83,8 @@ describe("the 5e system", () => {
         const fields = (name: string) => Object.fromEntries(Object.entries(page(name)?.fields ?? {}).filter(([field]) => field !== "image"));
         const items = pages.filter((other) => other.type === "item");
         // Beside the 50 arms and armor, the unarmed strike (D-235) and the 240 magic items, 159 pages of gear: the rest of the Equipment chapter but its mounts,
-        // which are creatures at the table, its trade goods, expenses and stabling.
-        expect([items.length, items.filter((item) => item.fields.rarity !== undefined).length]).toEqual([450, 240]);
+        // which are creatures at the table, its trade goods, expenses and stabling; and 7 of ours, what the packs hold that its tables lack.
+        expect([items.length, items.filter((item) => item.fields.rarity !== undefined).length]).toEqual([457, 240]);
         expect(items.find((item) => item.name === "Riding Horse")).toBeUndefined();
         // SRD 5.1, pp. 68–69 (the Adventuring Gear table and descriptions), p. 70 (packs and tools), p. 71 (tool descriptions), pp. 71–72 (mounts and vehicles).
         // Every item has its icon (D-431), as every creature.
@@ -93,9 +94,27 @@ describe("the 5e system", () => {
         expect(page("Silk Rope")?.fields).toMatchObject({ aliases: ["Rope, silk (50 feet)"], cost: "10 gp", weight: "5 lb", length: "50 feet" });
         expect(fields("Crystal")).toEqual({ category: "arcane focus", cost: "10 gp", weight: "1 lb" });
         expect(page("Crystal")?.body).toContain("An arcane focus is a special item");
-        // What a pack opens into, only what has a page (STK-14): a string has none.
+        // What a pack opens into, all its text names (STK-14): what the tables lack is a page of ours, without cost or weight, as the SRD gives none.
         expect(fields("Burglar's Pack")).toMatchObject({ category: "equipment pack", cost: "16 gp" });
-        expect(fields("Burglar's Pack").opens).toContain("[[Ball Bearings]] 1");
+        // show cuts a long list short: the packs are read from their files.
+        const opens = (name: string) => items.find((item) => item.name === name)?.fields.opens;
+        expect(opens("Burglar's Pack")).toContain("[[String]] 1");
+        expect(opens("Priest's Pack")).toEqual([
+            "[[Backpack]] 1",
+            "[[Blanket]] 1",
+            "[[Candle]] 10",
+            "[[Tinderbox]] 1",
+            "[[Alms Box]] 1",
+            "[[Incense]] 2",
+            "[[Censer]] 1",
+            "[[Vestments]] 1",
+            "[[Rations]] 2",
+            "[[Waterskin]] 1",
+        ]);
+        expect(opens("Scholar's Pack")).toContain("[[Small Knife]] 1");
+        expect(fields("Incense")).toEqual({ category: "adventuring gear" });
+        const opened = pages.filter((other) => other.fields.opens !== undefined).flatMap((other) => other.fields.opens as string[]).map((entry) => /^\[\[(.+)\]\]/.exec(entry)?.[1]);
+        expect(opened.filter((name) => !items.some((item) => item.name === name))).toEqual([]);
         expect(fields("Explorer's Pack").opens).toEqual(["[[Backpack]] 1", "[[Bedroll]] 1", "[[Mess Kit]] 1", "[[Tinderbox]] 1", "[[Torch]] 10", "[[Rations]] 10", "[[Waterskin]] 1", "[[Hempen Rope]] 1"]);
         expect(page("Burglar's Pack")?.body).toContain("a bag of 1,000 ball bearings");
         expect(fields("Alchemist's Supplies")).toEqual({ category: "artisan's tools", cost: "50 gp", weight: "8 lb" });

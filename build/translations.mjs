@@ -28,7 +28,7 @@ const localWords = parse(readFileSync(join(system, "words", `${code}.yaml`), "ut
 const terms = Object.entries({ ...localWords, ...language.abilities })
     .filter(([english, local]) => typeof local === "string" && !/[{}]/.test(english + local) && english.split(" ").length <= 3 && english.length >= 4)
     .map(([english, local]) => [termPattern(english), termPattern(local.split(" (")[0])]);
-const { exceptions, ourLines, ourSections, errata, chapters, headingSizes, typos, raceHeadings, variants } = language;
+const { exceptions, ourLines, ourSections, ourPages = {}, errata, chapters, headingSizes, typos, raceHeadings, variants } = language;
 const englishMeasures = [
     [/(\d+(?:,\d{3})*(?:\.\d+)?)(?:\s+|-)(?:miles?)\b/g, "km", 1.5],
     [/(\d+(?:,\d{3})*(?:\.\d+)?)(?:\s+|-)(?:feet|foot|ft\.?)(?=\W|$)/g, "m", 0.3],
@@ -45,11 +45,13 @@ for (const block of blocks.filter((one) => one.kind === "heading")) {
     block.size = headingSizes[`${block.text} (p. ${block.page})`] ?? block.size;
 }
 
-const english = englishPages();
+// Our own pages, which no SRD holds, take their translation from ourPages, never from a section of the PDF.
+const english = englishPages().filter((page) => ourPages[page.path] === undefined);
 const before = existsSync(tablePath) ? JSON.parse(readFileSync(tablePath, "utf8")) : {};
 const sections = [...spellSections(), ...magicItemSections(), ...creatureSections(), ...raceSections(), ...classSections(), ...gearSections(), ...otherTopicSections()];
 const matches = matched(english, sections, before);
 const written = writeTranslations(english, matches);
+writeOurPages();
 writeFileSync(tablePath, `${JSON.stringify(tableOf(matches), undefined, 2)}\n`);
 report(english, written);
 
@@ -1004,6 +1006,20 @@ function writeTranslations(pages, matches)
     }
 
     return written;
+}
+
+/** Our own pages, as gear.mjs's ourGear: each its name and line in this language from ourPages of languages/<code>.mjs, with its aliases. */
+function writeOurPages()
+{
+    for (const [path, page] of Object.entries(ourPages)) {
+        if (!existsSync(join(system, path))) {
+            throw new Error(`ourPages of languages/${code}.mjs translates ${path}, which is no page of the system: fix its path or remove it.`);
+        }
+
+        const aliases = language.aliases?.[path];
+        mkdirSync(join(target, path, ".."), { recursive: true });
+        writeFileSync(join(target, path), pageText({ name: page.name, ...(aliases === undefined ? {} : { aliases }) }, page.body));
+    }
 }
 
 /** A file's text with the errata of the SRD corrected; an erratum whose wrong text is not there throws, as the PDF or the build changed. */
