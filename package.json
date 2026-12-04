@@ -43,7 +43,7 @@
   },
   "rpg-engine": {
     "kind": "system",
-    "api": 9,
+    "api": 13,
     "page": "dist/page.js"
   },
   "engines": {

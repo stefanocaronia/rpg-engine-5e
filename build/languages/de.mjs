@@ -221,6 +221,13 @@ export default {
     background: { heading: ["Hintergründe", 62], acolyte: ["Tempeldiener", 63], end: 65 },
     feats: ["Talente", 80],
     unarmedStrike: { page: 103, text: "waffenlosen Angriff" },
+    // Other names players use for a page, which its translation lists as aliases: found whole, as its name is (T-395).
+    aliases: {
+        "world/items/Leather Armor.md": ["Lederrüstung"],
+        "world/items/Hide Armor.md": ["Fellrüstung"],
+        "world/items/Padded Armor.md": ["Gepolsterte Rüstung"],
+        "world/items/Studded Leather Armor.md": ["Beschlagene Lederrüstung"],
+    },
 };
 
 /** "Zauber des Barden", "Zauber des Magiers": a class's spell list, as the SRD names it. */

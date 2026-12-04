@@ -197,4 +197,11 @@ export default {
     background: { heading: ["Trasfondos", 60], acolyte: ["Acólito", 61], end: 63 },
     feats: ["Dotes", 78],
     unarmedStrike: { page: 101, text: "sin armas, que puede" },
+    // Other names players use for a page, which its translation lists as aliases: found whole, as its name is (T-395).
+    aliases: {
+        "world/items/Leather Armor.md": ["armadura de cuero"],
+        "world/items/Hide Armor.md": ["armadura de pieles"],
+        "world/items/Padded Armor.md": ["armadura acolchada"],
+        "world/items/Studded Leather Armor.md": ["armadura de cuero tachonado"],
+    },
 };

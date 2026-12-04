@@ -21,7 +21,7 @@ beforeAll(async () => {
         "save-proficiencies=[str, con]",
         "armor-proficiencies=[all armor, shields]",
         "weapon-proficiencies=[simple weapons, martial weapons]",
-        "fighting-styles=[Defense]",
+        "fighting-styles=[[Fighter#Defense]]",
     ]);
     await character("Ilaria", "companion", ["creature=[[High Elf]]", "classes=[[Wizard]] 1", "str=8", "dex=14", "con=12", "int=16", "wis=12", "cha=10", "hp-base=6"], [
         "save-proficiencies=[int, wis]",

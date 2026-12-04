@@ -1,3 +1,4 @@
 ---
 name: Giavellotto
+aliases: [giavellotti]
 ---

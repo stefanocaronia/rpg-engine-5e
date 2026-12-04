@@ -1,6 +1,7 @@
 ---
 category: equipment pack
 cost: 39 gp
+opens: ["[[Chest]] 1", "[[Map or Scroll Case]] 2", "[[Fine Clothes]] 1", "[[Ink]] 1", "[[Ink Pen]] 1", "[[Lamp]] 1", "[[Oil]] 2", "[[Paper]] 5", "[[Perfume]] 1", "[[Sealing Wax]] 1", "[[Soap]] 1"]
 image: "[[knapsack.svg]]"
 ---
 

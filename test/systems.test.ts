@@ -75,17 +75,15 @@ describe("SYS-1: the campaign's system is one of those installed", () => {
         expect(await ok("status")).toContain("Test · it · 5e, the fifth edition from the SRD 5.1, the 2014 rules · difficulty normal");
     });
 
-    it("reports a system written by hand that is not installed, and goes on without its pages", async () => {
+    it("reports a system written by hand that is not installed, and stops the game until it is (D-613)", async () => {
         handWrite("campaign.yaml", "name: Guadoscuro\nlanguage: it\nsystem: Quinta edizione\ndifficulty: normal\nlethality: dice\n");
         expect(await ok("validate")).toMatch(
-            listing("1 problem:\n- campaign.yaml: The system Quinta edizione is not installed: no creatures, items or rules come from a system. ", " Fix: ask the player which game you play, then config, setting system, value 5e."),
+            listing("1 problem:\n- campaign.yaml: The system Quinta edizione is not installed: the game stops until it is. ", " Fix: ask the player which game you play, then config, setting system, value 5e."),
         );
         expect((await ok("config", "system")).split("\n\n")[0]).toMatch(/^system: Quinta edizione \(not installed; installed: 5e, free(, [^)]+)?\)$/);
         expect(await ok("status")).toContain("1 problem in the campaign");
-        expect(await refused("show", "Wolf")).toBe(
-            "There is no page named Wolf. Look for it with the find command. The campaign's system, Quinta edizione, is not installed, so none of its pages can be found: validate says how to fix it.",
-        );
-        expect(await ok("show", "Ennio")).toContain("Ennio (character)");
+        expect(await refused("show", "Wolf")).toMatch(/^The game stops: /);
+        expect(await refused("show", "Ennio")).toMatch(/^The game stops: /);
         // Installed, the system goes unsaid.
         handWrite("campaign.yaml", "name: Guadoscuro\nlanguage: it\nsystem: 5e\ndifficulty: normal\nlethality: dice\n");
         expect(await refused("show", "Lupastro")).toBe("There is no page named Lupastro. Look for it with the find command.");
@@ -311,9 +309,9 @@ describe("after the round on the code: the system missing, and the remedies (SYS
     it("says the system is missing wherever a name is not found, and fixes the system before any link", async () => {
         await ok("write", "Lupo", "--type", "creature", "--set", "creature=[[Wolf]]");
         handWrite("campaign.yaml", "name: Guadoscuro\nlanguage: it\nsystem: Quinta edizione\ndifficulty: normal\nlethality: dice\n");
-        const missing = "The campaign's system, Quinta edizione, is not installed, so none of its pages can be found: validate says how to fix it.";
-        expect(await refused("scene", "open", "--title", "Bosco", "--type", "combat", "--creatures", "Wolf")).toContain(missing);
-        expect(await refused("write", "Wolf", "--set", "hp=9/9")).toContain(missing);
+        // The game stops (D-613); validate and status still say the remedy.
+        expect(await refused("scene", "open", "--title", "Bosco", "--type", "combat", "--creatures", "Wolf")).toMatch(/^The game stops: /);
+        expect(await refused("write", "Wolf", "--set", "hp=9/9")).toMatch(/^The game stops: /);
         expect(await ok("validate")).toContain(
             "world/creatures/Lupo.md: creature links to [[Wolf]], which does not exist. Fix: if it is a page of the system Quinta edizione, which is not installed, fix the system first, "
                 + "as the problem on campaign.yaml says; otherwise create Wolf with write if it belongs to this world, or write Lupo, set creature to a page that exists.",

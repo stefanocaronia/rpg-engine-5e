@@ -193,6 +193,13 @@ export default {
     background: { heading: ["Historiques", 63], acolyte: ["Acolyte", 64], end: 66 },
     feats: ["Dons", 82],
     unarmedStrike: { page: 104, text: "attaque à mains nues :" },
+    // Other names players use for a page, which its translation lists as aliases: found whole, as its name is (T-395).
+    aliases: {
+        "world/items/Leather Armor.md": ["armure de cuir"],
+        "world/items/Hide Armor.md": ["armure de peaux"],
+        "world/items/Padded Armor.md": ["armure matelassée"],
+        "world/items/Studded Leather Armor.md": ["armure de cuir clouté"],
+    },
 };
 
 /** "de barde", "d’ensorceleur": a class's name after de, as the SRD writes it. */

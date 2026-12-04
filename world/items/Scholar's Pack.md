@@ -1,6 +1,7 @@
 ---
 category: equipment pack
 cost: 40 gp
+opens: ["[[Backpack]] 1", "[[Book]] 1", "[[Ink]] 1", "[[Ink Pen]] 1", "[[Parchment]] 10"]
 image: "[[knapsack.svg]]"
 ---
 

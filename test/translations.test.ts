@@ -1,5 +1,6 @@
 // The text of the 5e in other languages (D-539, D-542): every page of world/ and chapter of rules/ has its file under translations/<code>, from the official
-// translation of the SRD 5.1 in that language (build/translations.mjs), but those the translation lacks; a page's file gives only its name and its text.
+// translation of the SRD 5.1 in that language (build/translations.mjs), but those the translation lacks; a page's file gives only its name, other names players
+// use (aliases, T-395) and its text.
 import { existsSync, readdirSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 import { describe, expect, it } from "vitest";
@@ -29,13 +30,14 @@ describe.each(languages)("the text of the 5e in %s (D-542)", (code) => {
         expect(extra).toEqual([]);
     });
 
-    it("gives each page only its name, and a text when the English page has one", () => {
+    it("gives each page only its name and aliases, and a text when the English page has one", () => {
         const wrong = folders.filter((folder) => folder !== "rules").flatMap((folder) =>
             files(folder, translations).flatMap((file) => {
                 const translated = pageOf(join(translations, folder, file));
                 const english = pageOf(join(repository, folder, file));
                 const problems = [
-                    ...(Object.keys(translated.fields).join() === "name" ? [] : ["fields other than name"]),
+                    ...(Object.keys(translated.fields).every((field) => ["name", "aliases"].includes(field)) ? [] : ["fields other than name and aliases"]),
+                    ...(translated.fields.aliases === undefined || isNames(translated.fields.aliases) ? [] : ["aliases that are not a list of names"]),
                     ...(typeof translated.fields.name === "string" && translated.fields.name.trim() !== "" ? [] : ["no name"]),
                     ...((translated.body === "") === (english.body === "") ? [] : [translated.body === "" ? "no text" : "a text the English page lacks"]),
                 ];
@@ -61,6 +63,21 @@ describe.each(languages)("the text of the 5e in %s (D-542)", (code) => {
 
             return [...byName].filter(([, pages]) => pages.length > 1 && new Set(pages.map((page) => page.replace(/ \(.*\)$/, ""))).size > 1).map(([name, pages]) => `${folder}: ${name} (${pages.join(", ")})`);
         });
+        expect(shared).toEqual([]);
+    });
+
+    it("gives no alias that is another page's name or alias, in any folder", () => {
+        const pages = folders.filter((folder) => folder !== "rules").flatMap((folder) => files(folder, translations).map((file) => ({ file: `${folder}/${file}`, fields: pageOf(join(translations, folder, file)).fields })));
+        const owners = new Map<string, string[]>();
+
+        for (const page of pages) {
+            for (const name of [page.fields.name, ...(isNames(page.fields.aliases) ? page.fields.aliases : [])]) {
+                const key = String(name).toLowerCase();
+                owners.set(key, [...new Set([...(owners.get(key) ?? []), page.file])]);
+            }
+        }
+
+        const shared = pages.flatMap((page) => (isNames(page.fields.aliases) ? page.fields.aliases : []).filter((alias) => (owners.get(alias.toLowerCase()) ?? []).length > 1).map((alias) => `${page.file}: ${alias}`));
         expect(shared).toEqual([]);
     });
 
@@ -92,4 +109,10 @@ function pageOf(path: string): { fields: Record<string, unknown>; body: string; 
 function links(text: string): string[]
 {
     return [...new Set([...text.matchAll(/\[\[([^\]|]+)/g)].map((match) => match[1]))].sort();
+}
+
+/** Whether a field is a list of names, as aliases are. */
+function isNames(value: unknown): value is string[]
+{
+    return Array.isArray(value) && value.length > 0 && value.every((name) => typeof name === "string" && name.trim() !== "");
 }

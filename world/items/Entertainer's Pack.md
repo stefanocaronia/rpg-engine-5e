@@ -1,6 +1,7 @@
 ---
 category: equipment pack
 cost: 40 gp
+opens: ["[[Backpack]] 1", "[[Bedroll]] 1", "[[Costume Clothes]] 2", "[[Candle]] 5", "[[Rations]] 5", "[[Waterskin]] 1", "[[Disguise Kit]] 1"]
 image: "[[knapsack.svg]]"
 ---
 

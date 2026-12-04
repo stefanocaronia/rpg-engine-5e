@@ -1,6 +1,7 @@
 ---
 category: equipment pack
 cost: 10 gp
+opens: ["[[Backpack]] 1", "[[Bedroll]] 1", "[[Mess Kit]] 1", "[[Tinderbox]] 1", "[[Torch]] 10", "[[Rations]] 10", "[[Waterskin]] 1", "[[Hempen Rope]] 1"]
 image: "[[knapsack.svg]]"
 ---
 

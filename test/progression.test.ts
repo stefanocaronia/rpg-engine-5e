@@ -1,5 +1,5 @@
 // The rows of their tables that the 5e's classes give a character, and its features (D-201, D-219, PRO-1–PRO-4), through the commands.
-import { readFileSync } from "node:fs";
+import { readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 import type { TestCampaign } from "rpg-engine/testing";
 import { afterEach, beforeEach, describe, expect, it } from "vitest";
@@ -128,13 +128,15 @@ describe("what the classes give, through the commands (PRO-1–PRO-4)", () => {
     it("has validate report a class without a level or without a page", async () => {
         await ok("write", "Brann", "--set", "classes=[[Barbarian]]", "--unset", "subclasses");
         expect(await ok("validate")).toContain("Barbarian in classes on Brann has no level, so it gives nothing. Fix: write Brann, set classes with each level, such as [[Barbarian]] 1.");
-        await ok("write", "Brann", "--set", "classes=Guerriero 3");
+        // write takes only pages (SYS-14): a class written by hand, or whose page went away.
+        const brann = join(campaign.folder, "world", "characters", "Brann.md");
+        writeFileSync(brann, readFileSync(brann, "utf8").replace('"[[Barbarian]]"', '"Guerriero 3"'));
         expect(await ok("validate")).toContain("classes on Brann names Guerriero, which has no page, so it gives nothing.");
     });
 
     it("has validate report a class without a table of levels or a row, and a subclass that gives nothing", async () => {
         await ok("write", "Blood Hunter", "--type", "topic", "--set", "category=class", "--text", "No table here.");
-        await ok("write", "Order of the Lycan", "--type", "topic", "--set", "category=subclass", "--set", "features=[Heightened Senses]");
+        await ok("write", "Order of the Lycan", "--type", "topic", "--set", "category=subclass", "--set", "features=[Heightened Senses]", "--text", "### Heightened Senses\nYou smell.");
         await ok("write", "Brann", "--set", "classes=[[Barbarian]] 21, [[Blood Hunter]] 1", "--set", "subclasses=[[Path of the Berserker]], [[Order of the Lycan]], [[Champion]]");
         const problems = await ok("validate");
         expect(problems).toContain("Barbarian has no row for level 21 in its table, so classes on Brann gives nothing from it.");

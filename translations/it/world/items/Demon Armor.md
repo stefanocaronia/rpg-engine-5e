@@ -1,5 +1,5 @@
 ---
-name: Armastura demoniaca
+name: Armatura demoniaca
 ---
 
 Mentre il personaggio indossa questa armatura, ottiene un bonus di +1 alla CA ed è in grado di comprendere e parlare l'Abissale. Inoltre, i guanti d'arme artigliati dell'armatura trasformano i colpi senz'armi effettuati con le mani in armi magiche che infliggono 1d8 danni taglienti, con un bonus di +1 ai tiri per colpire e ai tiri per i danni.

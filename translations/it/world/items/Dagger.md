@@ -1,3 +1,4 @@
 ---
 name: Pugnale
+aliases: [pugnali]
 ---

@@ -90,18 +90,17 @@ describe("the spells a character knows and prepares (D-227)", () => {
         expect(await ok("show", "Ada#Spells")).toContain("spells Fire Bolt, Magic Missile, Shield (spell), Fireball\nprepared Magic Missile, Fireball");
         expect(await ok("show", "Fireball")).toContain("spell-level: 3");
         expect(await ok("validate")).toBe("No problems.");
-        await ok("write", "Ada", "--add", "spells=[[Palla di neve]]");
-        expect(await ok("validate")).toContain("Palla di neve");
+        // Only spells that have a page (SYS-14).
+        expect(await refused("write", "Ada", "--add", "spells=[[Palla di neve]]")).toContain('"[[Palla di neve]]" is no topic page: spells lists only topic pages that exist');
     });
 });
 
 describe("what the master is told when it writes and spends spells (D-216, D-227, DAT-9)", () => {
     it("says when a spell has no page, or shares its name with another page, and gives each class's list by level", async () => {
         await caster("Ada", "[[Wizard]] 5");
-        const written = await ok("write", "Ada", "--set", "spells=[[Palla di fuoco]], [[Shield]], [[Magic Missile]]");
-        expect(written).toContain("No page for [[Palla di fuoco]] yet: create it with write if it belongs to this world, or link a page that exists.");
-        expect(written).toContain("[[Shield]] is an item of the system 5e; there is also Shield (spell).");
-        expect(await ok("validate")).toContain("Fix: create Palla di fuoco with write if it belongs to this world, or write Ada, remove spells=[[Palla di fuoco]] if the link is wrong.");
+        // A spell without a page, and the item that shares its name, are refused (SYS-14).
+        expect(await refused("write", "Ada", "--set", "spells=[[Palla di fuoco]], [[Shield]], [[Magic Missile]]")).toContain('"[[Palla di fuoco]]", "[[Shield]]" are no topic page');
+        await ok("write", "Ada", "--set", "spells=[[Shield (spell)]], [[Magic Missile]]");
         expect(await ok("show", "Wizard Spells#1st Level")).toContain("- [[Magic Missile]]\n");
         // After the campaign's own pages, the system's by name first: the name itself, then those that begin with it, as Shield (spell) and the magic shields.
         const found = (await ok("find", "shield")).split("\n");

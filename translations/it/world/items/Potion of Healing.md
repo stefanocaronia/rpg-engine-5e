@@ -1,5 +1,6 @@
 ---
 name: Pozione di guarigione
+aliases: [pozioni di guarigione]
 ---
 
 Quando il personaggio beve questa pozione, recupera punti ferita. L'ammontare di punti ferita dipende dalla rarità della pozione, come indicato nella tabella "Pozioni di guarigione". A prescindere dalla sua potenza, il liquido rosso della pozione brilla quando viene agitato.

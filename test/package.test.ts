@@ -70,6 +70,7 @@ describe("the 5e system", () => {
             "Silk Rope",
             "Crystal",
             "Burglar's Pack",
+            "Explorer's Pack",
             "Alchemist's Supplies",
             "Disguise Kit",
             "Thieves' Tools",
@@ -92,7 +93,10 @@ describe("the 5e system", () => {
         expect(page("Silk Rope")?.fields).toMatchObject({ aliases: ["Rope, silk (50 feet)"], cost: "10 gp", weight: "5 lb", length: "50 feet" });
         expect(fields("Crystal")).toEqual({ category: "arcane focus", cost: "10 gp", weight: "1 lb" });
         expect(page("Crystal")?.body).toContain("An arcane focus is a special item");
-        expect(fields("Burglar's Pack")).toEqual({ category: "equipment pack", cost: "16 gp" });
+        // What a pack opens into, only what has a page (STK-14): a string has none.
+        expect(fields("Burglar's Pack")).toMatchObject({ category: "equipment pack", cost: "16 gp" });
+        expect(fields("Burglar's Pack").opens).toContain("[[Ball Bearings]] 1");
+        expect(fields("Explorer's Pack").opens).toEqual(["[[Backpack]] 1", "[[Bedroll]] 1", "[[Mess Kit]] 1", "[[Tinderbox]] 1", "[[Torch]] 10", "[[Rations]] 10", "[[Waterskin]] 1", "[[Hempen Rope]] 1"]);
         expect(page("Burglar's Pack")?.body).toContain("a bag of 1,000 ball bearings");
         expect(fields("Alchemist's Supplies")).toEqual({ category: "artisan's tools", cost: "50 gp", weight: "8 lb" });
         // The PDF indents the disguise kit under Artisan's tools, but its description is its own (p. 71).

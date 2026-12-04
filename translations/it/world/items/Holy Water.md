@@ -1,5 +1,6 @@
 ---
 name: Acqua santa
+aliases: [acqua benedetta]
 ---
 
 Con un'azione, il personaggio può spruzzare il contenuto di quest'ampolla su una creatura situata entro 1,5 metri da lui o lanciarla fino a 6 metri di distanza (l'ampolla si frantumerà all'impatto). In entrambi i casi, il personaggio effettua un attacco a distanza contro la creatura bersaglio, considerando l'acqua santa come un'arma improvvisata. Se il bersaglio è un immondo o un non morto, subisce 2d6 danni radiosi.

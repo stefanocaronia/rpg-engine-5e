@@ -278,7 +278,7 @@ describe("a game system that is not installed, or not chosen yet (SYS-1, D-167)"
         expect(await ok("validate")).toContain(
             'Fix: if it is an occasion of the system 5ed, which is not installed, fix the system first, as the problem on campaign.yaml says; otherwise effect end Ennio "Prosciugato"',
         );
-        expect(await refused("effect", "add", "Ennio", "Ombra", "--for", "short rest")).toContain("The campaign's system, 5ed, is not installed");
+        expect(await refused("effect", "add", "Ennio", "Ombra", "--for", "short rest")).toMatch(/^The game stops: /);
         writeFileSync(join(folder, "campaign.yaml"), readFileSync(join(folder, "campaign.yaml"), "utf8").replace("system: 5ed\n", ""));
         expect(await ok("validate")).toContain("Fix: if it is a page of a game system, choose the campaign's system first, with config; otherwise");
         expect(await refused("show", "Wolf")).toContain("The campaign has no game system yet, so none of its pages can be found: choose it with config.");

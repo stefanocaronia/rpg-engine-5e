@@ -26,6 +26,16 @@ const describedBy = { Saddle: "Saddles", Keelboat: "Rowed Vessels", Rowboat: "Ro
 const counters = { "Healer's Kit": { uses: "10/10" } };
 // What a pack's page tells the master, after the SRD's text: write what it holds.
 const packLine = "On a sheet, a pack is what it holds: write each kind with how many, never the pack itself.";
+// What each pack opens into (p. 70, STK-14), read from its text: only what has a page, as a string, incense or a small knife has none.
+const packContents = {
+    "Burglar's Pack": ["Backpack", "Ball Bearings", "Bell", "Candle 5", "Crowbar", "Hammer", "Piton 10", "Hooded Lantern", "Oil 2", "Rations 5", "Tinderbox", "Waterskin", "Hempen Rope"],
+    "Diplomat's Pack": ["Chest", "Map or Scroll Case 2", "Fine Clothes", "Ink", "Ink Pen", "Lamp", "Oil 2", "Paper 5", "Perfume", "Sealing Wax", "Soap"],
+    "Dungeoneer's Pack": ["Backpack", "Crowbar", "Hammer", "Piton 10", "Torch 10", "Tinderbox", "Rations 10", "Waterskin", "Hempen Rope"],
+    "Entertainer's Pack": ["Backpack", "Bedroll", "Costume Clothes 2", "Candle 5", "Rations 5", "Waterskin", "Disguise Kit"],
+    "Explorer's Pack": ["Backpack", "Bedroll", "Mess Kit", "Tinderbox", "Torch 10", "Rations 10", "Waterskin", "Hempen Rope"],
+    "Priest's Pack": ["Backpack", "Blanket", "Candle 10", "Tinderbox", "Rations 2", "Waterskin"],
+    "Scholar's Pack": ["Backpack", "Book", "Ink", "Ink Pen", "Parchment 10"],
+};
 // The words a name keeps in lower case, but at its start.
 const smallWords = new Set(["a", "an", "and", "in", "of", "or", "the", "to"]);
 
@@ -131,8 +141,12 @@ function packPages(blocks)
 {
     return blocks.filter((block) => block.kind === "paragraph" && /^.+ Pack \([\d,]+ gp\)\.$/.test(block.runs[0].text) && block.runs[0].style === "***").map((block) => {
         const [, name, cost] = /^(.+) \(([\d,]+ gp)\)\.$/.exec(block.runs[0].text);
-        // On a sheet a pack is what it holds, never a stack of its own (STK-2).
-        return { name: pageName(name), fields: { category: "equipment pack", cost }, body: `${runsText(block.runs.slice(1)).trimStart()}\n\n${packLine}` };
+        // On a sheet a pack is what it holds, never a stack of its own (STK-2); write opens it (STK-14).
+        const opens = (packContents[pageName(name)] ?? []).map((content) => {
+            const [, kind, count = "1"] = /^(.*?)(?: (\d+))?$/.exec(content);
+            return `[[${kind}]] ${count}`;
+        });
+        return { name: pageName(name), fields: { category: "equipment pack", cost, opens }, body: `${runsText(block.runs.slice(1)).trimStart()}\n\n${packLine}` };
     });
 }
 

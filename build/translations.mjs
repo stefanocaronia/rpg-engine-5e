@@ -998,7 +998,8 @@ function writeTranslations(pages, matches)
         mkdirSync(join(path, ".."), { recursive: true });
         // A name the SRD gives two pages, as the German Anhänger der Gesundheit, is ours for one of them, as its text names it.
         const renamed = language.renames?.[page.path]?.name ?? name;
-        writeFileSync(path, name === undefined ? `${body}\n` : pageText({ name: renamed }, body));
+        const aliases = language.aliases?.[page.path];
+        writeFileSync(path, name === undefined ? `${body}\n` : pageText({ name: renamed, ...(aliases === undefined ? {} : { aliases }) }, body));
         written.push(page.path);
     }
 

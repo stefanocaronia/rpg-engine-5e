@@ -62,7 +62,7 @@ describe("the pages of armor and weapons", () => {
 
 describe("the armor class (D-231)", () => {
     it("is the armor's with the shield, and Defense adds one while armor is worn", async () => {
-        await character("Gara", "classes=[[Fighter]] 1", "fighting-styles=[Defense]");
+        await character("Gara", "classes=[[Fighter]] 1", "fighting-styles=[[Fighter#Defense]]");
         await carry("Gara", { Cotta: "Chain Mail", Scudo: "Shield", Cuoio: "Leather Armor" }, ["Cotta", "Scudo"]);
         expect(await ok("show", "Gara#Combat")).toContain("ac 19: armor-class 16, armor-class-bonus +2, Defense in fighting-styles");
         await ok("write", "Gara", "--set", "equipped=[[Cuoio]]");
@@ -138,7 +138,7 @@ describe("the armor class (D-231)", () => {
 
 describe("the attacks (D-231, D-232)", () => {
     it("works out each weapon equipped: its ability, proficiency, magic bonus, and Dueling on every one-handed melee weapon, as on a sheet", async () => {
-        await character("Gara", "classes=[[Fighter]] 1", "weapon-proficiencies=[simple weapons, martial weapons]", "fighting-styles=[Dueling]");
+        await character("Gara", "classes=[[Fighter]] 1", "weapon-proficiencies=[simple weapons, martial weapons]", "fighting-styles=[[Fighter#Dueling]]");
         await carry("Gara", { Spada: "Longsword", Balestra: "Light Crossbow", Pugnale: "Dagger" }, ["Spada"]);
         await ok("write", "Spada", "--set", "magic=[[Weapon, +1, +2, or +3]]", "--set", "bonus=+1");
         expect(await ok("show", "Gara")).toContain("Attacks: Spada +6, 1d8+6 slashing");
@@ -152,7 +152,7 @@ describe("the attacks (D-231, D-232)", () => {
         await carry("Ada", { Spada: "Longsword", Balestra: "Light Crossbow", Dardo: "Dart" }, ["Spada", "Balestra", "Dardo"]);
         expect(await ok("show", "Ada")).toContain("Attacks: Spada -1, 1d8-1 slashing · Balestra +4, 1d8+2 piercing · Dardo +2, 1d4+2 piercing");
         expect(await ok("show", "Ada#Attacks")).toContain("Dardo: attack +2: dex-mod +2; damage-roll 1d4+2 piercing: dex-mod +2");
-        await character("Lyra", "classes=[[Ranger]] 2", "weapon-proficiencies=[simple weapons, martial weapons]", "fighting-styles=[Archery]");
+        await character("Lyra", "classes=[[Ranger]] 2", "weapon-proficiencies=[simple weapons, martial weapons]", "fighting-styles=[[Ranger#Archery]]");
         await carry("Lyra", { Arco: "Longbow" }, ["Arco"]);
         expect(await ok("show", "Lyra")).toContain("Attacks: Arco +6, 1d8+2 piercing");
     });
