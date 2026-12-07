@@ -60,7 +60,9 @@ describe("the setting of advancement (DAT-10, D-212)", () => {
         expect(await ok("status")).toContain(
             "Test · en · 5e, the fifth edition from the SRD 5.1, the 2014 rules · difficulty normal · lethality dice · saves checkpoint · rigor smooth · dice digital · units metric · advancement milestones · mode play\n",
         );
-        expect(await refused("config", "advancment", "xp")).toContain('There is no setting "advancment". The settings are: name, language, system,');
+        const misspelt = await refused("config", "advancment", "xp");
+        expect(misspelt).toContain('There is no setting "advancment". The settings are: name,');
+        expect(misspelt).toMatch(/The settings are: [^.]*, advancement\b/);
         writeFileSync(join(folder, "campaign.yaml"), campaignFile().replace("advancement: milestones", "advancement: livelli"));
         expect(await ok("validate")).toContain(
             'advancement is "livelli", which the system 5e does not take: xp or milestones. Fix: ask the player, then config, setting advancement, with value xp or value milestones.',
