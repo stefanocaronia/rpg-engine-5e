@@ -784,4 +784,4 @@ names:
   cha: Carisma
   cha-mod: Carisma
   cha-save: Teste de resistência de Carisma
-headline: "{classes} de nível {level}"
+headline: "{classes} de nível {level} · {alignment}"

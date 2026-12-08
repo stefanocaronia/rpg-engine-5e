@@ -784,4 +784,4 @@ names:
   cha: Charisma
   cha-mod: Charisma
   cha-save: Záchranný hod na Charisma
-headline: "{classes}, {level}. úroveň"
+headline: "{classes}, {level}. úroveň · {alignment}"

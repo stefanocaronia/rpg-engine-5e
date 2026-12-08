@@ -784,4 +784,4 @@ names:
   cha: Charisma
   cha-mod: Charisma
   cha-save: Redding op Charisma
-headline: "{classes} niveau {level}"
+headline: "{classes} niveau {level} · {alignment}"

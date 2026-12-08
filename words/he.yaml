@@ -784,4 +784,4 @@ names:
   cha: כריזמה
   cha-mod: כריזמה
   cha-save: הטלת הצלה על כריזמה
-headline: "{classes} ברמה {level}"
+headline: "{classes} ברמה {level} · {alignment}"

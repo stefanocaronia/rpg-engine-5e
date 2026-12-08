@@ -784,4 +784,4 @@ names:
   cha: Karizma
   cha-mod: Karizma
   cha-save: Karizma kurtarma zarı
-headline: "{level}. seviye {classes}"
+headline: "{level}. seviye {classes} · {alignment}"

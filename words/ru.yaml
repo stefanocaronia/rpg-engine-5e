@@ -784,4 +784,4 @@ names:
   cha: Харизма
   cha-mod: Харизма
   cha-save: Спасбросок Харизмы
-headline: "{classes}, {level}-й уровень"
+headline: "{classes}, {level}-й уровень · {alignment}"

@@ -784,4 +784,4 @@ names:
   cha: Karisma
   cha-mod: Karisma
   cha-save: Redningskast mod Karisma
-headline: "{classes} på niveau {level}"
+headline: "{classes} på niveau {level} · {alignment}"

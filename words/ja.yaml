@@ -784,4 +784,4 @@ names:
   cha: 魅力
   cha-mod: 魅力
   cha-save: 魅力セーヴ
-headline: "{classes} {level}レベル"
+headline: "{classes} {level}レベル · {alignment}"

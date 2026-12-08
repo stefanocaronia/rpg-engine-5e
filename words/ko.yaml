@@ -784,4 +784,4 @@ names:
   cha: 매력
   cha-mod: 매력
   cha-save: 매력 내성 굴림
-headline: "{classes} {level}레벨"
+headline: "{classes} {level}레벨 · {alignment}"

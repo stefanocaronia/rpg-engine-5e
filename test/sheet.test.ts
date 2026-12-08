@@ -426,11 +426,18 @@ describe("classes and subclasses of the SRD (D-201)", () => {
         expect(shown).toContain("hp 40/40 · hit-dice-d6 1/2 · hit-dice-d10 3/3");
         expect(await refused("write", "Aria", "--set", "level=6")).toContain("Not written, the system 5e works it out: level 5 (you gave 6). They come from classes.");
         expect(await ok("validate")).not.toContain("Aria");
-        // Who the character is comes first on the sheet, the background and the feat as links to the system's pages (D-207).
+        // Who the character is comes first on the sheet, the background and the feat as links to the system's pages (D-207); the alignment heads Personality (D-643).
         await ok("write", "Aria", "--set", "background=[[Acolyte (background)]]", "--set", "feats=[[Grappler]]", "--set", "alignment=neutral good");
-        expect(await ok("show", "Aria")).toContain(
-            "Character: creature Human · size Medium · classes Fighter 3, Wizard 2 · subclasses Champion · background Acolyte (background) · feats Grappler · alignment neutral good · level 5",
-        );
+        const described = await ok("show", "Aria");
+        expect(described).toContain("Character: creature Human · size Medium · classes Fighter 3, Wizard 2 · subclasses Champion · background Acolyte (background) · feats Grappler · level 5\n");
+        expect(described).toContain("Personality: alignment neutral good\n");
+        // Under the name, the alignment after the level and the classes, with its icon; without one, nothing after them (D-643).
+        const viewed = JSON.parse(await ok("view", "Aria", "--json"));
+        expect(viewed.headline).toBe("Guerriero / Mago di 5° livello · neutrale buono");
+        expect(viewed.headlineParts).toEqual([{ text: "Guerriero / Mago di 5° livello · " }, { text: "neutrale buono", icon: expect.stringMatching(/^M12 4a8 8/) }]);
+        await ok("write", "Aria", "--unset", "alignment");
+        expect(JSON.parse(await ok("view", "Aria", "--json"))).toMatchObject({ headline: "Guerriero / Mago di 5° livello" });
+        await ok("write", "Aria", "--set", "alignment=neutral good");
         expect(await ok("validate")).not.toContain("Aria");
     });
 

@@ -6,11 +6,13 @@ import type { CSSProperties } from "preact";
 import { useEffect, useRef, useState } from "preact/hooks";
 import { type BodyProps, Dice, type FigureProps, Icon, type PageModule, Portrait, statusIcons } from "rpg-engine/page";
 import { pageStyle } from "./page-style.ts";
+import { PersonalityGroup } from "./personality.tsx";
 import { type DyingData, type DyingState, type SaveData, type SaveOutcome, saveOutcome } from "./shown.ts";
 
 const page: PageModule = {
     figures: { heartbeat: HeartbeatFigure },
     bodies: { "death-save": DeathSaveBody, "hit-dice": HitDiceBody },
+    groups: { Personality: PersonalityGroup },
     style: pageStyle,
 };
 

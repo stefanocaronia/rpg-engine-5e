@@ -784,4 +784,4 @@ names:
   cha: Carismă
   cha-mod: Carismă
   cha-save: Salvare pe Carismă
-headline: "{classes} de nivel {level}"
+headline: "{classes} de nivel {level} · {alignment}"

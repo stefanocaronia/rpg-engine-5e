@@ -44,7 +44,7 @@ describe("the 5e's instructions", () => {
             const given = await campaign.ok("instructions");
             expect(given).toContain("- Alignment describes a character, it never limits what the player does.\n");
 
-            for (const gone of ["must recharge", "ammunition", "Lifestyle is", "A long rest is each one's", "work in any world", "A critical hit doubles", "offer a new alignment"]) {
+            for (const gone of ["must recharge", "ammunition", "Lifestyle is", "A long rest is each one's", "work in any world", "A critical hit doubles", "Deeds set it"]) {
                 expect(given).not.toContain(gone);
             }
 
@@ -59,7 +59,7 @@ describe("the 5e's instructions", () => {
             await campaign.ok("scene", "close", "--summary", "Riposano.");
             // Session zero's part, which a campaign in play reaches only after its setup's checklist, is read as the engine reads it.
             const zero = readFileSync(join(repository, "instructions", "session-zero.md"), "utf8");
-            expect(zero).toContain("When their choices keep going another way, you may say so once in brackets and offer a new alignment");
+            expect(zero).toContain("say so once in brackets; if they go on, change it with write and tell them why. Deeds set it, never words");
             expect(zero).toContain("The rules work in any world, not only the SRD's");
             await campaign.ok("mode", "setup");
             expect(await campaign.ok("instructions")).toContain("The rules work in any world, not only the SRD's");

@@ -784,4 +784,4 @@ names:
   cha: Persónutöfrar
   cha-mod: Persónutöfrar
   cha-save: "Björgunarkast: Persónutöfrar"
-headline: "{classes} á {level}. stigi"
+headline: "{classes} á {level}. stigi · {alignment}"

@@ -784,4 +784,4 @@ names:
   cha: Charyzma
   cha-mod: Charyzma
   cha-save: Rzut obronny Charyzmy
-headline: "{classes}, {level}. poziom"
+headline: "{classes}, {level}. poziom · {alignment}"

@@ -784,4 +784,4 @@ names:
   cha: الحضور
   cha-mod: الحضور
   cha-save: رمية إنقاذ الحضور
-headline: "{classes} من المستوى {level}"
+headline: "{classes} من المستوى {level} · {alignment}"

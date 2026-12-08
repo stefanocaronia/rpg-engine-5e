@@ -784,4 +784,4 @@ names:
   cha: Χάρισμα
   cha-mod: Χάρισμα
   cha-save: Αντίσταση στο Χάρισμα
-headline: "{classes} επιπέδου {level}"
+headline: "{classes} επιπέδου {level} · {alignment}"

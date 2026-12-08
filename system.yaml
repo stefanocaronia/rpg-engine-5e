@@ -78,8 +78,9 @@ settings:
 # is shown beside the one before it. Only what the system does not work out (computed, below) is written: status lists it until there is a player character,
 # and reminds what a character still lacks; with ? a field written only when it applies, never reminded.
 sheet:
-  Character: [creature?, size?, classes, subclasses?, background?, feats?, alignment?, factions?, level, xp, inspiration?]
-  Personality: [personality-traits?, ideal?, bond?, flaw?]
+  Character: [creature?, size?, classes, subclasses?, background?, feats?, factions?, level, xp, inspiration?]
+  # The alignment first, drawn by the page code with its icon, its grid and what it says (D-643).
+  Personality: [alignment?, personality-traits?, ideal?, bond?, flaw?]
   Appearance: [age?, height?, weight?, eyes?, skin?, hair?]
   Abilities: [str (str-mod), dex (dex-mod), con (con-mod), int (int-mod), wis (wis-mod), cha (cha-mod), proficiency]
   Saving Throws: [str-save, dex-save, con-save, int-save, wis-save, cha-save, save-notes?]
@@ -156,8 +157,8 @@ sheet-verbs:
     says-at: "I cast {item} at {square}."
     says-self: "I cast {item} on myself."
   prepare: {label: Prepare, title: "Prepare {item}", says: "I prepare {item}."}
-# The line under a character's name on the dashboard (D-288).
-sheet-headline: "Level {level} {classes}"
+# The line under a character's name on the dashboard (D-288), with the alignment's icon before its word (D-643).
+sheet-headline: "Level {level} {classes} · {alignment}"
 # The icon of each group on the dashboard (D-284): the d of an SVG path on a grid of 24, drawn as a line; drawn for rpg-engine.
 sheet-icons:
   Character: "M12 3.5a4 4 0 1 1 0 8a4 4 0 1 1 0-8Z M4.5 20.5c.6-3.9 3.7-6.5 7.5-6.5s6.9 2.6 7.5 6.5Z"
@@ -171,6 +172,19 @@ sheet-icons:
   Features: "M12 9.5a5.5 5.5 0 1 0 0 11a5.5 5.5 0 1 0 0-11Z M8.5 10.8 5.5 3.5h4l2.5 6 M15.5 10.8l3-7.3h-4l-1.4 3.4 M12 12.8l.8 1.6 1.8.3-1.3 1.2.3 1.8-1.6-.9-1.6.9.3-1.8-1.3-1.2 1.8-.3Z"
   Attacks: "M20.5 3.5h-3l-10 10 M20.5 3.5v3l-10 10 M7 13l4 4 M9 15l-4 4 M4 18l2 2"
   Spells: "M4 20 12.5 11.5 M17 3.5c.4 2 1.5 3.1 3.5 3.5-2 .4-3.1 1.5-3.5 3.5-.4-2-1.5-3.1-3.5-3.5 2-.4 3.1-1.5 3.5-3.5Z M7.5 4v3 M6 5.5h3 M19 14v3 M17.5 15.5h3"
+# The icon of each of the nine alignments (D-643), before its word under a character's name and in Personality: the shape says law or chaos (a square, a
+# circle, a star), the mark inside good or evil (a spark, a dot, a point down); drawn for rpg-engine.
+value-icons:
+  alignment:
+    lawful good: "M4.5 4.5h15v15h-15Z M12 8.4l1 2.6 2.6 1-2.6 1-1 2.6-1-2.6-2.6-1 2.6-1Z"
+    neutral good: "M12 4a8 8 0 1 1 0 16a8 8 0 1 1 0-16Z M12 8.4l1 2.6 2.6 1-2.6 1-1 2.6-1-2.6-2.6-1 2.6-1Z"
+    chaotic good: "M12 3l2.1 3.8 4.3-1.2-1.2 4.3L21 12l-3.8 2.1 1.2 4.3-4.3-1.2L12 21l-2.1-3.8-4.3 1.2 1.2-4.3L3 12l3.8-2.1-1.2-4.3 4.3 1.2Z M12 8.4l1 2.6 2.6 1-2.6 1-1 2.6-1-2.6-2.6-1 2.6-1Z"
+    lawful neutral: "M4.5 4.5h15v15h-15Z M12 10.8a1.2 1.2 0 1 1 0 2.4a1.2 1.2 0 1 1 0-2.4Z"
+    neutral: "M12 4a8 8 0 1 1 0 16a8 8 0 1 1 0-16Z M12 10.8a1.2 1.2 0 1 1 0 2.4a1.2 1.2 0 1 1 0-2.4Z"
+    chaotic neutral: "M12 3l2.1 3.8 4.3-1.2-1.2 4.3L21 12l-3.8 2.1 1.2 4.3-4.3-1.2L12 21l-2.1-3.8-4.3 1.2 1.2-4.3L3 12l3.8-2.1-1.2-4.3 4.3 1.2Z M12 10.8a1.2 1.2 0 1 1 0 2.4a1.2 1.2 0 1 1 0-2.4Z"
+    lawful evil: "M4.5 4.5h15v15h-15Z M9.2 10.2h5.6L12 14.8Z"
+    neutral evil: "M12 4a8 8 0 1 1 0 16a8 8 0 1 1 0-16Z M9.2 10.2h5.6L12 14.8Z"
+    chaotic evil: "M12 3l2.1 3.8 4.3-1.2-1.2 4.3L21 12l-3.8 2.1 1.2 4.3-4.3-1.2L12 21l-2.1-3.8-4.3 1.2 1.2-4.3L3 12l3.8-2.1-1.2-4.3 4.3 1.2Z M9.2 10.2h5.6L12 14.8Z"
 # The symbol on the token of one of the party (D-414): by their first class, the d of an SVG path on a grid of 24, drawn as a line; drawn for rpg-engine.
 token-icons:
   field: classes

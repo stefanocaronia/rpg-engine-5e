@@ -784,4 +784,4 @@ names:
   cha: Karizma
   cha-mod: Karizma
   cha-save: Karizma mentődobás
-headline: "{level}. szintű {classes}"
+headline: "{level}. szintű {classes} · {alignment}"

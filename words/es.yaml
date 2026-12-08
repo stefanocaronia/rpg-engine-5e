@@ -784,4 +784,4 @@ names:
   cha: Carisma
   cha-mod: Carisma
   cha-save: Tirada de salvación de Carisma
-headline: "{classes} de nivel {level}"
+headline: "{classes} de nivel {level} · {alignment}"

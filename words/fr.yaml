@@ -784,4 +784,4 @@ names:
   cha: Charisme
   cha-mod: Charisme
   cha-save: Jet de sauvegarde de Charisme
-headline: "{classes} niveau {level}"
+headline: "{classes} niveau {level} · {alignment}"

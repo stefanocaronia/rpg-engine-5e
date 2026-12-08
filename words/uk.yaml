@@ -784,4 +784,4 @@ names:
   cha: Харизма
   cha-mod: Харизма
   cha-save: Рятівний кидок Харизми
-headline: "{classes} {level} рівня"
+headline: "{classes} {level} рівня · {alignment}"

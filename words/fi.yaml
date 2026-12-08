@@ -784,4 +784,4 @@ names:
   cha: Karisma
   cha-mod: Karisma
   cha-save: Karisman pelastusheitto
-headline: "{classes}, taso {level}"
+headline: "{classes}, taso {level} · {alignment}"

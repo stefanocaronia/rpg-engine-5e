@@ -777,6 +777,20 @@ words:
   any non-good alignment: qualsiasi allineamento non buono
   any non-lawful alignment: qualsiasi allineamento non legale
   neutral good (50%) or neutral evil (50%): neutrale buono (50%) o neutrale malvagio (50%)
+  # The axes of the alignments' grid in Personality, and what each of the nine says (pp. 58–59, Beyond 1st Level) (D-643)
+  "lawful": "legale"
+  "chaotic": "caotico"
+  "good": "buono"
+  "evil": "malvagio"
+  "Lawful good creatures can be counted on to do the right thing as expected by society. Gold dragons, paladins, and most dwarves are lawful good.": "Le creature legali buone agiranno sicuramente nel modo considerato giusto dalla società. I draghi d'oro, i paladini e la maggior parte dei nani sono creature legali buone."
+  "Neutral good folk do the best they can to help others according to their needs. Many celestials, some cloud giants, and most gnomes are neutral good.": "I personaggi neutrali buoni fanno del loro meglio per aiutare gli altri in base alle necessità. Molti celestiali, alcuni giganti delle nuvole e la maggior parte degli gnomi sono creature neutrali buone."
+  "Chaotic good creatures act as their conscience directs, with little regard for what others expect. Copper dragons, many elves, and unicorns are chaotic good.": "Le creature caotiche buone agiscono in base ai dettami della loro coscienza, senza curarsi troppo delle aspettative del prossimo. I draghi di rame, gli unicorni e molti elfi sono creature caotiche buone."
+  "Lawful neutral individuals act in accordance with law, tradition, or personal codes. Many monks and some wizards are lawful neutral.": "I personaggi legali neutrali agiscono in base a quanto richiesto dalla legge, dalla tradizione o dai codici personali. Molti monaci e alcuni maghi sono legali neutrali."
+  "Neutral is the alignment of those who prefer to steer clear of moral questions and don't take sides, doing what seems best at the time. Lizardfolk, most druids, and many humans are neutral.": "I personaggi neutrali puri preferiscono tenersi alla larga dalle questioni morali e non si schierano, facendo ciò che sembra loro la cosa migliore di volta in volta. I lucertoloidi, molti druidi e molti umani sono neutrali."
+  "Chaotic neutral creatures follow their whims, holding their personal freedom above all else. Many barbarians and rogues, and some bards, are chaotic neutral.": "Le creature caotiche neutrali si lasciano guidare dai loro capricci e antepongono la loro libertà personale a ogni altra cosa. Molti barbari e ladri, e alcuni bardi, sono caotici neutrali."
+  "Lawful evil creatures methodically take what they want, within the limits of a code of tradition, loyalty, or order. Devils, blue dragons, and hobgoblins are lawful evil.": "Le creature legali malvagie si impossessano metodicamente di ciò che vogliono, entro i limiti di un codice di tradizioni, di fedeltà o di ordine. I diavoli, i draghi blu e gli hobgoblin sono creature legali malvagie."
+  "Neutral evil is the alignment of those who do whatever they can get away with, without compassion or qualms. Many drow, some cloud giants, and goblins are neutral evil.": "I personaggi neutrali malvagi fanno tutto ciò che pensano di poter fare senza subire ripercussioni, privi di qualsiasi remora o compassione. Molti drow, alcuni giganti delle nuvole e goblin sono neutrali malvagi."
+  "Chaotic evil creatures act with arbitrary violence, spurred by their greed, hatred, or bloodlust. Demons, red dragons, and orcs are chaotic evil.": "Le creature caotiche malvagie agiscono con violenza arbitraria, spronate dall'avidità, dall'odio o dalla sete di sangue. I demoni, i draghi rossi e gli orchi sono caotici malvagi."
   # What a stat block writes after its Armor Class (pp. 69–70, 380, 385)
   natural armor: armatura naturale
   leather armor: armatura di cuoio
@@ -834,4 +848,4 @@ words:
   "Prepare {item}": "Prepara {item}"
   "I prepare {item}.": "Preparo {item}."
 # "un chierico di 3° livello", as the SRD writes it (p. 16); more classes are joined with " / "
-headline: "{classes} di {level}° livello"
+headline: "{classes} di {level}° livello · {alignment}"

@@ -784,4 +784,4 @@ names:
   cha: Charisma
   cha-mod: Charisma
   cha-save: Charismarettungswurf
-headline: "{classes}, Stufe {level}"
+headline: "{classes}, Stufe {level} · {alignment}"

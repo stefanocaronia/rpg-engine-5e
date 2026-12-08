@@ -784,4 +784,4 @@ names:
   cha: करिश्मा
   cha-mod: करिश्मा
   cha-save: करिश्मा बचाव रोल
-headline: लेवल {level} {classes}
+headline: "लेवल {level} {classes} · {alignment}"
