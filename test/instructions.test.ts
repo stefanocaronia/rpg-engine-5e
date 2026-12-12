@@ -50,7 +50,9 @@ describe("the 5e's instructions", () => {
             }
 
             const fight = await campaign.ok("scene", "open", "--title", "Agguato", "--type", "combat");
-            expect(fight).toContain("For the player's character, the attack first, then the damage only if it hits, each its own ask; saving throws too. A critical hit doubles the damage's dice");
+            expect(fight).toContain(
+                "For the player's character, the attack first, then the damage only if it hits, each its own ask, unless the player let you tell the rest in one go; the damage's told says only that the blow lands, the wound after its dice; saving throws too. A critical hit doubles the damage's dice",
+            );
             expect(fight).toContain("- A foe's power that must recharge, once spent, is an effect on its copy without end");
             expect(fight).toContain("- Under the rigor rules or simulation, each attack with ammunition spends a piece with change");
             await campaign.ok("scene", "close", "--summary", "Respinti.");
