@@ -10,7 +10,8 @@ describe("the 5e's instructions", () => {
 
         try {
             const opened = await campaign.ok("scene", "open", "--title", "Agguato", "--type", "combat");
-            const core = opened.indexOf("Tell the turns in order, as story");
+            // The core's first words on a fight, as they were and as they are since the engine's 0.50.0.
+            const core = opened.search(/Tell (the turns|every turn) in order/);
             expect(core).toBeGreaterThan(-1);
             expect(opened.indexOf("\n\nArmor class too is said in words")).toBeGreaterThan(core);
             expect(opened).toContain("- A foe has the hit points of its stat block at every difficulty: the difficulty changes which foes come and how they fight, never their hit points.");
