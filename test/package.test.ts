@@ -167,7 +167,8 @@ describe("the 5e system", () => {
         expect(magic).toHaveLength(240);
         const sectioned = await Promise.all(magic.map(async (item) => ((await sectionsOf(item.name)).length > 0 ? [item.name] : [])));
         expect(sectioned.flat()).toEqual([]);
-    });
+        // A show for each of 240 items, one command each: on a slow CI runner past the default limit.
+    }, 120_000);
 
     it("keeps the text of the SRD 5.1 in eighteen chapters of rules, and the SRD 5.2.1's Combat Encounters beside them, as these parts of them show (D-177, D-531)", async () => {
         // The chapters as rules lists them, each with its parts: "Conditions: Blinded, Charmed, …".
