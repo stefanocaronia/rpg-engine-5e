@@ -22,6 +22,9 @@ const stateWords: Record<DyingState, string> = { dying: "Dying", stable: "Stable
 /** A roll made for someone, as the rolled hook gets it. */
 type RollMade = Rolled & { who: string; };
 
+// The cards asked so far in this process: each key ends with its number, as one asked again on the same day with the same counts is still another card.
+let cardsAsked = 0;
+
 /** The dying point's hooks and its widgets, and how its death saves and hit dice are asked on the dashboard. */
 export const dyingCode: PackageCode = {
     counterChanged: (change, game) => afterHitPoints(change, game),
@@ -31,7 +34,7 @@ export const dyingCode: PackageCode = {
     // A death save is asked in its card, with no button to turn it down (D-460); the hit dice of a rest in theirs (ASK-14).
     asking: ({ who, checks, notations, recipe }, game) =>
         recipe !== undefined
-            ? checks.length > 0 && checks.every((field) => field.toLowerCase().startsWith(hitDice)) ? { card: { widget: "hit-dice", key: `${who} ${game.now()?.date ?? ""}` } } : undefined
+            ? checks.length > 0 && checks.every((field) => field.toLowerCase().startsWith(hitDice)) ? { card: { widget: "hit-dice", key: cardKey(who, game) } } : undefined
             : saveAsking(who, notations, game),
     widgets: {
         "dying": (game, asked) => dyingWidget(game, asked?.who),
@@ -263,7 +266,14 @@ function saveAsking(who: string, notations: string[], game: GameView): { card: {
     }
 
     const marks = `${counted(page, successes.field)}/${counted(page, failures.field)}`;
-    return { card: { widget: "death-save", key: `${page.name} ${game.now()?.date ?? ""} ${marks}` }, decline: false };
+    return { card: { widget: "death-save", key: cardKey(page.name, game, marks) }, decline: false };
+}
+
+/** A card's key, never the same twice: who, the game date and what more names it, then its number; the ask gives no id of its own. */
+function cardKey(who: string, game: GameView, more?: string): string
+{
+    cardsAsked += 1;
+    return [who, game.now()?.date ?? "", more, `#${cardsAsked}`].filter((part) => part !== undefined).join(" ");
 }
 
 /** Where one of the party at 0 stands: dying, stable at the last success, dead at the last failure; none above 0, or marked dead. */

@@ -57,6 +57,26 @@ describe("the dying", () => {
         expect(await save(20)).toContain("\nEttore's death save: 20, the highest face: hp 0/20 → 1/20.\nEttore is no longer dying: Unconscious ended.");
     });
 
+    it("asks each death save in a card of its own, though one drops to 0 again on the same day with the same counts (the page took one for the other)", async () => {
+        const keys: (string | undefined)[] = [];
+        const page: Player = {
+            choose: async (_question, _title, _labels, _signal, rows) => {
+                keys.push(rows?.card?.key);
+                return undefined;
+            },
+        };
+        const asked = (): Promise<unknown> => withContext(campaign, { page }, () => campaign.ask({ question: "Ettore è a terra", options: "Tiro contro la morte 1d20", who: "Ettore" }));
+        await ok("change", "Ettore", "hp", "--by=-10");
+        await asked();
+        await asked();
+        // Healed and down again, the counts as they were: still a new card.
+        await ok("change", "Ettore", "hp", "--by=5");
+        await ok("change", "Ettore", "hp", "--by=-5");
+        await asked();
+        expect(keys.every((key) => key !== undefined && key.startsWith("Ettore "))).toBe(true);
+        expect(new Set(keys).size).toBe(3);
+    });
+
     it("makes one stable with the system's effect, as a companion's Medicine does; damage there undoes it, hit points end it (DIE-6, playtest 08)", async () => {
         await ok("change", "Ettore", "hp", "--by=-10");
         await ok("change", "Ettore", "death-failures", "--by=1");

@@ -129,6 +129,10 @@ describe("the hooks of a system's code (D-448)", () => {
         await withContext(campaign, { page }, () => campaign.ask({ question: "Riposo breve", recipe: "short rest", who: "Ettore" }));
         expect(card?.widget).toBe("5e.hit-dice");
         expect(await card?.shows()).toMatchObject({ body: "hit-dice" });
+        // A second rest the same day is a card of its own.
+        const first = card?.key;
+        await withContext(campaign, { page }, () => campaign.ask({ question: "Riposo breve", recipe: "short rest", who: "Ettore" }));
+        expect(card?.key).not.toBe(first);
     });
 
     it("keep the widgets of its cards to its cards: never read for the column, and no place for the campaign to give them (D-507)", async () => {
