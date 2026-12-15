@@ -270,6 +270,7 @@ describe("rolls from the sheet (DAT-8)", () => {
             result: "1d20+athletics = 6 [4] + 2 (athletics +2)",
             sheet: { athletics: 2 },
             why: "scalare il muro",
+            check: "Atletica",
             who: "Ettore",
             physical: false,
             dice: [{ sides: 20, value: 4 }],
@@ -307,18 +308,18 @@ describe("rolls from the sheet (DAT-8)", () => {
         );
         expect(await refused("roll", "1d20+umore", "--who", "Ettore")).toBe('umore on Ettore is "sereno", not a whole number: give the number in the notation.');
         expect(campaign.log()).toHaveLength(logged);
-        expect(await ok("roll", "1d20+3", "--who", "la guardia", "--no-hidden")).toMatch(/^\S+ la guardia: 1d20\+3 = 7 \[4\] \+ 3$/);
-        expect(await ok("roll", "d20+2d6", "--who", "Ettore")).toContain("d20+2d6 = 12 [4] + [4, 4]");
+        expect(await ok("roll", "1d20+3", "--who", "la guardia", "--check", "Attacco", "--no-hidden")).toMatch(/^\S+ la guardia, Attacco: 1d20\+3 = 7 \[4\] \+ 3$/);
+        expect(await ok("roll", "d20+2d6", "--who", "Ettore", "--check", "Colpo")).toContain("d20+2d6 = 12 [4] + [4, 4]");
     });
 
     it("reminds the effects on who rolls that are not in their numbers, the conditions, and the fields of their line not at zero", async () => {
-        expect(await ok("roll", "1d20", "--who", "Ettore")).not.toContain("complete it");
+        expect(await ok("roll", "1d20", "--who", "Ettore", "--check", "Prova")).not.toContain("complete it");
         await ok("effect", "add", "Ettore", "Gauntlets of Ogre Power", "--set", "str=19");
-        expect(await ok("roll", "1d20", "--who", "Ettore")).not.toContain("complete it");
+        expect(await ok("roll", "1d20", "--who", "Ettore", "--check", "Prova")).not.toContain("complete it");
         await ok("effect", "add", "Ettore", "Benedizione", "--for", "1m");
         await ok("effect", "add", "Ettore", "Poisoned", "--for", "1h", "--set", "speed=20 ft.");
         await ok("write", "Ettore", "--set", "exhaustion=1", "--set", "inspiration=0");
-        expect(await ok("roll", "1d20", "--who", "Ettore")).toContain(
+        expect(await ok("roll", "1d20", "--who", "Ettore", "--check", "Prova")).toContain(
             "\nEttore has Benedizione, Poisoned, exhaustion 1: if they change this roll, complete it: roll only what they add, such as one more die, and keep this one; never roll it again; a reroll of one die rolls that die alone and keeps the rest.",
         );
     });
@@ -373,7 +374,7 @@ describe("what the review of 7 October put right", () => {
         await ok("change", "Lena", "hp", "--to", "5/10");
         expect(readFileSync(join(folder, "world", "characters", "Lena.md"), "utf8")).toContain("hp: 5/10");
         writeFileSync(join(folder, "world", "Ettore.md"), "Un'altra pagina con lo stesso nome.\n");
-        expect(await ok("roll", "1d20", "--who", "Ettore")).toMatch(/Ettore: 1d20 = 4 \[4\]$/);
+        expect(await ok("roll", "1d20", "--who", "Ettore", "--check", "Prova")).toMatch(/Ettore, Prova: 1d20 = 4 \[4\]$/);
     });
 });
 

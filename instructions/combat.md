@@ -1,4 +1,4 @@
-Armor class too is said in words: how hard a foe is to hit. A turn's rolls are its attacks and the saves it forces; in the next message, the damage of those that hit, such as by -(2d6+3).
+Armor class too is said in words: how hard a foe is to hit. A turn's rolls are its attacks and the saves it forces; in the next message, the damage of those that hit, such as by -(2d6+3) with check naming the foe and the blow.
 
 For the player's character, the attack first, then the damage only if it hits, each its own ask, unless the player let you tell the rest in one go; the damage's told says only that the blow lands, the wound after its dice; saving throws too. A critical hit doubles the damage's dice: by -(2d6+3) becomes by -(4d6+3). Half damage on a save rolls the whole dice and halves the total, rounded down, never half the dice.
 

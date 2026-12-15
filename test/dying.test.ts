@@ -93,7 +93,7 @@ describe("the dying", () => {
         expect(await ok("change", "Ettore", "hp", "--by=5")).toContain("Ettore is no longer dying: death-successes 3 → 0, Unconscious ended, Stable ended.");
         // Initiative read from the sheet is no death save, though a d20 (playtest 08); the master is told it was not counted.
         await ok("change", "Ettore", "hp", "--to", "0");
-        const initiative = await ok("roll", "1d20+2", "--who", "Ettore", "--why", "iniziativa");
+        const initiative = await ok("roll", "1d20+2", "--who", "Ettore", "--why", "iniziativa", "--check", "Iniziativa");
         expect(initiative).not.toContain("Ettore's death save");
         expect(initiative).toContain(
             "Ettore is dying, and 1d20+2 was not counted as a death save, which is 1d20 alone, with dice added but no number: nothing was written. "
