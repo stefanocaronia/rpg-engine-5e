@@ -95,6 +95,13 @@ describe("the rules command (RUL-2, RUL-6, RUL-7)", () => {
         expect(output.startsWith("Combattimento › Effettuare un attacco › Attacchi in mischia › Lottare (5e):\n#### Lottare")).toBe(true);
     });
 
+    it("finds a section of an Italian chapter by its English title, though the chapter sorts the skills by their Italian names (T-447)", async () => {
+        const output = await ok("rules", "Typical Difficulty Classes");
+        expect(output).toMatch(/^(5e searched by its own names too: [^\n]*\n\n)?Usare i punteggi di caratteristica › Prove di caratteristica › Classi Difficoltà Tipiche \(5e\):\n/);
+        // The damage types, sorted by name in both languages, are never matched by their order: Cold is not Forza, which is Force.
+        expect(await ok("rules", "Cold")).toMatch(/^(5e searched by its own names too: [^\n]*\n\n)?Combattimento › Danni e guarigione › Tiri per i danni › Tipi di danno › Freddo \(5e\):\n/);
+    });
+
     it("reads a precedent or an agreement written by hand without quotes as text, and keeps reading when another setting breaks campaign.yaml", async () => {
         const settings = readFileSync(join(folder, "campaign.yaml"), "utf8");
         // An empty item written by hand is left out, never a reason to stop: the master could not fix it.
