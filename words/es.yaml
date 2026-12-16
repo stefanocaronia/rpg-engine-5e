@@ -549,6 +549,184 @@ words:
   "Prepare": "Preparar"
   "Prepare {item}": "Preparar {item}"
   "I prepare {item}.": "Preparo {item}."
+  # The titles of the rules' sections whose order in Spanish does not say which is which, as translations/es/rules/ writes them (rules, D-542)
+  # Combat: the actions, and the damage types as titles
+  Attack: Atacar
+  Cast a Spell: Lanzar un conjuro
+  Dash: Correr
+  Disengage: Destrabarse
+  Dodge: Esquivar
+  Help: Ayudar
+  Hide: Esconderse
+  Ready: Preparar una acción
+  Search: Buscar
+  Use an Object: Usar un objeto
+  Acid: Ácido
+  Bludgeoning: Contundente
+  Cold: Frío
+  Fire: Fuego
+  Force: Fuerza
+  Lightning: Relámpago
+  Necrotic: Necrótico
+  Piercing: Perforante
+  Poison: Veneno
+  Psychic: Psíquico
+  Radiant: Radiante
+  Slashing: Cortante
+  Thunder: Trueno
+  # Using Ability Scores: lifting and carrying
+  Carrying Capacity: Capacidad de carga
+  "Push, Drag, or Lift": "Empujar, arrastrar o levantar"
+  Size and Strength: Tamaño y Fuerza
+  # Equipment: the packs
+  Burglar’s Pack (16 gp): Paquete de ladrón (16 po)
+  Diplomat’s Pack (39 gp): Paquete de diplomático (39 po)
+  Dungeoneer’s Pack (12 gp): Paquete de explorador de mazmorras (12 po)
+  Entertainer’s Pack (40 gp): Paquete de artista (40 po)
+  Explorer’s Pack (10 gp): Paquete de explorador (10 po)
+  Priest’s Pack (19 gp): Paquete de sacerdote (19 po)
+  Scholar’s Pack (40 gp): Paquete de erudito (40 po)
+  # Adventuring and Monsters: travel pace, senses, speeds, downtime, tags, limited usage
+  Forced March: A marchas forzadas
+  Mounts and Vehicles: Monturas y vehículos
+  Travel Pace: Ritmo de viaje
+  Blindsight: Visión ciega
+  Darkvision: Visión en la oscuridad
+  Tremorsense: Sentir vibraciones
+  Truesight: Visión verdadera
+  Burrow: Excavar
+  Climb: Trepar
+  Fly: Volar
+  Swim: Nadar
+  Crafting: Fabricar
+  Practicing a Profession: Ejercer una profesión
+  Recuperating: Recuperarse
+  Researching: Investigar
+  Training: Entrenarse
+  Tags: Etiquetas
+  Recharge X–Y: Recarga X–Y
+  Recharge after a Short or Long Rest: Recarga tras un descanso corto o largo
+  # Beyond 1st Level: the alignments the book gives a title
+  Neutral: Neutral
+  Neutral evil: Neutral malvado
+  Alignment in the Multiverse: Alineamiento en el multiverso
+  # Spellcasting: the areas of effect
+  Cone: Cono
+  Cube: Cubo
+  Cylinder: Cilindro
+  Line: Línea
+  Sphere: Esfera
+  # Diseases, poisons and traps
+  Cackle Fever: Fiebre carcajeante
+  Sewer Plague: Plaga de las alcantarillas
+  Sight Rot: Vista podrida
+  Contact: Contacto
+  Ingested: Ingerido
+  Inhaled: Inhalado
+  Injury: Herida
+  Poisons: Venenos
+  Sample Poisons: Venenos de ejemplo
+  Assassin’s Blood (Ingested): Sangre de asesino (ingerido)
+  Burnt Othur Fumes (Inhaled): Vapores de othur quemado (inhalado)
+  Crawler Mucus (Contact): Moco de carroñero reptante (contacto)
+  Drow Poison (Injury): Veneno de drow (herida)
+  Essence of Ether (Inhaled): Esencia de éter (inhalado)
+  Malice (Inhaled): Malicia (inhalado)
+  Midnight Tears (Ingested): Lágrimas de medianoche (ingerido)
+  Oil of Taggit (Contact): Aceite de taggit (contacto)
+  Pale Tincture (Ingested): Tintura pálida (ingerido)
+  Purple Worm Poison (Injury): Veneno de gusano púrpura (herida)
+  Serpent Venom (Injury): Ponzoña de serpiente (herida)
+  Torpor (Ingested): Letargo (ingerido)
+  Truth Serum (Ingested): Suero de la verdad (ingerido)
+  Wyvern Poison (Injury): Veneno de guiverno (herida)
+  Collapsing Roof: Techo que se hunde
+  Falling Net: Red que cae
+  Fire-Breathing Statue: Estatua que escupe fuego
+  Pits: Pozos
+  Simple Pit: Pozo sencillo
+  Hidden Pit: Pozo escondido
+  Locking Pit: Pozo que se cierra
+  Spiked Pit: Pozo con pinchos
+  Poison Darts: Dardos envenenados
+  Poison Needle: Aguja envenenada
+  Rolling Sphere: Esfera rodante
+  Sphere of Annihilation: Esfera de aniquilación
+  # Equipment's gear, tools and weapon properties, the races' traits, the monsters' types: lists sorted by name, whose order says nothing (T-526)
+  Ammunition: Munición
+  Finesse: Sutil
+  Heavy: Pesada
+  Light: Ligera
+  Loading: Recarga
+  Range: Alcance
+  Reach: Gran alcance
+  Special: Especial
+  Thrown: Arrojadiza
+  Two-Handed: A dos manos
+  Versatile: Versátil
+  Improvised Weapons: Armas improvisadas
+  Silvered Weapons: Armas de plata
+  Special Weapons: Armas especiales
+  Lance: Lanza de caballería
+  Net: Red
+  Weapons: Armas
+  Adventuring Gear: Equipo de aventureros
+  Alchemist’s Fire: Fuego de alquimista
+  Antitoxin: Antitoxina
+  Arcane Focus: Canalizador arcano
+  Ball Bearings: Bolas de metal
+  Block and Tackle: Polipasto
+  Book: Libro
+  Caltrops: Abrojos
+  Case, Crossbow Bolt: Estuche para virotes de ballesta
+  Case, Map or Scroll: Estuche para mapas o pergaminos
+  Chain: Cadena
+  Climber’s Kit: Útiles de escalada
+  Component Pouch: Saquito de componentes
+  Crowbar: Palanqueta
+  Druidic Focus: Canalizador druídico
+  Fishing Tackle: Caña de pescar
+  Healer’s Kit: Útiles de sanador
+  Holy Symbol: Símbolo sagrado
+  Holy Water: Agua bendita
+  Hunting Trap: Trampa para cazar
+  Lantern, Bullseye: Linterna de ojo de buey
+  Lantern, Hooded: Linterna sorda
+  Lock: Cerradura
+  Magnifying Glass: Lupa
+  Manacles: Esposas
+  Mess Kit: Utensilios de cocina
+  Poison, Basic: Veneno básico
+  Potion of Healing: Poción de curación
+  Pouch: Bolsa
+  Quiver: Aljaba
+  Ram, Portable: Ariete portátil
+  Rations: Raciones
+  Rope: Cuerda
+  Scale, Merchant’s: Balanza de mercader
+  Spellbook: Libro de conjuros
+  Spyglass: Catalejo
+  Tent: Tienda
+  Tinderbox: Yesquero
+  Container Capacity: Capacidad de los contenedores
+  Equipment Packs: Paquetes de equipo
+  Tools: Herramientas
+  Artisan’s Tools: Herramientas de artesano
+  Disguise Kit: Útiles para disfrazarse
+  Forgery Kit: Útiles para falsificar
+  Gaming Set: Juegos
+  Herbalism Kit: Útiles de herborista
+  Musical Instrument: Instrumentos musicales
+  Navigator’s Tools: Herramientas de navegante
+  Poisoner’s Kit: Útiles de envenenador
+  Thieves’ Tools: Herramientas de ladrón
+  Ability Score Increase: Mejora de Característica
+  Age: Edad
+  Alignment: Alineamiento
+  Size: Tamaño
+  Speed: Velocidad
+  Languages: Idiomas
+  Subraces: Subrazas
   Rage: Furia
   Unarmored Defense: Defensa sin armadura
   Reckless Attack: Ataque temerario

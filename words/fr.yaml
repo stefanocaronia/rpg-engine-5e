@@ -549,6 +549,176 @@ words:
   "Prepare": "Préparer"
   "Prepare {item}": "Préparer {item}"
   "I prepare {item}.": "Je prépare {item}."
+  # The titles of the rules' sections whose order in French does not say which is which, as translations/fr/rules/ writes them (rules, D-542)
+  # Combat: the actions, and the parts of making an attack
+  Attack: Attaquer
+  Cast a Spell: Lancer un sort
+  Dash: Foncer
+  Disengage: Se désengager
+  Dodge: Esquiver
+  Help: Aider
+  Hide: Se cacher
+  Ready: Se tenir prêt
+  Search: Chercher
+  Use an Object: Utiliser un objet
+  Attack Rolls: Jets d’attaque
+  Unseen Attackers and Targets: Assaillants et cibles non visibles
+  Ranged Attacks: Attaques à distance
+  Melee Attacks: Attaques de corps à corps
+  # Adventuring and Monsters: senses, speeds, downtime, tags, limited usage
+  Blindsight: Vision aveugle
+  Darkvision: Vision dans le noir
+  Tremorsense: Perception des vibrations
+  Truesight: Vision lucide
+  Burrow: Fouissement
+  Climb: Escalade
+  Fly: Vol
+  Swim: Nage
+  Crafting: Artisanat
+  Practicing a Profession: Exercer une profession
+  Recuperating: Récupérer
+  Researching: Mener des recherches
+  Training: Formation
+  Tags: Sous-types
+  Recharge X–Y: Recharge X–Y
+  Recharge after a Short or Long Rest: Recharge après un repos court ou long
+  # Spellcasting: the areas of effect
+  Cone: Cône
+  Cube: Cube
+  Cylinder: Cylindre
+  Line: Ligne
+  Sphere: Sphère
+  # Diseases, poisons and traps
+  Cackle Fever: Fièvre rieuse
+  Sewer Plague: Peste des égouts
+  Sight Rot: Pourriture oculaire
+  Assassin’s Blood (Ingested): Sang d’assassin (ingestion)
+  Burnt Othur Fumes (Inhaled): Fumées d’othur (inhalation)
+  Crawler Mucus (Contact): Mucus de rampant (contact)
+  Drow Poison (Injury): Poison drow (blessure)
+  Essence of Ether (Inhaled): Essence éthérée (inhalation)
+  Malice (Inhaled): Malice (inhalation)
+  Midnight Tears (Ingested): Larmes de minuit (ingestion)
+  Oil of Taggit (Contact): Huile de taggit (contact)
+  Pale Tincture (Ingested): Teinture pâle (ingestion)
+  Purple Worm Poison (Injury): Poison de ver pourpre (blessure)
+  Serpent Venom (Injury): Venin de serpent (blessure)
+  Torpor (Ingested): Torpeur (ingestion)
+  Truth Serum (Ingested): Sérum de vérité (ingestion)
+  Wyvern Poison (Injury): Poison de vouivre (blessure)
+  Collapsing Roof: Effondrement de plafond
+  Falling Net: Filet suspendu
+  Fire-Breathing Statue: Statue au souffle de feu
+  Pits: Fosses
+  Simple Pit: Fosse simple
+  Hidden Pit: Fosse dissimulée
+  Locking Pit: Fosse à fermeture
+  Spiked Pit: Fosse hérissée de pieux
+  Poison Darts: Fléchettes empoisonnées
+  Poison Needle: Aiguille empoisonnée
+  Rolling Sphere: Sphère roulante
+  Sphere of Annihilation: Sphère d’annihilation
+  # Equipment's gear, tools and weapon properties, the races' traits, the monsters' types: lists sorted by name, whose order says nothing (T-526)
+  Acid: Acide
+  Bludgeoning: Contondants
+  Cold: Froid
+  Fire: Feu
+  Force: Force
+  Lightning: Foudre
+  Necrotic: Nécrotiques
+  Piercing: Perforants
+  Poison: Poison
+  Psychic: Psychiques
+  Radiant: Radiants
+  Slashing: Tranchants
+  Thunder: Tonnerre
+  Ammunition: Munitions
+  Finesse: Finesse
+  Heavy: Lourde
+  Light: Légère
+  Loading: Chargement
+  Range: Portée
+  Reach: Allonge
+  Special: Spéciale
+  Thrown: Lancer
+  Two-Handed: À deux mains
+  Versatile: Polyvalente
+  Improvised Weapons: Armes improvisées
+  Silvered Weapons: Armes en argent
+  Special Weapons: Armes spéciales
+  Lance: Lance d’arçon
+  Net: Filet
+  Weapons: Armes
+  Adventuring Gear: Équipement d’aventurier
+  Alchemist’s Fire: Feu grégeois
+  Antitoxin: Antidote
+  Arcane Focus: Focaliseur arcanique
+  Ball Bearings: Billes
+  Block and Tackle: Palan
+  Book: Livre
+  Caltrops: Chausse-trappes
+  Case, Crossbow Bolt: Étui pour carreaux d’arbalète
+  Case, Map or Scroll: Étui à cartes ou à parchemins
+  Chain: Chaîne
+  Climber’s Kit: Matériel d’escalade
+  Component Pouch: Sacoche à composantes
+  Crowbar: Pied-de-biche
+  Druidic Focus: Focaliseur druidique
+  Fishing Tackle: Matériel de pêche
+  Healer’s Kit: Trousse de soins
+  Holy Symbol: Symbole sacré
+  Holy Water: Eau bénite
+  Hunting Trap: Piège à mâchoires
+  Lantern, Bullseye: Lanterne sourde
+  Lantern, Hooded: Lanterne à capote
+  Lock: Cadenas
+  Magnifying Glass: Loupe
+  Manacles: Menottes
+  Mess Kit: Gamelle
+  Poison, Basic: Poison standard
+  Potion of Healing: Potion de guérison
+  Pouch: Sacoche
+  Quiver: Carquois
+  Ram, Portable: Bélier portable
+  Rations: Rations
+  Rope: Corde
+  Scale, Merchant’s: Balance de marchand
+  Spellbook: Grimoire
+  Spyglass: Longue-vue
+  Tent: Tente
+  Tinderbox: Boîte à amadou
+  Container Capacity: Contenance des récipients
+  Equipment Packs: Paquetages
+  Burglar’s Pack (16 gp): Paquetage de cambrioleur (16 po)
+  Diplomat’s Pack (39 gp): Paquetage de diplomate (39 po)
+  Dungeoneer’s Pack (12 gp): Paquetage d’exploration souterraine (12 po)
+  Entertainer’s Pack (40 gp): Paquetage d’artiste (40 po)
+  Explorer’s Pack (10 gp): Paquetage d’explorateur (10 po)
+  Priest’s Pack (19 gp): Paquetage d’ecclésiastique (19 po)
+  Scholar’s Pack (40 gp): Paquetage d’érudit (40 po)
+  Tools: Outils
+  Artisan’s Tools: Outils d’artisan
+  Disguise Kit: Accessoires de déguisement
+  Forgery Kit: Matériel de contrefaçon
+  Gaming Set: Boîte de jeux
+  Herbalism Kit: Matériel d’herboriste
+  Musical Instrument: Instrument de musique
+  Navigator’s Tools: Instruments de navigateur
+  Poisoner’s Kit: Matériel d’empoisonneur
+  Thieves’ Tools: Outils de voleur
+  Contact: Contact
+  Ingested: Ingestion
+  Inhaled: Inhalation
+  Injury: Blessure
+  Poisons: Poisons
+  Sample Poisons: Exemples de poisons
+  Ability Score Increase: Augmentation de caractéristique
+  Age: Âge
+  Alignment: Alignement
+  Size: Catégorie de taille
+  Speed: Vitesse
+  Languages: Langues
+  Subraces: Variantes raciales
   Rage: Rage
   Unarmored Defense: Défense sans armure
   Reckless Attack: Attaque imprudente

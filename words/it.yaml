@@ -951,5 +951,123 @@ words:
   Poison Needle: Ago avvelenato
   Rolling Sphere: Sfera rotolante
   Sphere of Annihilation: Sfera annientatrice
+  # Titles that only another language's order leaves unmatched: here so that its words keep them (T-526)
+  Contact: Contatto
+  Ingested: Ingestione
+  Inhaled: Inalazione
+  Injury: Ferimento
+  Poisons: Veleni
+  Sample Poisons: Esempi di veleno
+  Ring Mail: Corazza ad anelli
+  Chain Mail: Cotta di maglia
+  Splint: Corazza a strisce
+  Plate: Armatura a piastre
+  Don: Indossare
+  Doff: Togliere
+  Donning and Doffing Armor: Indossare e togliere armature
+  The Celtic Pantheon: Pantheon celtico
+  The Greek Pantheon: Pantheon greco
+  The Egyptian Pantheon: Pantheon egizio
+  The Norse Pantheon: Pantheon norreno
+  Attack Rolls: Tiri per colpire
+  Unseen Attackers and Targets: Attaccanti e bersagli non visibili
+  Ranged Attacks: Attacchi a distanza
+  Melee Attacks: Attacchi in mischia
+  Forced March: Marcia forzata
+  Mounts and Vehicles: Cavalcature e veicoli
+  Travel Pace: Passo di viaggio
+  Dim light: Luce fioca
+  Darkness: Oscurità
+  Neutral: Neutrale
+  Neutral evil: Neutrale malvagio
+  # Equipment's gear, tools and weapon properties, the races' traits, the monsters' types: lists sorted by name, whose order says nothing (T-526)
+  Ammunition: Munizioni
+  Finesse: Accurata
+  Heavy: Pesante
+  Light: Leggera
+  Loading: Ricarica
+  Range: Gittata
+  Reach: Portata
+  Special: Speciale
+  Thrown: Lancio
+  Two-Handed: Due mani
+  Versatile: Versatile
+  Improvised Weapons: Armi improvvisate
+  Silvered Weapons: Armi argentate
+  Special Weapons: Armi speciali
+  Lance: Lancia da cavaliere
+  Net: Rete
+  Weapons: Armi
+  Adventuring Gear: Equipaggiamento d'avventura
+  Alchemist’s Fire: Fuoco dell'alchimista
+  Antitoxin: Antitossina
+  Arcane Focus: Focus arcano
+  Ball Bearings: Sfere metalliche
+  Block and Tackle: Carrucola e paranco
+  Book: Libro
+  Caltrops: Triboli
+  Case, Crossbow Bolt: Custodia per quadrelli da balestra
+  Case, Map or Scroll: Custodia per mappe o pergamene
+  Chain: Catena
+  Climber’s Kit: Attrezzi da scalatore
+  Component Pouch: Borsa per componenti
+  Crowbar: Piede di porco
+  Druidic Focus: Focus druidico
+  Fishing Tackle: Canna da pesca
+  Healer’s Kit: Borsa del guaritore
+  Holy Symbol: Simbolo sacro
+  Holy Water: Acqua santa
+  Hunting Trap: Tagliola
+  Lantern, Bullseye: Lanterna a lente sporgente
+  Lantern, Hooded: Lanterna schermabile
+  Lock: Serratura
+  Magnifying Glass: Lente d'ingrandimento
+  Manacles: Manette
+  Mess Kit: Gavetta
+  Poison, Basic: Veleno base
+  Potion of Healing: Pozione di guarigione
+  Pouch: Borsa
+  Quiver: Faretra
+  Ram, Portable: Ariete portatile
+  Rations: Razioni
+  Rope: Corda
+  Scale, Merchant’s: Bilancia da mercante
+  Spellbook: Libro degli incantesimi
+  Spyglass: Cannocchiale
+  Tent: Tenda
+  Tinderbox: Acciarino e pietra focaia
+  Container Capacity: Capienza dei contenitori
+  Equipment Packs: Dotazioni
+  Tools: Strumenti
+  Artisan’s Tools: Strumenti da artigiano
+  Disguise Kit: Trucchi per il camuffamento
+  Forgery Kit: Arnesi da falsario
+  Gaming Set: Giochi
+  Herbalism Kit: Borsa da erborista
+  Musical Instrument: Strumenti musicali
+  Navigator’s Tools: Strumenti da navigatore
+  Poisoner’s Kit: Sostanze da avvelenatore
+  Thieves’ Tools: Arnesi da scasso
+  Ability Score Increase: Incremento dei punteggi di caratteristica
+  Age: Età
+  Alignment: Allineamento
+  Size: Taglia
+  Speed: Velocità
+  Languages: Linguaggi
+  Subraces: Sottorazze
+  Aberrations: Aberrazioni
+  Beasts: Bestie
+  Celestials: Celestiali
+  Constructs: Costrutti
+  Dragons: Draghi
+  Elementals: Elementali
+  Fey: Folletti
+  Fiends: Immondi
+  Giants: Giganti
+  Humanoids: Umanoidi
+  Monstrosities: Mostruosità
+  Oozes: Melme
+  Plants: Vegetali
+  Undead: Non morti
 # "un chierico di 3° livello", as the SRD writes it (p. 16); more classes are joined with " / "
 headline: "{classes} di {level}° livello · {alignment}"

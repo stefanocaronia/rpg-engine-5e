@@ -549,6 +549,202 @@ words:
   "Prepare": "Vorbereiten"
   "Prepare {item}": "{item} vorbereiten"
   "I prepare {item}.": "Ich bereite {item} vor."
+  # The titles of the rules' sections whose order in German does not say which is which, as translations/de/rules/ writes them (rules, D-542)
+  # Combat: the actions, and the damage types as titles
+  Attack: Angriff
+  Cast a Spell: Zauber wirken
+  Dash: Spurt
+  Disengage: Rückzug
+  Dodge: Ausweichen
+  Help: Helfen
+  Hide: Verstecken
+  Ready: Vorbereiten
+  Search: Suchen
+  Use an Object: Gegenstand verwenden
+  Acid: Säure
+  Bludgeoning: Wucht
+  Cold: Kälte
+  Fire: Feuer
+  Force: Energie
+  Lightning: Blitz
+  Necrotic: Nekrotisch
+  Piercing: Stich
+  Poison: Gift
+  Psychic: Psychisch
+  Radiant: Gleißend
+  Slashing: Hieb
+  Thunder: Schall
+  # Equipment: heavy armor, putting it on and off, the packs
+  Ring Mail: Ringpanzer
+  Chain Mail: Kettenpanzer
+  Splint: Schienenpanzer
+  Plate: Ritterrüstung
+  Don: Anlegen
+  Doff: Ablegen
+  Donning and Doffing Armor: Rüstung an- und ablegen
+  Burglar’s Pack (16 gp): Einbrecherausrüstung (16 GM)
+  Diplomat’s Pack (39 gp): Diplomatenausrüstung (39 GM)
+  Dungeoneer’s Pack (12 gp): Gewölbeforscherausrüstung (12 GM)
+  Entertainer’s Pack (40 gp): Unterhaltungskünstler-Ausrüstung (40 GM)
+  Explorer’s Pack (10 gp): Entdeckerausrüstung (10 GM)
+  Priest’s Pack (19 gp): Priesterausrüstung (19 GM)
+  Scholar’s Pack (40 gp): Gelehrtenausrüstung (40 GM)
+  # Adventuring and Monsters: light, senses, speeds, downtime, limited usage
+  Dim light: Dämmriges Licht
+  Darkness: Dunkelheit
+  Blindsight: Blindsicht
+  Darkvision: Dunkelsicht
+  Tremorsense: Erschütterungssinn
+  Truesight: Wahrer Blick
+  Burrow: Graben
+  Climb: Klettern
+  Fly: Fliegen
+  Swim: Schwimmen
+  Crafting: Handwerk
+  Practicing a Profession: Einen Beruf ausüben
+  Recuperating: Erholen
+  Researching: Forschen
+  Training: Training
+  Recharge X–Y: Aufladung X–Y
+  Recharge after a Short or Long Rest: Aufladung nach einer kurzen oder langen Rast
+  # The pantheons
+  The Celtic Pantheon: Das keltische Pantheon
+  The Greek Pantheon: Das griechische Pantheon
+  The Egyptian Pantheon: Das ägyptische Pantheon
+  The Norse Pantheon: Das nordische Pantheon
+  # Spellcasting: the areas of effect and the schools
+  Cone: Kegel
+  Cube: Würfel
+  Cylinder: Zylinder
+  Line: Linie
+  Sphere: Sphäre
+  Abjuration: Bannzauber
+  Conjuration: Beschwörungszauber
+  Divination: Erkenntniszauber
+  Enchantment: Verzauberungszauber
+  Evocation: Hervorrufungszauber
+  Illusion: Illusionszauber
+  Necromancy: Nekromantiezauber
+  Transmutation: Verwandlungszauber
+  # Diseases, poisons and traps
+  Cackle Fever: Gackerfieber
+  Sewer Plague: Kanalpest
+  Sight Rot: Augenfäule
+  Assassin’s Blood (Ingested): Assassinenblut (Einnahme)
+  Burnt Othur Fumes (Inhaled): Verbrannte Othurdämpfe (Einatmen)
+  Crawler Mucus (Contact): Kriecherschleim (Kontakt)
+  Drow Poison (Injury): Drow-Gift (Verletzung)
+  Essence of Ether (Inhaled): Ätheressenz (Einatmen)
+  Malice (Inhaled): Bosheit (Einatmen)
+  Midnight Tears (Ingested): Mitternachtstränen (Einnahme)
+  Oil of Taggit (Contact): Taggit-Öl (Kontakt)
+  Pale Tincture (Ingested): Blasse Tinktur (Einnahme)
+  Purple Worm Poison (Injury): Purpurwurmgift (Verletzung)
+  Serpent Venom (Injury): Schlangengift (Verletzung)
+  Torpor (Ingested): Erstarrung (Einnahme)
+  Truth Serum (Ingested): Wahrheitsserum (Einnahme)
+  Wyvern Poison (Injury): Wyvern-Gift (Verletzung)
+  Collapsing Roof: Einstürzende Decke
+  Falling Net: Fallendes Netz
+  Fire-Breathing Statue: Feuerspeiende Statue
+  Pits: Gruben
+  Simple Pit: Einfache Grube
+  Hidden Pit: Versteckte Grube
+  Locking Pit: Verriegelnde Grube
+  Spiked Pit: Stachelgrube
+  Poison Darts: Vergiftete Wurfpfeile
+  Poison Needle: Giftnadel
+  Rolling Sphere: Rollende Kugel
+  Sphere of Annihilation: Sphäre des Nichts
+  # Equipment's gear, tools and weapon properties, the races' traits, the monsters' types: lists sorted by name, whose order says nothing (T-526)
+  Finesse: Finesse
+  Heavy: Schwer
+  Light: Leicht
+  Loading: Laden
+  Range: Reichweite
+  Reach: Weitreichend
+  Special: Besonders
+  Thrown: Wurfwaffe
+  Two-Handed: Zweihändig
+  Versatile: Vielseitig
+  Improvised Weapons: Improvisierte Waffen
+  Silvered Weapons: Versilberte Waffen
+  Special Weapons: Besondere Waffen
+  Lance: Lanze
+  Net: Netz
+  Weapons: Waffen
+  Adventuring Gear: Abenteurerausrüstung
+  Alchemist’s Fire: Alchemistenfeuer
+  Antitoxin: Gegengift
+  Arcane Focus: Arkaner Fokus
+  Ball Bearings: Metallkügelchen
+  Block and Tackle: Flaschenzug
+  Book: Buch
+  Caltrops: Krähenfüße
+  Case, Crossbow Bolt: Behälter (Armbrustbolzen)
+  Case, Map or Scroll: Behälter (Karte oder Schriftrolle)
+  Chain: Kette
+  Climber’s Kit: Kletterausrüstung
+  Component Pouch: Materialkomponentenbeutel
+  Crowbar: Brechstange
+  Druidic Focus: Druidischer Fokus
+  Fishing Tackle: Angelausrüstung
+  Healer’s Kit: Heilerausrüstung
+  Holy Symbol: Heiliges Symbol
+  Holy Water: Weihwasser
+  Hunting Trap: Jagdfalle
+  Lantern, Bullseye: Laterne (Blendlaterne)
+  Lantern, Hooded: Laterne (abdeckbar)
+  Lock: Schloss
+  Magnifying Glass: Lupe
+  Manacles: Handschellen
+  Mess Kit: Reisegeschirr
+  Poison, Basic: Gift (einfach)
+  Potion of Healing: Heiltrank
+  Pouch: Beutel
+  Quiver: Köcher
+  Ram, Portable: Rammbock (tragbar)
+  Rations: Rationen
+  Rope: Seil
+  Scale, Merchant’s: Waage (Kaufmannswaage)
+  Spellbook: Zauberbuch
+  Spyglass: Fernglas
+  Tent: Zelt
+  Tinderbox: Zunderkästchen
+  Container Capacity: Behälterkapazität
+  Equipment Packs: Ausrüstungspakete
+  Tools: Werkzeuge
+  Artisan’s Tools: Handwerkszeug
+  Disguise Kit: Verkleidungsausrüstung
+  Forgery Kit: Fälscherausrüstung
+  Gaming Set: Spiel
+  Herbalism Kit: Kräuterkundeausrüstung
+  Musical Instrument: Musikinstrument
+  Navigator’s Tools: Navigationswerkzeuge
+  Poisoner’s Kit: Giftpaket
+  Thieves’ Tools: Diebeswerkzeug
+  Ability Score Increase: Attributswerterhöhung
+  Age: Alter
+  Alignment: Gesinnung
+  Size: Größe
+  Speed: Bewegungsrate
+  Languages: Sprachen
+  Subraces: Volksunterarten
+  Aberrations: Aberrationen
+  Beasts: Tiere
+  Celestials: Celestische
+  Constructs: Konstrukte
+  Dragons: Drachen
+  Elementals: Elementare
+  Fey: Feenwesen
+  Fiends: Unholde
+  Giants: Riesen
+  Humanoids: Humanoide
+  Monstrosities: Monstrositäten
+  Oozes: Schlicke
+  Plants: Pflanzen
+  Undead: Untote
+  Tags: Schlagwörter
   Rage: Kampfrausch
   Unarmored Defense: Ungepanzerte Verteidigung
   Reckless Attack: Rücksichtsloser Angriff
