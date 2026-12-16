@@ -847,5 +847,109 @@ words:
   "Prepare": "Prepara"
   "Prepare {item}": "Prepara {item}"
   "I prepare {item}.": "Preparo {item}."
+  # The titles of the rules' sections whose order in Italian does not say which is which, as translations/it/rules/ writes them (rules, D-542)
+  # Combat: the actions, and the damage types as titles
+  Attack: Attacco
+  Cast a Spell: Lanciare un incantesimo
+  Dash: Scatto
+  Disengage: Disimpegno
+  Dodge: Schivata
+  Help: Aiuto
+  Hide: Nascondersi
+  Ready: Prepararsi
+  Search: Cercare
+  Use an Object: Usare un oggetto
+  Acid: Acido
+  Bludgeoning: Contundente
+  Cold: Freddo
+  Fire: Fuoco
+  Force: Forza
+  Lightning: Fulmine
+  Necrotic: Necrotico
+  Piercing: Perforante
+  Poison: Veleno
+  Psychic: Psichico
+  Radiant: Radioso
+  Slashing: Tagliente
+  Thunder: Tuono
+  # Using Ability Scores: lifting and carrying
+  Carrying Capacity: Capacità di trasporto
+  "Push, Drag, or Lift": "Spingere, trascinare o sollevare"
+  Size and Strength: Taglia e Forza
+  # Equipment: the packs
+  Burglar’s Pack (16 gp): Dotazione da scassinatore (16 mo)
+  Diplomat’s Pack (39 gp): Dotazione da diplomatico (39 mo)
+  Dungeoneer’s Pack (12 gp): Dotazione da avventuriero (12 mo)
+  Entertainer’s Pack (40 gp): Dotazione da intrattenitore (40 mo)
+  Explorer’s Pack (10 gp): Dotazione da esploratore (10 mo)
+  Priest’s Pack (19 gp): Dotazione da sacerdote (19 mo)
+  Scholar’s Pack (40 gp): Dotazione da studioso (40 mo)
+  # Adventuring and Monsters: senses, speeds, downtime, tags, limited usage
+  Blindsight: Vista cieca
+  Darkvision: Scurovisione
+  Tremorsense: Percezione tellurica
+  Truesight: Vista pura
+  Burrow: Scavare
+  Climb: Scalare
+  Fly: Volare
+  Swim: Nuotare
+  Crafting: Fabbricare oggetti
+  Practicing a Profession: Praticare una professione
+  Recuperating: Recuperare le forze
+  Researching: Condurre ricerche
+  Training: Addestrarsi
+  Tags: Descrittori
+  Recharge X–Y: Ricarica X–Y
+  Recharge after a Short or Long Rest: Ricarica dopo un riposo breve o lungo
+  # Beyond 1st Level and the pantheons
+  Alignment in the Multiverse: Gli allineamenti nel multiverso
+  Celtic Deities: Divinità celtiche
+  Greek Deities: Divinità greche
+  Egyptian Deities: Divinità egizie
+  Norse Deities: Divinità norrene
+  # Spellcasting: the areas of effect and the schools (Conjuration is Evocazione, Evocation Invocazione, as the Italian SRD names them)
+  Cone: Cono
+  Cube: Cubo
+  Cylinder: Cilindro
+  Line: Linea
+  Sphere: Sfera
+  Abjuration: Abiurazione
+  Conjuration: Evocazione
+  Divination: Divinazione
+  Enchantment: Ammaliamento
+  Evocation: Invocazione
+  Illusion: Illusione
+  Necromancy: Necromanzia
+  Transmutation: Trasmutazione
+  # Diseases, poisons and traps
+  Cackle Fever: Febbre giuliva
+  Sewer Plague: Epidemia fognaria
+  Sight Rot: Vista putrefatta
+  Assassin’s Blood (Ingested): Sangue dell'assassino (Ingestione)
+  Burnt Othur Fumes (Inhaled): Fumi di othur bruciato (Inalazione)
+  Crawler Mucus (Contact): Muco di vermeiena (Contatto)
+  Drow Poison (Injury): Veleno di drow (Ferimento)
+  Essence of Ether (Inhaled): Essenza di etere (Inalazione)
+  Malice (Inhaled): Malizia (Inalazione)
+  Midnight Tears (Ingested): Lacrime di mezzanotte (Ingestione)
+  Oil of Taggit (Contact): Olio di taggit (Contatto)
+  Pale Tincture (Ingested): Tintura pallida (Ingestione)
+  Purple Worm Poison (Injury): Veleno di verme purpureo (Ferimento)
+  Serpent Venom (Injury): Veleno di serpente (Ferimento)
+  Torpor (Ingested): Torpore (Ingestione)
+  Truth Serum (Ingested): Siero della verità (Ingestione)
+  Wyvern Poison (Injury): Veleno di viverna (Ferimento)
+  Collapsing Roof: Crollo del tetto
+  Falling Net: Rete in caduta
+  Fire-Breathing Statue: Statua del soffio di fuoco
+  Pits: Fosse
+  Simple Pit: Fossa semplice
+  Hidden Pit: Fossa nascosta
+  Locking Pit: Fossa richiudibile
+  Spiked Pit: Fossa con spuntoni
+  Poison Darts: Dardi avvelenati
+  Poison Needle: Ago avvelenato
+  Rolling Sphere: Sfera rotolante
+  Sphere of Annihilation: Sfera annientatrice
 # "un chierico di 3° livello", as the SRD writes it (p. 16); more classes are joined with " / "
 headline: "{classes} di {level}° livello · {alignment}"
