@@ -64,10 +64,10 @@ fields:
   insight: Motiv erkennen
   intimidation: Einschüchtern
   investigation: Nachforschungen
-  medicine: Medizin
+  medicine: Heilkunde
   nature: Naturkunde
   perception: Wahrnehmung
-  performance: Darbietung
+  performance: Auftreten
   persuasion: Überzeugen
   religion: Religion
   sleight-of-hand: Fingerfertigkeit
@@ -153,10 +153,10 @@ fields:
   rage-damage: Kampfrauschschaden
   martial-arts: Kampfkunst
   ki-points: Ki-Punkte
-  unarmored-movement: Ungepanzerte Bewegung
+  unarmored-movement: Ungerüstete Bewegung
   sneak-attack: Hinterhältiger Angriff
   sorcery-points: Zauberpunkte
-  channel-divinity: Göttliche Macht kanalisieren
+  channel-divinity: Göttliche Macht fokussieren
   action-surge: Aktionsschub
   second-wind: Durchatmen
   indomitable: Unbezwingbar
@@ -258,13 +258,13 @@ words:
   "Left: {count}": "Übrig: {count}"
   "{value} of {max}": "{value} von {max}"
   "Roll": "Würfeln"
-  Wretched: Elend
+  Wretched: Erbärmlich
   Squalid: Ärmlich
-  Poor: Arm
-  Modest: Bescheiden
+  Poor: Schlecht
+  Modest: Einfach
   Comfortable: Komfortabel
   Wealthy: Wohlhabend
-  Aristocratic: Aristokratisch
+  Aristocratic: Edel
   cp: KM
   sp: SM
   ep: EM
@@ -319,7 +319,7 @@ words:
   Dueling: Duellieren
   Great Weapon Fighting: Kampf mit Großwaffen
   Protection: Schutz
-  Two-Weapon Fighting: Kampf mit zwei Waffen
+  Two-Weapon Fighting: Zwei-Waffen-Kampf
   Unarmed Strike: Waffenloser Schlag
   Acrobatics: Akrobatik
   Animal Handling: Mit Tieren umgehen
@@ -330,10 +330,10 @@ words:
   Insight: Motiv erkennen
   Intimidation: Einschüchtern
   Investigation: Nachforschungen
-  Medicine: Medizin
+  Medicine: Heilkunde
   Nature: Naturkunde
   Perception: Wahrnehmung
-  Performance: Darbietung
+  Performance: Auftreten
   Persuasion: Überzeugen
   Religion: Religion
   Sleight of Hand: Fingerfertigkeit
@@ -371,13 +371,13 @@ words:
   Deafened: Taub
   Frightened: Verängstigt
   Grappled: Gepackt
-  Incapacitated: Handlungsunfähig
+  Incapacitated: Kampfunfähig
   Invisible: Unsichtbar
   Paralyzed: Gelähmt
   Petrified: Versteinert
   Poisoned: Vergiftet
   Prone: Liegend
-  Restrained: Festgehalten
+  Restrained: Festgesetzt
   Stunned: Betäubt
   Unconscious: Bewusstlos
   Exhaustion: Erschöpfung
@@ -386,13 +386,13 @@ words:
   deafened: taub
   frightened: verängstigt
   grappled: gepackt
-  incapacitated: handlungsunfähig
+  incapacitated: kampfunfähig
   invisible: unsichtbar
   paralyzed: gelähmt
   petrified: versteinert
   poisoned: vergiftet
   prone: liegend
-  restrained: festgehalten
+  restrained: festgesetzt
   stunned: betäubt
   unconscious: bewusstlos
   exhaustion: Erschöpfung
@@ -508,7 +508,7 @@ words:
   breastplate: Brustplatte
   chain mail: Kettenpanzer
   splint: Schienenpanzer
-  plate: Plattenpanzer
+  plate: Ritterrüstung
   natural armor, shield: natürliche Rüstung, Schild
   leather armor, shield: Lederrüstung, Schild
   studded leather, shield: beschlagenes Leder, Schild
@@ -746,7 +746,7 @@ words:
   Undead: Untote
   Tags: Schlagwörter
   Rage: Kampfrausch
-  Unarmored Defense: Ungepanzerte Verteidigung
+  Unarmored Defense: Ungerüstete Verteidigung
   Reckless Attack: Rücksichtsloser Angriff
   Danger Sense: Gefahrensinn
   Primal Path: Urpfad
@@ -791,17 +791,17 @@ words:
   Nature's Ward: Schutz der Natur
   Nature's Sanctuary: Zuflucht der Natur
   Divine Domain: Göttliche Domäne
-  Channel Divinity: Göttliche Macht kanalisieren
-  Channel Divinity (1/rest): Göttliche Macht kanalisieren (1/Rast)
+  Channel Divinity: Göttliche Macht fokussieren
+  Channel Divinity (1/rest): Göttliche Macht fokussieren (1/Rast)
   Destroy Undead: Untote vernichten
   Destroy Undead (CR 1/2): Untote vernichten (HG 1/2)
-  Channel Divinity (2/rest): Göttliche Macht kanalisieren (2/Rast)
+  Channel Divinity (2/rest): Göttliche Macht fokussieren (2/Rast)
   Destroy Undead (CR 1): Untote vernichten (HG 1)
   Divine Intervention: Göttliches Eingreifen
   Destroy Undead (CR 2): Untote vernichten (HG 2)
   Destroy Undead (CR 3): Untote vernichten (HG 3)
   Destroy Undead (CR 4): Untote vernichten (HG 4)
-  Channel Divinity (3/rest): Göttliche Macht kanalisieren (3/Rast)
+  Channel Divinity (3/rest): Göttliche Macht fokussieren (3/Rast)
   Bonus Proficiencies: Bonusübungen
   Cutting Words: Schneidende Worte
   Additional Magical Secrets: Zusätzliche Magische Geheimnisse
@@ -834,13 +834,13 @@ words:
   Superior Hunter's Defense: Überlegene Verteidigung des Jägers
   Bonus Proficiency: Bonusübung
   Disciple of Life: Schüler des Lebens
-  "Channel Divinity: Preserve Life": "Göttliche Macht kanalisieren: Leben bewahren"
+  "Channel Divinity: Preserve Life": "Göttliche Macht fokussieren: Leben erhalten"
   Blessed Healer: Gesegneter Heiler
   Divine Strike: Göttlicher Schlag
   Supreme Healing: Höchste Heilung
   Martial Arts: Kampfkunst
   Ki: Ki
-  Unarmored Movement: Ungepanzerte Bewegung
+  Unarmored Movement: Ungerüstete Bewegung
   Monastic Tradition: Klostertradition
   Deflect Missiles: Geschosse abwehren
   Slow Fall: Sanfter Fall

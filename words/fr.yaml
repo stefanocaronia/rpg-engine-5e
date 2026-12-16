@@ -61,7 +61,7 @@ fields:
   athletics: athlétisme
   deception: tromperie
   history: histoire
-  insight: perspicacité
+  insight: intuition
   intimidation: intimidation
   investigation: investigation
   medicine: médecine
@@ -98,7 +98,7 @@ fields:
   hit-dice-d10: dés de vie d10
   hit-dice-d12: dés de vie d12
   passive-perception: perception passive
-  passive-insight: perspicacité passive
+  passive-insight: intuition passive
   passive-investigation: investigation passive
   darkvision: vision dans le noir
   blindsight: vision aveugle
@@ -258,12 +258,12 @@ words:
   "Left: {count}": "Restants : {count}"
   "{value} of {max}": "{value} sur {max}"
   "Roll": "Lancer"
-  Wretched: Misérable
-  Squalid: Sordide
+  Wretched: Mendiant
+  Squalid: Misérable
   Poor: Pauvre
   Modest: Modeste
   Comfortable: Confortable
-  Wealthy: Aisé
+  Wealthy: Riche
   Aristocratic: Aristocratique
   cp: pc
   sp: pa
@@ -327,7 +327,7 @@ words:
   Athletics: Athlétisme
   Deception: Tromperie
   History: Histoire
-  Insight: Perspicacité
+  Insight: Intuition
   Intimidation: Intimidation
   Investigation: Investigation
   Medicine: Médecine
@@ -736,7 +736,7 @@ words:
   Brutal Critical (3 dice): Critique brutal (3 dés)
   Indomitable Might: Puissance indomptable
   Primal Champion: Champion primitif
-  Spellcasting: Incantation
+  Spellcasting: Sorts
   Bardic Inspiration: Inspiration bardique
   Bardic Inspiration (d6): Inspiration bardique (d6)
   Jack of All Trades: Touche-à-tout

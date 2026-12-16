@@ -57,7 +57,7 @@ fields:
   save-notes: notas de las tiradas de salvación
   acrobatics: acrobacias
   animal-handling: trato con animales
-  arcana: arcanos
+  arcana: conocimiento arcano
   athletics: atletismo
   deception: engaño
   history: historia
@@ -110,7 +110,7 @@ fields:
   condition-immunities: inmunidades a condiciones
   death-successes: éxitos contra la muerte
   death-failures: fallos contra la muerte
-  exhaustion: agotamiento
+  exhaustion: cansancio
   save-proficiencies: tiradas de salvación
   skill-proficiencies: habilidades
   expertise: pericia
@@ -258,12 +258,12 @@ words:
   "Left: {count}": "Quedan: {count}"
   "{value} of {max}": "{value} de {max}"
   "Roll": "Tirar"
-  Wretched: Miserable
-  Squalid: Mísero
+  Wretched: Deplorable
+  Squalid: Miserable
   Poor: Pobre
   Modest: Modesto
   Comfortable: Cómodo
-  Wealthy: Próspero
+  Wealthy: Lujoso
   Aristocratic: Aristocrático
   cp: mc
   sp: mp
@@ -323,7 +323,7 @@ words:
   Unarmed Strike: Golpe sin armas
   Acrobatics: Acrobacias
   Animal Handling: Trato con animales
-  Arcana: Arcanos
+  Arcana: Conocimiento Arcano
   Athletics: Atletismo
   Deception: Engaño
   History: Historia
@@ -380,7 +380,7 @@ words:
   Restrained: Apresado
   Stunned: Aturdido
   Unconscious: Inconsciente
-  Exhaustion: Agotamiento
+  Exhaustion: Cansancio
   blinded: cegado
   charmed: hechizado
   deafened: ensordecido
@@ -395,7 +395,7 @@ words:
   restrained: apresado
   stunned: aturdido
   unconscious: inconsciente
-  exhaustion: agotamiento
+  exhaustion: cansancio
   acid: ácido
   bludgeoning: contundente
   cold: frío
@@ -890,7 +890,7 @@ words:
   Use Magic Device: Usar objeto mágico
   Thief's Reflexes: Reflejos de ladrón
   Otherworldly Patron: Patrón sobrenatural
-  Pact Magic: Magia de pacto
+  Pact Magic: Magia del Pacto
   Eldritch Invocations: Invocaciones sobrenaturales
   Pact Boon: Don del pacto
   Mystic Arcanum: Arcanum místico
