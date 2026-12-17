@@ -157,20 +157,20 @@ fields:
   sneak-attack: ataque furtivo
   sorcery-points: puntos de hechicería
   channel-divinity: canalizar divinidad
-  action-surge: oleada de acción
+  action-surge: acción súbita
   second-wind: tomar aliento
-  indomitable: indomable
+  indomitable: indómito
   wild-shape: forma salvaje
   bardic-inspiration: inspiración bárdica
-  divine-sense: sentido divino
-  lay-on-hands: imposición de manos
+  divine-sense: sentidos divinos
+  lay-on-hands: imponer las manos
   cleansing-touch: toque purificador
   arcane-recovery: recuperación arcana
   natural-recovery: recuperación natural
-  wholeness-of-body: integridad corporal
-  holy-nimbus: nimbo sagrado
-  dark-ones-own-luck: suerte del oscuro
-  hurl-through-hell: arrojar al infierno
+  wholeness-of-body: plenitud de cuerpo
+  holy-nimbus: halo sagrado
+  dark-ones-own-luck: la suerte del oscuro
+  hurl-through-hell: arrastrar por el infierno
   stroke-of-luck: golpe de suerte
   eldritch-master: maestro sobrenatural
   breath-weapon: arma de aliento
@@ -313,13 +313,13 @@ words:
   Wizard: Mago
   School of Evocation: Escuela de Evocación
   Acolyte (background): Acólito
-  Grappler: Luchador
-  Archery: Tiro con arco
+  Grappler: Apresador
+  Archery: Tiro con Arco
   Defense: Defensa
   Dueling: Duelo
-  Great Weapon Fighting: Combate con armas a dos manos
+  Great Weapon Fighting: Combate con Armas a Dos Manos
   Protection: Protección
-  Two-Weapon Fighting: Combate con dos armas
+  Two-Weapon Fighting: Combate con Dos Armas
   Unarmed Strike: Golpe sin armas
   Acrobatics: Acrobacias
   Animal Handling: Trato con animales
@@ -359,7 +359,7 @@ words:
   Ignan: Ígneo
   Terran: Terrano
   Druidic: Druídico
-  Thieves' Cant: Jerga de ladrones
+  Thieves' Cant: Jerga de Ladrones
   Tiny: Diminuto
   Small: Pequeño
   Medium: Mediano
@@ -728,186 +728,186 @@ words:
   Languages: Idiomas
   Subraces: Subrazas
   Rage: Furia
-  Unarmored Defense: Defensa sin armadura
-  Reckless Attack: Ataque temerario
-  Danger Sense: Sentido del peligro
-  Primal Path: Senda primaria
-  Ability Score Improvement: Mejora de característica
-  Extra Attack: Ataque adicional
-  Fast Movement: Movimiento rápido
-  Feral Instinct: Instinto salvaje
-  Brutal Critical: Crítico brutal
-  Brutal Critical (1 die): Crítico brutal (1 dado)
-  Relentless Rage: Furia implacable
-  Brutal Critical (2 dice): Crítico brutal (2 dados)
-  Persistent Rage: Furia persistente
-  Brutal Critical (3 dice): Crítico brutal (3 dados)
-  Indomitable Might: Poderío indomable
-  Primal Champion: Campeón primario
-  Spellcasting: Lanzamiento de conjuros
-  Bardic Inspiration: Inspiración bárdica
-  Bardic Inspiration (d6): Inspiración bárdica (d6)
-  Jack of All Trades: Aprendiz de todo
-  Song of Rest: Canción de descanso
-  Song of Rest (d6): Canción de descanso (d6)
-  Bard College: Colegio bárdico
+  Unarmored Defense: Defensa sin Armadura
+  Reckless Attack: Ataque Temerario
+  Danger Sense: Sentir el Peligro
+  Primal Path: Senda Primordial
+  Ability Score Improvement: Mejora de Característica
+  Extra Attack: Ataque Adicional
+  Fast Movement: Movimiento Rápido
+  Feral Instinct: Instinto Salvaje
+  Brutal Critical: Crítico Brutal
+  Brutal Critical (1 die): Crítico Brutal (1 dado)
+  Relentless Rage: Furia Implacable
+  Brutal Critical (2 dice): Crítico Brutal (2 dados)
+  Persistent Rage: Furia Persistente
+  Brutal Critical (3 dice): Crítico Brutal (3 dados)
+  Indomitable Might: Poderío Indómito
+  Primal Champion: Campeón Primordial
+  Spellcasting: Lanzamiento de Conjuros
+  Bardic Inspiration: Inspiración Bárdica
+  Bardic Inspiration (d6): Inspiración Bárdica (d6)
+  Jack of All Trades: Aprendiz de Mucho
+  Song of Rest: Canción de Descanso
+  Song of Rest (d6): Canción de Descanso (d6)
+  Bard College: Colegio Bárdico
   Expertise: Pericia
-  Bardic Inspiration (d8): Inspiración bárdica (d8)
-  Font of Inspiration: Fuente de inspiración
-  Countercharm: Contraencanto
-  Song of Rest (d8): Canción de descanso (d8)
-  Song of Rest (d10): Canción de descanso (d10)
-  Magical Secrets: Secretos mágicos
-  Bardic Inspiration (d12): Inspiración bárdica (d12)
-  Song of Rest (d12): Canción de descanso (d12)
-  Superior Inspiration: Inspiración superior
-  Improved Critical: Crítico mejorado
-  Remarkable Athlete: Atleta extraordinario
-  Additional Fighting Style: Estilo de combate adicional
-  Superior Critical: Crítico superior
+  Bardic Inspiration (d8): Inspiración Bárdica (d8)
+  Font of Inspiration: Fuente de Inspiración
+  Countercharm: Contraencantamiento
+  Song of Rest (d8): Canción de Descanso (d8)
+  Song of Rest (d10): Canción de Descanso (d10)
+  Magical Secrets: Secretos Mágicos
+  Bardic Inspiration (d12): Inspiración Bárdica (d12)
+  Song of Rest (d12): Canción de Descanso (d12)
+  Superior Inspiration: Inspiración Superior
+  Improved Critical: Crítico Mejorado
+  Remarkable Athlete: Atleta Sobresaliente
+  Additional Fighting Style: Estilo de Combate Adicional
+  Superior Critical: Crítico Superior
   Survivor: Superviviente
-  Bonus Cantrip: Truco adicional
-  Natural Recovery: Recuperación natural
+  Bonus Cantrip: Truco Adicional
+  Natural Recovery: Recuperación Natural
   Circle Spells: Conjuros de círculo
-  Land's Stride: Paso de la tierra
-  Nature's Ward: Resguardo de la naturaleza
-  Nature's Sanctuary: Santuario de la naturaleza
-  Divine Domain: Dominio divino
-  Channel Divinity: Canalizar divinidad
-  Channel Divinity (1/rest): Canalizar divinidad (1/descanso)
-  Destroy Undead: Destruir muertos vivientes
-  Destroy Undead (CR 1/2): Destruir muertos vivientes (VD 1/2)
-  Channel Divinity (2/rest): Canalizar divinidad (2/descanso)
-  Destroy Undead (CR 1): Destruir muertos vivientes (VD 1)
-  Divine Intervention: Intervención divina
-  Destroy Undead (CR 2): Destruir muertos vivientes (VD 2)
-  Destroy Undead (CR 3): Destruir muertos vivientes (VD 3)
-  Destroy Undead (CR 4): Destruir muertos vivientes (VD 4)
-  Channel Divinity (3/rest): Canalizar divinidad (3/descanso)
-  Bonus Proficiencies: Competencias adicionales
-  Cutting Words: Palabras hirientes
-  Additional Magical Secrets: Secretos mágicos adicionales
-  Peerless Skill: Habilidad sin par
-  Dragon Ancestor: Ancestro dracónico
-  Draconic Resilience: Resistencia dracónica
-  Elemental Affinity: Afinidad elemental
-  Dragon Wings: Alas de dragón
-  Draconic Presence: Presencia dracónica
-  Wild Shape: Forma salvaje
-  Druid Circle: Círculo druídico
-  Timeless Body: Cuerpo atemporal
-  Beast Spells: Conjuros de bestia
+  Land's Stride: Paso de la Tierra
+  Nature's Ward: Protección de la Naturaleza
+  Nature's Sanctuary: Santuario de la Naturaleza
+  Divine Domain: Dominio Divino
+  Channel Divinity: Canalizar Divinidad
+  Channel Divinity (1/rest): Canalizar Divinidad (1/descanso)
+  Destroy Undead: Destruir Muertos Vivientes
+  Destroy Undead (CR 1/2): Destruir Muertos Vivientes (VD 1/2)
+  Channel Divinity (2/rest): Canalizar Divinidad (2/descanso)
+  Destroy Undead (CR 1): Destruir Muertos Vivientes (VD 1)
+  Divine Intervention: Intercesión Divina
+  Destroy Undead (CR 2): Destruir Muertos Vivientes (VD 2)
+  Destroy Undead (CR 3): Destruir Muertos Vivientes (VD 3)
+  Destroy Undead (CR 4): Destruir Muertos Vivientes (VD 4)
+  Channel Divinity (3/rest): Canalizar Divinidad (3/descanso)
+  Bonus Proficiencies: Competencias Adicionales
+  Cutting Words: Palabras Cortantes
+  Additional Magical Secrets: Secretos Mágicos adicionales
+  Peerless Skill: Habilidad sin Parangón
+  Dragon Ancestor: Ancestro Dragón
+  Draconic Resilience: Resistencia Dracónica
+  Elemental Affinity: Afinidad Elemental
+  Dragon Wings: Alas de Dragón
+  Draconic Presence: Presencia Dracónica
+  Wild Shape: Forma Salvaje
+  Druid Circle: Círculo Druídico
+  Timeless Body: Cuerpo Atemporal
+  Beast Spells: Conjurar como Bestia
   Archdruid: Archidruida
-  Fighting Style: Estilo de combate
-  Second Wind: Tomar aliento
-  Action Surge: Oleada de acción
-  Action Surge (one use): Oleada de acción (un uso)
-  Martial Archetype: Arquetipo marcial
-  Indomitable: Indomable
-  Indomitable (one use): Indomable (un uso)
-  Extra Attack (2): Ataque adicional (2)
-  Indomitable (two uses): Indomable (dos usos)
-  Action Surge (two uses): Oleada de acción (dos usos)
-  Indomitable (three uses): Indomable (tres usos)
-  Extra Attack (3): Ataque adicional (3)
-  Hunter's Prey: Presa del cazador
-  Defensive Tactics: Tácticas defensivas
-  Multiattack: Ataque múltiple
-  Superior Hunter's Defense: Defensa superior del cazador
-  Bonus Proficiency: Competencia adicional
-  Disciple of Life: Discípulo de la vida
-  "Channel Divinity: Preserve Life": "Canalizar divinidad: Preservar la vida"
-  Blessed Healer: Sanador bendecido
-  Divine Strike: Golpe divino
-  Supreme Healing: Sanación suprema
-  Martial Arts: Artes marciales
+  Fighting Style: Estilo de Combate
+  Second Wind: Tomar Aliento
+  Action Surge: Acción Súbita
+  Action Surge (one use): Acción Súbita (un uso)
+  Martial Archetype: Arquetipo Marcial
+  Indomitable: Indómito
+  Indomitable (one use): Indómito (un uso)
+  Extra Attack (2): Ataque Adicional (2)
+  Indomitable (two uses): Indómito (dos usos)
+  Action Surge (two uses): Acción Súbita (dos usos)
+  Indomitable (three uses): Indómito (tres usos)
+  Extra Attack (3): Ataque Adicional (3)
+  Hunter's Prey: El Cazador y la Presa
+  Defensive Tactics: Tácticas Defensivas
+  Multiattack: Ataque Múltiple
+  Superior Hunter's Defense: Defensa de Cazador Experto
+  Bonus Proficiency: Competencia Adicional
+  Disciple of Life: Discípulo de la Vida
+  "Channel Divinity: Preserve Life": "Canalizar Divinidad: Preservar Vida"
+  Blessed Healer: Sanador Bendito
+  Divine Strike: Golpe Divino
+  Supreme Healing: Sanación Suprema
+  Martial Arts: Artes Marciales
   Ki: Ki
-  Unarmored Movement: Movimiento sin armadura
-  Monastic Tradition: Tradición monástica
-  Deflect Missiles: Desviar proyectiles
-  Slow Fall: Caída lenta
-  Stunning Strike: Golpe aturdidor
-  Ki-Empowered Strikes: Golpes potenciados con ki
+  Unarmored Movement: Movimiento sin Armadura
+  Monastic Tradition: Tradición Monástica
+  Deflect Missiles: Desviar Proyectiles
+  Slow Fall: Caída Lenta
+  Stunning Strike: Golpe Aturdidor
+  Ki-Empowered Strikes: Golpes Potenciados con Ki
   Evasion: Evasión
-  Stillness of Mind: Serenidad mental
-  Purity of Body: Pureza corporal
-  Tongue of the Sun and Moon: Lengua del sol y la luna
-  Diamond Soul: Alma de diamante
-  Empty Body: Cuerpo vacío
-  Perfect Self: Ser perfecto
-  Tenets of Devotion: Preceptos de devoción
+  Stillness of Mind: Quietud Mental
+  Purity of Body: Pureza de Cuerpo
+  Tongue of the Sun and Moon: Lengua del Sol y la Luna
+  Diamond Soul: Alma Diamantina
+  Empty Body: Cuerpo Vacío
+  Perfect Self: Yo Perfecto
+  Tenets of Devotion: Principios de la Entrega
   Oath Spells: Conjuros de juramento
-  Aura of Devotion: Aura de devoción
-  Purity of Spirit: Pureza de espíritu
-  Holy Nimbus: Nimbo sagrado
-  Divine Sense: Sentido divino
-  Lay on Hands: Imposición de manos
-  Divine Smite: Castigo divino
-  Divine Health: Salud divina
-  Sacred Oath: Juramento sagrado
-  Aura of Protection: Aura de protección
-  Aura of Courage: Aura de valor
-  Improved Divine Smite: Castigo divino mejorado
-  Cleansing Touch: Toque purificador
+  Aura of Devotion: Aura de Entrega
+  Purity of Spirit: Pureza de Espíritu
+  Holy Nimbus: Halo Sagrado
+  Divine Sense: Sentidos Divinos
+  Lay on Hands: Imponer las Manos
+  Divine Smite: Castigo Divino
+  Divine Health: Salud Divina
+  Sacred Oath: Juramento Sagrado
+  Aura of Protection: Aura de Protección
+  Aura of Courage: Aura de Coraje
+  Improved Divine Smite: Castigo Divino Mejorado
+  Cleansing Touch: Toque Purificador
   Frenzy: Frenesí
-  Mindless Rage: Furia irracional
-  Intimidating Presence: Presencia intimidante
+  Mindless Rage: Furia Irracional
+  Intimidating Presence: Presencia Intimidante
   Retaliation: Represalia
-  Favored Enemy: Enemigo predilecto
-  Natural Explorer: Explorador nato
-  Ranger Archetype: Arquetipo de explorador
-  Primeval Awareness: Consciencia primigenia
-  Hide in Plain Sight: Ocultarse a plena vista
+  Favored Enemy: Enemigo Predilecto
+  Natural Explorer: Explorador Nato
+  Ranger Archetype: Arquetipo de Explorador
+  Primeval Awareness: Percepción Primigenia
+  Hide in Plain Sight: Esconderse a Plena Vista
   Vanish: Desvanecerse
-  Feral Senses: Sentidos salvajes
-  Foe Slayer: Matador de enemigos
-  Sneak Attack: Ataque furtivo
-  Cunning Action: Acción astuta
-  Roguish Archetype: Arquetipo de pícaro
-  Uncanny Dodge: Esquiva asombrosa
-  Reliable Talent: Talento fiable
-  Blindsense: Sentido ciego
-  Slippery Mind: Mente escurridiza
+  Feral Senses: Sentidos Salvajes
+  Foe Slayer: Azote de Enemigos
+  Sneak Attack: Ataque Furtivo
+  Cunning Action: Acción Astuta
+  Roguish Archetype: Arquetipo de Pícaro
+  Uncanny Dodge: Esquiva Asombrosa
+  Reliable Talent: Talentos Fiables
+  Blindsense: Sentir sin Ver
+  Slippery Mind: Mente Escurridiza
   Elusive: Elusivo
-  Stroke of Luck: Golpe de suerte
-  Evocation Savant: Sabio de la evocación
-  Sculpt Spells: Esculpir conjuros
-  Potent Cantrip: Truco potente
-  Empowered Evocation: Evocación potenciada
-  Overchannel: Sobrecanalización
-  Sorcerous Origin: Origen de hechicería
-  Font of Magic: Fuente de magia
+  Stroke of Luck: Golpe de Suerte
+  Evocation Savant: Experto en Evocación
+  Sculpt Spells: Esculpir Conjuros
+  Potent Cantrip: Truco Potente
+  Empowered Evocation: Evocación Potenciada
+  Overchannel: Sobrecanalizar
+  Sorcerous Origin: Origen Mágico
+  Font of Magic: Fuente de Magia
   Metamagic: Metamagia
-  Sorcerous Restoration: Restauración hechicera
+  Sorcerous Restoration: Recuperación Mágica
   Expanded Spell List: Lista de conjuros ampliada
-  Dark One's Blessing: Bendición del oscuro
-  Dark One's Own Luck: Suerte del oscuro
-  Fiendish Resilience: Resistencia infernal
-  Hurl Through Hell: Arrojar al infierno
-  Fast Hands: Manos rápidas
-  Second-Story Work: Trabajo en el segundo piso
-  Supreme Sneak: Sigilo supremo
-  Use Magic Device: Usar objeto mágico
-  Thief's Reflexes: Reflejos de ladrón
-  Otherworldly Patron: Patrón sobrenatural
+  Dark One's Blessing: Bendición del Oscuro
+  Dark One's Own Luck: La Suerte del Oscuro
+  Fiendish Resilience: Resistencia Infernal
+  Hurl Through Hell: Arrastrar por el Infierno
+  Fast Hands: Manos Rápidas
+  Second-Story Work: Balconero
+  Supreme Sneak: Sigilo Supremo
+  Use Magic Device: Usar Objetos Mágicos
+  Thief's Reflexes: Reflejos de Ladrón
+  Otherworldly Patron: Patrón Sobrenatural
   Pact Magic: Magia del Pacto
-  Eldritch Invocations: Invocaciones sobrenaturales
-  Pact Boon: Don del pacto
-  Mystic Arcanum: Arcanum místico
-  Mystic Arcanum (6th level): Arcanum místico (nivel 6)
-  Mystic Arcanum (7th level): Arcanum místico (nivel 7)
-  Mystic Arcanum (8th level): Arcanum místico (nivel 8)
-  Mystic Arcanum (9th level): Arcanum místico (nivel 9)
-  Eldritch Master: Maestro sobrenatural
-  Open Hand Technique: Técnica de la mano abierta
-  Wholeness of Body: Integridad corporal
+  Eldritch Invocations: Invocaciones Sobrenaturales
+  Pact Boon: Beneficio del Pacto
+  Mystic Arcanum: Arcanum Místico
+  Mystic Arcanum (6th level): Arcanum Místico (nivel 6)
+  Mystic Arcanum (7th level): Arcanum Místico (nivel 7)
+  Mystic Arcanum (8th level): Arcanum Místico (nivel 8)
+  Mystic Arcanum (9th level): Arcanum Místico (nivel 9)
+  Eldritch Master: Maestro Sobrenatural
+  Open Hand Technique: Técnica de la Mano Abierta
+  Wholeness of Body: Plenitud de Cuerpo
   Tranquility: Tranquilidad
-  Quivering Palm: Palma vibrante
-  Arcane Recovery: Recuperación arcana
-  Arcane Tradition: Tradición arcana
-  Spell Mastery: Maestría de conjuros
-  Signature Spells: Conjuros insignia
-  Bardic Inspiration (d10): Inspiración bárdica (d10)
+  Quivering Palm: Palma Estremecedora
+  Arcane Recovery: Recuperación Arcana
+  Arcane Tradition: Tradición Arcana
+  Spell Mastery: Maestría sobre Conjuros
+  Signature Spells: Conjuros característicos
+  Bardic Inspiration (d10): Inspiración Bárdica (d10)
   alchemist's supplies: suministros de alquimista
   brewer's supplies: suministros de cervecero
   calligrapher's supplies: suministros de calígrafo

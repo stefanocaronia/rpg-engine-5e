@@ -141,8 +141,8 @@ fields:
   mystic-arcanum-7: Mystisches Arkanum (Grad 7)
   mystic-arcanum-8: Mystisches Arkanum (Grad 8)
   mystic-arcanum-9: Mystisches Arkanum (Grad 9)
-  signature-spell-1: Signaturzauber 1
-  signature-spell-2: Signaturzauber 2
+  signature-spell-1: Lieblingszauber 1
+  signature-spell-2: Lieblingszauber 2
   max-prepared: Max. vorbereitete Zauber
   spells: Zauber
   prepared: Vorbereitet
@@ -151,15 +151,15 @@ fields:
   invocations-known: Bekannte Anrufungen
   rages: Kampfrausch
   rage-damage: Kampfrauschschaden
-  martial-arts: Kampfkunst
+  martial-arts: Kampfkünste
   ki-points: Ki-Punkte
   unarmored-movement: Ungerüstete Bewegung
   sneak-attack: Hinterhältiger Angriff
   sorcery-points: Zauberpunkte
   channel-divinity: Göttliche Macht fokussieren
-  action-surge: Aktionsschub
-  second-wind: Durchatmen
-  indomitable: Unbezwingbar
+  action-surge: Tatendrang
+  second-wind: Durchschnaufen
+  indomitable: Unbeugsamkeit
   wild-shape: Tiergestalt
   bardic-inspiration: Bardische Inspiration
   divine-sense: Göttliches Gespür
@@ -167,12 +167,12 @@ fields:
   cleansing-touch: Reinigende Berührung
   arcane-recovery: Arkane Erholung
   natural-recovery: Natürliche Erholung
-  wholeness-of-body: Ganzheit des Körpers
+  wholeness-of-body: Unversehrtheit des Körpers
   holy-nimbus: Heiliger Nimbus
-  dark-ones-own-luck: Glück des Dunklen
-  hurl-through-hell: Durch die Hölle schleudern
+  dark-ones-own-luck: Schicksal des Dunklen Meisters
+  hurl-through-hell: Schlund des Wahnsinns
   stroke-of-luck: Glückstreffer
-  eldritch-master: Meister des Unheimlichen
+  eldritch-master: Mystischer Meister
   breath-weapon: Odemwaffe
   relentless-endurance: Unerbittliche Ausdauer
   category: Kategorie
@@ -317,8 +317,8 @@ words:
   Archery: Bogenschießen
   Defense: Verteidigung
   Dueling: Duellieren
-  Great Weapon Fighting: Kampf mit Großwaffen
-  Protection: Schutz
+  Great Weapon Fighting: Kampf mit großen Waffen
+  Protection: Leibwache
   Two-Weapon Fighting: Zwei-Waffen-Kampf
   Unarmed Strike: Waffenloser Schlag
   Acrobatics: Akrobatik
@@ -408,7 +408,7 @@ words:
   psychic: psychisch
   radiant: gleißend
   slashing: Hieb
-  thunder: Donner
+  thunder: Schall
   bludgeoning, piercing, and slashing from nonmagical attacks: Wucht, Stich und Hieb durch nichtmagische Angriffe
   light armor: leichte Rüstungen
   medium armor: mittelschwere Rüstungen
@@ -748,8 +748,8 @@ words:
   Rage: Kampfrausch
   Unarmored Defense: Ungerüstete Verteidigung
   Reckless Attack: Rücksichtsloser Angriff
-  Danger Sense: Gefahrensinn
-  Primal Path: Urpfad
+  Danger Sense: Gefahrengespür
+  Primal Path: Urtümlicher Pfad
   Ability Score Improvement: Attributswerterhöhung
   Extra Attack: Zusätzlicher Angriff
   Fast Movement: Schnelle Bewegung
@@ -760,53 +760,53 @@ words:
   Brutal Critical (2 dice): Brutaler kritischer Treffer (2 Würfel)
   Persistent Rage: Anhaltender Kampfrausch
   Brutal Critical (3 dice): Brutaler kritischer Treffer (3 Würfel)
-  Indomitable Might: Unbezwingbare Macht
-  Primal Champion: Urchampion
+  Indomitable Might: Unbändige Stärke
+  Primal Champion: Meister der Wildnis
   Spellcasting: Zauberwirken
   Bardic Inspiration: Bardische Inspiration
   Bardic Inspiration (d6): Bardische Inspiration (W6)
-  Jack of All Trades: Hansdampf in allen Gassen
-  Song of Rest: Lied der Rast
-  Song of Rest (d6): Lied der Rast (W6)
-  Bard College: Bardenkolleg
+  Jack of All Trades: Alleskönner
+  Song of Rest: Lied der Erholung
+  Song of Rest (d6): Lied der Erholung (W6)
+  Bard College: Bardenschule
   Expertise: Expertise
   Bardic Inspiration (d8): Bardische Inspiration (W8)
-  Font of Inspiration: Quell der Inspiration
-  Countercharm: Gegenbezauberung
-  Song of Rest (d8): Lied der Rast (W8)
-  Song of Rest (d10): Lied der Rast (W10)
+  Font of Inspiration: Quelle der Inspiration
+  Countercharm: Bannlied
+  Song of Rest (d8): Lied der Erholung (W8)
+  Song of Rest (d10): Lied der Erholung (W10)
   Magical Secrets: Magische Geheimnisse
   Bardic Inspiration (d12): Bardische Inspiration (W12)
-  Song of Rest (d12): Lied der Rast (W12)
+  Song of Rest (d12): Lied der Erholung (W12)
   Superior Inspiration: Überlegene Inspiration
   Improved Critical: Verbesserter kritischer Treffer
   Remarkable Athlete: Bemerkenswerter Athlet
-  Additional Fighting Style: Zusätzlicher Kampfstil
+  Additional Fighting Style: Weiterer Kampfstil
   Superior Critical: Überlegener kritischer Treffer
   Survivor: Überlebender
-  Bonus Cantrip: Bonus-Zaubertrick
+  Bonus Cantrip: Zusätzlicher Zaubertrick
   Natural Recovery: Natürliche Erholung
-  Circle Spells: Zirkelzauber
-  Land's Stride: Schritt des Landes
+  Circle Spells: Zauber des Zirkels
+  Land's Stride: Sicherer Schritt
   Nature's Ward: Schutz der Natur
-  Nature's Sanctuary: Zuflucht der Natur
+  Nature's Sanctuary: Heiligtum der Natur
   Divine Domain: Göttliche Domäne
   Channel Divinity: Göttliche Macht fokussieren
   Channel Divinity (1/rest): Göttliche Macht fokussieren (1/Rast)
-  Destroy Undead: Untote vernichten
-  Destroy Undead (CR 1/2): Untote vernichten (HG 1/2)
+  Destroy Undead: Untote zerstören
+  Destroy Undead (CR 1/2): Untote zerstören (HG 1/2)
   Channel Divinity (2/rest): Göttliche Macht fokussieren (2/Rast)
-  Destroy Undead (CR 1): Untote vernichten (HG 1)
-  Divine Intervention: Göttliches Eingreifen
-  Destroy Undead (CR 2): Untote vernichten (HG 2)
-  Destroy Undead (CR 3): Untote vernichten (HG 3)
-  Destroy Undead (CR 4): Untote vernichten (HG 4)
+  Destroy Undead (CR 1): Untote zerstören (HG 1)
+  Divine Intervention: Göttliche Intervention
+  Destroy Undead (CR 2): Untote zerstören (HG 2)
+  Destroy Undead (CR 3): Untote zerstören (HG 3)
+  Destroy Undead (CR 4): Untote zerstören (HG 4)
   Channel Divinity (3/rest): Göttliche Macht fokussieren (3/Rast)
-  Bonus Proficiencies: Bonusübungen
+  Bonus Proficiencies: Zusätzliches Wissen
   Cutting Words: Schneidende Worte
-  Additional Magical Secrets: Zusätzliche Magische Geheimnisse
-  Peerless Skill: Unvergleichliche Fertigkeit
-  Dragon Ancestor: Drachenahn
+  Additional Magical Secrets: Zusätzliche magische Geheimnisse
+  Peerless Skill: Grenzenlose Begabung
+  Dragon Ancestor: Drachenvorfahren
   Draconic Resilience: Drakonische Widerstandskraft
   Elemental Affinity: Elementare Affinität
   Dragon Wings: Drachenflügel
@@ -814,47 +814,47 @@ words:
   Wild Shape: Tiergestalt
   Druid Circle: Druidenzirkel
   Timeless Body: Zeitloser Körper
-  Beast Spells: Tierzauber
+  Beast Spells: In Tiergestalt zaubern
   Archdruid: Erzdruide
   Fighting Style: Kampfstil
-  Second Wind: Durchatmen
-  Action Surge: Aktionsschub
-  Action Surge (one use): Aktionsschub (einmal)
-  Martial Archetype: Kriegerischer Archetyp
-  Indomitable: Unbezwingbar
-  Indomitable (one use): Unbezwingbar (einmal)
+  Second Wind: Durchschnaufen
+  Action Surge: Tatendrang
+  Action Surge (one use): Tatendrang (einmalig)
+  Martial Archetype: Kampfarchetypen
+  Indomitable: Unbeugsamkeit
+  Indomitable (one use): Unbeugsamkeit (eine Anwendung)
   Extra Attack (2): Zusätzlicher Angriff (2)
-  Indomitable (two uses): Unbezwingbar (zweimal)
-  Action Surge (two uses): Aktionsschub (zweimal)
-  Indomitable (three uses): Unbezwingbar (dreimal)
+  Indomitable (two uses): Unbeugsamkeit (zwei Anwendungen)
+  Action Surge (two uses): Tatendrang (zwei Anwendungen)
+  Indomitable (three uses): Unbeugsamkeit (drei Anwendungen)
   Extra Attack (3): Zusätzlicher Angriff (3)
-  Hunter's Prey: Beute des Jägers
+  Hunter's Prey: Des Jägers Beute
   Defensive Tactics: Defensive Taktiken
   Multiattack: Mehrfachangriff
-  Superior Hunter's Defense: Überlegene Verteidigung des Jägers
-  Bonus Proficiency: Bonusübung
-  Disciple of Life: Schüler des Lebens
+  Superior Hunter's Defense: Außerordentliche Verteidigung des Jägers
+  Bonus Proficiency: Zusätzliche Übung
+  Disciple of Life: Jünger des Lebens
   "Channel Divinity: Preserve Life": "Göttliche Macht fokussieren: Leben erhalten"
   Blessed Healer: Gesegneter Heiler
   Divine Strike: Göttlicher Schlag
   Supreme Healing: Höchste Heilung
-  Martial Arts: Kampfkunst
+  Martial Arts: Kampfkünste
   Ki: Ki
   Unarmored Movement: Ungerüstete Bewegung
   Monastic Tradition: Klostertradition
   Deflect Missiles: Geschosse abwehren
-  Slow Fall: Sanfter Fall
+  Slow Fall: Sturz abfedern
   Stunning Strike: Betäubender Schlag
-  Ki-Empowered Strikes: Ki-gestärkte Schläge
+  Ki-Empowered Strikes: Ki-Schläge
   Evasion: Entrinnen
-  Stillness of Mind: Ruhe des Geistes
+  Stillness of Mind: Ruhiger Geist
   Purity of Body: Reinheit des Körpers
-  Tongue of the Sun and Moon: Zunge von Sonne und Mond
+  Tongue of the Sun and Moon: Sprache von Sonne und Mond
   Diamond Soul: Diamantseele
-  Empty Body: Leerer Körper
+  Empty Body: Geist über Körper
   Perfect Self: Perfektes Selbst
-  Tenets of Devotion: Grundsätze der Hingabe
-  Oath Spells: Eidzauber
+  Tenets of Devotion: Lehren der Hingabe
+  Oath Spells: Schwurzauber
   Aura of Devotion: Aura der Hingabe
   Purity of Spirit: Reinheit des Geistes
   Holy Nimbus: Heiliger Nimbus
@@ -862,69 +862,69 @@ words:
   Lay on Hands: Handauflegen
   Divine Smite: Göttliches Niederstrecken
   Divine Health: Göttliche Gesundheit
-  Sacred Oath: Heiliger Eid
+  Sacred Oath: Heiliger Schwur
   Aura of Protection: Aura des Schutzes
-  Aura of Courage: Aura des Mutes
-  Improved Divine Smite: Verbessertes göttliches Niederstrecken
+  Aura of Courage: Aura der Tapferkeit
+  Improved Divine Smite: Verbessertes Göttliches Niederstrecken
   Cleansing Touch: Reinigende Berührung
   Frenzy: Raserei
-  Mindless Rage: Sinnloser Kampfrausch
+  Mindless Rage: Geistloser Kampfrausch
   Intimidating Presence: Einschüchternde Präsenz
   Retaliation: Vergeltung
-  Favored Enemy: Bevorzugter Feind
-  Natural Explorer: Naturforscher
-  Ranger Archetype: Waldläufer-Archetyp
-  Primeval Awareness: Urzeitliche Wahrnehmung
-  Hide in Plain Sight: Sich in aller Öffentlichkeit verstecken
+  Favored Enemy: Erzfeind
+  Natural Explorer: Bevorzugtes Gelände
+  Ranger Archetype: Waldläuferarchetyp
+  Primeval Awareness: Urtümliche Wahrnehmung
+  Hide in Plain Sight: Tarnung
   Vanish: Verschwinden
-  Feral Senses: Wilde Sinne
-  Foe Slayer: Feindesbezwinger
+  Feral Senses: Wildes Gespür
+  Foe Slayer: Feindestöter
   Sneak Attack: Hinterhältiger Angriff
   Cunning Action: Raffinierte Aktion
-  Roguish Archetype: Schurken-Archetyp
-  Uncanny Dodge: Unheimliches Ausweichen
+  Roguish Archetype: Schurkenarchetyp
+  Uncanny Dodge: Unglaubliches Ausweichen
   Reliable Talent: Verlässliches Talent
   Blindsense: Blindgespür
-  Slippery Mind: Glitschiger Geist
+  Slippery Mind: Entschlüpfender Geist
   Elusive: Schwer zu fassen
   Stroke of Luck: Glückstreffer
-  Evocation Savant: Evokationsgelehrter
+  Evocation Savant: Gelehrter der Hervorrufungsmagie
   Sculpt Spells: Zauber formen
-  Potent Cantrip: Mächtiger Zaubertrick
-  Empowered Evocation: Verstärkte Evokation
-  Overchannel: Überkanalisieren
-  Sorcerous Origin: Zauberer-Herkunft
-  Font of Magic: Quell der Magie
+  Potent Cantrip: Kraftvolle Zaubertricks
+  Empowered Evocation: Mächtige Hervorrufungsmagie
+  Overchannel: Überladen
+  Sorcerous Origin: Ursprung der Zauberei
+  Font of Magic: Quelle der Magie
   Metamagic: Metamagie
-  Sorcerous Restoration: Zaubererische Erholung
+  Sorcerous Restoration: Zaubereiauffrischung
   Expanded Spell List: Erweiterte Zauberliste
-  Dark One's Blessing: Segen des Dunklen
-  Dark One's Own Luck: Glück des Dunklen
-  Fiendish Resilience: Unholdische Widerstandskraft
-  Hurl Through Hell: Durch die Hölle schleudern
-  Fast Hands: Schnelle Hände
-  Second-Story Work: Arbeit im zweiten Stock
-  Supreme Sneak: Höchste Heimlichkeit
-  Use Magic Device: Magische Gegenstände benutzen
-  Thief's Reflexes: Reflexe des Diebes
-  Otherworldly Patron: Jenseitiger Schutzherr
+  Dark One's Blessing: Segen des Dunklen Meisters
+  Dark One's Own Luck: Schicksal des Dunklen Meisters
+  Fiendish Resilience: Widerstandskraft des Unholds
+  Hurl Through Hell: Schlund des Wahnsinns
+  Fast Hands: Flinke Finger
+  Second-Story Work: Kletteraffe
+  Supreme Sneak: Außerordentliches Schleichen
+  Use Magic Device: Magischen Gegenstand benutzen
+  Thief's Reflexes: Die Reflexe des Diebes
+  Otherworldly Patron: Außerweltlicher Schutzherr
   Pact Magic: Paktmagie
-  Eldritch Invocations: Unheimliche Anrufungen
-  Pact Boon: Paktgabe
+  Eldritch Invocations: Schauerliche Anrufungen
+  Pact Boon: Segen des Pakts
   Mystic Arcanum: Mystisches Arkanum
   Mystic Arcanum (6th level): Mystisches Arkanum (Grad 6)
   Mystic Arcanum (7th level): Mystisches Arkanum (Grad 7)
   Mystic Arcanum (8th level): Mystisches Arkanum (Grad 8)
   Mystic Arcanum (9th level): Mystisches Arkanum (Grad 9)
-  Eldritch Master: Meister des Unheimlichen
-  Open Hand Technique: Technik der offenen Hand
-  Wholeness of Body: Ganzheit des Körpers
-  Tranquility: Ruhe
-  Quivering Palm: Zitternde Handfläche
+  Eldritch Master: Mystischer Meister
+  Open Hand Technique: Technik der Offenen Hand
+  Wholeness of Body: Unversehrtheit des Körpers
+  Tranquility: Innere Ruhe
+  Quivering Palm: Vibrierende Handfläche
   Arcane Recovery: Arkane Erholung
   Arcane Tradition: Arkane Tradition
-  Spell Mastery: Zauberbeherrschung
-  Signature Spells: Signaturzauber
+  Spell Mastery: Zaubermeisterschaft
+  Signature Spells: Lieblingszauber
   Bardic Inspiration (d10): Bardische Inspiration (W10)
   alchemist's supplies: Alchemistenausrüstung
   brewer's supplies: Brauerausrüstung
