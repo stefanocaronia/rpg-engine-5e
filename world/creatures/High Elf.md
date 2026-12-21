@@ -2,6 +2,7 @@
 creature: "[[Elf]]"
 category: race
 weapon-proficiencies: [longsword, shortsword, shortbow, longbow]
+bonus-cantrips: 1
 image: "[[woman-elf-face.svg]]"
 ---
 

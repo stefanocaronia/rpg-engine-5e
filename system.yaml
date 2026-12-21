@@ -370,8 +370,9 @@ at-most:
   # In multiclass, each class prepares its own spells (p. 57): the most is what each gives, added up.
   prepared: sum(classes, max-prepared)
   # The spells a bard, ranger, sorcerer or warlock knows, cantrips included, and a warlock's invocations, from the class's table (pp. 12, 36, 42, 46); none
-  # for who keeps a spellbook or prepares, nor in multiclass, whose columns are one per class (PRO-2).
-  spells: best(cantrips-known, 0) + spells-known
+  # for who keeps a spellbook or prepares, nor in multiclass, whose columns are one per class (PRO-2); with what a race, a feat or an item gives on top, as
+  # a high elf's cantrip (p. 23), and a tiefling's hellish rebuke from 3rd level and darkness from 5th (p. 43).
+  spells: best(cantrips-known, 0) + spells-known + bonus-cantrips + bonus-spells + best(infernal-legacy, 0) * (min(1, floor(level / 3)) + min(1, floor(level / 5)))
   invocations: invocations-known
 # The conditions a creature does not take, as a zombie poisoned (its stat block, D-454).
 immune: condition-immunities
@@ -404,8 +405,8 @@ checks:
   - {when: Stable, needs: hp <= 0, say: "{page} is Stable with {hp}: Stable holds only at 0 hit points; effect end {page} Stable."}
   - {when: death-failures > 0, needs: hp <= 0, say: "{page} has {death-failures} with {hp}: the death saves count only at 0 hit points; change {page} death-failures to 0."}
   - {when: death-successes > 0, needs: hp <= 0, say: "{page} has {death-successes} with {hp}: the death saves count only at 0 hit points; change {page} death-successes to 0."}
-  - {when: cantrips-known > 0, needs: "count(spells, spell-level = 0) <= cantrips-known", say: "{page} knows more cantrips than its {cantrips-known}: remove one from spells."}
-  - {when: "count(spells, spell-level = 0) > cantrips-known", needs: cantrips-known > 0, say: "{page} knows more cantrips than the {cantrips-known} of its class's table: remove one from spells."}
+  - {when: cantrips-known > 0, needs: "count(spells, spell-level = 0) <= cantrips-known + bonus-cantrips", say: "{page} knows more cantrips than its {cantrips-known}, with what its race or feats give: remove one from spells."}
+  - {when: "count(spells, spell-level = 0) > cantrips-known + bonus-cantrips", needs: cantrips-known > 0, say: "{page} knows more cantrips than the {cantrips-known} of its class's table, with what its race or feats give: remove one from spells."}
 # How the engine reads each field: only counters are counted; numbers, text and lists never are, nor are they money.
 fields:
   size: text
@@ -664,6 +665,10 @@ fields:
   bonus-initiative: bonus
   # What an Ioun Stone of Mastery adds to the proficiency bonus (p. 227).
   bonus-proficiency: bonus
+  # The cantrips and spells known that a race, a feat or an item gives on top of the class's, as a high elf's cantrip (p. 23) or a tiefling's thaumaturgy
+  # (p. 43): counted in the most of spells.
+  bonus-cantrips: bonus
+  bonus-spells: bonus
   # What raises an ability score's most, as a Manual of Bodily Health's 2 to Constitution (pp. 229–230; tomes pp. 247–248; D-449).
   bonus-str-max: bonus
   bonus-dex-max: bonus

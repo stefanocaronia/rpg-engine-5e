@@ -93,12 +93,28 @@ describe("the spells, cantrips and invocations a class knows at most (pp. 12, 36
         );
     });
 
+    it("counts the spells a race gives on top of the class's, as a high elf's cantrip and a tiefling's thaumaturgy (pp. 23, 43)", async () => {
+        await character("Lira", "High Elf", "[[Bard]] 1");
+        await ok("write", "Lira", "--set", "spells=[[Vicious Mockery]], [[Minor Illusion]], [[Healing Word]], [[Charm Person]], [[Sleep]], [[Thunderwave]]");
+        const raced = await campaign.run("write", "Lira", "--add", "spells=[[Fire Bolt]]");
+        expect(raced.exitCode, raced.output).toBe(0);
+        expect(await ok("validate")).not.toContain("more cantrips");
+        expect(await refused("write", "Lira", "--add", "spells=[[Light]]")).toContain("Lira would have 8 in spells, more than 7");
+        await character("Zek", "Tiefling", "[[Sorcerer]] 1");
+        await ok("write", "Zek", "--set", "spells=[[Fire Bolt]], [[Light]], [[Mage Hand]], [[Prestidigitation]], [[Magic Missile]], [[Shield (spell)]], [[Thaumaturgy]]");
+        expect(await ok("validate")).not.toContain("more cantrips");
+        expect(await refused("write", "Zek", "--add", "spells=[[Hellish Rebuke]]")).toContain("Zek would have 8 in spells, more than 7");
+        // At 3rd level hellish rebuke, from 5th darkness, on top of the 4 cantrips and 4 spells of the table and the thaumaturgy.
+        await ok("write", "Zek", "--set", "classes=[[Sorcerer]] 3", "--add", "spells=[[Burning Hands]]", "--add", "spells=[[Sleep]]", "--add", "spells=[[Hellish Rebuke]]");
+        expect(await refused("write", "Zek", "--add", "spells=[[Charm Person]]")).toContain("Zek would have 11 in spells, more than 10");
+    });
+
     it("tells the master of a cleric with more cantrips than its table gives", async () => {
         await character("Elara", "Human", "[[Cleric]] 1");
         await ok("write", "Elara", "--set", "spells=[[Sacred Flame]], [[Light]], [[Guidance]]");
         expect(await ok("validate")).not.toContain("more cantrips");
         await ok("write", "Elara", "--add", "spells=[[Thaumaturgy]]");
-        expect(await ok("status")).toContain("Elara knows more cantrips than its cantrips-known 3: remove one from spells.");
+        expect(await ok("status")).toContain("Elara knows more cantrips than its cantrips-known 3, with what its race or feats give: remove one from spells.");
     });
 });
 
