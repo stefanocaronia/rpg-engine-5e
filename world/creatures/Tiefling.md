@@ -3,6 +3,7 @@ size: Medium
 category: race
 speed: 30 ft
 damage-resistances: [fire]
+infernal-legacy: 1
 darkvision: 60 ft
 languages: [Common, Infernal]
 image: "[[devil-mask.svg]]"

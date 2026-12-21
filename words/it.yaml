@@ -187,6 +187,12 @@ fields:
   eldritch-master: Maestro dell'Occulto
   breath-weapon: Soffio
   relentless-endurance: Resistenza implacabile
+  ki-save-dc: CD ki
+  breath-save-dc: CD soffio
+  breath-d6: d6 del soffio
+  infernal-legacy: Retaggio infernale
+  infernal-rebuke: Rimprovero infernale
+  infernal-darkness: Oscurità infernale
   # A creature's stat block (pp. 292–296)
   category: Tipo
   armor: Armatura

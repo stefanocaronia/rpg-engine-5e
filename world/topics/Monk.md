@@ -1,6 +1,7 @@
 ---
 category: class
 unarmored-ac: "(10 + dex-mod + wis-mod) / (1 - min(1, armor-class-bonus))"
+ki-save-dc: "(8 + proficiency + wis-mod) / min(1, floor(item(classes, Monk) / 2))"
 hit-die: d8
 save-proficiencies: [str, dex]
 weapon-proficiencies: [simple weapons, shortswords]

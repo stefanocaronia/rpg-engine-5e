@@ -87,7 +87,7 @@ sheet:
   Skills: [acrobatics, animal-handling, arcana, athletics, deception, history, insight, intimidation, investigation, medicine, nature, perception, performance, persuasion, religion, sleight-of-hand, stealth, survival]
   Combat: [ac, initiative, walking (speed), flying? (fly), swimming? (swim), climbing? (climb), burrowing? (burrow), equipped?, extra-attacks?, hp-base, hp, temp-hp?, hit-dice-d6?, hit-dice-d8?, hit-dice-d10?, hit-dice-d12?, passive-perception, passive-insight, passive-investigation, darkvision?, damage-resistances?, damage-immunities?, death-successes?, death-failures?, exhaustion?, days-without-food?, long-jump?, high-jump?, push-drag?, hold-breath?]
   Proficiencies: [save-proficiencies, skill-proficiencies, expertise?, armor-proficiencies?, weapon-proficiencies, tool-proficiencies?, languages]
-  Features: [features, fighting-styles?, invocations?]
+  Features: [features, fighting-styles?, invocations?, ki-save-dc?, breath-save-dc?, breath-d6?, infernal-rebuke?, infernal-darkness?]
   Attacks: [attack, damage-roll]
   Equipment: [money?, lifestyle?, attuned?, inventory?]
   Spells: [caster-level?, spell-save-dc?, spell-attack?, slots-1?, slots-2?, slots-3?, slots-4?, slots-5?, slots-6?, slots-7?, slots-8?, slots-9?, spell-slots?, mystic-arcanum-6?, mystic-arcanum-7?, mystic-arcanum-8?, mystic-arcanum-9?, signature-spell-1?, signature-spell-2?, max-prepared?, spells?, prepared?]
@@ -128,7 +128,7 @@ sheet-notes:
   Appearance: "a player character's age, height, weight, eyes, skin and hair are the player's, in their words, the age in years: propose them from the race's Age and Size traits when they leave it to you, and keep the look they describe in the page's text too."
   Personality: "a player character's personality traits, ideal, bond and flaw are the player's, in their words, with links to what they name: offer their background's tables, rolled or chosen, or propose some; never write one they did not choose. A companion's are yours to write in the companion's voice, from what the story has shown; ask the player only for a companion they made."
   Proficiencies: "what the race gives (languages, skills, weapons, tools) comes with it: add what the class and background give with add, and never write a whole list over it. Armor and weapons by the names the class page uses, in English, such as weapon-proficiencies: [simple weapons, martial weapons]: the attacks read them."
-  Spells: "spells lists the spells the character knows, cantrips included, or keeps in a spellbook; prepared, those prepared today, for a cleric, druid, paladin or wizard: both as links, by the system's names, such as [[Cure Wounds]], [[Shield (spell)]]; a spell the system lacks gets its page first. A domain's or an oath's spells are always prepared and never written in prepared, which counts only those chosen. Slots, save DC and attack are worked out: never write them."
+  Spells: "spells lists the spells the character knows, cantrips included, or keeps in a spellbook; prepared, those prepared today, for a cleric, druid, paladin or wizard: both as links, by the system's names, such as [[Cure Wounds]], [[Shield (spell)]]; a spell the system lacks gets its page first. A domain's or an oath's spells are always prepared and never written in prepared, which counts only those chosen. Slots, save DC and attack are worked out: never write them. In multiclass, write after a spell its class in parentheses, such as [[Cure Wounds]] (Cleric), which tells its save DC, attack and ability."
   Combat: "hp-base is the hit points the class's hit dice gave at each level, without Constitution: the system adds con-mod, and hp-per-level when the race or class gives it, for every level. equipped lists the armor and shield worn, the weapons ready and the magic items worn or held, as a ring, whose bonuses count only so, among what the character carries: the system's kind, such as [[Chain Mail]], or an item of the campaign derived from it, as a magic one: the armor class and the attacks follow it. An effect on the armor class gives what it adds, bonus-ac, as Shield of Faith's 2, or the base without armor, unarmored-base, as Mage Armor's 13, to which the system adds Dex. A mithral armor writes what it lacks over its kind: item=[[Plate Armor]], magic=[[Mithral Armor]], strength-required=0, stealth-disadvantage=false."
   Attacks: "Dueling's +2 is on every one-handed melee weapon, as on a sheet: leave it out of a roll with another weapon in hand, or with both hands on a versatile weapon, which rolls its larger die. Two-Weapon Fighting's attack with the other hand adds no ability modifier to its damage unless the style gives it. A monk weapon uses Dex, and rolls the Martial Arts die instead of its own when that is higher, only while the monk wears no armor and holds no shield. A campaign weapon whose dice differ from its kind's copies the kind's damage-roll with its own dice in place, such as 1d10 + str-mod + bonus + 2 * has(fighting-styles, Dueling) slashing. A companion's natural attacks, such as a wolf's bite, are in its stat block, beside the unarmed strike every sheet shows. A magic weapon or armor of the campaign derives from the system's kind and names its magic item: item=[[Longsword]], magic=[[Weapon, +1, +2, or +3]], bonus=1; ammunition's bonus is added to the roll by hand."
   Features: "a choice a feature asks for goes in the list of its kind, as a link to the section of the class page that gives it, such as add fighting-styles=[[Fighter#Archery]] or invocations=[[Warlock#Thirsting Blade]]; its bonuses follow. Thirsting Blade's second attack is only with the pact weapon."
@@ -237,7 +237,7 @@ progression:
 # The fields whose value on the page of each item of a list is a formula worked out on the character, once for each item (PRO-5, D-227): a class's save DC,
 # attack and prepared spells, since each spell uses its class's ability (p. 58).
 item-formulas:
-  classes: [spell-save-dc, spell-attack, max-prepared, unarmored-ac]
+  classes: [spell-save-dc, spell-attack, max-prepared, unarmored-ac, ki-save-dc]
   # What an armor, a shield and a weapon give who has it equipped (pp. 63, 65, D-231): the armor class and its bonus, the attack and the damage.
   equipped: [armor-class, armor-class-bonus, attack, damage-roll, speed-slowed]
 # What every character with a sheet has in a list without writing it there (DAT-13, D-235): the unarmed strike, always ready, among the attacks as on a sheet (p. 95).
@@ -362,6 +362,10 @@ at-most:
   wis: 20 + bonus-wis-max
   cha: 20 + bonus-cha-max
   prepared: max-prepared
+  # The spells a bard, ranger, sorcerer or warlock knows, cantrips included, and a warlock's invocations, from the class's table (pp. 12, 36, 42, 46); none
+  # for who keeps a spellbook or prepares, nor in multiclass, whose columns are one per class (PRO-2).
+  spells: best(cantrips-known, 0) + spells-known
+  invocations: invocations-known
 # The conditions a creature does not take, as a zombie poisoned (its stat block, D-454).
 immune: condition-immunities
 # Damage of a type (p. 97, D-449): immunity takes none, resistance halves it, rounded down as the game is played (the SRD 5.1 does not
@@ -391,6 +395,8 @@ checks:
   - {when: Stable, needs: hp <= 0, say: "{page} is Stable with {hp}: Stable holds only at 0 hit points; effect end {page} Stable."}
   - {when: death-failures > 0, needs: hp <= 0, say: "{page} has {death-failures} with {hp}: the death saves count only at 0 hit points; change {page} death-failures to 0."}
   - {when: death-successes > 0, needs: hp <= 0, say: "{page} has {death-successes} with {hp}: the death saves count only at 0 hit points; change {page} death-successes to 0."}
+  - {when: cantrips-known > 0, needs: "count(spells, spell-level = 0) <= cantrips-known", say: "{page} knows more cantrips than its {cantrips-known}: remove one from spells."}
+  - {when: "count(spells, spell-level = 0) > cantrips-known", needs: cantrips-known > 0, say: "{page} knows more cantrips than the {cantrips-known} of its class's table: remove one from spells."}
 # How the engine reads each field: only counters are counted; numbers, text and lists never are, nor are they money.
 fields:
   size: text
@@ -510,6 +516,13 @@ fields:
   spell-slots: counter
   slot-level: text
   invocations-known: number
+  # A monk's ki save DC (p. 27); a dragonborn's breath weapon save DC and its damage in d6 (p. 5); a tiefling's Infernal Legacy (p. 7), its race's mark.
+  ki-save-dc: number
+  breath-save-dc: number
+  breath-d6: number
+  infernal-legacy: number
+  infernal-rebuke: counter
+  infernal-darkness: counter
   # Uses of features and traits (D-204, D-220), named after them.
   channel-divinity: counter
   action-surge: counter
@@ -655,6 +668,7 @@ tables:
   xp-by-level: {1: 0, 2: 300, 3: 900, 4: 2700, 5: 6500, 6: 14000, 7: 23000, 8: 34000, 9: 48000, 10: 64000, 11: 85000, 12: 100000, 13: 120000, 14: 140000, 15: 165000, 16: 195000, 17: 225000, 18: 265000, 19: 305000, 20: 355000}
   # The uses of Action Surge and Indomitable by fighter level (pp. 24–25).
   action-surge-uses: {0: 0, 2: 1, 17: 2}
+  breath-d6-by-level: {1: 2, 6: 3, 11: 4, 16: 5}
   indomitable-uses: {0: 0, 9: 1, 13: 2, 17: 3}
   # Paladins and rangers cast from 2nd level (pp. 31, 36): before it a class's spellcasting formulas have no value.
   half-caster-start: {2: 0}
@@ -798,6 +812,9 @@ computed:
   high-jump: max(0, 3 + str-mod) / min(1, count(classes))
   push-drag: ["str * 30 * table(carry-by-size, size) / min(1, count(classes))", "str * 30 / min(1, count(classes))"]
   hold-breath: max(0.5, 1 + con-mod) / min(1, count(classes))
+  # A dragonborn's breath weapon (p. 5): its save DC, and its damage in d6, 2 to 5 by level.
+  breath-save-dc: {needs: breath-weapon, formula: 8 + con-mod + proficiency}
+  breath-d6: {needs: breath-weapon, formula: "table(breath-d6-by-level, level)"}
   # The speeds (D-445, SPD-2, SPD-3): the written one, plus what adds (effects on bonus-speed, Fast Movement without heavy armor, Unarmored Movement
   # without armor or shield, minus a heavy armor without its Strength and the load under the rigor simulation: past Str×5 10 ft, past Str×10 20 more), times
   # the factors (effects on speed-factor, exhaustion 2 halves), under the cap of a load past its limit under the rigor rules or simulation (5 ft, as for pushing or dragging past the capacity), and nothing at
@@ -855,6 +872,9 @@ counters:
   stroke-of-luck: {max: "has(features, Stroke of Luck)", refill: short rest}
   eldritch-master: {max: "has(features, Eldritch Master)", refill: long rest}
   breath-weapon: {refill: short rest}
+  # A tiefling casts hellish rebuke from 3rd level and darkness from 5th, each once a long rest (p. 7).
+  infernal-rebuke: {max: "infernal-legacy * min(1, floor(level / 3))", refill: long rest}
+  infernal-darkness: {max: "infernal-legacy * min(1, floor(level / 5))", refill: long rest}
   relentless-endurance: {refill: long rest}
   # Spell slots by caster level (p. 58); a warlock's Pact Magic slots from its table, back with a short rest (p. 47), and its Mystic Arcanum; a wizard's
   # two Signature Spells, each once a short rest (p. 54).

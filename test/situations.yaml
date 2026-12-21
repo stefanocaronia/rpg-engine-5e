@@ -405,6 +405,7 @@
     ac: "16"
     walking: "45 ft"
     ki-points: "6/6"
+    ki-save-dc: "14"
     martial-arts: "1d6"
     wholeness-of-body: "1/1"
     attack: "+6"
@@ -605,6 +606,8 @@
     con-save: "+3"
     cha-save: "+5"
     breath-weapon: "1/1"
+    breath-save-dc: "11"
+    breath-d6: "2"
     cantrips-known: "4"
     spells-known: "4"
 
