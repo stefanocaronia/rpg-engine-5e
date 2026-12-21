@@ -250,6 +250,8 @@ fields:
   bonus-initiative: Bonus all'iniziativa  # ours
   bonus-spell-attack: Bonus all'attacco con incantesimi  # ours
   bonus-spell-dc: Bonus alla CD incantesimi  # ours
+  bonus-cantrips: Trucchetti in più  # ours: a high elf's cantrip
+  bonus-spells: Incantesimi conosciuti in più  # ours
   hp-per-level: PF per livello  # ours: a hill dwarf's 1
   armor-unhindered: Non rallentato dall'armatura  # ours: a dwarf's speed in heavy armor
   # A class and a subclass: "Dadi Vita: 1d8 per ogni livello" (Classi)

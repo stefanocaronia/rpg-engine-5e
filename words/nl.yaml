@@ -229,6 +229,16 @@ fields:
   hit-die: levensdobbelsteen
   spellcasting: spreukvermogen
   unarmored-ac: PK zonder pantser
+  hands: handen
+  holds: capaciteit
+  ki-save-dc: ki-DC
+  breath-save-dc: ademwapen-DC
+  breath-d6: d6 ademwapen
+  infernal-legacy: infernaal erfgoed
+  infernal-rebuke: infernale terechtwijzing
+  infernal-darkness: infernale duisternis
+  bonus-cantrips: bonuscantrips
+  bonus-spells: bonusspreuken
 words:
   unhurt: ongedeerd
   hurt: gewond
@@ -765,6 +775,231 @@ words:
   vehicles: voertuigen
   vehicles (land): voertuigen (land)
   vehicles (water): voertuigen (water)
+  lawful: wettig
+  chaotic: chaotisch
+  good: goed
+  evil: slecht
+  Lawful good creatures can be counted on to do the right thing as expected by society. Gold dragons, paladins, and most dwarves are lawful good.: Op wettig goede wezens kun je rekenen om het juiste te doen, zoals de maatschappij verwacht. Gouden draken, paladijnen en de meeste dwergen zijn wettig goed.
+  Neutral good folk do the best they can to help others according to their needs. Many celestials, some cloud giants, and most gnomes are neutral good.: Neutraal goede wezens doen hun best om anderen te helpen naar hun behoeften. Veel celestialen, sommige wolkenreuzen en de meeste gnomen zijn neutraal goed.
+  Chaotic good creatures act as their conscience directs, with little regard for what others expect. Copper dragons, many elves, and unicorns are chaotic good.: Chaotisch goede wezens handelen zoals hun geweten hen ingeeft, zonder veel acht te slaan op wat anderen verwachten. Koperen draken, veel elfen en eenhoorns zijn chaotisch goed.
+  Lawful neutral individuals act in accordance with law, tradition, or personal codes. Many monks and some wizards are lawful neutral.: Wettig neutrale individuen handelen volgens de wet, de traditie of persoonlijke codes. Veel monniken en sommige magiërs zijn wettig neutraal.
+  Neutral is the alignment of those who prefer to steer clear of moral questions and don't take sides, doing what seems best at the time. Lizardfolk, most druids, and many humans are neutral.: Neutraal is de gezindheid van wie morele kwesties liever mijdt en geen partij kiest, en doet wat op dat moment het beste lijkt. Hagedismensen, de meeste druïden en veel mensen zijn neutraal.
+  Chaotic neutral creatures follow their whims, holding their personal freedom above all else. Many barbarians and rogues, and some bards, are chaotic neutral.: Chaotisch neutrale wezens volgen hun grillen en stellen hun persoonlijke vrijheid boven alles. Veel barbaren en schurken, en sommige bards, zijn chaotisch neutraal.
+  Lawful evil creatures methodically take what they want, within the limits of a code of tradition, loyalty, or order. Devils, blue dragons, and hobgoblins are lawful evil.: Wettig slechte wezens nemen methodisch wat ze willen, binnen de grenzen van een code van traditie, loyaliteit of orde. Duivels, blauwe draken en hobgoblins zijn wettig slecht.
+  Neutral evil is the alignment of those who do whatever they can get away with, without compassion or qualms. Many drow, some cloud giants, and goblins are neutral evil.: Neutraal slecht is de gezindheid van wie alles doet waarmee hij wegkomt, zonder medelijden of scrupules. Veel drow, sommige wolkenreuzen en goblins zijn neutraal slecht.
+  Chaotic evil creatures act with arbitrary violence, spurred by their greed, hatred, or bloodlust. Demons, red dragons, and orcs are chaotic evil.: Chaotisch slechte wezens handelen met willekeurig geweld, gedreven door hebzucht, haat of bloeddorst. Demonen, rode draken en orks zijn chaotisch slecht.
+  Attack: Aanvallen
+  Cast a Spell: Een spreuk werpen
+  Dash: Sprinten
+  Disengage: Terugtrekken
+  Dodge: Ontwijken
+  Help: Helpen
+  Hide: Verbergen
+  Ready: Gereedmaken
+  Search: Zoeken
+  Use an Object: Een voorwerp gebruiken
+  Acid: Zuur
+  Bludgeoning: Stompend
+  Cold: Koude
+  Fire: Vuur
+  Force: Kracht
+  Lightning: Bliksem
+  Necrotic: Necrotisch
+  Piercing: Stekend
+  Poison: Gif
+  Psychic: Psychisch
+  Radiant: Stralend
+  Slashing: Snijdend
+  Thunder: Donder
+  Carrying Capacity: Draagcapaciteit
+  Push, Drag, or Lift: Duwen, slepen of optillen
+  Size and Strength: Grootte en kracht
+  Burglar’s Pack (16 gp): Inbrekerspakket (16 gs)
+  Diplomat’s Pack (39 gp): Diplomatenpakket (39 gs)
+  Dungeoneer’s Pack (12 gp): Dungeonverkennerspakket (12 gs)
+  Entertainer’s Pack (40 gp): Artiestenpakket (40 gs)
+  Explorer’s Pack (10 gp): Ontdekkingsreizigerspakket (10 gs)
+  Priest’s Pack (19 gp): Priesterpakket (19 gs)
+  Scholar’s Pack (40 gp): Geleerdenpakket (40 gs)
+  Blindsight: Blindzicht
+  Darkvision: Donkervisie
+  Tremorsense: Trillingszin
+  Truesight: Waarachtig zicht
+  Burrow: Graven
+  Climb: Klimmen
+  Fly: Vliegen
+  Swim: Zwemmen
+  Crafting: Vervaardigen
+  Practicing a Profession: Een beroep uitoefenen
+  Recuperating: Herstellen
+  Researching: Onderzoek doen
+  Training: Trainen
+  Tags: Labels
+  Recharge X–Y: Herladen X–Y
+  Recharge after a Short or Long Rest: Herladen na een korte of lange rust
+  Alignment in the Multiverse: Gezindheid in het multiversum
+  Celtic Deities: Keltische godheden
+  Greek Deities: Griekse godheden
+  Egyptian Deities: Egyptische godheden
+  Norse Deities: Noordse godheden
+  Cone: Kegel
+  Cube: Kubus
+  Cylinder: Cilinder
+  Line: Lijn
+  Sphere: Bol
+  Abjuration: Abjuratie
+  Conjuration: Conjuratie
+  Divination: Divinatie
+  Enchantment: Betovering
+  Evocation: Evocatie
+  Illusion: Illusie
+  Necromancy: Necromantie
+  Transmutation: Transmutatie
+  Cackle Fever: Gierkoorts
+  Sewer Plague: Rioolpest
+  Sight Rot: Oogrot
+  Assassin’s Blood (Ingested): Bloed van de huurmoordenaar (Ingenomen)
+  Burnt Othur Fumes (Inhaled): Dampen van verbrande othur (Ingeademd)
+  Crawler Mucus (Contact): Slijm van de kruiper (Contact)
+  Drow Poison (Injury): Drowgif (Verwonding)
+  Essence of Ether (Inhaled): Essentie van ether (Ingeademd)
+  Malice (Inhaled): Boosaardigheid (Ingeademd)
+  Midnight Tears (Ingested): Middernachttranen (Ingenomen)
+  Oil of Taggit (Contact): Olie van taggit (Contact)
+  Pale Tincture (Ingested): Bleke tinctuur (Ingenomen)
+  Purple Worm Poison (Injury): Gif van de purperen worm (Verwonding)
+  Serpent Venom (Injury): Slangengif (Verwonding)
+  Torpor (Ingested): Verdoving (Ingenomen)
+  Truth Serum (Ingested): Waarheidsserum (Ingenomen)
+  Wyvern Poison (Injury): Wyverngif (Verwonding)
+  Collapsing Roof: Instortend dak
+  Falling Net: Vallend net
+  Fire-Breathing Statue: Vuurspuwend standbeeld
+  Pits: Valkuilen
+  Simple Pit: Eenvoudige valkuil
+  Hidden Pit: Verborgen valkuil
+  Locking Pit: Sluitende valkuil
+  Spiked Pit: Valkuil met punten
+  Poison Darts: Vergiftigde pijltjes
+  Poison Needle: Vergiftigde naald
+  Rolling Sphere: Rollende bol
+  Sphere of Annihilation: Bol van vernietiging
+  Contact: Contact
+  Ingested: Ingenomen
+  Inhaled: Ingeademd
+  Injury: Verwonding
+  Poisons: Gifstoffen
+  Sample Poisons: Voorbeelden van gifstoffen
+  Ring Mail: Ringenpantser
+  Chain Mail: Maliënkolder
+  Splint: Bandenpantser
+  Plate: Plaatpantser
+  Don: Aantrekken
+  Doff: Uittrekken
+  Donning and Doffing Armor: Pantser aantrekken en uittrekken
+  The Celtic Pantheon: Het Keltische pantheon
+  The Greek Pantheon: Het Griekse pantheon
+  The Egyptian Pantheon: Het Egyptische pantheon
+  The Norse Pantheon: Het Noordse pantheon
+  Attack Rolls: Aanvalsworpen
+  Unseen Attackers and Targets: Onzichtbare aanvallers en doelwitten
+  Ranged Attacks: Aanvallen op afstand
+  Melee Attacks: Aanvallen in melee
+  Forced March: Geforceerde mars
+  Mounts and Vehicles: Rijdieren en voertuigen
+  Travel Pace: Reistempo
+  Dim light: Schemerlicht
+  Darkness: Duisternis
+  Neutral: Neutraal
+  Neutral evil: Neutraal slecht
+  Ammunition: Munitie
+  Finesse: Finesse
+  Heavy: Zwaar
+  Light: Licht
+  Loading: Laden
+  Range: Bereik
+  Reach: Reikwijdte
+  Special: Speciaal
+  Thrown: Werpwapen
+  Two-Handed: Tweehandig
+  Versatile: Veelzijdig
+  Improvised Weapons: Geïmproviseerde wapens
+  Silvered Weapons: Verzilverde wapens
+  Special Weapons: Speciale wapens
+  Lance: Lans
+  Net: Net
+  Weapons: Wapens
+  Adventuring Gear: Avonturiersuitrusting
+  Alchemist’s Fire: Alchemistenvuur
+  Antitoxin: Tegengif
+  Arcane Focus: Arcaan focus
+  Ball Bearings: Kogellagers
+  Block and Tackle: Takel
+  Book: Boek
+  Caltrops: Voetangels
+  Case, Crossbow Bolt: Foedraal, kruisboogbouten
+  Case, Map or Scroll: Foedraal, kaart of rol
+  Chain: Ketting
+  Climber’s Kit: Klimuitrusting
+  Component Pouch: Componentenbuidel
+  Crowbar: Koevoet
+  Druidic Focus: Druïdische focus
+  Fishing Tackle: Visgerei
+  Healer’s Kit: Helersset
+  Holy Symbol: Heilig symbool
+  Holy Water: Heilig water
+  Hunting Trap: Jachtval
+  Lantern, Bullseye: Lantaarn, bullseye
+  Lantern, Hooded: Lantaarn, blind
+  Lock: Slot
+  Magnifying Glass: Vergrootglas
+  Manacles: Handboeien
+  Mess Kit: Eetgerei
+  Poison, Basic: Gif, basis
+  Potion of Healing: Drankje van genezing
+  Pouch: Buidel
+  Quiver: Pijlkoker
+  Ram, Portable: Stormram, draagbaar
+  Rations: Rantsoenen
+  Rope: Touw
+  Scale, Merchant’s: Weegschaal, koopmans
+  Spellbook: Spreukenboek
+  Spyglass: Verrekijker
+  Tent: Tent
+  Tinderbox: Tondeldoos
+  Container Capacity: Capaciteit van houders
+  Equipment Packs: Uitrustingspakketten
+  Tools: Gereedschappen
+  Artisan’s Tools: Ambachtsgereedschap
+  Disguise Kit: Vermommingsset
+  Forgery Kit: Vervalsersset
+  Gaming Set: Spelset
+  Herbalism Kit: Kruidkundigeset
+  Musical Instrument: Muziekinstrument
+  Navigator’s Tools: Navigatiegereedschap
+  Poisoner’s Kit: Gifmengersset
+  Thieves’ Tools: Dievengereedschap
+  Ability Score Increase: Verhoging van eigenschapswaarde
+  Age: Leeftijd
+  Alignment: Gezindheid
+  Size: Grootte
+  Speed: Snelheid
+  Languages: Talen
+  Subraces: Subrassen
+  Aberrations: Aberraties
+  Beasts: Beesten
+  Celestials: Celestialen
+  Constructs: Constructen
+  Dragons: Draken
+  Elementals: Elementalen
+  Fey: Feeën
+  Fiends: Fiends
+  Giants: Reuzen
+  Humanoids: Humanoïden
+  Monstrosities: Monstruositeiten
+  Oozes: Slijmen
+  Plants: Planten
+  Undead: Ondoden
 names:
   str: Kracht
   str-mod: Kracht

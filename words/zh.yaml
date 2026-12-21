@@ -229,6 +229,16 @@ fields:
   hit-die: 生命骰
   spellcasting: 施法进阶
   unarmored-ac: 无甲护甲等级
+  hands: 手数
+  holds: 容量
+  ki-save-dc: 气豁免DC
+  breath-save-dc: 吐息豁免DC
+  breath-d6: 吐息 d6
+  infernal-legacy: 地狱传承
+  infernal-rebuke: 地狱斥责
+  infernal-darkness: 地狱黑暗
+  bonus-cantrips: 额外戏法
+  bonus-spells: 额外已知法术
 words:
   unhurt: 未受伤
   hurt: 受伤
@@ -765,6 +775,231 @@ words:
   vehicles: 载具
   vehicles (land): 载具（陆地）
   vehicles (water): 载具（水上）
+  lawful: 守序
+  chaotic: 混乱
+  good: 善良
+  evil: 邪恶
+  Lawful good creatures can be counted on to do the right thing as expected by society. Gold dragons, paladins, and most dwarves are lawful good.: 守序善良的生物会依照社会期望做正确的事。金龙、圣武士和大多数矮人都是守序善良。
+  Neutral good folk do the best they can to help others according to their needs. Many celestials, some cloud giants, and most gnomes are neutral good.: 中立善良的人会尽力根据他人的需要给予帮助。许多天界生物、一些云巨人和大多数侏儒都是中立善良。
+  Chaotic good creatures act as their conscience directs, with little regard for what others expect. Copper dragons, many elves, and unicorns are chaotic good.: 混乱善良的生物依照良心行事，很少在意他人的期望。铜龙、许多精灵和独角兽都是混乱善良。
+  Lawful neutral individuals act in accordance with law, tradition, or personal codes. Many monks and some wizards are lawful neutral.: 守序中立的个体依照法律、传统或个人准则行事。许多武僧和一些法师都是守序中立。
+  Neutral is the alignment of those who prefer to steer clear of moral questions and don't take sides, doing what seems best at the time. Lizardfolk, most druids, and many humans are neutral.: 中立是那些不愿涉足道德问题、不选边站队、只做当下看来最好之事的人的阵营。蜥蜴人、大多数德鲁伊和许多人类都是中立。
+  Chaotic neutral creatures follow their whims, holding their personal freedom above all else. Many barbarians and rogues, and some bards, are chaotic neutral.: 混乱中立的生物追随自己的心血来潮，把个人自由置于一切之上。许多野蛮人和游荡者，以及一些吟游诗人都是混乱中立。
+  Lawful evil creatures methodically take what they want, within the limits of a code of tradition, loyalty, or order. Devils, blue dragons, and hobgoblins are lawful evil.: 守序邪恶的生物在传统、忠诚或秩序的准则范围内，有条不紊地夺取自己想要的东西。魔鬼、蓝龙和大地精都是守序邪恶。
+  Neutral evil is the alignment of those who do whatever they can get away with, without compassion or qualms. Many drow, some cloud giants, and goblins are neutral evil.: 中立邪恶是那些只要能逃脱惩罚就无所不为、毫无同情与顾虑的人的阵营。许多卓尔、一些云巨人和地精都是中立邪恶。
+  Chaotic evil creatures act with arbitrary violence, spurred by their greed, hatred, or bloodlust. Demons, red dragons, and orcs are chaotic evil.: 混乱邪恶的生物在贪婪、仇恨或嗜血的驱使下肆意施暴。恶魔、红龙和兽人都是混乱邪恶。
+  Attack: 攻击
+  Cast a Spell: 施放法术
+  Dash: 疾走
+  Disengage: 脱离接触
+  Dodge: 闪避
+  Help: 协助
+  Hide: 躲藏
+  Ready: 预备
+  Search: 搜索
+  Use an Object: 使用物件
+  Acid: 强酸
+  Bludgeoning: 钝击
+  Cold: 寒冷
+  Fire: 火焰
+  Force: 力场
+  Lightning: 闪电
+  Necrotic: 黯蚀
+  Piercing: 穿刺
+  Poison: 毒素
+  Psychic: 心灵
+  Radiant: 光耀
+  Slashing: 挥砍
+  Thunder: 雷鸣
+  Carrying Capacity: 负重能力
+  Push, Drag, or Lift: 推、拖或举起
+  Size and Strength: 体型与力量
+  Burglar’s Pack (16 gp): 窃贼背包（16金币）
+  Diplomat’s Pack (39 gp): 外交官背包（39金币）
+  Dungeoneer’s Pack (12 gp): 地城探索者背包（12金币）
+  Entertainer’s Pack (40 gp): 艺人背包（40金币）
+  Explorer’s Pack (10 gp): 探险家背包（10金币）
+  Priest’s Pack (19 gp): 牧师背包（19金币）
+  Scholar’s Pack (40 gp): 学者背包（40金币）
+  Blindsight: 盲视
+  Darkvision: 黑暗视觉
+  Tremorsense: 震颤感知
+  Truesight: 真实视觉
+  Burrow: 掘地
+  Climb: 攀爬
+  Fly: 飞行
+  Swim: 游泳
+  Crafting: 制作
+  Practicing a Profession: 从事职业
+  Recuperating: 休养
+  Researching: 研究
+  Training: 训练
+  Tags: 标签
+  Recharge X–Y: 充能 X–Y
+  Recharge after a Short or Long Rest: 短休或长休后充能
+  Alignment in the Multiverse: 多元宇宙中的阵营
+  Celtic Deities: 凯尔特神祇
+  Greek Deities: 希腊神祇
+  Egyptian Deities: 埃及神祇
+  Norse Deities: 北欧神祇
+  Cone: 锥形
+  Cube: 立方体
+  Cylinder: 圆柱体
+  Line: 直线
+  Sphere: 球形
+  Abjuration: 防护
+  Conjuration: 咒法
+  Divination: 预言
+  Enchantment: 惑控
+  Evocation: 塑能
+  Illusion: 幻术
+  Necromancy: 死灵
+  Transmutation: 变化
+  Cackle Fever: 狂笑热
+  Sewer Plague: 下水道瘟疫
+  Sight Rot: 视觉腐烂
+  Assassin’s Blood (Ingested): 刺客之血（吞服）
+  Burnt Othur Fumes (Inhaled): 烧焦奥图尔烟雾（吸入）
+  Crawler Mucus (Contact): 爬行者黏液（接触）
+  Drow Poison (Injury): 卓尔毒药（伤口）
+  Essence of Ether (Inhaled): 以太精华（吸入）
+  Malice (Inhaled): 恶意（吸入）
+  Midnight Tears (Ingested): 午夜之泪（吞服）
+  Oil of Taggit (Contact): 塔吉特油（接触）
+  Pale Tincture (Ingested): 苍白酊剂（吞服）
+  Purple Worm Poison (Injury): 紫虫毒药（伤口）
+  Serpent Venom (Injury): 毒蛇毒液（伤口）
+  Torpor (Ingested): 昏睡药（吞服）
+  Truth Serum (Ingested): 吐真剂（吞服）
+  Wyvern Poison (Injury): 双足飞龙毒药（伤口）
+  Collapsing Roof: 屋顶坍塌
+  Falling Net: 坠网
+  Fire-Breathing Statue: 喷火雕像
+  Pits: 陷坑
+  Simple Pit: 简易陷坑
+  Hidden Pit: 隐藏陷坑
+  Locking Pit: 锁闭陷坑
+  Spiked Pit: 尖刺陷坑
+  Poison Darts: 毒镖
+  Poison Needle: 毒针
+  Rolling Sphere: 滚球
+  Sphere of Annihilation: 湮灭球
+  Contact: 接触
+  Ingested: 吞服
+  Inhaled: 吸入
+  Injury: 伤口
+  Poisons: 毒药
+  Sample Poisons: 毒药示例
+  Ring Mail: 环甲
+  Chain Mail: 链甲
+  Splint: 板条甲
+  Plate: 板甲
+  Don: 穿戴
+  Doff: 脱下
+  Donning and Doffing Armor: 穿脱护甲
+  The Celtic Pantheon: 凯尔特万神殿
+  The Greek Pantheon: 希腊万神殿
+  The Egyptian Pantheon: 埃及万神殿
+  The Norse Pantheon: 北欧万神殿
+  Attack Rolls: 攻击掷骰
+  Unseen Attackers and Targets: 不可见的攻击者与目标
+  Ranged Attacks: 远程攻击
+  Melee Attacks: 近战攻击
+  Forced March: 强行军
+  Mounts and Vehicles: 坐骑与载具
+  Travel Pace: 旅行速度
+  Dim light: 昏暗光照
+  Darkness: 黑暗
+  Neutral: 中立
+  Neutral evil: 中立邪恶
+  Ammunition: 弹药
+  Finesse: 灵巧
+  Heavy: 重型
+  Light: 轻型
+  Loading: 装填
+  Range: 射程
+  Reach: 触及
+  Special: 特殊
+  Thrown: 投掷
+  Two-Handed: 双手
+  Versatile: 多用
+  Improvised Weapons: 即兴武器
+  Silvered Weapons: 镀银武器
+  Special Weapons: 特殊武器
+  Lance: 骑枪
+  Net: 渔网
+  Weapons: 武器
+  Adventuring Gear: 冒险装备
+  Alchemist’s Fire: 炼金火
+  Antitoxin: 抗毒剂
+  Arcane Focus: 奥术法器
+  Ball Bearings: 滚珠
+  Block and Tackle: 滑轮组
+  Book: 书
+  Caltrops: 铁蒺藜
+  Case, Crossbow Bolt: 弩矢盒
+  Case, Map or Scroll: 地图或卷轴筒
+  Chain: 锁链
+  Climber’s Kit: 攀登工具包
+  Component Pouch: 材料袋
+  Crowbar: 撬棍
+  Druidic Focus: 德鲁伊法器
+  Fishing Tackle: 钓具
+  Healer’s Kit: 医疗包
+  Holy Symbol: 圣徽
+  Holy Water: 圣水
+  Hunting Trap: 捕猎陷阱
+  Lantern, Bullseye: 牛眼提灯
+  Lantern, Hooded: 遮光提灯
+  Lock: 锁
+  Magnifying Glass: 放大镜
+  Manacles: 手铐
+  Mess Kit: 餐具
+  Poison, Basic: 基础毒药
+  Potion of Healing: 治疗药水
+  Pouch: 小袋
+  Quiver: 箭袋
+  Ram, Portable: 便携攻城锤
+  Rations: 口粮
+  Rope: 绳索
+  Scale, Merchant’s: 商人天平
+  Spellbook: 法术书
+  Spyglass: 望远镜
+  Tent: 帐篷
+  Tinderbox: 火绒盒
+  Container Capacity: 容器容量
+  Equipment Packs: 装备包
+  Tools: 工具
+  Artisan’s Tools: 工匠工具
+  Disguise Kit: 伪装工具包
+  Forgery Kit: 伪造工具包
+  Gaming Set: 游戏套组
+  Herbalism Kit: 草药工具包
+  Musical Instrument: 乐器
+  Navigator’s Tools: 导航工具
+  Poisoner’s Kit: 毒药工具包
+  Thieves’ Tools: 盗贼工具
+  Ability Score Increase: 属性值增加
+  Age: 年龄
+  Alignment: 阵营
+  Size: 体型
+  Speed: 速度
+  Languages: 语言
+  Subraces: 亚种
+  Aberrations: 异怪
+  Beasts: 野兽
+  Celestials: 天界生物
+  Constructs: 构装体
+  Dragons: 龙
+  Elementals: 元素生物
+  Fey: 精类
+  Fiends: 邪魔
+  Giants: 巨人
+  Humanoids: 类人生物
+  Monstrosities: 怪兽
+  Oozes: 泥怪
+  Plants: 植物
+  Undead: 不死生物
 names:
   str: 力量
   str-mod: 力量

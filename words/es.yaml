@@ -229,6 +229,16 @@ fields:
   hit-die: dado de golpe
   spellcasting: lanzamiento de conjuros
   unarmored-ac: CA sin armadura
+  hands: manos
+  holds: capacidad
+  ki-save-dc: CD de salvación de ki
+  breath-save-dc: CD de salvación de aliento
+  breath-d6: d6 de aliento
+  infernal-legacy: legado infernal
+  infernal-rebuke: reprensión infernal
+  infernal-darkness: oscuridad infernal
+  bonus-cantrips: trucos adicionales
+  bonus-spells: conjuros conocidos adicionales
 words:
   unhurt: ileso
   hurt: herido
@@ -943,6 +953,62 @@ words:
   vehicles: vehículos
   vehicles (land): vehículos (terrestres)
   vehicles (water): vehículos (acuáticos)
+  lawful: legal
+  chaotic: caótico
+  good: bueno
+  evil: malvado
+  Lawful good creatures can be counted on to do the right thing as expected by society. Gold dragons, paladins, and most dwarves are lawful good.: Se puede confiar en que las criaturas legales buenas harán lo correcto según lo que la sociedad espera. Los dragones de oro, los paladines y la mayoría de los enanos son legales buenos.
+  Neutral good folk do the best they can to help others according to their needs. Many celestials, some cloud giants, and most gnomes are neutral good.: Las gentes neutrales buenas hacen todo lo posible por ayudar a los demás según sus necesidades. Muchos celestiales, algunos gigantes de las nubes y la mayoría de los gnomos son neutrales buenos.
+  Chaotic good creatures act as their conscience directs, with little regard for what others expect. Copper dragons, many elves, and unicorns are chaotic good.: Las criaturas caóticas buenas actúan según les dicta su conciencia, sin preocuparse mucho de lo que otros esperen. Los dragones de cobre, muchos elfos y los unicornios son caóticos buenos.
+  Lawful neutral individuals act in accordance with law, tradition, or personal codes. Many monks and some wizards are lawful neutral.: Los individuos legales neutrales actúan conforme a la ley, la tradición o códigos personales. Muchos monjes y algunos magos son legales neutrales.
+  Neutral is the alignment of those who prefer to steer clear of moral questions and don't take sides, doing what seems best at the time. Lizardfolk, most druids, and many humans are neutral.: Neutral es el alineamiento de quienes prefieren mantenerse al margen de las cuestiones morales y no toman partido, haciendo lo que les parece mejor en cada momento. Los hombres lagarto, la mayoría de los druidas y muchos humanos son neutrales.
+  Chaotic neutral creatures follow their whims, holding their personal freedom above all else. Many barbarians and rogues, and some bards, are chaotic neutral.: Las criaturas caóticas neutrales siguen sus caprichos y anteponen su libertad personal a todo lo demás. Muchos bárbaros y pícaros, y algunos bardos, son caóticos neutrales.
+  Lawful evil creatures methodically take what they want, within the limits of a code of tradition, loyalty, or order. Devils, blue dragons, and hobgoblins are lawful evil.: Las criaturas legales malvadas toman metódicamente lo que quieren, dentro de los límites de un código de tradición, lealtad u orden. Los diablos, los dragones azules y los hobgoblins son legales malvados.
+  Neutral evil is the alignment of those who do whatever they can get away with, without compassion or qualms. Many drow, some cloud giants, and goblins are neutral evil.: Neutral malvado es el alineamiento de quienes hacen cuanto pueden sin sufrir consecuencias, sin compasión ni escrúpulos. Muchos drow, algunos gigantes de las nubes y los goblins son neutrales malvados.
+  Chaotic evil creatures act with arbitrary violence, spurred by their greed, hatred, or bloodlust. Demons, red dragons, and orcs are chaotic evil.: Las criaturas caóticas malvadas actúan con violencia arbitraria, impulsadas por su codicia, su odio o su sed de sangre. Los demonios, los dragones rojos y los orcos son caóticos malvados.
+  Celtic Deities: Deidades celtas
+  Greek Deities: Deidades griegas
+  Egyptian Deities: Deidades egipcias
+  Norse Deities: Deidades nórdicas
+  Abjuration: Abjuración
+  Conjuration: Conjuración
+  Divination: Adivinación
+  Enchantment: Encantamiento
+  Evocation: Evocación
+  Illusion: Ilusión
+  Necromancy: Nigromancia
+  Transmutation: Transmutación
+  Ring Mail: Cota de anillas
+  Chain Mail: Cota de mallas
+  Splint: Armadura de bandas
+  Plate: Armadura de placas
+  Don: Ponerse
+  Doff: Quitarse
+  Donning and Doffing Armor: Ponerse y quitarse armaduras
+  The Celtic Pantheon: Panteón celta
+  The Greek Pantheon: Panteón griego
+  The Egyptian Pantheon: Panteón egipcio
+  The Norse Pantheon: Panteón nórdico
+  Attack Rolls: Tiradas de ataque
+  Unseen Attackers and Targets: Atacantes y objetivos no vistos
+  Ranged Attacks: Ataques a distancia
+  Melee Attacks: Ataques cuerpo a cuerpo
+  Dim light: Luz tenue
+  Darkness: Oscuridad
+  Aberrations: Aberraciones
+  Beasts: Bestias
+  Celestials: Celestiales
+  Constructs: Constructos
+  Dragons: Dragones
+  Elementals: Elementales
+  Fey: Feéricos
+  Fiends: Infernales
+  Giants: Gigantes
+  Humanoids: Humanoides
+  Monstrosities: Monstruosidades
+  Oozes: Cienos
+  Plants: Plantas
+  Undead: Muertos vivientes
 names:
   str: Fuerza
   str-mod: Fuerza

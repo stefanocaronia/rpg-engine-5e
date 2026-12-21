@@ -229,6 +229,16 @@ fields:
   hit-die: हिट पासा
   spellcasting: मंत्र चलाने की प्रगति
   unarmored-ac: कवच-रहित AC
+  hands: हाथ
+  holds: धारिता
+  ki-save-dc: की सेविंग थ्रो DC
+  breath-save-dc: श्वास सेविंग थ्रो DC
+  breath-d6: श्वास d6
+  infernal-legacy: नारकीय विरासत
+  infernal-rebuke: नारकीय फटकार
+  infernal-darkness: नारकीय अंधकार
+  bonus-cantrips: अतिरिक्त कैंट्रिप
+  bonus-spells: अतिरिक्त ज्ञात मंत्र
 words:
   unhurt: सही-सलामत
   hurt: घायल
@@ -765,6 +775,231 @@ words:
   vehicles: वाहन
   vehicles (land): वाहन (भूमि)
   vehicles (water): वाहन (जल)
+  lawful: नियमबद्ध
+  chaotic: अराजक
+  good: अच्छा
+  evil: बुरा
+  Lawful good creatures can be counted on to do the right thing as expected by society. Gold dragons, paladins, and most dwarves are lawful good.: नियमबद्ध अच्छे प्राणियों पर भरोसा किया जा सकता है कि वे वही करेंगे जो समाज की नज़र में सही है। स्वर्ण ड्रैगन, पलाडिन और अधिकांश ड्वार्फ़ नियमबद्ध अच्छे होते हैं।
+  Neutral good folk do the best they can to help others according to their needs. Many celestials, some cloud giants, and most gnomes are neutral good.: तटस्थ अच्छे लोग ज़रूरत के अनुसार दूसरों की मदद करने की पूरी कोशिश करते हैं। बहुत-से दिव्य प्राणी, कुछ बादल दैत्य और अधिकांश नोम तटस्थ अच्छे होते हैं।
+  Chaotic good creatures act as their conscience directs, with little regard for what others expect. Copper dragons, many elves, and unicorns are chaotic good.: अराजक अच्छे प्राणी अपनी अंतरात्मा के कहे अनुसार चलते हैं, दूसरों की अपेक्षाओं की ज़्यादा परवाह किए बिना। ताम्र ड्रैगन, बहुत-से एल्फ़ और यूनिकॉर्न अराजक अच्छे होते हैं।
+  Lawful neutral individuals act in accordance with law, tradition, or personal codes. Many monks and some wizards are lawful neutral.: नियमबद्ध तटस्थ लोग कानून, परंपरा या अपने निजी आचार-संहिता के अनुसार चलते हैं। बहुत-से मोंक और कुछ विज़ार्ड नियमबद्ध तटस्थ होते हैं।
+  Neutral is the alignment of those who prefer to steer clear of moral questions and don't take sides, doing what seems best at the time. Lizardfolk, most druids, and many humans are neutral.: तटस्थ उन लोगों का संरेखण है जो नैतिक प्रश्नों से दूर रहना पसंद करते हैं और किसी का पक्ष नहीं लेते, बल्कि उस समय जो ठीक लगे वही करते हैं। छिपकली-मानव, अधिकांश ड्रुइड और बहुत-से मनुष्य तटस्थ होते हैं।
+  Chaotic neutral creatures follow their whims, holding their personal freedom above all else. Many barbarians and rogues, and some bards, are chaotic neutral.: अराजक तटस्थ प्राणी अपनी सनक के पीछे चलते हैं और अपनी निजी स्वतंत्रता को सबसे ऊपर रखते हैं। बहुत-से बारबेरियन और रोग, और कुछ बार्ड, अराजक तटस्थ होते हैं।
+  Lawful evil creatures methodically take what they want, within the limits of a code of tradition, loyalty, or order. Devils, blue dragons, and hobgoblins are lawful evil.: नियमबद्ध बुरे प्राणी परंपरा, निष्ठा या व्यवस्था की संहिता की सीमा में रहकर सुनियोजित ढंग से वह ले लेते हैं जो वे चाहते हैं। शैतान, नीले ड्रैगन और हॉबगोब्लिन नियमबद्ध बुरे होते हैं।
+  Neutral evil is the alignment of those who do whatever they can get away with, without compassion or qualms. Many drow, some cloud giants, and goblins are neutral evil.: तटस्थ बुरा उन लोगों का संरेखण है जो बिना दया या झिझक के वह सब करते हैं जिससे वे बच निकल सकें। बहुत-से ड्रो, कुछ बादल दैत्य और गोब्लिन तटस्थ बुरे होते हैं।
+  Chaotic evil creatures act with arbitrary violence, spurred by their greed, hatred, or bloodlust. Demons, red dragons, and orcs are chaotic evil.: अराजक बुरे प्राणी लालच, नफ़रत या खून की प्यास से प्रेरित होकर मनमानी हिंसा करते हैं। राक्षस, लाल ड्रैगन और ऑर्क अराजक बुरे होते हैं।
+  Attack: हमला
+  Cast a Spell: मंत्र चलाना
+  Dash: दौड़ना
+  Disengage: पीछे हटना
+  Dodge: चकमा देना
+  Help: मदद करना
+  Hide: छिपना
+  Ready: तैयार रहना
+  Search: खोजना
+  Use an Object: वस्तु का उपयोग
+  Acid: एसिड
+  Bludgeoning: कुचलने वाला
+  Cold: ठंड
+  Fire: आग
+  Force: फ़ोर्स
+  Lightning: बिजली
+  Necrotic: नेक्रोटिक
+  Piercing: भेदने वाला
+  Poison: ज़हर
+  Psychic: मानसिक
+  Radiant: रेडिएंट
+  Slashing: काटने वाला
+  Thunder: गर्जन
+  Carrying Capacity: वहन क्षमता
+  Push, Drag, or Lift: धक्का देना, खींचना या उठाना
+  Size and Strength: आकार और शक्ति
+  Burglar’s Pack (16 gp): सेंधमार का पैक (16 स्वर्ण)
+  Diplomat’s Pack (39 gp): राजनयिक का पैक (39 स्वर्ण)
+  Dungeoneer’s Pack (12 gp): कालकोठरी-यात्री का पैक (12 स्वर्ण)
+  Entertainer’s Pack (40 gp): मनोरंजनकर्ता का पैक (40 स्वर्ण)
+  Explorer’s Pack (10 gp): अन्वेषक का पैक (10 स्वर्ण)
+  Priest’s Pack (19 gp): पुजारी का पैक (19 स्वर्ण)
+  Scholar’s Pack (40 gp): विद्वान का पैक (40 स्वर्ण)
+  Blindsight: अंध-दृष्टि
+  Darkvision: अंधेरे में देखना
+  Tremorsense: कंपन-बोध
+  Truesight: सत्य-दृष्टि
+  Burrow: बिल खोदना
+  Climb: चढ़ना
+  Fly: उड़ना
+  Swim: तैरना
+  Crafting: वस्तुएँ बनाना
+  Practicing a Profession: पेशे का अभ्यास
+  Recuperating: स्वास्थ्य-लाभ
+  Researching: शोध करना
+  Training: प्रशिक्षण
+  Tags: टैग
+  Recharge X–Y: रीचार्ज X–Y
+  Recharge after a Short or Long Rest: छोटे या लंबे आराम के बाद रीचार्ज
+  Alignment in the Multiverse: मल्टीवर्स में संरेखण
+  Celtic Deities: केल्टिक देवता
+  Greek Deities: यूनानी देवता
+  Egyptian Deities: मिस्री देवता
+  Norse Deities: नॉर्स देवता
+  Cone: शंकु
+  Cube: घन
+  Cylinder: बेलन
+  Line: रेखा
+  Sphere: गोला
+  Abjuration: अपवर्जन
+  Conjuration: प्रकटीकरण
+  Divination: भविष्यदर्शन
+  Enchantment: वशीकरण
+  Evocation: आह्वान
+  Illusion: माया
+  Necromancy: प्रेत-विद्या
+  Transmutation: रूपांतरण
+  Cackle Fever: खिलखिलाहट बुखार
+  Sewer Plague: नाला महामारी
+  Sight Rot: दृष्टि-सड़न
+  Assassin’s Blood (Ingested): हत्यारे का रक्त (निगला हुआ)
+  Burnt Othur Fumes (Inhaled): जला हुआ ओथुर धुआँ (साँस से)
+  Crawler Mucus (Contact): रेंगने वाले का बलगम (संपर्क)
+  Drow Poison (Injury): ड्रो ज़हर (चोट)
+  Essence of Ether (Inhaled): ईथर का सार (साँस से)
+  Malice (Inhaled): द्वेष (साँस से)
+  Midnight Tears (Ingested): आधी रात के आँसू (निगला हुआ)
+  Oil of Taggit (Contact): टैगिट का तेल (संपर्क)
+  Pale Tincture (Ingested): फीका अर्क (निगला हुआ)
+  Purple Worm Poison (Injury): बैंगनी कीड़े का ज़हर (चोट)
+  Serpent Venom (Injury): सर्प विष (चोट)
+  Torpor (Ingested): सुस्ती (निगला हुआ)
+  Truth Serum (Ingested): सच उगलवाने वाला सीरम (निगला हुआ)
+  Wyvern Poison (Injury): वायवर्न ज़हर (चोट)
+  Collapsing Roof: गिरती छत
+  Falling Net: गिरता जाल
+  Fire-Breathing Statue: आग उगलती मूर्ति
+  Pits: गड्ढे
+  Simple Pit: साधारण गड्ढा
+  Hidden Pit: छिपा गड्ढा
+  Locking Pit: बंद होने वाला गड्ढा
+  Spiked Pit: नुकीले काँटों वाला गड्ढा
+  Poison Darts: ज़हरीले डार्ट
+  Poison Needle: ज़हरीली सुई
+  Rolling Sphere: लुढ़कता गोला
+  Sphere of Annihilation: विनाश का गोला
+  Contact: संपर्क
+  Ingested: निगला हुआ
+  Inhaled: साँस से
+  Injury: चोट
+  Poisons: ज़हर
+  Sample Poisons: ज़हर के उदाहरण
+  Ring Mail: छल्लेदार कवच
+  Chain Mail: जंजीर कवच
+  Splint: पट्टीदार कवच
+  Plate: पटल कवच
+  Don: पहनना
+  Doff: उतारना
+  Donning and Doffing Armor: कवच पहनना और उतारना
+  The Celtic Pantheon: केल्टिक देवमंडल
+  The Greek Pantheon: यूनानी देवमंडल
+  The Egyptian Pantheon: मिस्री देवमंडल
+  The Norse Pantheon: नॉर्स देवमंडल
+  Attack Rolls: हमले के रोल
+  Unseen Attackers and Targets: अदृश्य हमलावर और निशाने
+  Ranged Attacks: दूरी के हमले
+  Melee Attacks: आमने-सामने के हमले
+  Forced March: जबरन कूच
+  Mounts and Vehicles: सवारी और वाहन
+  Travel Pace: यात्रा की गति
+  Dim light: मंद रोशनी
+  Darkness: अंधकार
+  Neutral: तटस्थ
+  Neutral evil: तटस्थ बुरा
+  Ammunition: गोला-बारूद
+  Finesse: कुशलता
+  Heavy: भारी
+  Light: हल्का
+  Loading: लोडिंग
+  Range: सीमा
+  Reach: पहुँच
+  Special: विशेष
+  Thrown: फेंकने योग्य
+  Two-Handed: दो हाथ वाला
+  Versatile: बहुउपयोगी
+  Improvised Weapons: जुगाड़ू हथियार
+  Silvered Weapons: चाँदी चढ़े हथियार
+  Special Weapons: विशेष हथियार
+  Lance: भाला-लांस
+  Net: जाल
+  Weapons: हथियार
+  Adventuring Gear: साहसिक अभियान का सामान
+  Alchemist’s Fire: कीमियागर की आग
+  Antitoxin: प्रतिविष
+  Arcane Focus: तांत्रिक फ़ोकस
+  Ball Bearings: बॉल बेयरिंग
+  Block and Tackle: चरखी और रस्सा
+  Book: किताब
+  Caltrops: गोखरू
+  Case, Crossbow Bolt: क्रॉसबो बोल्ट का खोल
+  Case, Map or Scroll: नक्शे या खर्रे का खोल
+  Chain: जंजीर
+  Climber’s Kit: पर्वतारोही की किट
+  Component Pouch: सामग्री की थैली
+  Crowbar: सब्बल
+  Druidic Focus: ड्रुइड फ़ोकस
+  Fishing Tackle: मछली पकड़ने का सामान
+  Healer’s Kit: उपचारक की किट
+  Holy Symbol: पवित्र प्रतीक
+  Holy Water: पवित्र जल
+  Hunting Trap: शिकार का फंदा
+  Lantern, Bullseye: लालटेन, बुल्सआई
+  Lantern, Hooded: लालटेन, ढकी हुई
+  Lock: ताला
+  Magnifying Glass: आवर्धक काँच
+  Manacles: हथकड़ियाँ
+  Mess Kit: भोजन के बर्तन
+  Poison, Basic: ज़हर, साधारण
+  Potion of Healing: उपचार की औषधि
+  Pouch: थैली
+  Quiver: तरकश
+  Ram, Portable: मेढ़ा, ले जाने योग्य
+  Rations: राशन
+  Rope: रस्सी
+  Scale, Merchant’s: तराज़ू, व्यापारी का
+  Spellbook: मंत्र-पुस्तक
+  Spyglass: दूरबीन
+  Tent: तंबू
+  Tinderbox: चकमक की डिबिया
+  Container Capacity: पात्रों की धारिता
+  Equipment Packs: उपकरण पैक
+  Tools: औज़ार
+  Artisan’s Tools: कारीगर के औज़ार
+  Disguise Kit: भेष बदलने की किट
+  Forgery Kit: जालसाज़ी किट
+  Gaming Set: खेल का सेट
+  Herbalism Kit: जड़ी-बूटी किट
+  Musical Instrument: वाद्य यंत्र
+  Navigator’s Tools: नाविक के औज़ार
+  Poisoner’s Kit: ज़हर बनाने वाले की किट
+  Thieves’ Tools: चोरी के औज़ार
+  Ability Score Increase: क्षमता अंकों में वृद्धि
+  Age: आयु
+  Alignment: संरेखण
+  Size: आकार
+  Speed: गति
+  Languages: भाषाएँ
+  Subraces: उप-प्रजातियाँ
+  Aberrations: विकृत प्राणी
+  Beasts: पशु
+  Celestials: दिव्य प्राणी
+  Constructs: निर्मित प्राणी
+  Dragons: ड्रैगन
+  Elementals: तत्व प्राणी
+  Fey: परी प्राणी
+  Fiends: दानव
+  Giants: दैत्य
+  Humanoids: मानवाकार
+  Monstrosities: दैत्याकार जीव
+  Oozes: लिजलिजे जीव
+  Plants: वनस्पतियाँ
+  Undead: अनडेड
 names:
   str: शक्ति
   str-mod: शक्ति

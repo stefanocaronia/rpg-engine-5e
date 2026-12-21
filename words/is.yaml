@@ -229,6 +229,16 @@ fields:
   hit-die: Lífteningur
   spellcasting: Galdraiðkun
   unarmored-ac: BS án brynju
+  hands: hendur
+  holds: rými
+  ki-save-dc: erfiðleikastig ki
+  breath-save-dc: erfiðleikastig andgusts
+  breath-d6: d6 andgusts
+  infernal-legacy: vítisarfur
+  infernal-rebuke: vítisávíta
+  infernal-darkness: vítismyrkur
+  bonus-cantrips: aukasmágaldrar
+  bonus-spells: aukagaldrar
 words:
   unhurt: ósærður
   hurt: særður
@@ -765,6 +775,231 @@ words:
   vehicles: farartæki
   vehicles (land): farartæki (land)
   vehicles (water): farartæki (vatn)
+  lawful: löghlýðinn
+  chaotic: óreiðukenndur
+  good: góður
+  evil: illur
+  Lawful good creatures can be counted on to do the right thing as expected by society. Gold dragons, paladins, and most dwarves are lawful good.: Treysta má því að löghlýðnar góðar verur geri það sem rétt er samkvæmt væntingum samfélagsins. Gulldrekar, paladínar og flestir dvergar eru löghlýðnir góðir.
+  Neutral good folk do the best they can to help others according to their needs. Many celestials, some cloud giants, and most gnomes are neutral good.: Hlutlaust gott fólk gerir sitt besta til að hjálpa öðrum eftir þörfum þeirra. Margar himneskar verur, nokkrir skýjarisar og flestir gnómar eru hlutlausir góðir.
+  Chaotic good creatures act as their conscience directs, with little regard for what others expect. Copper dragons, many elves, and unicorns are chaotic good.: Óreiðukenndar góðar verur breyta eftir samvisku sinni og taka lítið tillit til væntinga annarra. Koparfdrekar, margir álfar og einhyrningar eru óreiðukenndir góðir.
+  Lawful neutral individuals act in accordance with law, tradition, or personal codes. Many monks and some wizards are lawful neutral.: Löghlýðnir hlutlausir einstaklingar breyta í samræmi við lög, hefðir eða persónulegar siðareglur. Margir munkar og nokkrir töframenn eru löghlýðnir hlutlausir.
+  Neutral is the alignment of those who prefer to steer clear of moral questions and don't take sides, doing what seems best at the time. Lizardfolk, most druids, and many humans are neutral.: Hlutlaus er hneigð þeirra sem vilja forðast siðferðileg álitamál og taka ekki afstöðu, heldur gera það sem virðist best á hverjum tíma. Eðlufólk, flestir drúðar og margir menn eru hlutlausir.
+  Chaotic neutral creatures follow their whims, holding their personal freedom above all else. Many barbarians and rogues, and some bards, are chaotic neutral.: Óreiðukenndar hlutlausar verur fylgja duttlungum sínum og setja persónulegt frelsi ofar öllu. Margir villimenn og skúrkar, og nokkur skáld, eru óreiðukenndir hlutlausir.
+  Lawful evil creatures methodically take what they want, within the limits of a code of tradition, loyalty, or order. Devils, blue dragons, and hobgoblins are lawful evil.: Löghlýðnar illar verur taka skipulega það sem þær vilja, innan marka siðareglna um hefð, tryggð eða reglu. Skrattar, bláir drekar og hobgoblinar eru löghlýðnir illir.
+  Neutral evil is the alignment of those who do whatever they can get away with, without compassion or qualms. Many drow, some cloud giants, and goblins are neutral evil.: Hlutlaus illur er hneigð þeirra sem gera hvað sem þeir komast upp með, án samúðar eða samviskubits. Margir drow, nokkrir skýjarisar og goblinar eru hlutlausir illir.
+  Chaotic evil creatures act with arbitrary violence, spurred by their greed, hatred, or bloodlust. Demons, red dragons, and orcs are chaotic evil.: Óreiðukenndar illar verur beita handahófskenndu ofbeldi, knúnar áfram af græðgi, hatri eða blóðþorsta. Púkar, rauðir drekar og orkar eru óreiðukenndir illir.
+  Attack: Árás
+  Cast a Spell: Kasta galdri
+  Dash: Sprettur
+  Disengage: Losa sig
+  Dodge: Víkja sér undan
+  Help: Hjálpa
+  Hide: Fela sig
+  Ready: Búast til
+  Search: Leita
+  Use an Object: Nota hlut
+  Acid: Sýra
+  Bludgeoning: Barsmíðar
+  Cold: Kuldi
+  Fire: Eldur
+  Force: Kraftur
+  Lightning: Eldingar
+  Necrotic: Rotnun
+  Piercing: Stungur
+  Poison: Eitur
+  Psychic: Hugarorka
+  Radiant: Ljós
+  Slashing: Skurðir
+  Thunder: Þruma
+  Carrying Capacity: Burðargeta
+  Push, Drag, or Lift: Ýta, draga eða lyfta
+  Size and Strength: Stærð og styrkur
+  Burglar’s Pack (16 gp): Búnaðarpakki innbrotsþjófs (16 gp)
+  Diplomat’s Pack (39 gp): Búnaðarpakki erindreka (39 gp)
+  Dungeoneer’s Pack (12 gp): Búnaðarpakki dýflissukönnuðar (12 gp)
+  Entertainer’s Pack (40 gp): Búnaðarpakki skemmtikrafts (40 gp)
+  Explorer’s Pack (10 gp): Búnaðarpakki landkönnuðar (10 gp)
+  Priest’s Pack (19 gp): Búnaðarpakki prests (19 gp)
+  Scholar’s Pack (40 gp): Búnaðarpakki fræðimanns (40 gp)
+  Blindsight: Blindsýn
+  Darkvision: Myrkursýn
+  Tremorsense: Titringsskyn
+  Truesight: Sannsýn
+  Burrow: Grafa
+  Climb: Klifra
+  Fly: Fljúga
+  Swim: Synda
+  Crafting: Handverk
+  Practicing a Profession: Stunda starfsgrein
+  Recuperating: Hvílast til bata
+  Researching: Rannsaka
+  Training: Þjálfun
+  Tags: Merki
+  Recharge X–Y: Endurhleðsla X–Y
+  Recharge after a Short or Long Rest: Endurhleðsla eftir stutta eða langa hvíld
+  Alignment in the Multiverse: Hneigð í fjölheiminum
+  Celtic Deities: Keltnesk goð
+  Greek Deities: Grísk goð
+  Egyptian Deities: Egypsk goð
+  Norse Deities: Norræn goð
+  Cone: Keila
+  Cube: Kubbur
+  Cylinder: Sívalningur
+  Line: Lína
+  Sphere: Kúla
+  Abjuration: Verndargaldrar
+  Conjuration: Kallgaldrar
+  Divination: Spágaldrar
+  Enchantment: Heillunargaldrar
+  Evocation: Bráðagaldrar
+  Illusion: Blekkingargaldrar
+  Necromancy: Dauðagaldrar
+  Transmutation: Umbreytingargaldrar
+  Cackle Fever: Hláturssótt
+  Sewer Plague: Holræsapest
+  Sight Rot: Sjónrotnun
+  Assassin’s Blood (Ingested): Blóð launmorðingjans (Inntaka)
+  Burnt Othur Fumes (Inhaled): Reykur brenndrar othur (Innöndun)
+  Crawler Mucus (Contact): Slím skriðdýrs (Snerting)
+  Drow Poison (Injury): Drow-eitur (Sár)
+  Essence of Ether (Inhaled): Eterkjarni (Innöndun)
+  Malice (Inhaled): Illkvittni (Innöndun)
+  Midnight Tears (Ingested): Miðnæturtár (Inntaka)
+  Oil of Taggit (Contact): Taggit-olía (Snerting)
+  Pale Tincture (Ingested): Föl veig (Inntaka)
+  Purple Worm Poison (Injury): Eitur purpuraormsins (Sár)
+  Serpent Venom (Injury): Höggormseitur (Sár)
+  Torpor (Ingested): Dvali (Inntaka)
+  Truth Serum (Ingested): Sannleikslyf (Inntaka)
+  Wyvern Poison (Injury): Eitur drekafuglsins (Sár)
+  Collapsing Roof: Hrynjandi þak
+  Falling Net: Fallandi net
+  Fire-Breathing Statue: Eldspúandi stytta
+  Pits: Gryfjur
+  Simple Pit: Einföld gryfja
+  Hidden Pit: Falin gryfja
+  Locking Pit: Lokandi gryfja
+  Spiked Pit: Gryfja með broddum
+  Poison Darts: Eitraðar pílur
+  Poison Needle: Eitruð nál
+  Rolling Sphere: Veltandi kúla
+  Sphere of Annihilation: Kúla eyðingar
+  Contact: Snerting
+  Ingested: Inntaka
+  Inhaled: Innöndun
+  Injury: Sár
+  Poisons: Eitur
+  Sample Poisons: Dæmi um eitur
+  Ring Mail: Baugabrynja
+  Chain Mail: Hringabrynja
+  Splint: Spelkubrynja
+  Plate: Plötubrynja
+  Don: Klæðast
+  Doff: Fara úr
+  Donning and Doffing Armor: Að klæðast brynju og fara úr henni
+  The Celtic Pantheon: Keltneskt goðaveldi
+  The Greek Pantheon: Grískt goðaveldi
+  The Egyptian Pantheon: Egypskt goðaveldi
+  The Norse Pantheon: Norrænt goðaveldi
+  Attack Rolls: Árásarköst
+  Unseen Attackers and Targets: Ósénir árásaraðilar og skotmörk
+  Ranged Attacks: Fjarárásir
+  Melee Attacks: Návígisárásir
+  Forced March: Þvinguð ganga
+  Mounts and Vehicles: Reiðskjótar og farartæki
+  Travel Pace: Ferðahraði
+  Dim light: Dauf birta
+  Darkness: Myrkur
+  Neutral: Hlutlaus
+  Neutral evil: Hlutlaus illur
+  Ammunition: Skotfæri
+  Finesse: Fínleg
+  Heavy: Þung
+  Light: Létt
+  Loading: Hleðsla
+  Range: Drægi
+  Reach: Seilidd
+  Special: Sérstakt
+  Thrown: Kast
+  Two-Handed: Tvíhent
+  Versatile: Fjölhæft
+  Improvised Weapons: Spunavopn
+  Silvered Weapons: Silfruð vopn
+  Special Weapons: Sérstök vopn
+  Lance: Burðarspjót
+  Net: Net
+  Weapons: Vopn
+  Adventuring Gear: Ævintýrabúnaður
+  Alchemist’s Fire: Eldur gullgerðarmannsins
+  Antitoxin: Móteitur
+  Arcane Focus: Galdrafókus
+  Ball Bearings: Kúlulegur
+  Block and Tackle: Talía
+  Book: Bók
+  Caltrops: Fótangur
+  Case, Crossbow Bolt: Hylki, örvar í armbrjóst
+  Case, Map or Scroll: Hylki, kort eða bókrolla
+  Chain: Keðja
+  Climber’s Kit: Klifurbúnaður
+  Component Pouch: Efnispoki
+  Crowbar: Járnkarl
+  Druidic Focus: Drúðafókus
+  Fishing Tackle: Veiðarfæri
+  Healer’s Kit: Læknistaska
+  Holy Symbol: Heilagt tákn
+  Holy Water: Heilagt vatn
+  Hunting Trap: Veiðigildra
+  Lantern, Bullseye: Luktin, geisla
+  Lantern, Hooded: Luktin, hlífðar
+  Lock: Lás
+  Magnifying Glass: Stækkunargler
+  Manacles: Handjárn
+  Mess Kit: Matarílát
+  Poison, Basic: Eitur, einfalt
+  Potion of Healing: Læknisdrykkur
+  Pouch: Pyngja
+  Quiver: Örvamælir
+  Ram, Portable: Hrútur, færanlegur
+  Rations: Vistir
+  Rope: Reipi
+  Scale, Merchant’s: Vog kaupmanns
+  Spellbook: Galdrabók
+  Spyglass: Sjónauki
+  Tent: Tjald
+  Tinderbox: Eldfæri
+  Container Capacity: Rými íláta
+  Equipment Packs: Búnaðarpakkar
+  Tools: Verkfæri
+  Artisan’s Tools: Handverksverkfæri
+  Disguise Kit: Dulargervasett
+  Forgery Kit: Falsarasett
+  Gaming Set: Leikjasett
+  Herbalism Kit: Jurtalækningasett
+  Musical Instrument: Hljóðfæri
+  Navigator’s Tools: Verkfæri siglingafræðings
+  Poisoner’s Kit: Eitrarasett
+  Thieves’ Tools: Þjófaverkfæri
+  Ability Score Increase: Hækkun hæfileikagilda
+  Age: Aldur
+  Alignment: Hneigð
+  Size: Stærð
+  Speed: Hraði
+  Languages: Tungumál
+  Subraces: Undirkyn
+  Aberrations: Afskræmingar
+  Beasts: Dýr
+  Celestials: Himneskar verur
+  Constructs: Smíðar
+  Dragons: Drekar
+  Elementals: Frumverur
+  Fey: Álfaverur
+  Fiends: Djöflar
+  Giants: Risar
+  Humanoids: Mannverur
+  Monstrosities: Óskapnaðir
+  Oozes: Slím
+  Plants: Plöntur
+  Undead: Ódauðir
 names:
   str: Styrkur
   str-mod: Styrkur

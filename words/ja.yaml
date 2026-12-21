@@ -229,6 +229,16 @@ fields:
   hit-die: ヒット・ダイス
   spellcasting: 呪文発動
   unarmored-ac: 鎧なしのAC
+  hands: 手
+  holds: 容量
+  ki-save-dc: 気セーヴ難易度
+  breath-save-dc: ブレス・セーヴ難易度
+  breath-d6: ブレスのd6
+  infernal-legacy: 地獄の遺産
+  infernal-rebuke: 地獄の叱責
+  infernal-darkness: 地獄の暗闇
+  bonus-cantrips: ボーナス・キャントリップ
+  bonus-spells: ボーナス呪文
 words:
   unhurt: 無傷
   hurt: 負傷
@@ -765,6 +775,231 @@ words:
   vehicles: 乗り物
   vehicles (land): 乗り物(陸上)
   vehicles (water): 乗り物(水上)
+  lawful: 秩序
+  chaotic: 混沌
+  good: 善
+  evil: 悪
+  Lawful good creatures can be counted on to do the right thing as expected by society. Gold dragons, paladins, and most dwarves are lawful good.: 秩序にして善のクリーチャーは、社会が期待する正しい行いをすると頼りにできます。金竜、パラディン、そしてほとんどのドワーフは秩序にして善です。
+  Neutral good folk do the best they can to help others according to their needs. Many celestials, some cloud giants, and most gnomes are neutral good.: 中立にして善の者は、他者の必要に応じて最善を尽くして助けます。多くの天界の者、一部のクラウド・ジャイアント、そしてほとんどのノームは中立にして善です。
+  Chaotic good creatures act as their conscience directs, with little regard for what others expect. Copper dragons, many elves, and unicorns are chaotic good.: 混沌にして善のクリーチャーは、他者の期待をほとんど気にせず、自らの良心の導くままに行動します。銅竜、多くのエルフ、そしてユニコーンは混沌にして善です。
+  Lawful neutral individuals act in accordance with law, tradition, or personal codes. Many monks and some wizards are lawful neutral.: 秩序にして中立の者は、法、伝統、あるいは個人の掟に従って行動します。多くのモンクと一部のウィザードは秩序にして中立です。
+  Neutral is the alignment of those who prefer to steer clear of moral questions and don't take sides, doing what seems best at the time. Lizardfolk, most druids, and many humans are neutral.: 中立は、道徳的な問題を避けて一方に与せず、その時々で最善と思えることを行う者の属性です。リザードフォーク、ほとんどのドルイド、そして多くのヒューマンは中立です。
+  Chaotic neutral creatures follow their whims, holding their personal freedom above all else. Many barbarians and rogues, and some bards, are chaotic neutral.: 混沌にして中立のクリーチャーは、気まぐれに従い、何よりも個人の自由を重んじます。多くのバーバリアンとローグ、そして一部のバードは混沌にして中立です。
+  Lawful evil creatures methodically take what they want, within the limits of a code of tradition, loyalty, or order. Devils, blue dragons, and hobgoblins are lawful evil.: 秩序にして悪のクリーチャーは、伝統、忠誠、あるいは秩序の掟の範囲内で、欲しいものを計画的に奪い取ります。デヴィル、青竜、そしてホブゴブリンは秩序にして悪です。
+  Neutral evil is the alignment of those who do whatever they can get away with, without compassion or qualms. Many drow, some cloud giants, and goblins are neutral evil.: 中立にして悪は、思いやりも良心の呵責もなく、罰を免れられる限りどんなことでも行う者の属性です。多くのドロウ、一部のクラウド・ジャイアント、そしてゴブリンは中立にして悪です。
+  Chaotic evil creatures act with arbitrary violence, spurred by their greed, hatred, or bloodlust. Demons, red dragons, and orcs are chaotic evil.: 混沌にして悪のクリーチャーは、強欲、憎悪、あるいは殺戮欲に駆られ、気ままな暴力で行動します。デーモン、赤竜、そしてオークは混沌にして悪です。
+  Attack: 攻撃
+  Cast a Spell: 呪文を唱える
+  Dash: ダッシュ
+  Disengage: 離脱
+  Dodge: 回避行動
+  Help: 援護
+  Hide: 隠れる
+  Ready: 待機
+  Search: 捜索
+  Use an Object: 物体の使用
+  Acid: 酸
+  Bludgeoning: 殴打
+  Cold: 冷気
+  Fire: 火
+  Force: 力場
+  Lightning: 電撃
+  Necrotic: 死霊
+  Piercing: 刺突
+  Poison: 毒
+  Psychic: 精神
+  Radiant: 光輝
+  Slashing: 斬撃
+  Thunder: 雷鳴
+  Carrying Capacity: 運搬能力
+  Push, Drag, or Lift: 押す、引く、持ち上げる
+  Size and Strength: サイズと筋力
+  Burglar’s Pack (16 gp): 強盗パック(16gp)
+  Diplomat’s Pack (39 gp): 外交官パック(39gp)
+  Dungeoneer’s Pack (12 gp): ダンジョン探索者パック(12gp)
+  Entertainer’s Pack (40 gp): 芸人パック(40gp)
+  Explorer’s Pack (10 gp): 探検家パック(10gp)
+  Priest’s Pack (19 gp): 司祭パック(19gp)
+  Scholar’s Pack (40 gp): 学者パック(40gp)
+  Blindsight: 盲視
+  Darkvision: 暗視
+  Tremorsense: 振動感知
+  Truesight: 真実の視覚
+  Burrow: 穴掘り
+  Climb: 登攀
+  Fly: 飛行
+  Swim: 水泳
+  Crafting: 製作
+  Practicing a Profession: 仕事
+  Recuperating: 療養
+  Researching: 調査
+  Training: 訓練
+  Tags: タグ
+  Recharge X–Y: 再チャージ X–Y
+  Recharge after a Short or Long Rest: ショートレストまたはロングレストの後に再チャージ
+  Alignment in the Multiverse: 多元宇宙における属性
+  Celtic Deities: ケルトの神々
+  Greek Deities: ギリシャの神々
+  Egyptian Deities: エジプトの神々
+  Norse Deities: 北欧の神々
+  Cone: 円錐
+  Cube: 立方体
+  Cylinder: 円柱
+  Line: 直線
+  Sphere: 球
+  Abjuration: 防御術
+  Conjuration: 召喚術
+  Divination: 占術
+  Enchantment: 心術
+  Evocation: 力術
+  Illusion: 幻術
+  Necromancy: 死霊術
+  Transmutation: 変成術
+  Cackle Fever: 笑い熱
+  Sewer Plague: 下水疫
+  Sight Rot: 視力腐敗
+  Assassin’s Blood (Ingested): 暗殺者の血(経口)
+  Burnt Othur Fumes (Inhaled): 焼けたオサーの煙(吸入)
+  Crawler Mucus (Contact): クローラーの粘液(接触)
+  Drow Poison (Injury): ドロウの毒(傷口)
+  Essence of Ether (Inhaled): エーテルの精(吸入)
+  Malice (Inhaled): 悪意(吸入)
+  Midnight Tears (Ingested): 真夜中の涙(経口)
+  Oil of Taggit (Contact): タギットの油(接触)
+  Pale Tincture (Ingested): 蒼白のチンキ(経口)
+  Purple Worm Poison (Injury): パープル・ワームの毒(傷口)
+  Serpent Venom (Injury): 蛇の毒(傷口)
+  Torpor (Ingested): 昏睡薬(経口)
+  Truth Serum (Ingested): 自白剤(経口)
+  Wyvern Poison (Injury): ワイヴァーンの毒(傷口)
+  Collapsing Roof: 崩落する天井
+  Falling Net: 落ちてくる網
+  Fire-Breathing Statue: 炎を吐く像
+  Pits: 落とし穴
+  Simple Pit: 単純な落とし穴
+  Hidden Pit: 隠された落とし穴
+  Locking Pit: 閉じる落とし穴
+  Spiked Pit: 杭のある落とし穴
+  Poison Darts: 毒ダーツ
+  Poison Needle: 毒針
+  Rolling Sphere: 転がる球
+  Sphere of Annihilation: 消滅の球
+  Contact: 接触
+  Ingested: 経口
+  Inhaled: 吸入
+  Injury: 傷口
+  Poisons: 毒物
+  Sample Poisons: 毒物の例
+  Ring Mail: リング・メイル
+  Chain Mail: チェイン・メイル
+  Splint: スプリント・アーマー
+  Plate: プレート・アーマー
+  Don: 着用
+  Doff: 脱ぐ
+  Donning and Doffing Armor: 鎧の着脱
+  The Celtic Pantheon: ケルトの神々
+  The Greek Pantheon: ギリシャの神々
+  The Egyptian Pantheon: エジプトの神々
+  The Norse Pantheon: 北欧の神々
+  Attack Rolls: 攻撃ロール
+  Unseen Attackers and Targets: 見えない攻撃者と目標
+  Ranged Attacks: 遠隔攻撃
+  Melee Attacks: 近接攻撃
+  Forced March: 強行軍
+  Mounts and Vehicles: 騎乗動物と乗り物
+  Travel Pace: 移動ペース
+  Dim light: 薄暗い光
+  Darkness: 暗闇
+  Neutral: 中立
+  Neutral evil: 中立にして悪
+  Ammunition: 矢弾
+  Finesse: 妙技
+  Heavy: 重量
+  Light: 軽量
+  Loading: 装填
+  Range: 射程
+  Reach: 間合い
+  Special: 特殊
+  Thrown: 投擲
+  Two-Handed: 両手
+  Versatile: 汎用
+  Improvised Weapons: 即席武器
+  Silvered Weapons: 銀の武器
+  Special Weapons: 特殊武器
+  Lance: ランス
+  Net: ネット
+  Weapons: 武器
+  Adventuring Gear: 冒険用装備
+  Alchemist’s Fire: 錬金術師の火
+  Antitoxin: 解毒剤
+  Arcane Focus: アーケイン・フォーカス
+  Ball Bearings: ボール・ベアリング
+  Block and Tackle: 滑車装置
+  Book: 本
+  Caltrops: マキビシ
+  Case, Crossbow Bolt: ケース(クロスボウ・ボルト用)
+  Case, Map or Scroll: ケース(マップまたは巻物用)
+  Chain: 鎖
+  Climber’s Kit: 登攀用具
+  Component Pouch: 構成要素ポーチ
+  Crowbar: バール
+  Druidic Focus: ドルイド・フォーカス
+  Fishing Tackle: 釣り道具
+  Healer’s Kit: ヒーラーズ・キット
+  Holy Symbol: 聖印
+  Holy Water: 聖水
+  Hunting Trap: 狩猟用の罠
+  Lantern, Bullseye: ランタン(ブルズアイ)
+  Lantern, Hooded: ランタン(シャッター付き)
+  Lock: 錠前
+  Magnifying Glass: 虫眼鏡
+  Manacles: 手枷
+  Mess Kit: 食器セット
+  Poison, Basic: 毒(基本)
+  Potion of Healing: 治療のポーション
+  Pouch: ポーチ
+  Quiver: 矢筒
+  Ram, Portable: 携帯式破城槌
+  Rations: 携帯食料
+  Rope: ロープ
+  Scale, Merchant’s: 商人の秤
+  Spellbook: 呪文書
+  Spyglass: 望遠鏡
+  Tent: テント
+  Tinderbox: 火口箱
+  Container Capacity: 容器の容量
+  Equipment Packs: 装備パック
+  Tools: 道具
+  Artisan’s Tools: 職人道具
+  Disguise Kit: 変装用具
+  Forgery Kit: 偽造用具
+  Gaming Set: ゲーム・セット
+  Herbalism Kit: 薬草学用具
+  Musical Instrument: 楽器
+  Navigator’s Tools: 航海者道具
+  Poisoner’s Kit: 毒物師用具
+  Thieves’ Tools: 盗賊道具
+  Ability Score Increase: 能力値上昇
+  Age: 年齢
+  Alignment: 属性
+  Size: サイズ
+  Speed: 移動速度
+  Languages: 言語
+  Subraces: 亜種族
+  Aberrations: 異形
+  Beasts: 野獣
+  Celestials: 天界の者
+  Constructs: 人造
+  Dragons: ドラゴン
+  Elementals: エレメンタル
+  Fey: 妖精
+  Fiends: 邪悪な外界の者
+  Giants: 巨人
+  Humanoids: 人型生物
+  Monstrosities: 怪物
+  Oozes: ウーズ
+  Plants: 植物
+  Undead: アンデッド
 names:
   str: 筋力
   str-mod: 筋力

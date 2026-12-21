@@ -229,6 +229,16 @@ fields:
   hit-die: zar de viață
   spellcasting: progresia de lansator
   unarmored-ac: CA fără armură
+  hands: mâini
+  holds: capacitate
+  ki-save-dc: CD ki
+  breath-save-dc: CD suflu
+  breath-d6: d6 de suflu
+  infernal-legacy: moștenire infernală
+  infernal-rebuke: mustrare infernală
+  infernal-darkness: întuneric infernal
+  bonus-cantrips: trucuri bonus
+  bonus-spells: vrăji cunoscute bonus
 words:
   unhurt: nevătămat
   hurt: rănit
@@ -765,6 +775,231 @@ words:
   vehicles: vehicule
   vehicles (land): vehicule (terestre)
   vehicles (water): vehicule (acvatice)
+  lawful: loial
+  chaotic: haotic
+  good: bun
+  evil: rău
+  Lawful good creatures can be counted on to do the right thing as expected by society. Gold dragons, paladins, and most dwarves are lawful good.: Creaturile loiale bune vor face cu siguranță ceea ce societatea consideră drept. Dragonii de aur, paladinii și majoritatea piticilor sunt loiali buni.
+  Neutral good folk do the best they can to help others according to their needs. Many celestials, some cloud giants, and most gnomes are neutral good.: Personajele neutre bune fac tot ce pot pentru a-i ajuta pe ceilalți în funcție de nevoile lor. Mulți celești, unii uriași ai norilor și majoritatea gnomilor sunt neutri buni.
+  Chaotic good creatures act as their conscience directs, with little regard for what others expect. Copper dragons, many elves, and unicorns are chaotic good.: Creaturile haotice bune acționează după cum le îndeamnă conștiința, fără prea multă grijă pentru ce așteaptă ceilalți. Dragonii de aramă, mulți elfi și licornii sunt haotici buni.
+  Lawful neutral individuals act in accordance with law, tradition, or personal codes. Many monks and some wizards are lawful neutral.: Personajele loiale neutre acționează conform legii, tradiției sau codurilor personale. Mulți călugări și unii magi sunt loiali neutri.
+  Neutral is the alignment of those who prefer to steer clear of moral questions and don't take sides, doing what seems best at the time. Lizardfolk, most druids, and many humans are neutral.: Neutru este alinierea celor care preferă să se ferească de chestiunile morale și nu aleg o tabără, făcând ceea ce li se pare cel mai bine în momentul respectiv. Oamenii-șopârlă, majoritatea druizilor și mulți oameni sunt neutri.
+  Chaotic neutral creatures follow their whims, holding their personal freedom above all else. Many barbarians and rogues, and some bards, are chaotic neutral.: Creaturile haotice neutre își urmează capriciile și pun libertatea personală mai presus de orice. Mulți barbari și pungași, precum și unii barzi, sunt haotici neutri.
+  Lawful evil creatures methodically take what they want, within the limits of a code of tradition, loyalty, or order. Devils, blue dragons, and hobgoblins are lawful evil.: Creaturile loiale rele iau metodic ceea ce vor, în limitele unui cod de tradiție, loialitate sau ordine. Diavolii, dragonii albaștri și hobgoblinii sunt loiali răi.
+  Neutral evil is the alignment of those who do whatever they can get away with, without compassion or qualms. Many drow, some cloud giants, and goblins are neutral evil.: Neutru rău este alinierea celor care fac orice pot face fără să fie pedepsiți, fără compasiune și fără remușcări. Mulți drow, unii uriași ai norilor și goblinii sunt neutri răi.
+  Chaotic evil creatures act with arbitrary violence, spurred by their greed, hatred, or bloodlust. Demons, red dragons, and orcs are chaotic evil.: Creaturile haotice rele acționează cu violență arbitrară, mânate de lăcomie, ură sau sete de sânge. Demonii, dragonii roșii și orcii sunt haotici răi.
+  Attack: Atac
+  Cast a Spell: Lansarea unei vrăji
+  Dash: Alergare
+  Disengage: Retragere
+  Dodge: Eschivare
+  Help: Ajutor
+  Hide: Ascundere
+  Ready: Pregătire
+  Search: Căutare
+  Use an Object: Folosirea unui obiect
+  Acid: Acid
+  Bludgeoning: Contondente
+  Cold: Frig
+  Fire: Foc
+  Force: Forță
+  Lightning: Fulger
+  Necrotic: Necrotice
+  Piercing: Perforante
+  Poison: Otravă
+  Psychic: Psihice
+  Radiant: Radiante
+  Slashing: Tăietoare
+  Thunder: Tunet
+  Carrying Capacity: Capacitate de transport
+  Push, Drag, or Lift: Împingere, târâre sau ridicare
+  Size and Strength: Dimensiune și Forță
+  Burglar’s Pack (16 gp): Pachet de spărgător (16 mau)
+  Diplomat’s Pack (39 gp): Pachet de diplomat (39 mau)
+  Dungeoneer’s Pack (12 gp): Pachet de explorator de temnițe (12 mau)
+  Entertainer’s Pack (40 gp): Pachet de artist (40 mau)
+  Explorer’s Pack (10 gp): Pachet de explorator (10 mau)
+  Priest’s Pack (19 gp): Pachet de preot (19 mau)
+  Scholar’s Pack (40 gp): Pachet de savant (40 mau)
+  Blindsight: Simț orb
+  Darkvision: Vedere în întuneric
+  Tremorsense: Simț seismic
+  Truesight: Vedere adevărată
+  Burrow: Săpare
+  Climb: Cățărare
+  Fly: Zbor
+  Swim: Înot
+  Crafting: Fabricare
+  Practicing a Profession: Exercitarea unei profesii
+  Recuperating: Refacere
+  Researching: Cercetare
+  Training: Antrenament
+  Tags: Etichete
+  Recharge X–Y: Reîncărcare X–Y
+  Recharge after a Short or Long Rest: Reîncărcare după o odihnă scurtă sau lungă
+  Alignment in the Multiverse: Alinierea în multivers
+  Celtic Deities: Zeități celtice
+  Greek Deities: Zeități grecești
+  Egyptian Deities: Zeități egiptene
+  Norse Deities: Zeități nordice
+  Cone: Con
+  Cube: Cub
+  Cylinder: Cilindru
+  Line: Linie
+  Sphere: Sferă
+  Abjuration: Abjurare
+  Conjuration: Conjurare
+  Divination: Divinație
+  Enchantment: Fermecare
+  Evocation: Evocare
+  Illusion: Iluzie
+  Necromancy: Necromanție
+  Transmutation: Transmutare
+  Cackle Fever: Febra hohotitoare
+  Sewer Plague: Ciuma canalelor
+  Sight Rot: Putrezirea vederii
+  Assassin’s Blood (Ingested): Sângele asasinului (Ingerat)
+  Burnt Othur Fumes (Inhaled): Fumuri de othur ars (Inhalat)
+  Crawler Mucus (Contact): Mucus de târâtor (Contact)
+  Drow Poison (Injury): Otravă de drow (Rănire)
+  Essence of Ether (Inhaled): Esență de eter (Inhalat)
+  Malice (Inhaled): Răutate (Inhalat)
+  Midnight Tears (Ingested): Lacrimi de miezul nopții (Ingerat)
+  Oil of Taggit (Contact): Ulei de taggit (Contact)
+  Pale Tincture (Ingested): Tinctură palidă (Ingerat)
+  Purple Worm Poison (Injury): Otravă de vierme purpuriu (Rănire)
+  Serpent Venom (Injury): Venin de șarpe (Rănire)
+  Torpor (Ingested): Toropeală (Ingerat)
+  Truth Serum (Ingested): Ser al adevărului (Ingerat)
+  Wyvern Poison (Injury): Otravă de wyvern (Rănire)
+  Collapsing Roof: Prăbușirea tavanului
+  Falling Net: Plasă în cădere
+  Fire-Breathing Statue: Statuie care suflă foc
+  Pits: Gropi
+  Simple Pit: Groapă simplă
+  Hidden Pit: Groapă ascunsă
+  Locking Pit: Groapă cu capac
+  Spiked Pit: Groapă cu țepi
+  Poison Darts: Darde otrăvite
+  Poison Needle: Ac otrăvit
+  Rolling Sphere: Sferă rostogolitoare
+  Sphere of Annihilation: Sferă a anihilării
+  Contact: Contact
+  Ingested: Ingerat
+  Inhaled: Inhalat
+  Injury: Rănire
+  Poisons: Otrăvuri
+  Sample Poisons: Exemple de otrăvuri
+  Ring Mail: Armură de inele
+  Chain Mail: Zale
+  Splint: Armură cu benzi
+  Plate: Armură de plăci
+  Don: Îmbrăcare
+  Doff: Dezbrăcare
+  Donning and Doffing Armor: Îmbrăcarea și dezbrăcarea armurii
+  The Celtic Pantheon: Panteonul celtic
+  The Greek Pantheon: Panteonul grec
+  The Egyptian Pantheon: Panteonul egiptean
+  The Norse Pantheon: Panteonul nordic
+  Attack Rolls: Aruncări de atac
+  Unseen Attackers and Targets: Atacatori și ținte nevăzute
+  Ranged Attacks: Atacuri la distanță
+  Melee Attacks: Atacuri corp la corp
+  Forced March: Marș forțat
+  Mounts and Vehicles: Animale de călărie și vehicule
+  Travel Pace: Ritm de călătorie
+  Dim light: Lumină slabă
+  Darkness: Întuneric
+  Neutral: Neutru
+  Neutral evil: Neutru rău
+  Ammunition: Muniție
+  Finesse: Finețe
+  Heavy: Grea
+  Light: Ușoară
+  Loading: Încărcare
+  Range: Rază de acțiune
+  Reach: Întindere
+  Special: Specială
+  Thrown: De aruncat
+  Two-Handed: Cu două mâini
+  Versatile: Versatilă
+  Improvised Weapons: Arme improvizate
+  Silvered Weapons: Arme argintate
+  Special Weapons: Arme speciale
+  Lance: Lance
+  Net: Plasă
+  Weapons: Arme
+  Adventuring Gear: Echipament de aventură
+  Alchemist’s Fire: Foc alchimic
+  Antitoxin: Antitoxină
+  Arcane Focus: Focar arcan
+  Ball Bearings: Bile de rulment
+  Block and Tackle: Scripete
+  Book: Carte
+  Caltrops: Ghimpi
+  Case, Crossbow Bolt: Tolbă pentru bolțuri
+  Case, Map or Scroll: Tub pentru hărți sau suluri
+  Chain: Lanț
+  Climber’s Kit: Echipament de alpinist
+  Component Pouch: Pungă cu componente
+  Crowbar: Levier
+  Druidic Focus: Focar druidic
+  Fishing Tackle: Unelte de pescuit
+  Healer’s Kit: Trusă de vindecător
+  Holy Symbol: Simbol sfânt
+  Holy Water: Apă sfințită
+  Hunting Trap: Capcană de vânătoare
+  Lantern, Bullseye: Felinar cu fascicul
+  Lantern, Hooded: Felinar cu capac
+  Lock: Lacăt
+  Magnifying Glass: Lupă
+  Manacles: Cătușe
+  Mess Kit: Set de masă
+  Poison, Basic: Otravă simplă
+  Potion of Healing: Poțiune de vindecare
+  Pouch: Pungă
+  Quiver: Tolbă
+  Ram, Portable: Berbec portabil
+  Rations: Rații
+  Rope: Frânghie
+  Scale, Merchant’s: Cântar de negustor
+  Spellbook: Carte de vrăji
+  Spyglass: Lunetă
+  Tent: Cort
+  Tinderbox: Cutie cu iască
+  Container Capacity: Capacitatea recipientelor
+  Equipment Packs: Pachete de echipament
+  Tools: Unelte
+  Artisan’s Tools: Unelte de meșteșugar
+  Disguise Kit: Trusă de deghizare
+  Forgery Kit: Trusă de falsificator
+  Gaming Set: Set de joc
+  Herbalism Kit: Trusă de ierbar
+  Musical Instrument: Instrument muzical
+  Navigator’s Tools: Unelte de navigator
+  Poisoner’s Kit: Trusă de otrăvitor
+  Thieves’ Tools: Unelte de hoț
+  Ability Score Increase: Creșterea valorilor caracteristicilor
+  Age: Vârstă
+  Alignment: Aliniere
+  Size: Dimensiune
+  Speed: Viteză
+  Languages: Limbi
+  Subraces: Subrase
+  Aberrations: Aberații
+  Beasts: Fiare
+  Celestials: Celeste
+  Constructs: Constructe
+  Dragons: Dragoni
+  Elementals: Elementari
+  Fey: Făpturi feerice
+  Fiends: Necurați
+  Giants: Uriași
+  Humanoids: Umanoizi
+  Monstrosities: Monstruozități
+  Oozes: Mâzgi
+  Plants: Plante
+  Undead: Morți-vii
 names:
   str: Forță
   str-mod: Forță

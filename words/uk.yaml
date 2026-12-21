@@ -229,6 +229,16 @@ fields:
   hit-die: кубик здоров'я
   spellcasting: прогресія заклинача
   unarmored-ac: КБ без броні
+  hands: руки
+  holds: місткість
+  ki-save-dc: СЛ ці
+  breath-save-dc: СЛ дихання
+  breath-d6: d6 дихання
+  infernal-legacy: інфернальна спадщина
+  infernal-rebuke: інфернальна догана
+  infernal-darkness: інфернальна темрява
+  bonus-cantrips: бонусні замовляння
+  bonus-spells: бонусні закляття
 words:
   unhurt: неушкоджений
   hurt: поранений
@@ -765,6 +775,231 @@ words:
   vehicles: транспорт
   vehicles (land): транспорт (наземний)
   vehicles (water): транспорт (водний)
+  lawful: законний
+  chaotic: хаотичний
+  good: добрий
+  evil: злий
+  Lawful good creatures can be counted on to do the right thing as expected by society. Gold dragons, paladins, and most dwarves are lawful good.: "На законно добрих істот можна покластися: вони чинять правильно, як того очікує суспільство. Золоті дракони, паладини та більшість дварфів законно добрі."
+  Neutral good folk do the best they can to help others according to their needs. Many celestials, some cloud giants, and most gnomes are neutral good.: Нейтрально добрі створіння роблять усе можливе, щоб допомогти іншим відповідно до їхніх потреб. Багато небожителів, деякі хмарні велетні та більшість гномів нейтрально добрі.
+  Chaotic good creatures act as their conscience directs, with little regard for what others expect. Copper dragons, many elves, and unicorns are chaotic good.: Хаотично добрі істоти діють так, як велить їхнє сумління, мало зважаючи на очікування інших. Мідні дракони, багато ельфів та єдинороги хаотично добрі.
+  Lawful neutral individuals act in accordance with law, tradition, or personal codes. Many monks and some wizards are lawful neutral.: Законно нейтральні особи діють відповідно до закону, традиції або особистих кодексів. Багато монахів і деякі маги законно нейтральні.
+  Neutral is the alignment of those who prefer to steer clear of moral questions and don't take sides, doing what seems best at the time. Lizardfolk, most druids, and many humans are neutral.: Нейтральний — це світогляд тих, хто воліє триматися осторонь моральних питань і не обирає сторони, роблячи те, що в цей момент здається найкращим. Ящеролюди, більшість друїдів і багато людей нейтральні.
+  Chaotic neutral creatures follow their whims, holding their personal freedom above all else. Many barbarians and rogues, and some bards, are chaotic neutral.: Хаотично нейтральні істоти йдуть за своїми забаганками, ставлячи особисту свободу понад усе. Багато варварів і шахраїв, а також деякі барди хаотично нейтральні.
+  Lawful evil creatures methodically take what they want, within the limits of a code of tradition, loyalty, or order. Devils, blue dragons, and hobgoblins are lawful evil.: Законно злі істоти методично беруть те, що хочуть, у межах кодексу традиції, вірності чи порядку. Диявол, сині дракони та гобгобліни законно злі.
+  Neutral evil is the alignment of those who do whatever they can get away with, without compassion or qualms. Many drow, some cloud giants, and goblins are neutral evil.: Нейтрально злий — це світогляд тих, хто робить усе, що сходить їм з рук, без співчуття й докорів сумління. Багато дроу, деякі хмарні велетні та гобліни нейтрально злі.
+  Chaotic evil creatures act with arbitrary violence, spurred by their greed, hatred, or bloodlust. Demons, red dragons, and orcs are chaotic evil.: Хаотично злі істоти діють із свавільним насильством, підштовхувані жадібністю, ненавистю чи жагою крові. Демони, червоні дракони та орки хаотично злі.
+  Attack: Атака
+  Cast a Spell: Накласти закляття
+  Dash: Ривок
+  Disengage: Відступ
+  Dodge: Ухилення
+  Help: Допомога
+  Hide: Сховатися
+  Ready: Підготуватися
+  Search: Пошук
+  Use an Object: Використати предмет
+  Acid: Кислотна
+  Bludgeoning: Дробильна
+  Cold: Холодна
+  Fire: Вогняна
+  Force: Силова
+  Lightning: Блискавична
+  Necrotic: Некротична
+  Piercing: Колюча
+  Poison: Отруйна
+  Psychic: Психічна
+  Radiant: Променева
+  Slashing: Рубана
+  Thunder: Звукова
+  Carrying Capacity: Вантажопідйомність
+  Push, Drag, or Lift: Штовхання, перетягування або піднімання
+  Size and Strength: Розмір і сила
+  Burglar’s Pack (16 gp): Набір зломщика (16 зм)
+  Diplomat’s Pack (39 gp): Набір дипломата (39 зм)
+  Dungeoneer’s Pack (12 gp): Набір підземельника (12 зм)
+  Entertainer’s Pack (40 gp): Набір артиста (40 зм)
+  Explorer’s Pack (10 gp): Набір дослідника (10 зм)
+  Priest’s Pack (19 gp): Набір жерця (19 зм)
+  Scholar’s Pack (40 gp): Набір науковця (40 зм)
+  Blindsight: Сліпий зір
+  Darkvision: Темний зір
+  Tremorsense: Відчуття вібрацій
+  Truesight: Істинний зір
+  Burrow: Риття
+  Climb: Лазіння
+  Fly: Політ
+  Swim: Плавання
+  Crafting: Виготовлення
+  Practicing a Profession: Практика професії
+  Recuperating: Відновлення сил
+  Researching: Дослідження
+  Training: Тренування
+  Tags: Теги
+  Recharge X–Y: Перезарядка X–Y
+  Recharge after a Short or Long Rest: Перезарядка після короткого або тривалого відпочинку
+  Alignment in the Multiverse: Світогляд у мультивсесвіті
+  Celtic Deities: Кельтські божества
+  Greek Deities: Грецькі божества
+  Egyptian Deities: Єгипетські божества
+  Norse Deities: Скандинавські божества
+  Cone: Конус
+  Cube: Куб
+  Cylinder: Циліндр
+  Line: Лінія
+  Sphere: Сфера
+  Abjuration: Абʼюрація
+  Conjuration: Виклик
+  Divination: Віщування
+  Enchantment: Зачарування
+  Evocation: Евокація
+  Illusion: Ілюзія
+  Necromancy: Некромантія
+  Transmutation: Трансмутація
+  Cackle Fever: Реготлива лихоманка
+  Sewer Plague: Каналізаційна чума
+  Sight Rot: Гниття зору
+  Assassin’s Blood (Ingested): Кров убивці (проковтування)
+  Burnt Othur Fumes (Inhaled): Випари спаленого отура (вдихання)
+  Crawler Mucus (Contact): Слиз повзуна (контакт)
+  Drow Poison (Injury): Отрута дроу (поранення)
+  Essence of Ether (Inhaled): Есенція ефіру (вдихання)
+  Malice (Inhaled): Злоба (вдихання)
+  Midnight Tears (Ingested): Опівнічні сльози (проковтування)
+  Oil of Taggit (Contact): Олія таґгіту (контакт)
+  Pale Tincture (Ingested): Бліда настоянка (проковтування)
+  Purple Worm Poison (Injury): Отрута пурпурового хробака (поранення)
+  Serpent Venom (Injury): Зміїна отрута (поранення)
+  Torpor (Ingested): Заціпеніння (проковтування)
+  Truth Serum (Ingested): Сироватка правди (проковтування)
+  Wyvern Poison (Injury): Отрута вівверна (поранення)
+  Collapsing Roof: Обвал даху
+  Falling Net: Падаюча сітка
+  Fire-Breathing Statue: Статуя, що дихає вогнем
+  Pits: Ями
+  Simple Pit: Проста яма
+  Hidden Pit: Прихована яма
+  Locking Pit: Яма, що замикається
+  Spiked Pit: Яма з шипами
+  Poison Darts: Отруйні дротики
+  Poison Needle: Отруйна голка
+  Rolling Sphere: Куля, що котиться
+  Sphere of Annihilation: Сфера знищення
+  Contact: Контакт
+  Ingested: Проковтування
+  Inhaled: Вдихання
+  Injury: Поранення
+  Poisons: Отрути
+  Sample Poisons: Приклади отрут
+  Ring Mail: Кільчастий панцир
+  Chain Mail: Кольчуга
+  Splint: Наборна броня
+  Plate: Латна броня
+  Don: Одягання
+  Doff: Знімання
+  Donning and Doffing Armor: Одягання та знімання броні
+  The Celtic Pantheon: Кельтський пантеон
+  The Greek Pantheon: Грецький пантеон
+  The Egyptian Pantheon: Єгипетський пантеон
+  The Norse Pantheon: Скандинавський пантеон
+  Attack Rolls: Кидки атаки
+  Unseen Attackers and Targets: Невидимі нападники та цілі
+  Ranged Attacks: Дистанційні атаки
+  Melee Attacks: Атаки в ближньому бою
+  Forced March: Форсований марш
+  Mounts and Vehicles: Верхові тварини та транспорт
+  Travel Pace: Темп подорожі
+  Dim light: Тьмяне світло
+  Darkness: Темрява
+  Neutral: Нейтральний
+  Neutral evil: Нейтрально злий
+  Ammunition: Боєприпаси
+  Finesse: Витонченість
+  Heavy: Важка
+  Light: Легка
+  Loading: Заряджання
+  Range: Дистанція
+  Reach: Досяжність
+  Special: Особлива
+  Thrown: Метальна
+  Two-Handed: Дворучна
+  Versatile: Універсальна
+  Improvised Weapons: Імпровізована зброя
+  Silvered Weapons: Посріблена зброя
+  Special Weapons: Особлива зброя
+  Lance: Піка
+  Net: Сітка
+  Weapons: Зброя
+  Adventuring Gear: Спорядження для пригод
+  Alchemist’s Fire: Вогонь алхіміка
+  Antitoxin: Антитоксин
+  Arcane Focus: Магічний фокус
+  Ball Bearings: Металеві кульки
+  Block and Tackle: Блок і поліспаст
+  Book: Книга
+  Caltrops: Шипи-перешкоди
+  Case, Crossbow Bolt: Футляр для арбалетних болтів
+  Case, Map or Scroll: Футляр для мап або сувоїв
+  Chain: Ланцюг
+  Climber’s Kit: Спорядження скелелаза
+  Component Pouch: Мішечок для компонентів
+  Crowbar: Лом
+  Druidic Focus: Друїдичний фокус
+  Fishing Tackle: Рибальське знаряддя
+  Healer’s Kit: Набір цілителя
+  Holy Symbol: Священний символ
+  Holy Water: Свята вода
+  Hunting Trap: Мисливська пастка
+  Lantern, Bullseye: Направлений ліхтар
+  Lantern, Hooded: Ліхтар із заслінкою
+  Lock: Замок
+  Magnifying Glass: Лупа
+  Manacles: Кайдани
+  Mess Kit: Похідний посуд
+  Poison, Basic: Отрута, звичайна
+  Potion of Healing: Зілля зцілення
+  Pouch: Сумка
+  Quiver: Сагайдак
+  Ram, Portable: Переносний таран
+  Rations: Пайки
+  Rope: Мотузка
+  Scale, Merchant’s: Торгові ваги
+  Spellbook: Книга заклять
+  Spyglass: Підзорна труба
+  Tent: Намет
+  Tinderbox: Трут і кресало
+  Container Capacity: Місткість контейнерів
+  Equipment Packs: Набори спорядження
+  Tools: Інструменти
+  Artisan’s Tools: Інструменти ремісника
+  Disguise Kit: Набір для маскування
+  Forgery Kit: Набір фальсифікатора
+  Gaming Set: Ігровий набір
+  Herbalism Kit: Набір травника
+  Musical Instrument: Музичний інструмент
+  Navigator’s Tools: Інструменти навігатора
+  Poisoner’s Kit: Набір отруйника
+  Thieves’ Tools: Злодійське приладдя
+  Ability Score Increase: Збільшення характеристик
+  Age: Вік
+  Alignment: Світогляд
+  Size: Розмір
+  Speed: Швидкість
+  Languages: Мови
+  Subraces: Підраси
+  Aberrations: Аберації
+  Beasts: Звірі
+  Celestials: Небожителі
+  Constructs: Конструкти
+  Dragons: Дракони
+  Elementals: Елементалі
+  Fey: Феї
+  Fiends: Нечисть
+  Giants: Велетні
+  Humanoids: Гуманоїди
+  Monstrosities: Потвори
+  Oozes: Слизи
+  Plants: Рослини
+  Undead: Нежить
 names:
   str: Сила
   str-mod: Сила

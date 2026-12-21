@@ -229,6 +229,16 @@ fields:
   hit-die: can zarı
   spellcasting: büyü yapma ilerlemesi
   unarmored-ac: zırhsız ZS
+  hands: eller
+  holds: kapasite
+  ki-save-dc: ki kurtarma zorluğu
+  breath-save-dc: nefes kurtarma zorluğu
+  breath-d6: nefes d6
+  infernal-legacy: cehennemi miras
+  infernal-rebuke: cehennemi azar
+  infernal-darkness: cehennemi karanlık
+  bonus-cantrips: bonus küçük büyüler
+  bonus-spells: bonus büyüler
 words:
   unhurt: sağlam
   hurt: yaralı
@@ -765,6 +775,231 @@ words:
   vehicles: araçlar
   vehicles (land): araçlar (kara)
   vehicles (water): araçlar (su)
+  lawful: yasal
+  chaotic: kaotik
+  good: iyi
+  evil: kötü
+  Lawful good creatures can be counted on to do the right thing as expected by society. Gold dragons, paladins, and most dwarves are lawful good.: Yasal iyi yaratıkların toplumun beklediği şekilde doğru olanı yapacağına güvenilebilir. Altın ejderhalar, paladinler ve çoğu cüce yasal iyidir.
+  Neutral good folk do the best they can to help others according to their needs. Many celestials, some cloud giants, and most gnomes are neutral good.: Tarafsız iyi kişiler, başkalarına ihtiyaçlarına göre yardım etmek için ellerinden gelenin en iyisini yapar. Birçok göksel, bazı bulut devleri ve çoğu gnom tarafsız iyidir.
+  Chaotic good creatures act as their conscience directs, with little regard for what others expect. Copper dragons, many elves, and unicorns are chaotic good.: Kaotik iyi yaratıklar, başkalarının beklentilerini pek umursamadan vicdanlarının yönlendirdiği gibi davranır. Bakır ejderhalar, birçok elf ve tek boynuzlu atlar kaotik iyidir.
+  Lawful neutral individuals act in accordance with law, tradition, or personal codes. Many monks and some wizards are lawful neutral.: Yasal tarafsız bireyler yasaya, geleneğe veya kişisel kurallara uygun davranır. Birçok keşiş ve bazı sihirbazlar yasal tarafsızdır.
+  Neutral is the alignment of those who prefer to steer clear of moral questions and don't take sides, doing what seems best at the time. Lizardfolk, most druids, and many humans are neutral.: Tarafsız, ahlaki sorulardan uzak durmayı tercih eden, taraf tutmayan ve o an en iyi görüneni yapanların hizalanmasıdır. Kertenkele halkı, çoğu druid ve birçok insan tarafsızdır.
+  Chaotic neutral creatures follow their whims, holding their personal freedom above all else. Many barbarians and rogues, and some bards, are chaotic neutral.: Kaotik tarafsız yaratıklar kişisel özgürlüklerini her şeyin üstünde tutarak heveslerinin peşinden gider. Birçok barbar ve haydut ile bazı ozanlar kaotik tarafsızdır.
+  Lawful evil creatures methodically take what they want, within the limits of a code of tradition, loyalty, or order. Devils, blue dragons, and hobgoblins are lawful evil.: Yasal kötü yaratıklar, bir gelenek, sadakat veya düzen kuralının sınırları içinde istediklerini sistemli biçimde alır. Şeytanlar, mavi ejderhalar ve hobgoblinler yasal kötüdür.
+  Neutral evil is the alignment of those who do whatever they can get away with, without compassion or qualms. Many drow, some cloud giants, and goblins are neutral evil.: Tarafsız kötü, merhamet ve vicdan azabı duymadan yanına kâr kalacak her şeyi yapanların hizalanmasıdır. Birçok drow, bazı bulut devleri ve goblinler tarafsız kötüdür.
+  Chaotic evil creatures act with arbitrary violence, spurred by their greed, hatred, or bloodlust. Demons, red dragons, and orcs are chaotic evil.: Kaotik kötü yaratıklar, açgözlülük, nefret veya kan hırsıyla körüklenen keyfi bir şiddetle davranır. Demonlar, kırmızı ejderhalar ve orklar kaotik kötüdür.
+  Attack: Saldırı
+  Cast a Spell: Büyü Yap
+  Dash: Koşu
+  Disengage: Geri Çekilme
+  Dodge: Kaçınma
+  Help: Yardım
+  Hide: Saklanma
+  Ready: Hazırlık
+  Search: Arama
+  Use an Object: Nesne Kullanma
+  Acid: Asit
+  Bludgeoning: Ezici
+  Cold: Soğuk
+  Fire: Ateş
+  Force: Kuvvet
+  Lightning: Yıldırım
+  Necrotic: Nekrotik
+  Piercing: Delici
+  Poison: Zehir
+  Psychic: Psişik
+  Radiant: Işıltılı
+  Slashing: Kesici
+  Thunder: Gök Gürültüsü
+  Carrying Capacity: Taşıma Kapasitesi
+  Push, Drag, or Lift: İtme, Sürükleme veya Kaldırma
+  Size and Strength: Boyut ve Güç
+  Burglar’s Pack (16 gp): Hırsız Paketi (16 al)
+  Diplomat’s Pack (39 gp): Diplomat Paketi (39 al)
+  Dungeoneer’s Pack (12 gp): Zindan Kâşifi Paketi (12 al)
+  Entertainer’s Pack (40 gp): Sanatçı Paketi (40 al)
+  Explorer’s Pack (10 gp): Kâşif Paketi (10 al)
+  Priest’s Pack (19 gp): Rahip Paketi (19 al)
+  Scholar’s Pack (40 gp): Âlim Paketi (40 al)
+  Blindsight: Kör Görüş
+  Darkvision: Karanlık Görüş
+  Tremorsense: Titreşim Algısı
+  Truesight: Gerçek Görüş
+  Burrow: Kazmak
+  Climb: Tırmanmak
+  Fly: Uçmak
+  Swim: Yüzmek
+  Crafting: Üretim
+  Practicing a Profession: Meslek Yapma
+  Recuperating: İyileşme
+  Researching: Araştırma Yapma
+  Training: Eğitim
+  Tags: Etiketler
+  Recharge X–Y: Yenilenme X–Y
+  Recharge after a Short or Long Rest: Kısa veya Uzun Dinlenmeden Sonra Yenilenme
+  Alignment in the Multiverse: Çoklu Evrende Hizalanma
+  Celtic Deities: Kelt Tanrıları
+  Greek Deities: Yunan Tanrıları
+  Egyptian Deities: Mısır Tanrıları
+  Norse Deities: İskandinav Tanrıları
+  Cone: Koni
+  Cube: Küp
+  Cylinder: Silindir
+  Line: Çizgi
+  Sphere: Küre
+  Abjuration: Abjürasyon
+  Conjuration: Konjürasyon
+  Divination: Kehanet
+  Enchantment: Efsunlama
+  Evocation: Evokasyon
+  Illusion: İllüzyon
+  Necromancy: Nekromansi
+  Transmutation: Dönüşüm
+  Cackle Fever: Kahkaha Ateşi
+  Sewer Plague: Lağım Vebası
+  Sight Rot: Görme Çürümesi
+  Assassin’s Blood (Ingested): Suikastçı Kanı (Yutulan)
+  Burnt Othur Fumes (Inhaled): Yanmış Othur Dumanı (Solunan)
+  Crawler Mucus (Contact): Sürüngen Mukusu (Temas)
+  Drow Poison (Injury): Drow Zehri (Yara)
+  Essence of Ether (Inhaled): Eter Özü (Solunan)
+  Malice (Inhaled): Kötülük (Solunan)
+  Midnight Tears (Ingested): Gece Yarısı Gözyaşları (Yutulan)
+  Oil of Taggit (Contact): Taggit Yağı (Temas)
+  Pale Tincture (Ingested): Soluk Tentür (Yutulan)
+  Purple Worm Poison (Injury): Mor Solucan Zehri (Yara)
+  Serpent Venom (Injury): Yılan Zehri (Yara)
+  Torpor (Ingested): Uyuşukluk (Yutulan)
+  Truth Serum (Ingested): Hakikat Serumu (Yutulan)
+  Wyvern Poison (Injury): Wyvern Zehri (Yara)
+  Collapsing Roof: Çöken Tavan
+  Falling Net: Düşen Ağ
+  Fire-Breathing Statue: Ateş Püsküren Heykel
+  Pits: Çukurlar
+  Simple Pit: Basit Çukur
+  Hidden Pit: Gizli Çukur
+  Locking Pit: Kilitlenen Çukur
+  Spiked Pit: Şişli Çukur
+  Poison Darts: Zehirli Dartlar
+  Poison Needle: Zehirli İğne
+  Rolling Sphere: Yuvarlanan Küre
+  Sphere of Annihilation: Yok Oluş Küresi
+  Contact: Temas
+  Ingested: Yutulan
+  Inhaled: Solunan
+  Injury: Yara
+  Poisons: Zehirler
+  Sample Poisons: Örnek Zehirler
+  Ring Mail: Halkalı Zırh
+  Chain Mail: Zincir Zırh
+  Splint: Şeritli Zırh
+  Plate: Plaka Zırh
+  Don: Giymek
+  Doff: Çıkarmak
+  Donning and Doffing Armor: Zırh Giyme ve Çıkarma
+  The Celtic Pantheon: Kelt Panteonu
+  The Greek Pantheon: Yunan Panteonu
+  The Egyptian Pantheon: Mısır Panteonu
+  The Norse Pantheon: İskandinav Panteonu
+  Attack Rolls: Saldırı Atışları
+  Unseen Attackers and Targets: Görülemeyen Saldırganlar ve Hedefler
+  Ranged Attacks: Menzilli Saldırılar
+  Melee Attacks: Yakın Dövüş Saldırıları
+  Forced March: Zorunlu Yürüyüş
+  Mounts and Vehicles: Binekler ve Araçlar
+  Travel Pace: Yolculuk Hızı
+  Dim light: Loş ışık
+  Darkness: Karanlık
+  Neutral: Tarafsız
+  Neutral evil: Tarafsız kötü
+  Ammunition: Mühimmat
+  Finesse: İncelik
+  Heavy: Ağır
+  Light: Hafif
+  Loading: Doldurma
+  Range: Menzil
+  Reach: Erim
+  Special: Özel
+  Thrown: Fırlatma
+  Two-Handed: İki Elli
+  Versatile: Çok Yönlü
+  Improvised Weapons: Doğaçlama Silahlar
+  Silvered Weapons: Gümüş Kaplı Silahlar
+  Special Weapons: Özel Silahlar
+  Lance: Süvari Mızrağı
+  Net: Ağ
+  Weapons: Silahlar
+  Adventuring Gear: Macera Ekipmanı
+  Alchemist’s Fire: Simyacı Ateşi
+  Antitoxin: Panzehir
+  Arcane Focus: Arkan Odak
+  Ball Bearings: Bilyeler
+  Block and Tackle: Makara ve Palanga
+  Book: Kitap
+  Caltrops: Çivi Topları
+  Case, Crossbow Bolt: Kılıf, Arbalet Oku
+  Case, Map or Scroll: Kılıf, Harita veya Parşömen
+  Chain: Zincir
+  Climber’s Kit: Tırmanıcı Seti
+  Component Pouch: Bileşen Kesesi
+  Crowbar: Levye
+  Druidic Focus: Druid Odağı
+  Fishing Tackle: Balık Takımı
+  Healer’s Kit: Şifacı Seti
+  Holy Symbol: Kutsal Sembol
+  Holy Water: Kutsal Su
+  Hunting Trap: Av Tuzağı
+  Lantern, Bullseye: Mercekli Fener
+  Lantern, Hooded: Kapaklı Fener
+  Lock: Kilit
+  Magnifying Glass: Büyüteç
+  Manacles: Kelepçe
+  Mess Kit: Yemek Takımı
+  Poison, Basic: Zehir, Temel
+  Potion of Healing: Şifa İksiri
+  Pouch: Kese
+  Quiver: Okluk
+  Ram, Portable: Taşınabilir Koç Başı
+  Rations: Erzak
+  Rope: İp
+  Scale, Merchant’s: Tüccar Terazisi
+  Spellbook: Büyü Kitabı
+  Spyglass: Dürbün
+  Tent: Çadır
+  Tinderbox: Çakmak Kutusu
+  Container Capacity: Kap Kapasitesi
+  Equipment Packs: Ekipman Paketleri
+  Tools: Aletler
+  Artisan’s Tools: Zanaatkâr Aletleri
+  Disguise Kit: Kılık Değiştirme Seti
+  Forgery Kit: Sahtecilik Seti
+  Gaming Set: Oyun Seti
+  Herbalism Kit: Bitkibilim Seti
+  Musical Instrument: Müzik Aleti
+  Navigator’s Tools: Seyrüsefer Aletleri
+  Poisoner’s Kit: Zehirci Seti
+  Thieves’ Tools: Hırsız Aletleri
+  Ability Score Increase: Yetenek Puanı Artışı
+  Age: Yaş
+  Alignment: Hizalanma
+  Size: Boyut
+  Speed: Hız
+  Languages: Diller
+  Subraces: Alt Irklar
+  Aberrations: Sapkınlıklar
+  Beasts: Hayvanlar
+  Celestials: Gökseller
+  Constructs: Yapaylar
+  Dragons: Ejderhalar
+  Elementals: Elementler
+  Fey: Periler
+  Fiends: Cehennem Yaratıkları
+  Giants: Devler
+  Humanoids: İnsansılar
+  Monstrosities: Canavarlar
+  Oozes: Çamurlar
+  Plants: Bitkiler
+  Undead: Ölümsüzler
 names:
   str: Güç
   str-mod: Güç

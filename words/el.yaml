@@ -229,6 +229,16 @@ fields:
   hit-die: ζάρι ζωής
   spellcasting: ρίψη ξορκιών
   unarmored-ac: ΚΠ χωρίς πανοπλία
+  hands: χέρια
+  holds: χωρητικότητα
+  ki-save-dc: ΒΔ κι
+  breath-save-dc: ΒΔ πνοής
+  breath-d6: d6 πνοής
+  infernal-legacy: διαβολική κληρονομιά
+  infernal-rebuke: διαβολική επίπληξη
+  infernal-darkness: διαβολικό σκοτάδι
+  bonus-cantrips: επιπλέον μικροξόρκια
+  bonus-spells: επιπλέον γνωστά ξόρκια
 words:
   unhurt: χωρίς τραύματα
   hurt: τραυματίστηκε
@@ -765,6 +775,231 @@ words:
   vehicles: οχήματα
   vehicles (land): οχήματα (χερσαία)
   vehicles (water): οχήματα (υδάτινα)
+  lawful: νόμιμος
+  chaotic: χαοτικός
+  good: αγαθός
+  evil: κακός
+  Lawful good creatures can be counted on to do the right thing as expected by society. Gold dragons, paladins, and most dwarves are lawful good.: Στα νόμιμα αγαθά πλάσματα μπορεί κανείς να βασιστεί ότι θα κάνουν το σωστό, όπως το περιμένει η κοινωνία. Οι χρυσοί δράκοι, οι παλαντίνοι και οι περισσότεροι νάνοι είναι νόμιμοι αγαθοί.
+  Neutral good folk do the best they can to help others according to their needs. Many celestials, some cloud giants, and most gnomes are neutral good.: Οι ουδέτεροι αγαθοί κάνουν ό,τι μπορούν για να βοηθήσουν τους άλλους σύμφωνα με τις ανάγκες τους. Πολλά ουράνια, μερικοί γίγαντες των νεφών και οι περισσότεροι γνώμοι είναι ουδέτεροι αγαθοί.
+  Chaotic good creatures act as their conscience directs, with little regard for what others expect. Copper dragons, many elves, and unicorns are chaotic good.: Τα χαοτικά αγαθά πλάσματα ενεργούν όπως τους υπαγορεύει η συνείδησή τους, χωρίς να δίνουν σημασία σε όσα περιμένουν οι άλλοι. Οι χάλκινοι δράκοι, πολλά ξωτικά και οι μονόκεροι είναι χαοτικοί αγαθοί.
+  Lawful neutral individuals act in accordance with law, tradition, or personal codes. Many monks and some wizards are lawful neutral.: Οι νόμιμοι ουδέτεροι ενεργούν σύμφωνα με τον νόμο, την παράδοση ή προσωπικούς κώδικες. Πολλοί μοναχοί και μερικοί μάγοι είναι νόμιμοι ουδέτεροι.
+  Neutral is the alignment of those who prefer to steer clear of moral questions and don't take sides, doing what seems best at the time. Lizardfolk, most druids, and many humans are neutral.: Ουδέτερη είναι η ευθυγράμμιση εκείνων που προτιμούν να αποφεύγουν τα ηθικά ζητήματα και δεν παίρνουν θέση, κάνοντας ό,τι φαίνεται καλύτερο εκείνη τη στιγμή. Οι σαυρανθρωποι, οι περισσότεροι δρυίδες και πολλοί άνθρωποι είναι ουδέτεροι.
+  Chaotic neutral creatures follow their whims, holding their personal freedom above all else. Many barbarians and rogues, and some bards, are chaotic neutral.: Τα χαοτικά ουδέτερα πλάσματα ακολουθούν τις ιδιοτροπίες τους και θέτουν την προσωπική τους ελευθερία πάνω από όλα. Πολλοί βάρβαροι και απατεώνες, και μερικοί βάρδοι, είναι χαοτικοί ουδέτεροι.
+  Lawful evil creatures methodically take what they want, within the limits of a code of tradition, loyalty, or order. Devils, blue dragons, and hobgoblins are lawful evil.: Τα νόμιμα κακά πλάσματα παίρνουν μεθοδικά ό,τι θέλουν, μέσα στα όρια ενός κώδικα παράδοσης, πίστης ή τάξης. Οι διάβολοι, οι μπλε δράκοι και οι χομπγκόμπλιν είναι νόμιμοι κακοί.
+  Neutral evil is the alignment of those who do whatever they can get away with, without compassion or qualms. Many drow, some cloud giants, and goblins are neutral evil.: Ουδέτερη κακή είναι η ευθυγράμμιση εκείνων που κάνουν ό,τι μπορούν να κάνουν ατιμώρητοι, χωρίς συμπόνια ή ενδοιασμούς. Πολλοί ντρόου, μερικοί γίγαντες των νεφών και τα γκόμπλιν είναι ουδέτεροι κακοί.
+  Chaotic evil creatures act with arbitrary violence, spurred by their greed, hatred, or bloodlust. Demons, red dragons, and orcs are chaotic evil.: Τα χαοτικά κακά πλάσματα ενεργούν με αυθαίρετη βία, παρακινούμενα από τη φιλαργυρία, το μίσος ή τη δίψα για αίμα. Οι δαίμονες, οι κόκκινοι δράκοι και τα ορκ είναι χαοτικοί κακοί.
+  Attack: Επίθεση
+  Cast a Spell: Ρίψη ξορκιού
+  Dash: Τρέξιμο
+  Disengage: Αποδέσμευση
+  Dodge: Αποφυγή
+  Help: Βοήθεια
+  Hide: Απόκρυψη
+  Ready: Ετοιμασία
+  Search: Αναζήτηση
+  Use an Object: Χρήση αντικειμένου
+  Acid: Οξύ
+  Bludgeoning: Κρουστικό
+  Cold: Ψύχος
+  Fire: Φωτιά
+  Force: Δύναμη
+  Lightning: Κεραυνός
+  Necrotic: Νεκρωτικό
+  Piercing: Διατρητικό
+  Poison: Δηλητήριο
+  Psychic: Ψυχικό
+  Radiant: Ακτινοβόλο
+  Slashing: Κοπτικό
+  Thunder: Βροντή
+  Carrying Capacity: Ικανότητα μεταφοράς
+  Push, Drag, or Lift: Ώθηση, έλξη ή ανύψωση
+  Size and Strength: Μέγεθος και δύναμη
+  Burglar’s Pack (16 gp): Πακέτο διαρρήκτη (16 χρ)
+  Diplomat’s Pack (39 gp): Πακέτο διπλωμάτη (39 χρ)
+  Dungeoneer’s Pack (12 gp): Πακέτο εξερευνητή μπουντρουμιών (12 χρ)
+  Entertainer’s Pack (40 gp): Πακέτο ψυχαγωγού (40 χρ)
+  Explorer’s Pack (10 gp): Πακέτο εξερευνητή (10 χρ)
+  Priest’s Pack (19 gp): Πακέτο ιερέα (19 χρ)
+  Scholar’s Pack (40 gp): Πακέτο λόγιου (40 χρ)
+  Blindsight: Τυφλή όραση
+  Darkvision: Νυχτερινή όραση
+  Tremorsense: Αίσθηση δονήσεων
+  Truesight: Αληθινή όραση
+  Burrow: Σκάψιμο
+  Climb: Αναρρίχηση
+  Fly: Πτήση
+  Swim: Κολύμπι
+  Crafting: Κατασκευή αντικειμένων
+  Practicing a Profession: Άσκηση επαγγέλματος
+  Recuperating: Ανάρρωση
+  Researching: Έρευνα
+  Training: Εκπαίδευση
+  Tags: Ετικέτες
+  Recharge X–Y: Επαναφόρτιση X–Y
+  Recharge after a Short or Long Rest: Επαναφόρτιση μετά από σύντομη ή μακρά ανάπαυση
+  Alignment in the Multiverse: Η ευθυγράμμιση στο πολυσύμπαν
+  Celtic Deities: Κελτικές θεότητες
+  Greek Deities: Ελληνικές θεότητες
+  Egyptian Deities: Αιγυπτιακές θεότητες
+  Norse Deities: Σκανδιναβικές θεότητες
+  Cone: Κώνος
+  Cube: Κύβος
+  Cylinder: Κύλινδρος
+  Line: Γραμμή
+  Sphere: Σφαίρα
+  Abjuration: Αποκήρυξη
+  Conjuration: Κλήση
+  Divination: Μαντεία
+  Enchantment: Γοητεία
+  Evocation: Επίκληση
+  Illusion: Ψευδαίσθηση
+  Necromancy: Νεκρομαντεία
+  Transmutation: Μεταμόρφωση
+  Cackle Fever: Πυρετός του γελάκου
+  Sewer Plague: Πανούκλα των υπονόμων
+  Sight Rot: Σήψη της όρασης
+  Assassin’s Blood (Ingested): Αίμα δολοφόνου (Κατάποση)
+  Burnt Othur Fumes (Inhaled): Αναθυμιάσεις καμένου όθουρ (Εισπνοή)
+  Crawler Mucus (Contact): Βλέννα ερπόμενου (Επαφή)
+  Drow Poison (Injury): Δηλητήριο ντρόου (Τραυματισμός)
+  Essence of Ether (Inhaled): Ουσία αιθέρα (Εισπνοή)
+  Malice (Inhaled): Κακία (Εισπνοή)
+  Midnight Tears (Ingested): Δάκρυα του μεσονυκτίου (Κατάποση)
+  Oil of Taggit (Contact): Λάδι τάγκιτ (Επαφή)
+  Pale Tincture (Ingested): Ωχρή βαφή (Κατάποση)
+  Purple Worm Poison (Injury): Δηλητήριο μωβ σκουληκιού (Τραυματισμός)
+  Serpent Venom (Injury): Δηλητήριο φιδιού (Τραυματισμός)
+  Torpor (Ingested): Νάρκη (Κατάποση)
+  Truth Serum (Ingested): Ορός της αλήθειας (Κατάποση)
+  Wyvern Poison (Injury): Δηλητήριο γουάιβερν (Τραυματισμός)
+  Collapsing Roof: Κατάρρευση οροφής
+  Falling Net: Πεσμένο δίχτυ
+  Fire-Breathing Statue: Άγαλμα που πνέει φωτιά
+  Pits: Λάκκοι
+  Simple Pit: Απλός λάκκος
+  Hidden Pit: Κρυφός λάκκος
+  Locking Pit: Λάκκος με κλείσιμο
+  Spiked Pit: Λάκκος με καρφιά
+  Poison Darts: Δηλητηριασμένα βελάκια
+  Poison Needle: Δηλητηριασμένη βελόνα
+  Rolling Sphere: Κυλιόμενη σφαίρα
+  Sphere of Annihilation: Σφαίρα εκμηδένισης
+  Contact: Επαφή
+  Ingested: Κατάποση
+  Inhaled: Εισπνοή
+  Injury: Τραυματισμός
+  Poisons: Δηλητήρια
+  Sample Poisons: Δείγματα δηλητηρίων
+  Ring Mail: Δακτυλιωτή πανοπλία
+  Chain Mail: Αλυσιδωτή πανοπλία
+  Splint: Πανοπλία με λωρίδες
+  Plate: Ολόσωμη πανοπλία
+  Don: Φόρεμα
+  Doff: Βγάλσιμο
+  Donning and Doffing Armor: Φόρεμα και βγάλσιμο πανοπλίας
+  The Celtic Pantheon: Το κελτικό πάνθεον
+  The Greek Pantheon: Το ελληνικό πάνθεον
+  The Egyptian Pantheon: Το αιγυπτιακό πάνθεον
+  The Norse Pantheon: Το σκανδιναβικό πάνθεον
+  Attack Rolls: Ρίψεις επίθεσης
+  Unseen Attackers and Targets: Αόρατοι επιτιθέμενοι και στόχοι
+  Ranged Attacks: Επιθέσεις από απόσταση
+  Melee Attacks: Επιθέσεις σώμα με σώμα
+  Forced March: Εξαναγκασμένη πορεία
+  Mounts and Vehicles: Ίπποι και οχήματα
+  Travel Pace: Ρυθμός ταξιδιού
+  Dim light: Αμυδρό φως
+  Darkness: Σκοτάδι
+  Neutral: Ουδέτερος
+  Neutral evil: Ουδέτερος κακός
+  Ammunition: Πυρομαχικά
+  Finesse: Λεπτότητα
+  Heavy: Βαρύ
+  Light: Ελαφρύ
+  Loading: Γέμισμα
+  Range: Εμβέλεια
+  Reach: Απόσταση επαφής
+  Special: Ειδικό
+  Thrown: Ριπτόμενο
+  Two-Handed: Δίχειρο
+  Versatile: Ευέλικτο
+  Improvised Weapons: Αυτοσχέδια όπλα
+  Silvered Weapons: Επαργυρωμένα όπλα
+  Special Weapons: Ειδικά όπλα
+  Lance: Λόγχη ιππέα
+  Net: Δίχτυ
+  Weapons: Όπλα
+  Adventuring Gear: Εξοπλισμός περιπέτειας
+  Alchemist’s Fire: Φωτιά αλχημιστή
+  Antitoxin: Αντιτοξίνη
+  Arcane Focus: Αρκάνα εστία
+  Ball Bearings: Ρουλεμάν
+  Block and Tackle: Τροχαλία και παλάγκο
+  Book: Βιβλίο
+  Caltrops: Τρίβολοι
+  Case, Crossbow Bolt: Θήκη για βέλη βαλλίστρας
+  Case, Map or Scroll: Θήκη για χάρτη ή πάπυρο
+  Chain: Αλυσίδα
+  Climber’s Kit: Κιτ ορειβάτη
+  Component Pouch: Πουγκί συστατικών
+  Crowbar: Λοστός
+  Druidic Focus: Δρυιδική εστία
+  Fishing Tackle: Εξοπλισμός ψαρέματος
+  Healer’s Kit: Κιτ θεραπευτή
+  Holy Symbol: Ιερό σύμβολο
+  Holy Water: Αγιασμός
+  Hunting Trap: Παγίδα κυνηγιού
+  Lantern, Bullseye: Φανάρι με εστιασμένη δέσμη
+  Lantern, Hooded: Φανάρι με κάλυμμα
+  Lock: Κλειδαριά
+  Magnifying Glass: Μεγεθυντικός φακός
+  Manacles: Χειροπέδες
+  Mess Kit: Σκεύη φαγητού
+  Poison, Basic: Δηλητήριο, βασικό
+  Potion of Healing: Φίλτρο θεραπείας
+  Pouch: Πουγκί
+  Quiver: Φαρέτρα
+  Ram, Portable: Κριός, φορητός
+  Rations: Μερίδες τροφής
+  Rope: Σχοινί
+  Scale, Merchant’s: Ζυγαριά εμπόρου
+  Spellbook: Βιβλίο ξορκιών
+  Spyglass: Τηλεσκόπιο
+  Tent: Σκηνή
+  Tinderbox: Προσάναμμα
+  Container Capacity: Χωρητικότητα δοχείων
+  Equipment Packs: Πακέτα εξοπλισμού
+  Tools: Εργαλεία
+  Artisan’s Tools: Εργαλεία τεχνίτη
+  Disguise Kit: Κιτ μεταμφίεσης
+  Forgery Kit: Κιτ πλαστογραφίας
+  Gaming Set: Σετ παιχνιδιού
+  Herbalism Kit: Κιτ βοτανολογίας
+  Musical Instrument: Μουσικό όργανο
+  Navigator’s Tools: Εργαλεία πλοηγού
+  Poisoner’s Kit: Κιτ δηλητηριαστή
+  Thieves’ Tools: Εργαλεία κλεφτών
+  Ability Score Increase: Αύξηση βαθμολογίας ικανότητας
+  Age: Ηλικία
+  Alignment: Ευθυγράμμιση
+  Size: Μέγεθος
+  Speed: Ταχύτητα
+  Languages: Γλώσσες
+  Subraces: Υποφυλές
+  Aberrations: Αλλοιώσεις
+  Beasts: Θηρία
+  Celestials: Ουράνια
+  Constructs: Κατασκευάσματα
+  Dragons: Δράκοι
+  Elementals: Στοιχειακά
+  Fey: Νεράιδες
+  Fiends: Δαιμόνια
+  Giants: Γίγαντες
+  Humanoids: Ανθρωποειδή
+  Monstrosities: Τερατουργήματα
+  Oozes: Βλέννες
+  Plants: Φυτά
+  Undead: Νεκροζώντανοι
 names:
   str: Δύναμη
   str-mod: Δύναμη

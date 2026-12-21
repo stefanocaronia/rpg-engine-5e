@@ -229,6 +229,16 @@ fields:
   hit-die: 생명 주사위
   spellcasting: 주문 시전
   unarmored-ac: 비무장 AC
+  hands: 손
+  holds: 수용량
+  ki-save-dc: 기 내성 DC
+  breath-save-dc: 숨결 내성 DC
+  breath-d6: 숨결 d6
+  infernal-legacy: 지옥의 유산
+  infernal-rebuke: 지옥의 질책
+  infernal-darkness: 지옥의 어둠
+  bonus-cantrips: 보너스 캔트립
+  bonus-spells: 보너스 알고 있는 주문
 words:
   unhurt: 멀쩡함
   hurt: 부상
@@ -765,6 +775,231 @@ words:
   vehicles: 탈것
   vehicles (land): 탈것 (육상)
   vehicles (water): 탈것 (수상)
+  lawful: 질서
+  chaotic: 혼돈
+  good: 선
+  evil: 악
+  Lawful good creatures can be counted on to do the right thing as expected by society. Gold dragons, paladins, and most dwarves are lawful good.: 질서 선 생물은 사회가 기대하는 올바른 일을 하리라 믿을 수 있습니다. 황금 용, 팔라딘, 대부분의 드워프는 질서 선입니다.
+  Neutral good folk do the best they can to help others according to their needs. Many celestials, some cloud giants, and most gnomes are neutral good.: 중립 선 존재는 다른 이들의 필요에 따라 최선을 다해 도우려 합니다. 많은 천상체, 일부 구름 거인, 대부분의 노움은 중립 선입니다.
+  Chaotic good creatures act as their conscience directs, with little regard for what others expect. Copper dragons, many elves, and unicorns are chaotic good.: 혼돈 선 생물은 남들의 기대에는 거의 신경 쓰지 않고 양심이 이끄는 대로 행동합니다. 구리 용, 많은 엘프, 유니콘은 혼돈 선입니다.
+  Lawful neutral individuals act in accordance with law, tradition, or personal codes. Many monks and some wizards are lawful neutral.: 질서 중립 개인은 법, 전통 또는 개인의 규율에 따라 행동합니다. 많은 몽크와 일부 위저드는 질서 중립입니다.
+  Neutral is the alignment of those who prefer to steer clear of moral questions and don't take sides, doing what seems best at the time. Lizardfolk, most druids, and many humans are neutral.: 중립은 도덕적 문제를 멀리하고 어느 편도 들지 않으며 그때그때 최선으로 보이는 일을 하는 이들의 성향입니다. 리자드포크, 대부분의 드루이드, 많은 인간은 중립입니다.
+  Chaotic neutral creatures follow their whims, holding their personal freedom above all else. Many barbarians and rogues, and some bards, are chaotic neutral.: 혼돈 중립 생물은 변덕을 따르며 개인의 자유를 무엇보다 소중히 여깁니다. 많은 바바리안과 로그, 일부 바드는 혼돈 중립입니다.
+  Lawful evil creatures methodically take what they want, within the limits of a code of tradition, loyalty, or order. Devils, blue dragons, and hobgoblins are lawful evil.: 질서 악 생물은 전통, 충성 또는 질서의 규율이 허용하는 한도 안에서 원하는 것을 체계적으로 빼앗습니다. 데빌, 청색 용, 홉고블린은 질서 악입니다.
+  Neutral evil is the alignment of those who do whatever they can get away with, without compassion or qualms. Many drow, some cloud giants, and goblins are neutral evil.: 중립 악은 연민이나 거리낌 없이 빠져나갈 수 있는 일이라면 무엇이든 하는 이들의 성향입니다. 많은 드로우, 일부 구름 거인, 고블린은 중립 악입니다.
+  Chaotic evil creatures act with arbitrary violence, spurred by their greed, hatred, or bloodlust. Demons, red dragons, and orcs are chaotic evil.: 혼돈 악 생물은 탐욕, 증오 또는 살육욕에 이끌려 제멋대로 폭력을 휘두릅니다. 데몬, 적색 용, 오크는 혼돈 악입니다.
+  Attack: 공격
+  Cast a Spell: 주문 시전
+  Dash: 질주
+  Disengage: 이탈
+  Dodge: 피하기
+  Help: 도움
+  Hide: 숨기
+  Ready: 대기
+  Search: 수색
+  Use an Object: 물건 사용
+  Acid: 산성
+  Bludgeoning: 타격
+  Cold: 냉기
+  Fire: 화염
+  Force: 역장
+  Lightning: 번개
+  Necrotic: 사령
+  Piercing: 관통
+  Poison: 독
+  Psychic: 정신
+  Radiant: 광휘
+  Slashing: 참격
+  Thunder: 천둥
+  Carrying Capacity: 운반 능력
+  Push, Drag, or Lift: 밀기, 끌기, 들기
+  Size and Strength: 크기와 근력
+  Burglar’s Pack (16 gp): 도둑 꾸러미 (16 gp)
+  Diplomat’s Pack (39 gp): 외교관 꾸러미 (39 gp)
+  Dungeoneer’s Pack (12 gp): 던전 탐험가 꾸러미 (12 gp)
+  Entertainer’s Pack (40 gp): 연예인 꾸러미 (40 gp)
+  Explorer’s Pack (10 gp): 탐험가 꾸러미 (10 gp)
+  Priest’s Pack (19 gp): 사제 꾸러미 (19 gp)
+  Scholar’s Pack (40 gp): 학자 꾸러미 (40 gp)
+  Blindsight: 맹시
+  Darkvision: 암시야
+  Tremorsense: 진동감지
+  Truesight: 진시
+  Burrow: 굴착
+  Climb: 등반
+  Fly: 비행
+  Swim: 수영
+  Crafting: 제작
+  Practicing a Profession: 직업 활동
+  Recuperating: 요양
+  Researching: 조사 연구
+  Training: 훈련
+  Tags: 태그
+  Recharge X–Y: 재충전 X–Y
+  Recharge after a Short or Long Rest: 단기 또는 장기 휴식 후 재충전
+  Alignment in the Multiverse: 다중우주의 성향
+  Celtic Deities: 켈트 신
+  Greek Deities: 그리스 신
+  Egyptian Deities: 이집트 신
+  Norse Deities: 북유럽 신
+  Cone: 원뿔
+  Cube: 정육면체
+  Cylinder: 원기둥
+  Line: 직선
+  Sphere: 구
+  Abjuration: 방호
+  Conjuration: 소환
+  Divination: 예지
+  Enchantment: 환혹
+  Evocation: 방출
+  Illusion: 환영
+  Necromancy: 사령술
+  Transmutation: 변환
+  Cackle Fever: 폭소열
+  Sewer Plague: 하수 역병
+  Sight Rot: 시력 부패
+  Assassin’s Blood (Ingested): 암살자의 피 (섭취)
+  Burnt Othur Fumes (Inhaled): 불탄 오투르 연기 (흡입)
+  Crawler Mucus (Contact): 기는 자의 점액 (접촉)
+  Drow Poison (Injury): 드로우 독 (상처)
+  Essence of Ether (Inhaled): 에테르 정수 (흡입)
+  Malice (Inhaled): 악의 (흡입)
+  Midnight Tears (Ingested): 한밤의 눈물 (섭취)
+  Oil of Taggit (Contact): 태짓 기름 (접촉)
+  Pale Tincture (Ingested): 창백한 팅크 (섭취)
+  Purple Worm Poison (Injury): 보라 벌레 독 (상처)
+  Serpent Venom (Injury): 뱀 독 (상처)
+  Torpor (Ingested): 무기력 (섭취)
+  Truth Serum (Ingested): 진실의 혈청 (섭취)
+  Wyvern Poison (Injury): 와이번 독 (상처)
+  Collapsing Roof: 무너지는 천장
+  Falling Net: 떨어지는 그물
+  Fire-Breathing Statue: 화염을 뿜는 석상
+  Pits: 구덩이 함정
+  Simple Pit: 단순 구덩이
+  Hidden Pit: 숨겨진 구덩이
+  Locking Pit: 잠기는 구덩이
+  Spiked Pit: 쇠못 구덩이
+  Poison Darts: 독 다트
+  Poison Needle: 독 바늘
+  Rolling Sphere: 구르는 구
+  Sphere of Annihilation: 소멸의 구
+  Contact: 접촉
+  Ingested: 섭취
+  Inhaled: 흡입
+  Injury: 상처
+  Poisons: 독
+  Sample Poisons: 독 예시
+  Ring Mail: 고리 갑옷
+  Chain Mail: 사슬 갑옷
+  Splint: 쇠살 갑옷
+  Plate: 판금 갑옷
+  Don: 착용
+  Doff: 벗기
+  Donning and Doffing Armor: 방어구 착용과 벗기
+  The Celtic Pantheon: 켈트 판테온
+  The Greek Pantheon: 그리스 판테온
+  The Egyptian Pantheon: 이집트 판테온
+  The Norse Pantheon: 북유럽 판테온
+  Attack Rolls: 공격 굴림
+  Unseen Attackers and Targets: 보이지 않는 공격자와 목표
+  Ranged Attacks: 원거리 공격
+  Melee Attacks: 근접 공격
+  Forced March: 강행군
+  Mounts and Vehicles: 기승 동물과 탈것
+  Travel Pace: 여행 속도
+  Dim light: 어스름한 빛
+  Darkness: 어둠
+  Neutral: 중립
+  Neutral evil: 중립 악
+  Ammunition: 탄환
+  Finesse: 기교
+  Heavy: 중량
+  Light: 경량
+  Loading: 장전
+  Range: 사거리
+  Reach: 리치
+  Special: 특수
+  Thrown: 투척
+  Two-Handed: 양손
+  Versatile: 다용도
+  Improvised Weapons: 임기응변 무기
+  Silvered Weapons: 은 도금 무기
+  Special Weapons: 특수 무기
+  Lance: 랜스
+  Net: 그물
+  Weapons: 무기
+  Adventuring Gear: 모험 장비
+  Alchemist’s Fire: 연금술사의 불
+  Antitoxin: 해독제
+  Arcane Focus: 비전 집중구
+  Ball Bearings: 쇠구슬
+  Block and Tackle: 도르래
+  Book: 책
+  Caltrops: 마름쇠
+  Case, Crossbow Bolt: 석궁 볼트 통
+  Case, Map or Scroll: 지도 또는 두루마리 통
+  Chain: 쇠사슬
+  Climber’s Kit: 등반 도구
+  Component Pouch: 구성 요소 주머니
+  Crowbar: 쇠지렛대
+  Druidic Focus: 드루이드 집중구
+  Fishing Tackle: 낚시 도구
+  Healer’s Kit: 치유사 키트
+  Holy Symbol: 성표
+  Holy Water: 성수
+  Hunting Trap: 사냥 덫
+  Lantern, Bullseye: 집광 랜턴
+  Lantern, Hooded: 덮개 랜턴
+  Lock: 자물쇠
+  Magnifying Glass: 돋보기
+  Manacles: 수갑
+  Mess Kit: 취사 도구
+  Poison, Basic: 기본 독
+  Potion of Healing: 치유 물약
+  Pouch: 주머니
+  Quiver: 화살통
+  Ram, Portable: 휴대용 파성추
+  Rations: 휴대 식량
+  Rope: 밧줄
+  Scale, Merchant’s: 상인 저울
+  Spellbook: 주문서
+  Spyglass: 망원경
+  Tent: 천막
+  Tinderbox: 부싯깃 통
+  Container Capacity: 용기 용량
+  Equipment Packs: 장비 꾸러미
+  Tools: 도구
+  Artisan’s Tools: 장인 도구
+  Disguise Kit: 변장 키트
+  Forgery Kit: 위조 키트
+  Gaming Set: 게임 세트
+  Herbalism Kit: 약초 키트
+  Musical Instrument: 악기
+  Navigator’s Tools: 항해사 도구
+  Poisoner’s Kit: 독살 키트
+  Thieves’ Tools: 도둑 도구
+  Ability Score Increase: 능력치 증가
+  Age: 나이
+  Alignment: 성향
+  Size: 크기
+  Speed: 속도
+  Languages: 언어
+  Subraces: 하위 종족
+  Aberrations: 기괴체
+  Beasts: 야수
+  Celestials: 천상체
+  Constructs: 구조체
+  Dragons: 용
+  Elementals: 정령
+  Fey: 요정
+  Fiends: 마귀
+  Giants: 거인
+  Humanoids: 인간형
+  Monstrosities: 괴수
+  Oozes: 점액
+  Plants: 식물
+  Undead: 언데드
 names:
   str: 근력
   str-mod: 근력

@@ -229,6 +229,16 @@ fields:
   hit-die: kostka životů
   spellcasting: sesílání kouzel
   unarmored-ac: OČ bez zbroje
+  hands: ruce
+  holds: kapacita
+  ki-save-dc: SO záchrany ki
+  breath-save-dc: SO záchrany dechu
+  breath-d6: d6 dechu
+  infernal-legacy: pekelné dědictví
+  infernal-rebuke: pekelná výtka
+  infernal-darkness: pekelná tma
+  bonus-cantrips: bonusové triky
+  bonus-spells: bonusová kouzla
 words:
   unhurt: beze zranění
   hurt: zraněný
@@ -765,6 +775,231 @@ words:
   vehicles: vozidla
   vehicles (land): vozidla (pozemní)
   vehicles (water): vozidla (vodní)
+  lawful: zákonný
+  chaotic: chaotický
+  good: dobrý
+  evil: zlý
+  Lawful good creatures can be counted on to do the right thing as expected by society. Gold dragons, paladins, and most dwarves are lawful good.: Na zákonně dobré tvory se lze spolehnout, že udělají správnou věc, jak to od nich společnost očekává. Zlatí draci, paladinové a většina trpaslíků jsou zákonně dobří.
+  Neutral good folk do the best they can to help others according to their needs. Many celestials, some cloud giants, and most gnomes are neutral good.: Neutrálně dobří lidé dělají maximum, aby pomohli druhým podle jejich potřeb. Mnoho nebešťanů, někteří mrační obři a většina gnómů je neutrálně dobrých.
+  Chaotic good creatures act as their conscience directs, with little regard for what others expect. Copper dragons, many elves, and unicorns are chaotic good.: Chaoticky dobří tvorové jednají podle svého svědomí a příliš se nestarají o to, co od nich druzí očekávají. Měditní draci, mnoho elfů a jednorožci jsou chaoticky dobří.
+  Lawful neutral individuals act in accordance with law, tradition, or personal codes. Many monks and some wizards are lawful neutral.: Zákonně neutrální jedinci jednají v souladu se zákonem, tradicí nebo osobním kodexem. Mnoho mnichů a někteří kouzelníci jsou zákonně neutrální.
+  Neutral is the alignment of those who prefer to steer clear of moral questions and don't take sides, doing what seems best at the time. Lizardfolk, most druids, and many humans are neutral.: Neutrální je přesvědčení těch, kdo se raději vyhýbají morálním otázkám a nestraní nikomu, a dělají to, co se zrovna zdá nejlepší. Ještěrčané, většina druidů a mnoho lidí je neutrálních.
+  Chaotic neutral creatures follow their whims, holding their personal freedom above all else. Many barbarians and rogues, and some bards, are chaotic neutral.: Chaoticky neutrální tvorové následují své rozmary a svou osobní svobodu staví nade vše. Mnoho barbarů a tuláků a někteří bardi jsou chaoticky neutrální.
+  Lawful evil creatures methodically take what they want, within the limits of a code of tradition, loyalty, or order. Devils, blue dragons, and hobgoblins are lawful evil.: Zákonně zlí tvorové si metodicky berou, co chtějí, v mezích kodexu tradice, věrnosti nebo pořádku. Ďáblové, modří draci a hobgoblini jsou zákonně zlí.
+  Neutral evil is the alignment of those who do whatever they can get away with, without compassion or qualms. Many drow, some cloud giants, and goblins are neutral evil.: Neutrálně zlé je přesvědčení těch, kdo dělají vše, co jim projde, bez soucitu a výčitek. Mnoho drowů, někteří mrační obři a goblini jsou neutrálně zlí.
+  Chaotic evil creatures act with arbitrary violence, spurred by their greed, hatred, or bloodlust. Demons, red dragons, and orcs are chaotic evil.: Chaoticky zlí tvorové jednají s libovolným násilím, puzeni chamtivostí, nenávistí nebo krvelačností. Démoni, rudí draci a skřeti jsou chaoticky zlí.
+  Attack: Útok
+  Cast a Spell: Seslat kouzlo
+  Dash: Úprk
+  Disengage: Odpoutání
+  Dodge: Úhyb
+  Help: Pomoc
+  Hide: Skrýt se
+  Ready: Připravit se
+  Search: Hledat
+  Use an Object: Použít předmět
+  Acid: Kyselinové
+  Bludgeoning: Drtivé
+  Cold: Studené
+  Fire: Ohnivé
+  Force: Silové
+  Lightning: Bleskové
+  Necrotic: Nekrotické
+  Piercing: Bodné
+  Poison: Jedové
+  Psychic: Psychické
+  Radiant: Zářivé
+  Slashing: Sečné
+  Thunder: Hromové
+  Carrying Capacity: Nosnost
+  Push, Drag, or Lift: Tlačení, tažení nebo zvedání
+  Size and Strength: Velikost a síla
+  Burglar’s Pack (16 gp): Zlodějská výbava (16 zl)
+  Diplomat’s Pack (39 gp): Diplomatova výbava (39 zl)
+  Dungeoneer’s Pack (12 gp): Výbava dobrodruha do podzemí (12 zl)
+  Entertainer’s Pack (40 gp): Výbava zabavitele (40 zl)
+  Explorer’s Pack (10 gp): Výbava průzkumníka (10 zl)
+  Priest’s Pack (19 gp): Kněžská výbava (19 zl)
+  Scholar’s Pack (40 gp): Učencova výbava (40 zl)
+  Blindsight: Slepé vidění
+  Darkvision: Vidění ve tmě
+  Tremorsense: Vnímání otřesů
+  Truesight: Pravé vidění
+  Burrow: Hrabání
+  Climb: Šplhání
+  Fly: Létání
+  Swim: Plavání
+  Crafting: Výroba předmětů
+  Practicing a Profession: Výkon povolání
+  Recuperating: Zotavování
+  Researching: Bádání
+  Training: Trénink
+  Tags: Štítky
+  Recharge X–Y: Obnovení X–Y
+  Recharge after a Short or Long Rest: Obnovení po krátkém nebo dlouhém odpočinku
+  Alignment in the Multiverse: Přesvědčení v multivesmíru
+  Celtic Deities: Keltská božstva
+  Greek Deities: Řecká božstva
+  Egyptian Deities: Egyptská božstva
+  Norse Deities: Severská božstva
+  Cone: Kužel
+  Cube: Krychle
+  Cylinder: Válec
+  Line: Čára
+  Sphere: Koule
+  Abjuration: Abjurace
+  Conjuration: Konjurace
+  Divination: Divinace
+  Enchantment: Očarování
+  Evocation: Evokace
+  Illusion: Iluze
+  Necromancy: Nekromancie
+  Transmutation: Transmutace
+  Cackle Fever: Kvokavá horečka
+  Sewer Plague: Kanalizační mor
+  Sight Rot: Hniloba zraku
+  Assassin’s Blood (Ingested): Vrahova krev (pozřený)
+  Burnt Othur Fumes (Inhaled): Výpary spáleného othuru (vdechnutý)
+  Crawler Mucus (Contact): Hlen lezouna (kontaktní)
+  Drow Poison (Injury): Drowí jed (průnikový)
+  Essence of Ether (Inhaled): Esence éteru (vdechnutý)
+  Malice (Inhaled): Zlomyslnost (vdechnutý)
+  Midnight Tears (Ingested): Půlnoční slzy (pozřený)
+  Oil of Taggit (Contact): Olej taggit (kontaktní)
+  Pale Tincture (Ingested): Bledá tinktura (pozřený)
+  Purple Worm Poison (Injury): Jed nachového červa (průnikový)
+  Serpent Venom (Injury): Hadí jed (průnikový)
+  Torpor (Ingested): Netečnost (pozřený)
+  Truth Serum (Ingested): Sérum pravdy (pozřený)
+  Wyvern Poison (Injury): Jed wyverny (průnikový)
+  Collapsing Roof: Zřícení stropu
+  Falling Net: Padající síť
+  Fire-Breathing Statue: Socha chrlící oheň
+  Pits: Jámy
+  Simple Pit: Jednoduchá jáma
+  Hidden Pit: Skrytá jáma
+  Locking Pit: Zavírací jáma
+  Spiked Pit: Jáma s hroty
+  Poison Darts: Otrávené šipky
+  Poison Needle: Otrávená jehla
+  Rolling Sphere: Valící se koule
+  Sphere of Annihilation: Koule zničení
+  Contact: Kontaktní
+  Ingested: Pozřený
+  Inhaled: Vdechnutý
+  Injury: Průnikový
+  Poisons: Jedy
+  Sample Poisons: Ukázkové jedy
+  Ring Mail: Kroužkovaná zbroj
+  Chain Mail: Kroužková zbroj
+  Splint: Pásková zbroj
+  Plate: Plátová zbroj
+  Don: Obléknout
+  Doff: Svléknout
+  Donning and Doffing Armor: Oblékání a svlékání zbroje
+  The Celtic Pantheon: Keltský panteon
+  The Greek Pantheon: Řecký panteon
+  The Egyptian Pantheon: Egyptský panteon
+  The Norse Pantheon: Severský panteon
+  Attack Rolls: Hody na útok
+  Unseen Attackers and Targets: Neviditelní útočníci a cíle
+  Ranged Attacks: Útoky na dálku
+  Melee Attacks: Útoky nablízko
+  Forced March: Vynucený pochod
+  Mounts and Vehicles: Zvířata k jízdě a vozidla
+  Travel Pace: Tempo cestování
+  Dim light: Šero
+  Darkness: Tma
+  Neutral: Neutrální
+  Neutral evil: Neutrálně zlý
+  Ammunition: Střelivo
+  Finesse: Obratná
+  Heavy: Těžká
+  Light: Lehká
+  Loading: Nabíjecí
+  Range: Dosah
+  Reach: Prodloužený dosah
+  Special: Zvláštní
+  Thrown: Vrhací
+  Two-Handed: Obouruční
+  Versatile: Univerzální
+  Improvised Weapons: Improvizované zbraně
+  Silvered Weapons: Postříbřené zbraně
+  Special Weapons: Zvláštní zbraně
+  Lance: Kopí rytířské
+  Net: Síť
+  Weapons: Zbraně
+  Adventuring Gear: Dobrodružné vybavení
+  Alchemist’s Fire: Alchymistický oheň
+  Antitoxin: Protijed
+  Arcane Focus: Arkánní ohnisko
+  Ball Bearings: Kovové kuličky
+  Block and Tackle: Kladkostroj
+  Book: Kniha
+  Caltrops: Zápory
+  Case, Crossbow Bolt: Pouzdro na šipky do kuše
+  Case, Map or Scroll: Pouzdro na mapu nebo svitek
+  Chain: Řetěz
+  Climber’s Kit: Horolezecká souprava
+  Component Pouch: Váček na složky
+  Crowbar: Páčidlo
+  Druidic Focus: Druidské ohnisko
+  Fishing Tackle: Rybářské náčiní
+  Healer’s Kit: Léčitelská souprava
+  Holy Symbol: Svatý symbol
+  Holy Water: Svěcená voda
+  Hunting Trap: Lovecká past
+  Lantern, Bullseye: Lucerna, hledací
+  Lantern, Hooded: Lucerna, zakrytá
+  Lock: Zámek
+  Magnifying Glass: Zvětšovací sklo
+  Manacles: Pouta
+  Mess Kit: Jídelní souprava
+  Poison, Basic: Jed, základní
+  Potion of Healing: Lektvar léčení
+  Pouch: Váček
+  Quiver: Toulec
+  Ram, Portable: Beranidlo, přenosné
+  Rations: Zásoby jídla
+  Rope: Lano
+  Scale, Merchant’s: Váha, obchodnická
+  Spellbook: Kniha kouzel
+  Spyglass: Dalekohled
+  Tent: Stan
+  Tinderbox: Křesadlo
+  Container Capacity: Kapacita nádob
+  Equipment Packs: Balíčky vybavení
+  Tools: Nástroje
+  Artisan’s Tools: Řemeslnické nářadí
+  Disguise Kit: Maskovací souprava
+  Forgery Kit: Padělatelská souprava
+  Gaming Set: Herní sada
+  Herbalism Kit: Herbářská souprava
+  Musical Instrument: Hudební nástroj
+  Navigator’s Tools: Navigační náčiní
+  Poisoner’s Kit: Travičská souprava
+  Thieves’ Tools: Zlodějské náčiní
+  Ability Score Increase: Zvýšení hodnot vlastností
+  Age: Věk
+  Alignment: Přesvědčení
+  Size: Velikost
+  Speed: Rychlost
+  Languages: Jazyky
+  Subraces: Podrasy
+  Aberrations: Aberace
+  Beasts: Zvířata
+  Celestials: Nebešťané
+  Constructs: Konstrukty
+  Dragons: Draci
+  Elementals: Elementálové
+  Fey: Víly
+  Fiends: Běsi
+  Giants: Obři
+  Humanoids: Humanoidi
+  Monstrosities: Monstra
+  Oozes: Kaly
+  Plants: Rostliny
+  Undead: Nemrtví
 names:
   str: Síla
   str-mod: Síla

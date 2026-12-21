@@ -229,6 +229,16 @@ fields:
   hit-die: קובייה חיים
   spellcasting: הטלת כישופים
   unarmored-ac: דרג״ש ללא שריון
+  hands: ידיים
+  holds: קיבולת
+  ki-save-dc: דרגת קושי קי
+  breath-save-dc: דרגת קושי נשימה
+  breath-d6: d6 נשימה
+  infernal-legacy: מורשת גיהנומית
+  infernal-rebuke: נזיפה גיהנומית
+  infernal-darkness: חשכה גיהנומית
+  bonus-cantrips: קסמוני בונוס
+  bonus-spells: כישופי בונוס
 words:
   unhurt: בלי פגע
   hurt: פצוע
@@ -765,6 +775,231 @@ words:
   vehicles: כלי רכב
   vehicles (land): כלי רכב (יבשתיים)
   vehicles (water): כלי רכב (ימיים)
+  lawful: חוקי
+  chaotic: כאוטי
+  good: טוב
+  evil: רע
+  Lawful good creatures can be counted on to do the right thing as expected by society. Gold dragons, paladins, and most dwarves are lawful good.: אפשר לסמוך על יצורים חוקיים טובים שיעשו את הדבר הנכון כפי שהחברה מצפה. דרקוני זהב, פלדינים ורוב הגמדים הם חוקיים טובים.
+  Neutral good folk do the best they can to help others according to their needs. Many celestials, some cloud giants, and most gnomes are neutral good.: ניטרליים טובים עושים כמיטב יכולתם לעזור לאחרים לפי צרכיהם. שמימיים רבים, חלק מענקי העננים ורוב הגנומים הם ניטרליים טובים.
+  Chaotic good creatures act as their conscience directs, with little regard for what others expect. Copper dragons, many elves, and unicorns are chaotic good.: יצורים כאוטיים טובים פועלים לפי מצפונם, מבלי להתחשב הרבה בציפיות של אחרים. דרקוני נחושת, אלפים רבים וחדי קרן הם כאוטיים טובים.
+  Lawful neutral individuals act in accordance with law, tradition, or personal codes. Many monks and some wizards are lawful neutral.: חוקיים ניטרליים פועלים לפי החוק, המסורת או קודקס אישי. נזירים רבים וכמה קוסמים הם חוקיים ניטרליים.
+  Neutral is the alignment of those who prefer to steer clear of moral questions and don't take sides, doing what seems best at the time. Lizardfolk, most druids, and many humans are neutral.: ניטרלי הוא היישור של מי שמעדיפים להתרחק משאלות מוסריות ולא לקחת צד, ועושים את מה שנראה הטוב ביותר באותו רגע. בני לטאה, רוב הדרואידים ובני אדם רבים הם ניטרליים.
+  Chaotic neutral creatures follow their whims, holding their personal freedom above all else. Many barbarians and rogues, and some bards, are chaotic neutral.: יצורים כאוטיים ניטרליים הולכים אחר גחמותיהם ומציבים את החירות האישית שלהם מעל לכול. ברבריים ונוכלים רבים, וגם כמה בארדים, הם כאוטיים ניטרליים.
+  Lawful evil creatures methodically take what they want, within the limits of a code of tradition, loyalty, or order. Devils, blue dragons, and hobgoblins are lawful evil.: יצורים חוקיים רעים לוקחים בשיטתיות את מה שהם רוצים, בגבולות קודקס של מסורת, נאמנות או סדר. אבירי גיהנום, דרקונים כחולים והובגובלינים הם חוקיים רעים.
+  Neutral evil is the alignment of those who do whatever they can get away with, without compassion or qualms. Many drow, some cloud giants, and goblins are neutral evil.: ניטרלי רע הוא היישור של מי שעושים כל מה שאפשר לצאת ממנו בלי עונש, ללא חמלה וללא נקיפות מצפון. דרואים רבים, חלק מענקי העננים וגובלינים הם ניטרליים רעים.
+  Chaotic evil creatures act with arbitrary violence, spurred by their greed, hatred, or bloodlust. Demons, red dragons, and orcs are chaotic evil.: יצורים כאוטיים רעים פועלים באלימות שרירותית, מונעים מחמדנות, שנאה או צמא לדם. שדים, דרקונים אדומים ואורקים הם כאוטיים רעים.
+  Attack: התקפה
+  Cast a Spell: להטיל כישוף
+  Dash: ריצה
+  Disengage: התנתקות
+  Dodge: התחמקות
+  Help: עזרה
+  Hide: הסתתרות
+  Ready: היערכות
+  Search: חיפוש
+  Use an Object: שימוש בחפץ
+  Acid: חומצה
+  Bludgeoning: מחץ
+  Cold: קור
+  Fire: אש
+  Force: כוח
+  Lightning: ברק
+  Necrotic: נמק
+  Piercing: דקירה
+  Poison: רעל
+  Psychic: נפש
+  Radiant: קרינה
+  Slashing: חיתוך
+  Thunder: רעם
+  Carrying Capacity: קיבולת נשיאה
+  Push, Drag, or Lift: דחיפה, גרירה או הרמה
+  Size and Strength: גודל וכוח
+  Burglar’s Pack (16 gp): חבילת פורץ (16 זה׳)
+  Diplomat’s Pack (39 gp): חבילת דיפלומט (39 זה׳)
+  Dungeoneer’s Pack (12 gp): חבילת חוקר מבוכים (12 זה׳)
+  Entertainer’s Pack (40 gp): חבילת בדרן (40 זה׳)
+  Explorer’s Pack (10 gp): חבילת חוקר ארצות (10 זה׳)
+  Priest’s Pack (19 gp): חבילת כומר (19 זה׳)
+  Scholar’s Pack (40 gp): חבילת מלומד (40 זה׳)
+  Blindsight: חוש עיוור
+  Darkvision: ראיית חושך
+  Tremorsense: חוש רעידות
+  Truesight: ראיית אמת
+  Burrow: חפירה
+  Climb: טיפוס
+  Fly: תעופה
+  Swim: שחייה
+  Crafting: יצירה
+  Practicing a Profession: עיסוק במקצוע
+  Recuperating: החלמה
+  Researching: מחקר
+  Training: אימון
+  Tags: תגיות
+  Recharge X–Y: טעינה מחדש X–Y
+  Recharge after a Short or Long Rest: טעינה מחדש לאחר מנוחה קצרה או ארוכה
+  Alignment in the Multiverse: יישור בריבוא העולמות
+  Celtic Deities: אלים קלטיים
+  Greek Deities: אלים יווניים
+  Egyptian Deities: אלים מצריים
+  Norse Deities: אלים נורדיים
+  Cone: חרוט
+  Cube: קובייה
+  Cylinder: גליל
+  Line: קו
+  Sphere: כדור
+  Abjuration: הרחקה
+  Conjuration: זימון
+  Divination: ניבוי
+  Enchantment: הקסמה
+  Evocation: הזעקה
+  Illusion: אשליה
+  Necromancy: נקרומנטיה
+  Transmutation: המרה
+  Cackle Fever: קדחת הצחקוק
+  Sewer Plague: מגפת הביוב
+  Sight Rot: ריקבון הראייה
+  Assassin’s Blood (Ingested): דם המתנקש (בליעה)
+  Burnt Othur Fumes (Inhaled): אדי אותור שרוף (שאיפה)
+  Crawler Mucus (Contact): ריר זוחל (מגע)
+  Drow Poison (Injury): רעל דרואים (פציעה)
+  Essence of Ether (Inhaled): תמצית אתר (שאיפה)
+  Malice (Inhaled): זדון (שאיפה)
+  Midnight Tears (Ingested): דמעות חצות (בליעה)
+  Oil of Taggit (Contact): שמן טאגיט (מגע)
+  Pale Tincture (Ingested): תמיסה חיוורת (בליעה)
+  Purple Worm Poison (Injury): רעל תולעת סגולה (פציעה)
+  Serpent Venom (Injury): ארס נחש (פציעה)
+  Torpor (Ingested): קהות (בליעה)
+  Truth Serum (Ingested): סרום אמת (בליעה)
+  Wyvern Poison (Injury): רעל וייברן (פציעה)
+  Collapsing Roof: קריסת תקרה
+  Falling Net: רשת נופלת
+  Fire-Breathing Statue: פסל נושף אש
+  Pits: בורות
+  Simple Pit: בור פשוט
+  Hidden Pit: בור מוסתר
+  Locking Pit: בור נועל
+  Spiked Pit: בור דוקרנים
+  Poison Darts: חיצים מורעלים
+  Poison Needle: מחט מורעלת
+  Rolling Sphere: כדור מתגלגל
+  Sphere of Annihilation: כדור ההשמדה
+  Contact: מגע
+  Ingested: בליעה
+  Inhaled: שאיפה
+  Injury: פציעה
+  Poisons: רעלים
+  Sample Poisons: דוגמאות לרעלים
+  Ring Mail: שריון טבעות
+  Chain Mail: שריון שרשראות
+  Splint: שריון פסים
+  Plate: שריון לוחות
+  Don: ללבוש
+  Doff: להסיר
+  Donning and Doffing Armor: לבישת שריון והסרתו
+  The Celtic Pantheon: הפנתיאון הקלטי
+  The Greek Pantheon: הפנתיאון היווני
+  The Egyptian Pantheon: הפנתיאון המצרי
+  The Norse Pantheon: הפנתיאון הנורדי
+  Attack Rolls: הטלות התקפה
+  Unseen Attackers and Targets: תוקפים ומטרות בלתי נראים
+  Ranged Attacks: התקפות טווח
+  Melee Attacks: התקפות קרב מגע
+  Forced March: צעדה כפויה
+  Mounts and Vehicles: חיות רכיבה וכלי רכב
+  Travel Pace: קצב נסיעה
+  Dim light: אור עמום
+  Darkness: חושך
+  Neutral: ניטרלי
+  Neutral evil: ניטרלי רע
+  Ammunition: תחמושת
+  Finesse: עדינות
+  Heavy: כבד
+  Light: קל
+  Loading: טעינה
+  Range: טווח
+  Reach: טווח הגעה
+  Special: מיוחד
+  Thrown: זריקה
+  Two-Handed: שתי ידיים
+  Versatile: רב-שימושי
+  Improvised Weapons: נשק מאולתר
+  Silvered Weapons: נשק מכוסף
+  Special Weapons: נשק מיוחד
+  Lance: רומח פרשים
+  Net: רשת
+  Weapons: נשק
+  Adventuring Gear: ציוד הרפתקאות
+  Alchemist’s Fire: אש האלכימאי
+  Antitoxin: תריס נגד רעל
+  Arcane Focus: מוקד מיסטי
+  Ball Bearings: כדורי מסבים
+  Block and Tackle: גלגלת וחבלים
+  Book: ספר
+  Caltrops: דרדרים
+  Case, Crossbow Bolt: נרתיק, חיצי קשת
+  Case, Map or Scroll: נרתיק, מפה או מגילה
+  Chain: שרשרת
+  Climber’s Kit: ערכת מטפס
+  Component Pouch: כיס רכיבים
+  Crowbar: מוט פריצה
+  Druidic Focus: מוקד דרואידי
+  Fishing Tackle: ציוד דיג
+  Healer’s Kit: ערכת מרפא
+  Holy Symbol: סמל קדוש
+  Holy Water: מים קדושים
+  Hunting Trap: מלכודת ציד
+  Lantern, Bullseye: פנס ממוקד
+  Lantern, Hooded: פנס עם כיסוי
+  Lock: מנעול
+  Magnifying Glass: זכוכית מגדלת
+  Manacles: אזיקים
+  Mess Kit: ערכת אוכל
+  Poison, Basic: רעל בסיסי
+  Potion of Healing: שיקוי ריפוי
+  Pouch: כיס
+  Quiver: אשפה
+  Ram, Portable: איל ניגוח נייד
+  Rations: מנות מזון
+  Rope: חבל
+  Scale, Merchant’s: מאזני סוחר
+  Spellbook: ספר כישופים
+  Spyglass: מצפן-עין
+  Tent: אוהל
+  Tinderbox: קופסת הצתה
+  Container Capacity: קיבולת מכלים
+  Equipment Packs: חבילות ציוד
+  Tools: כלים
+  Artisan’s Tools: כלי אומן
+  Disguise Kit: ערכת הסוואה
+  Forgery Kit: ערכת זיוף
+  Gaming Set: ערכת משחק
+  Herbalism Kit: ערכת צמחי מרפא
+  Musical Instrument: כלי נגינה
+  Navigator’s Tools: כלי נווט
+  Poisoner’s Kit: ערכת מרעיל
+  Thieves’ Tools: כלי גנבים
+  Ability Score Increase: הגדלת ערכי תכונות
+  Age: גיל
+  Alignment: יישור
+  Size: גודל
+  Speed: מהירות
+  Languages: שפות
+  Subraces: תתי-גזעים
+  Aberrations: מפלצות תועבה
+  Beasts: חיות
+  Celestials: שמימיים
+  Constructs: יצירים
+  Dragons: דרקונים
+  Elementals: יסודות
+  Fey: פיות
+  Fiends: שטנים
+  Giants: ענקים
+  Humanoids: הומנואידים
+  Monstrosities: מפלצתיים
+  Oozes: רפשים
+  Plants: צמחים
+  Undead: מתים-חיים
 names:
   str: כוח
   str-mod: כוח

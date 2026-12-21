@@ -229,6 +229,16 @@ fields:
   hit-die: treffterning
   spellcasting: trollformelkasting
   unarmored-ac: RK uten rustning
+  hands: hender
+  holds: kapasitet
+  ki-save-dc: VG for ki
+  breath-save-dc: VG for pust
+  breath-d6: pust d6
+  infernal-legacy: infernalsk arv
+  infernal-rebuke: infernalsk irettesettelse
+  infernal-darkness: infernalsk mørke
+  bonus-cantrips: bonus-småtriks
+  bonus-spells: bonusformler
 words:
   unhurt: uskadd
   hurt: skadd
@@ -765,6 +775,231 @@ words:
   vehicles: kjøretøy
   vehicles (land): kjøretøy (land)
   vehicles (water): kjøretøy (vann)
+  lawful: lovlydig
+  chaotic: kaotisk
+  good: god
+  evil: ond
+  Lawful good creatures can be counted on to do the right thing as expected by society. Gold dragons, paladins, and most dwarves are lawful good.: Lovlydige gode vesener kan man stole på at gjør det rette slik samfunnet forventer. Gulldrager, paladiner og de fleste dverger er lovlydig gode.
+  Neutral good folk do the best they can to help others according to their needs. Many celestials, some cloud giants, and most gnomes are neutral good.: Nøytrale gode folk gjør sitt beste for å hjelpe andre ut fra deres behov. Mange himmelvesener, noen skykjemper og de fleste gnomer er nøytrale gode.
+  Chaotic good creatures act as their conscience directs, with little regard for what others expect. Copper dragons, many elves, and unicorns are chaotic good.: Kaotiske gode vesener handler slik samvittigheten byr dem, med liten hensyn til hva andre forventer. Kobberdrager, mange alver og enhjørninger er kaotisk gode.
+  Lawful neutral individuals act in accordance with law, tradition, or personal codes. Many monks and some wizards are lawful neutral.: Lovlydige nøytrale individer handler i tråd med lov, tradisjon eller personlige regler. Mange munker og noen trollmenn er lovlydig nøytrale.
+  Neutral is the alignment of those who prefer to steer clear of moral questions and don't take sides, doing what seems best at the time. Lizardfolk, most druids, and many humans are neutral.: Nøytral er justeringen til dem som helst holder seg unna moralske spørsmål og ikke tar parti, og gjør det som virker best der og da. Øglefolk, de fleste druider og mange mennesker er nøytrale.
+  Chaotic neutral creatures follow their whims, holding their personal freedom above all else. Many barbarians and rogues, and some bards, are chaotic neutral.: Kaotiske nøytrale vesener følger sine innfall og setter sin personlige frihet over alt annet. Mange barbarer og skurker, og noen barder, er kaotisk nøytrale.
+  Lawful evil creatures methodically take what they want, within the limits of a code of tradition, loyalty, or order. Devils, blue dragons, and hobgoblins are lawful evil.: Lovlydige onde vesener tar metodisk det de vil ha, innenfor grensene av en kode av tradisjon, lojalitet eller orden. Djevler, blå drager og hobgoblinere er lovlydig onde.
+  Neutral evil is the alignment of those who do whatever they can get away with, without compassion or qualms. Many drow, some cloud giants, and goblins are neutral evil.: Nøytral ond er justeringen til dem som gjør alt de kan slippe unna med, uten medfølelse eller skrupler. Mange drow, noen skykjemper og goblinere er nøytrale onde.
+  Chaotic evil creatures act with arbitrary violence, spurred by their greed, hatred, or bloodlust. Demons, red dragons, and orcs are chaotic evil.: Kaotiske onde vesener handler med vilkårlig vold, drevet av grådighet, hat eller blodtørst. Demoner, røde drager og orker er kaotisk onde.
+  Attack: Angrep
+  Cast a Spell: Kaste en trollformel
+  Dash: Spurt
+  Disengage: Trekke seg unna
+  Dodge: Unnvike
+  Help: Hjelpe
+  Hide: Gjemme seg
+  Ready: Forberede
+  Search: Lete
+  Use an Object: Bruke en gjenstand
+  Acid: Syre
+  Bludgeoning: Knusende
+  Cold: Kulde
+  Fire: Ild
+  Force: Kraft
+  Lightning: Lyn
+  Necrotic: Nekrotisk
+  Piercing: Gjennomtrengende
+  Poison: Gift
+  Psychic: Psykisk
+  Radiant: Strålende
+  Slashing: Skjærende
+  Thunder: Torden
+  Carrying Capacity: Bærekapasitet
+  Push, Drag, or Lift: Skyve, dra eller løfte
+  Size and Strength: Størrelse og styrke
+  Burglar’s Pack (16 gp): Innbruddstyvens pakke (16 gm)
+  Diplomat’s Pack (39 gp): Diplomatens pakke (39 gm)
+  Dungeoneer’s Pack (12 gp): Fangehullsutforskerens pakke (12 gm)
+  Entertainer’s Pack (40 gp): Artistens pakke (40 gm)
+  Explorer’s Pack (10 gp): Oppdagerens pakke (10 gm)
+  Priest’s Pack (19 gp): Prestens pakke (19 gm)
+  Scholar’s Pack (40 gp): Den lærdes pakke (40 gm)
+  Blindsight: Blindsyn
+  Darkvision: Mørkesyn
+  Tremorsense: Skjelvesans
+  Truesight: Sannsyn
+  Burrow: Grave
+  Climb: Klatre
+  Fly: Fly
+  Swim: Svøm
+  Crafting: Håndverk
+  Practicing a Profession: Utøve et yrke
+  Recuperating: Hvile ut
+  Researching: Forskning
+  Training: Trening
+  Tags: Merkelapper
+  Recharge X–Y: Gjenladning X–Y
+  Recharge after a Short or Long Rest: Gjenladning etter en kort eller lang hvile
+  Alignment in the Multiverse: Justering i multiverset
+  Celtic Deities: Keltiske guder
+  Greek Deities: Greske guder
+  Egyptian Deities: Egyptiske guder
+  Norse Deities: Norrøne guder
+  Cone: Kjegle
+  Cube: Kube
+  Cylinder: Sylinder
+  Line: Linje
+  Sphere: Kule
+  Abjuration: Avvisning
+  Conjuration: Tilkalling
+  Divination: Spådom
+  Enchantment: Fortryllelse
+  Evocation: Frammaning
+  Illusion: Illusjon
+  Necromancy: Nekromanti
+  Transmutation: Transmutasjon
+  Cackle Fever: Kakkelfeber
+  Sewer Plague: Kloakkpest
+  Sight Rot: Synsråte
+  Assassin’s Blood (Ingested): Snikmorderens blod (Svelget)
+  Burnt Othur Fumes (Inhaled): Brent othur-røyk (Inhalert)
+  Crawler Mucus (Contact): Krypeslim (Kontakt)
+  Drow Poison (Injury): Drowgift (Skade)
+  Essence of Ether (Inhaled): Eteressens (Inhalert)
+  Malice (Inhaled): Ondskap (Inhalert)
+  Midnight Tears (Ingested): Midnattstårer (Svelget)
+  Oil of Taggit (Contact): Taggit-olje (Kontakt)
+  Pale Tincture (Ingested): Blek tinktur (Svelget)
+  Purple Worm Poison (Injury): Gift fra lilla orm (Skade)
+  Serpent Venom (Injury): Slangegift (Skade)
+  Torpor (Ingested): Døsighet (Svelget)
+  Truth Serum (Ingested): Sannhetsserum (Svelget)
+  Wyvern Poison (Injury): Wyverngift (Skade)
+  Collapsing Roof: Sammenstyrtende tak
+  Falling Net: Fallende nett
+  Fire-Breathing Statue: Ildspyende statue
+  Pits: Groper
+  Simple Pit: Enkel grop
+  Hidden Pit: Skjult grop
+  Locking Pit: Låsende grop
+  Spiked Pit: Grop med pigger
+  Poison Darts: Giftpiler
+  Poison Needle: Giftnål
+  Rolling Sphere: Rullende kule
+  Sphere of Annihilation: Tilintetgjørelseskule
+  Contact: Kontakt
+  Ingested: Svelget
+  Inhaled: Inhalert
+  Injury: Skade
+  Poisons: Gifter
+  Sample Poisons: Eksempler på gifter
+  Ring Mail: Ringpanser
+  Chain Mail: Ringbrynje
+  Splint: Båndbrynje
+  Plate: Platerustning
+  Don: Ta på
+  Doff: Ta av
+  Donning and Doffing Armor: Å ta på og av rustning
+  The Celtic Pantheon: Det keltiske pantheon
+  The Greek Pantheon: Det greske pantheon
+  The Egyptian Pantheon: Det egyptiske pantheon
+  The Norse Pantheon: Det norrøne pantheon
+  Attack Rolls: Angrepskast
+  Unseen Attackers and Targets: Usette angripere og mål
+  Ranged Attacks: Avstandsangrep
+  Melee Attacks: Nærkampangrep
+  Forced March: Tvangsmarsj
+  Mounts and Vehicles: Ridedyr og kjøretøy
+  Travel Pace: Reisetempo
+  Dim light: Svakt lys
+  Darkness: Mørke
+  Neutral: Nøytral
+  Neutral evil: Nøytral ond
+  Ammunition: Ammunisjon
+  Finesse: Finesse
+  Heavy: Tung
+  Light: Lett
+  Loading: Lading
+  Range: Rekkevidde
+  Reach: Rekkeviddeforlenger
+  Special: Spesiell
+  Thrown: Kast
+  Two-Handed: Tohånds
+  Versatile: Allsidig
+  Improvised Weapons: Improviserte våpen
+  Silvered Weapons: Sølvbelagte våpen
+  Special Weapons: Spesialvåpen
+  Lance: Lanse
+  Net: Nett
+  Weapons: Våpen
+  Adventuring Gear: Eventyrutstyr
+  Alchemist’s Fire: Alkymistild
+  Antitoxin: Motgift
+  Arcane Focus: Arkan fokus
+  Ball Bearings: Kulelagre
+  Block and Tackle: Talje
+  Book: Bok
+  Caltrops: Fotangler
+  Case, Crossbow Bolt: Etui, armbrøstbolter
+  Case, Map or Scroll: Etui, kart eller skriftrull
+  Chain: Kjetting
+  Climber’s Kit: Klatresett
+  Component Pouch: Komponentpose
+  Crowbar: Brekkjern
+  Druidic Focus: Druidisk fokus
+  Fishing Tackle: Fiskeutstyr
+  Healer’s Kit: Legesett
+  Holy Symbol: Hellig symbol
+  Holy Water: Vievann
+  Hunting Trap: Jaktfelle
+  Lantern, Bullseye: Fokuslykt
+  Lantern, Hooded: Blendlykt
+  Lock: Lås
+  Magnifying Glass: Forstørrelsesglass
+  Manacles: Håndjern
+  Mess Kit: Spisesett
+  Poison, Basic: Gift, enkel
+  Potion of Healing: Helbredelsesdrikk
+  Pouch: Pose
+  Quiver: Pilkogger
+  Ram, Portable: Bærbar rambukk
+  Rations: Rasjoner
+  Rope: Tau
+  Scale, Merchant’s: Kjøpmannsvekt
+  Spellbook: Formelbok
+  Spyglass: Kikkert
+  Tent: Telt
+  Tinderbox: Fyrstål
+  Container Capacity: Beholderkapasitet
+  Equipment Packs: Utstyrspakker
+  Tools: Verktøy
+  Artisan’s Tools: Håndverkerverktøy
+  Disguise Kit: Forkledningssett
+  Forgery Kit: Forfalskersett
+  Gaming Set: Spillsett
+  Herbalism Kit: Urtekunnskapssett
+  Musical Instrument: Musikkinstrument
+  Navigator’s Tools: Navigatørverktøy
+  Poisoner’s Kit: Giftblandersett
+  Thieves’ Tools: Tyveriverktøy
+  Ability Score Increase: Økning av egenskapspoeng
+  Age: Alder
+  Alignment: Justering
+  Size: Størrelse
+  Speed: Fart
+  Languages: Språk
+  Subraces: Underraser
+  Aberrations: Avvik
+  Beasts: Udyr
+  Celestials: Himmelvesener
+  Constructs: Konstruksjoner
+  Dragons: Drager
+  Elementals: Elementærer
+  Fey: Fe
+  Fiends: Ondskapsvesener
+  Giants: Kjemper
+  Humanoids: Humanoider
+  Monstrosities: Uhyrer
+  Oozes: Slimer
+  Plants: Planter
+  Undead: Udøde
 names:
   str: Styrke
   str-mod: Styrke

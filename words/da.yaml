@@ -229,6 +229,16 @@ fields:
   hit-die: Livsterning
   spellcasting: Besværgelseskasting
   unarmored-ac: RK uden rustning
+  hands: Hænder
+  holds: Rummer
+  ki-save-dc: Ki-vanskelighed
+  breath-save-dc: Åndedrætsvanskelighed
+  breath-d6: Åndedræt d6
+  infernal-legacy: Infernalsk arv
+  infernal-rebuke: Infernalsk irettesættelse
+  infernal-darkness: Infernalsk mørke
+  bonus-cantrips: Bonussmåbesværgelser
+  bonus-spells: Bonusbesværgelser
 words:
   unhurt: uskadt
   hurt: såret
@@ -765,6 +775,231 @@ words:
   vehicles: køretøjer
   vehicles (land): køretøjer (land)
   vehicles (water): køretøjer (vand)
+  lawful: lovlydig
+  chaotic: kaotisk
+  good: god
+  evil: ond
+  Lawful good creatures can be counted on to do the right thing as expected by society. Gold dragons, paladins, and most dwarves are lawful good.: Lovlydige gode væsener kan man stole på til at gøre det rette, som samfundet forventer. Guld-drager, paladiner og de fleste dværge er lovlydige gode.
+  Neutral good folk do the best they can to help others according to their needs. Many celestials, some cloud giants, and most gnomes are neutral good.: Neutrale gode folk gør deres bedste for at hjælpe andre efter deres behov. Mange himmelske, nogle skykæmper og de fleste gnomer er neutrale gode.
+  Chaotic good creatures act as their conscience directs, with little regard for what others expect. Copper dragons, many elves, and unicorns are chaotic good.: Kaotiske gode væsener handler, som deres samvittighed siger, uden megen hensyntagen til, hvad andre forventer. Kobberdrager, mange alfer og enhjørninger er kaotiske gode.
+  Lawful neutral individuals act in accordance with law, tradition, or personal codes. Many monks and some wizards are lawful neutral.: Lovlydige neutrale personer handler i overensstemmelse med lov, tradition eller personlige kodekser. Mange munke og nogle magikere er lovlydige neutrale.
+  Neutral is the alignment of those who prefer to steer clear of moral questions and don't take sides, doing what seems best at the time. Lizardfolk, most druids, and many humans are neutral.: Neutral er sindelaget hos dem, der helst styrer uden om moralske spørgsmål og ikke tager parti, men gør det, der virker bedst i øjeblikket. Øglefolk, de fleste druider og mange mennesker er neutrale.
+  Chaotic neutral creatures follow their whims, holding their personal freedom above all else. Many barbarians and rogues, and some bards, are chaotic neutral.: Kaotiske neutrale væsener følger deres indfald og sætter deres personlige frihed over alt andet. Mange barbarer og slyngler og nogle barder er kaotiske neutrale.
+  Lawful evil creatures methodically take what they want, within the limits of a code of tradition, loyalty, or order. Devils, blue dragons, and hobgoblins are lawful evil.: Lovlydige onde væsener tager metodisk, hvad de vil have, inden for grænserne af en kodeks om tradition, loyalitet eller orden. Djævle, blå drager og hobgoblins er lovlydige onde.
+  Neutral evil is the alignment of those who do whatever they can get away with, without compassion or qualms. Many drow, some cloud giants, and goblins are neutral evil.: Neutral ond er sindelaget hos dem, der gør alt, hvad de kan slippe af sted med, uden medfølelse eller skrupler. Mange drow, nogle skykæmper og goblins er neutrale onde.
+  Chaotic evil creatures act with arbitrary violence, spurred by their greed, hatred, or bloodlust. Demons, red dragons, and orcs are chaotic evil.: Kaotiske onde væsener handler med vilkårlig vold, drevet af grådighed, had eller blodtørst. Dæmoner, røde drager og orker er kaotiske onde.
+  Attack: Angreb
+  Cast a Spell: Kast en besværgelse
+  Dash: Spurt
+  Disengage: Træk dig tilbage
+  Dodge: Undvig
+  Help: Hjælp
+  Hide: Skjul dig
+  Ready: Afvent
+  Search: Søg
+  Use an Object: Brug en genstand
+  Acid: Syre
+  Bludgeoning: Knusende
+  Cold: Kulde
+  Fire: Ild
+  Force: Kraft
+  Lightning: Lyn
+  Necrotic: Nekrotisk
+  Piercing: Stikkende
+  Poison: Gift
+  Psychic: Psykisk
+  Radiant: Strålende
+  Slashing: Huggende
+  Thunder: Torden
+  Carrying Capacity: Bæreevne
+  Push, Drag, or Lift: Skubbe, trække eller løfte
+  Size and Strength: Størrelse og styrke
+  Burglar’s Pack (16 gp): Indbrudstyvens pakke (16 gm)
+  Diplomat’s Pack (39 gp): Diplomatens pakke (39 gm)
+  Dungeoneer’s Pack (12 gp): Dungeon-eventyrerens pakke (12 gm)
+  Entertainer’s Pack (40 gp): Underholderens pakke (40 gm)
+  Explorer’s Pack (10 gp): Opdagelsesrejsendes pakke (10 gm)
+  Priest’s Pack (19 gp): Præstens pakke (19 gm)
+  Scholar’s Pack (40 gp): Lærdes pakke (40 gm)
+  Blindsight: Blindsyn
+  Darkvision: Mørkesyn
+  Tremorsense: Rystelsessans
+  Truesight: Sandt syn
+  Burrow: Grave
+  Climb: Klatre
+  Fly: Flyve
+  Swim: Svømme
+  Crafting: Fremstilling
+  Practicing a Profession: Udøve et erhverv
+  Recuperating: Komme sig
+  Researching: Forskning
+  Training: Træning
+  Tags: Mærker
+  Recharge X–Y: Genoplad X–Y
+  Recharge after a Short or Long Rest: Genoplad efter en kort eller lang hvile
+  Alignment in the Multiverse: Sindelag i multiverset
+  Celtic Deities: Keltiske guder
+  Greek Deities: Græske guder
+  Egyptian Deities: Egyptiske guder
+  Norse Deities: Nordiske guder
+  Cone: Kegle
+  Cube: Kube
+  Cylinder: Cylinder
+  Line: Linje
+  Sphere: Kugle
+  Abjuration: Afværgelse
+  Conjuration: Fremmaning
+  Divination: Spådom
+  Enchantment: Fortryllelse
+  Evocation: Evokation
+  Illusion: Illusion
+  Necromancy: Nekromanti
+  Transmutation: Transmutation
+  Cackle Fever: Latterfeber
+  Sewer Plague: Kloakpest
+  Sight Rot: Synsråd
+  Assassin’s Blood (Ingested): Snigmorderblod (Indtaget)
+  Burnt Othur Fumes (Inhaled): Brændte othur-dampe (Indåndet)
+  Crawler Mucus (Contact): Krybersnot (Berøring)
+  Drow Poison (Injury): Drowgift (Sår)
+  Essence of Ether (Inhaled): Æteressens (Indåndet)
+  Malice (Inhaled): Ondskab (Indåndet)
+  Midnight Tears (Ingested): Midnatstårer (Indtaget)
+  Oil of Taggit (Contact): Taggit-olie (Berøring)
+  Pale Tincture (Ingested): Bleg tinktur (Indtaget)
+  Purple Worm Poison (Injury): Lilla ormegift (Sår)
+  Serpent Venom (Injury): Slangegift (Sår)
+  Torpor (Ingested): Sløvhed (Indtaget)
+  Truth Serum (Ingested): Sandhedsserum (Indtaget)
+  Wyvern Poison (Injury): Wyverngift (Sår)
+  Collapsing Roof: Nedstyrtende loft
+  Falling Net: Faldende net
+  Fire-Breathing Statue: Ildspyende statue
+  Pits: Faldgruber
+  Simple Pit: Simpel faldgrube
+  Hidden Pit: Skjult faldgrube
+  Locking Pit: Lukkende faldgrube
+  Spiked Pit: Faldgrube med pigge
+  Poison Darts: Giftpile
+  Poison Needle: Giftnål
+  Rolling Sphere: Rullende kugle
+  Sphere of Annihilation: Udslettelseskugle
+  Contact: Berøring
+  Ingested: Indtaget
+  Inhaled: Indåndet
+  Injury: Sår
+  Poisons: Gifte
+  Sample Poisons: Eksempler på gifte
+  Ring Mail: Ringbrynje
+  Chain Mail: Kædebrynje
+  Splint: Skinnerustning
+  Plate: Pladerustning
+  Don: Tag på
+  Doff: Tag af
+  Donning and Doffing Armor: Tage rustning på og af
+  The Celtic Pantheon: Det keltiske pantheon
+  The Greek Pantheon: Det græske pantheon
+  The Egyptian Pantheon: Det egyptiske pantheon
+  The Norse Pantheon: Det nordiske pantheon
+  Attack Rolls: Angrebsslag
+  Unseen Attackers and Targets: Usete angribere og mål
+  Ranged Attacks: Afstandsangreb
+  Melee Attacks: Nærkampsangreb
+  Forced March: Tvungen march
+  Mounts and Vehicles: Ridedyr og køretøjer
+  Travel Pace: Rejsetempo
+  Dim light: Svagt lys
+  Darkness: Mørke
+  Neutral: Neutral
+  Neutral evil: Neutral ond
+  Ammunition: Ammunition
+  Finesse: Finesse
+  Heavy: Tung
+  Light: Let
+  Loading: Ladning
+  Range: Rækkevidde
+  Reach: Udstrækning
+  Special: Speciel
+  Thrown: Kast
+  Two-Handed: Tohånds
+  Versatile: Alsidig
+  Improvised Weapons: Improviserede våben
+  Silvered Weapons: Sølvbelagte våben
+  Special Weapons: Særlige våben
+  Lance: Lanse
+  Net: Net
+  Weapons: Våben
+  Adventuring Gear: Eventyrudstyr
+  Alchemist’s Fire: Alkymistild
+  Antitoxin: Modgift
+  Arcane Focus: Arkan fokus
+  Ball Bearings: Kuglelejer
+  Block and Tackle: Talje
+  Book: Bog
+  Caltrops: Fodangler
+  Case, Crossbow Bolt: Etui, armbrøstbolte
+  Case, Map or Scroll: Etui, kort eller skriftrulle
+  Chain: Kæde
+  Climber’s Kit: Klatreudstyr
+  Component Pouch: Komponentpung
+  Crowbar: Brækjern
+  Druidic Focus: Druidisk fokus
+  Fishing Tackle: Fiskegrej
+  Healer’s Kit: Lægetaske
+  Holy Symbol: Helligt symbol
+  Holy Water: Helligvand
+  Hunting Trap: Jagtfælde
+  Lantern, Bullseye: Linselanterne
+  Lantern, Hooded: Blændlanterne
+  Lock: Lås
+  Magnifying Glass: Forstørrelsesglas
+  Manacles: Håndjern
+  Mess Kit: Spiseudstyr
+  Poison, Basic: Gift, simpel
+  Potion of Healing: Helbredelsesdrik
+  Pouch: Pung
+  Quiver: Kogger
+  Ram, Portable: Rambuk, transportabel
+  Rations: Rationer
+  Rope: Reb
+  Scale, Merchant’s: Købmandsvægt
+  Spellbook: Besværgelsesbog
+  Spyglass: Kikkert
+  Tent: Telt
+  Tinderbox: Fyrtøj
+  Container Capacity: Beholderkapacitet
+  Equipment Packs: Udstyrspakker
+  Tools: Værktøj
+  Artisan’s Tools: Håndværkerværktøj
+  Disguise Kit: Forklædningsudstyr
+  Forgery Kit: Forfalskerudstyr
+  Gaming Set: Spilsæt
+  Herbalism Kit: Urtekyndigt udstyr
+  Musical Instrument: Musikinstrument
+  Navigator’s Tools: Navigatørværktøj
+  Poisoner’s Kit: Giftblanderudstyr
+  Thieves’ Tools: Tyveværktøj
+  Ability Score Increase: Forøgelse af egenskabsværdier
+  Age: Alder
+  Alignment: Sindelag
+  Size: Størrelse
+  Speed: Hastighed
+  Languages: Sprog
+  Subraces: Underracer
+  Aberrations: Afvigelser
+  Beasts: Dyr
+  Celestials: Himmelske
+  Constructs: Konstruktioner
+  Dragons: Drager
+  Elementals: Elementarer
+  Fey: Fe
+  Fiends: Ondskabsvæsner
+  Giants: Kæmper
+  Humanoids: Humanoider
+  Monstrosities: Monstrøsiteter
+  Oozes: Slim
+  Plants: Planter
+  Undead: Udøde
 names:
   str: Styrke
   str-mod: Styrke

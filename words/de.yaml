@@ -229,6 +229,16 @@ fields:
   hit-die: Trefferwürfel
   spellcasting: Zauberwirken
   unarmored-ac: RK ohne Rüstung
+  hands: Hände
+  holds: Fassungsvermögen
+  ki-save-dc: SG für Ki-Rettungswürfe
+  breath-save-dc: SG für Odem-Rettungswürfe
+  breath-d6: Odem W6
+  infernal-legacy: Infernalisches Erbe
+  infernal-rebuke: Infernalischer Tadel
+  infernal-darkness: Infernalische Dunkelheit
+  bonus-cantrips: Zusätzliche Zaubertricks
+  bonus-spells: Zusätzliche bekannte Zauber
 words:
   unhurt: unverletzt
   hurt: verletzt
@@ -961,6 +971,43 @@ words:
   vehicles: Fahrzeuge
   vehicles (land): Fahrzeuge (Land)
   vehicles (water): Fahrzeuge (Wasser)
+  lawful: rechtschaffen
+  chaotic: chaotisch
+  good: gut
+  evil: böse
+  Lawful good creatures can be counted on to do the right thing as expected by society. Gold dragons, paladins, and most dwarves are lawful good.: Auf rechtschaffen gute Kreaturen ist Verlass, dass sie das tun, was die Gesellschaft als richtig erwartet. Golddrachen, Paladine und die meisten Zwerge sind rechtschaffen gut.
+  Neutral good folk do the best they can to help others according to their needs. Many celestials, some cloud giants, and most gnomes are neutral good.: Neutral gute Wesen tun ihr Bestes, um anderen entsprechend ihren Bedürfnissen zu helfen. Viele Himmlische, einige Wolkenriesen und die meisten Gnome sind neutral gut.
+  Chaotic good creatures act as their conscience directs, with little regard for what others expect. Copper dragons, many elves, and unicorns are chaotic good.: Chaotisch gute Kreaturen handeln, wie ihr Gewissen es ihnen vorgibt, und kümmern sich wenig darum, was andere erwarten. Kupferdrachen, viele Elfen und Einhörner sind chaotisch gut.
+  Lawful neutral individuals act in accordance with law, tradition, or personal codes. Many monks and some wizards are lawful neutral.: Rechtschaffen neutrale Individuen handeln im Einklang mit Gesetz, Tradition oder persönlichen Kodizes. Viele Mönche und einige Magier sind rechtschaffen neutral.
+  Neutral is the alignment of those who prefer to steer clear of moral questions and don't take sides, doing what seems best at the time. Lizardfolk, most druids, and many humans are neutral.: Neutral ist die Gesinnung derer, die moralischen Fragen lieber aus dem Weg gehen und keine Partei ergreifen, sondern tun, was ihnen im Moment am besten erscheint. Echsenmenschen, die meisten Druiden und viele Menschen sind neutral.
+  Chaotic neutral creatures follow their whims, holding their personal freedom above all else. Many barbarians and rogues, and some bards, are chaotic neutral.: Chaotisch neutrale Kreaturen folgen ihren Launen und stellen ihre persönliche Freiheit über alles andere. Viele Barbaren und Schurken sowie einige Barden sind chaotisch neutral.
+  Lawful evil creatures methodically take what they want, within the limits of a code of tradition, loyalty, or order. Devils, blue dragons, and hobgoblins are lawful evil.: Rechtschaffen böse Kreaturen nehmen sich methodisch, was sie wollen, innerhalb der Grenzen eines Kodex aus Tradition, Loyalität oder Ordnung. Teufel, Blaue Drachen und Hobgoblins sind rechtschaffen böse.
+  Neutral evil is the alignment of those who do whatever they can get away with, without compassion or qualms. Many drow, some cloud giants, and goblins are neutral evil.: Neutral böse ist die Gesinnung derer, die alles tun, womit sie durchkommen, ohne Mitgefühl oder Skrupel. Viele Drow, einige Wolkenriesen und Goblins sind neutral böse.
+  Chaotic evil creatures act with arbitrary violence, spurred by their greed, hatred, or bloodlust. Demons, red dragons, and orcs are chaotic evil.: Chaotisch böse Kreaturen handeln mit willkürlicher Gewalt, angetrieben von Gier, Hass oder Blutdurst. Dämonen, Rote Drachen und Orks sind chaotisch böse.
+  Carrying Capacity: Traglast
+  Push, Drag, or Lift: Schieben, Ziehen oder Heben
+  Size and Strength: Größe und Stärke
+  Alignment in the Multiverse: Gesinnung im Multiversum
+  Celtic Deities: Keltische Gottheiten
+  Greek Deities: Griechische Gottheiten
+  Egyptian Deities: Ägyptische Gottheiten
+  Norse Deities: Nordische Gottheiten
+  Contact: Kontakt
+  Ingested: Einnahme
+  Inhaled: Einatmen
+  Injury: Verletzung
+  Poisons: Gifte
+  Sample Poisons: Beispielgifte
+  Attack Rolls: Angriffswürfe
+  Unseen Attackers and Targets: Unsichtbare Angreifer und Ziele
+  Ranged Attacks: Fernkampfangriffe
+  Melee Attacks: Nahkampfangriffe
+  Forced March: Gewaltmarsch
+  Mounts and Vehicles: Reittiere und Fahrzeuge
+  Travel Pace: Reisegeschwindigkeit
+  Neutral: Neutral
+  Neutral evil: Neutral böse
+  Ammunition: Munition
 names:
   str: Stärke
   str-mod: Stärke

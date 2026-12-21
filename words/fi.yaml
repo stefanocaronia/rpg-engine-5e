@@ -229,6 +229,16 @@ fields:
   hit-die: osumanoppa
   spellcasting: loitsiminen
   unarmored-ac: PL ilman panssaria
+  hands: kädet
+  holds: kapasiteetti
+  ki-save-dc: ki-pelastusheiton VT
+  breath-save-dc: henkäyksen pelastusheiton VT
+  breath-d6: henkäys d6
+  infernal-legacy: helvetillinen perimä
+  infernal-rebuke: helvetillinen nuhde
+  infernal-darkness: helvetillinen pimeys
+  bonus-cantrips: bonustaikatemput
+  bonus-spells: bonusloitsut
 words:
   unhurt: vahingoittumaton
   hurt: haavoittunut
@@ -765,6 +775,231 @@ words:
   vehicles: ajoneuvot
   vehicles (land): ajoneuvot (maa)
   vehicles (water): ajoneuvot (vesi)
+  lawful: lainkuuliainen
+  chaotic: kaoottinen
+  good: hyvä
+  evil: paha
+  Lawful good creatures can be counted on to do the right thing as expected by society. Gold dragons, paladins, and most dwarves are lawful good.: "Lainkuuliaisiin hyviin olentoihin voi luottaa: ne tekevät oikein niin kuin yhteiskunta odottaa. Kultalohikäärmeet, paladiinit ja useimmat kääpiöt ovat lainkuuliaisia hyviä."
+  Neutral good folk do the best they can to help others according to their needs. Many celestials, some cloud giants, and most gnomes are neutral good.: Neutraalit hyvät väet tekevät parhaansa auttaakseen muita näiden tarpeiden mukaan. Monet taivaalliset, jotkin pilvijättiläiset ja useimmat gnomit ovat neutraaleja hyviä.
+  Chaotic good creatures act as their conscience directs, with little regard for what others expect. Copper dragons, many elves, and unicorns are chaotic good.: Kaoottiset hyvät olennot toimivat omantuntonsa ohjaamina välittämättä juurikaan siitä, mitä muut odottavat. Kuparilohikäärmeet, monet haltiat ja yksisarviset ovat kaoottisia hyviä.
+  Lawful neutral individuals act in accordance with law, tradition, or personal codes. Many monks and some wizards are lawful neutral.: Lainkuuliaiset neutraalit yksilöt toimivat lain, perinteen tai henkilökohtaisten sääntöjen mukaan. Monet munkit ja jotkin velhot ovat lainkuuliaisia neutraaleja.
+  Neutral is the alignment of those who prefer to steer clear of moral questions and don't take sides, doing what seems best at the time. Lizardfolk, most druids, and many humans are neutral.: Neutraali on niiden vakaumus, jotka haluavat pysyä erossa moraalikysymyksistä eivätkä valitse puolta, vaan tekevät sen, mikä kulloinkin vaikuttaa parhaalta. Lisko-ihmiset, useimmat druidit ja monet ihmiset ovat neutraaleja.
+  Chaotic neutral creatures follow their whims, holding their personal freedom above all else. Many barbarians and rogues, and some bards, are chaotic neutral.: Kaoottiset neutraalit olennot seuraavat oikkujaan ja pitävät henkilökohtaista vapauttaan kaiken muun edellä. Monet barbaarit ja veijarit sekä jotkin bardit ovat kaoottisia neutraaleja.
+  Lawful evil creatures methodically take what they want, within the limits of a code of tradition, loyalty, or order. Devils, blue dragons, and hobgoblins are lawful evil.: Lainkuuliaiset pahat olennot ottavat järjestelmällisesti sen, mitä haluavat, perinteen, uskollisuuden tai järjestyksen säännöstön rajoissa. Pirut, siniset lohikäärmeet ja hobgoblinit ovat lainkuuliaisia pahoja.
+  Neutral evil is the alignment of those who do whatever they can get away with, without compassion or qualms. Many drow, some cloud giants, and goblins are neutral evil.: Neutraali paha on niiden vakaumus, jotka tekevät mitä tahansa, mistä selviävät rangaistuksetta, ilman myötätuntoa tai omantunnontuskia. Monet drow-haltiat, jotkin pilvijättiläiset ja goblinit ovat neutraaleja pahoja.
+  Chaotic evil creatures act with arbitrary violence, spurred by their greed, hatred, or bloodlust. Demons, red dragons, and orcs are chaotic evil.: Kaoottiset pahat olennot toimivat mielivaltaisen väkivaltaisesti ahneutensa, vihansa tai verenhimonsa ajamina. Demonit, punaiset lohikäärmeet ja orkit ovat kaoottisia pahoja.
+  Attack: Hyökkäys
+  Cast a Spell: Lausu loitsu
+  Dash: Ryntäys
+  Disengage: Irtautuminen
+  Dodge: Väistäminen
+  Help: Auttaminen
+  Hide: Piiloutuminen
+  Ready: Valmistautuminen
+  Search: Etsiminen
+  Use an Object: Esineen käyttö
+  Acid: Happo
+  Bludgeoning: Murskaava
+  Cold: Kylmä
+  Fire: Tuli
+  Force: Voima
+  Lightning: Salama
+  Necrotic: Nekroottinen
+  Piercing: Lävistävä
+  Poison: Myrkky
+  Psychic: Psyykkinen
+  Radiant: Säteilevä
+  Slashing: Viiltävä
+  Thunder: Ukkonen
+  Carrying Capacity: Kantokyky
+  Push, Drag, or Lift: Työntäminen, vetäminen tai nostaminen
+  Size and Strength: Koko ja voima
+  Burglar’s Pack (16 gp): Murtovarkaan paketti (16 ku)
+  Diplomat’s Pack (39 gp): Diplomaatin paketti (39 ku)
+  Dungeoneer’s Pack (12 gp): Luolaseikkailijan paketti (12 ku)
+  Entertainer’s Pack (40 gp): Viihdyttäjän paketti (40 ku)
+  Explorer’s Pack (10 gp): Tutkimusmatkailijan paketti (10 ku)
+  Priest’s Pack (19 gp): Papin paketti (19 ku)
+  Scholar’s Pack (40 gp): Oppineen paketti (40 ku)
+  Blindsight: Sokeanäkö
+  Darkvision: Pimeänäkö
+  Tremorsense: Tärinätaju
+  Truesight: Tosinäkö
+  Burrow: Kaivautuminen
+  Climb: Kiipeäminen
+  Fly: Lentäminen
+  Swim: Uiminen
+  Crafting: Valmistaminen
+  Practicing a Profession: Ammatin harjoittaminen
+  Recuperating: Toipuminen
+  Researching: Tiedonhaku
+  Training: Harjoittelu
+  Tags: Tunnisteet
+  Recharge X–Y: Latautuu X–Y
+  Recharge after a Short or Long Rest: Latautuu lyhyen tai pitkän levon jälkeen
+  Alignment in the Multiverse: Vakaumus multiversumissa
+  Celtic Deities: Kelttiläiset jumaluudet
+  Greek Deities: Kreikkalaiset jumaluudet
+  Egyptian Deities: Egyptiläiset jumaluudet
+  Norse Deities: Pohjoismaiset jumaluudet
+  Cone: Kartio
+  Cube: Kuutio
+  Cylinder: Sylinteri
+  Line: Viiva
+  Sphere: Pallo
+  Abjuration: Abjuraatio
+  Conjuration: Konjuraatio
+  Divination: Divinaatio
+  Enchantment: Enkantaatio
+  Evocation: Evokaatio
+  Illusion: Illuusio
+  Necromancy: Nekromantia
+  Transmutation: Transmutaatio
+  Cackle Fever: Kiherryskuume
+  Sewer Plague: Viemärirutto
+  Sight Rot: Näönmätä
+  Assassin’s Blood (Ingested): Salamurhaajan veri (Nieleminen)
+  Burnt Othur Fumes (Inhaled): Poltetun othurin höyryt (Hengittäminen)
+  Crawler Mucus (Contact): Ryömijän lima (Kosketus)
+  Drow Poison (Injury): Drow-myrkky (Vamma)
+  Essence of Ether (Inhaled): Eetterin esanssi (Hengittäminen)
+  Malice (Inhaled): Pahuus (Hengittäminen)
+  Midnight Tears (Ingested): Keskiyön kyyneleet (Nieleminen)
+  Oil of Taggit (Contact): Taggit-öljy (Kosketus)
+  Pale Tincture (Ingested): Kalpea tinktuura (Nieleminen)
+  Purple Worm Poison (Injury): Violetin madon myrkky (Vamma)
+  Serpent Venom (Injury): Käärmeen myrkky (Vamma)
+  Torpor (Ingested): Velttous (Nieleminen)
+  Truth Serum (Ingested): Totuusseerumi (Nieleminen)
+  Wyvern Poison (Injury): Wyvern-myrkky (Vamma)
+  Collapsing Roof: Romahtava katto
+  Falling Net: Putoava verkko
+  Fire-Breathing Statue: Tulta syöksevä patsas
+  Pits: Kuopat
+  Simple Pit: Yksinkertainen kuoppa
+  Hidden Pit: Piilotettu kuoppa
+  Locking Pit: Lukkiutuva kuoppa
+  Spiked Pit: Piikkikuoppa
+  Poison Darts: Myrkkyheittonuolet
+  Poison Needle: Myrkkyneula
+  Rolling Sphere: Vierivä pallo
+  Sphere of Annihilation: Tuhoamispallo
+  Contact: Kosketus
+  Ingested: Nieleminen
+  Inhaled: Hengittäminen
+  Injury: Vamma
+  Poisons: Myrkyt
+  Sample Poisons: Esimerkkimyrkkyjä
+  Ring Mail: Rengaspanssari
+  Chain Mail: Rengashaarniska
+  Splint: Liuskahaarniska
+  Plate: Levyhaarniska
+  Don: Pukeminen
+  Doff: Riisuminen
+  Donning and Doffing Armor: Panssarin pukeminen ja riisuminen
+  The Celtic Pantheon: Kelttiläinen panteon
+  The Greek Pantheon: Kreikkalainen panteon
+  The Egyptian Pantheon: Egyptiläinen panteon
+  The Norse Pantheon: Pohjoismainen panteon
+  Attack Rolls: Hyökkäysheitot
+  Unseen Attackers and Targets: Näkymättömät hyökkääjät ja kohteet
+  Ranged Attacks: Kaukohyökkäykset
+  Melee Attacks: Lähihyökkäykset
+  Forced March: Pakkomarssi
+  Mounts and Vehicles: Ratsut ja ajoneuvot
+  Travel Pace: Matkanopeus
+  Dim light: Hämärä
+  Darkness: Pimeys
+  Neutral: Neutraali
+  Neutral evil: Neutraali paha
+  Ammunition: Ammus
+  Finesse: Hienostunut
+  Heavy: Raskas
+  Light: Kevyt
+  Loading: Lataus
+  Range: Kantama
+  Reach: Ulottuvuus
+  Special: Erikois
+  Thrown: Heitettävä
+  Two-Handed: Kaksikätinen
+  Versatile: Monikäyttöinen
+  Improvised Weapons: Improvisoidut aseet
+  Silvered Weapons: Hopeoidut aseet
+  Special Weapons: Erikoisaseet
+  Lance: Ratsukeihäs
+  Net: Verkko
+  Weapons: Aseet
+  Adventuring Gear: Seikkailuvarusteet
+  Alchemist’s Fire: Alkemistin tuli
+  Antitoxin: Vasta-aine
+  Arcane Focus: Arkaaninen keskittymiskohde
+  Ball Bearings: Kuulalaakerit
+  Block and Tackle: Taljat
+  Book: Kirja
+  Caltrops: Jalkaansa
+  Case, Crossbow Bolt: Kotelo, varsijousen nuolet
+  Case, Map or Scroll: Kotelo, kartta tai kääröt
+  Chain: Ketju
+  Climber’s Kit: Kiipeilyvarusteet
+  Component Pouch: Komponenttipussi
+  Crowbar: Sorkkarauta
+  Druidic Focus: Druidinen keskittymiskohde
+  Fishing Tackle: Kalastusvälineet
+  Healer’s Kit: Parantajan laukku
+  Holy Symbol: Pyhä symboli
+  Holy Water: Pyhä vesi
+  Hunting Trap: Metsästysloukku
+  Lantern, Bullseye: Lyhty, linssi
+  Lantern, Hooded: Lyhty, peite
+  Lock: Lukko
+  Magnifying Glass: Suurennuslasi
+  Manacles: Käsiraudat
+  Mess Kit: Ruokailuvälineet
+  Poison, Basic: Myrkky, perus
+  Potion of Healing: Parannusjuoma
+  Pouch: Pussi
+  Quiver: Nuoliviini
+  Ram, Portable: Muurinmurtaja, kannettava
+  Rations: Muona
+  Rope: Köysi
+  Scale, Merchant’s: Vaaka, kauppiaan
+  Spellbook: Loitsukirja
+  Spyglass: Kaukoputki
+  Tent: Teltta
+  Tinderbox: Taulalaatikko
+  Container Capacity: Säiliöiden tilavuus
+  Equipment Packs: Varustepaketit
+  Tools: Työkalut
+  Artisan’s Tools: Käsityöläisen työkalut
+  Disguise Kit: Valepukutarvikkeet
+  Forgery Kit: Väärennystarvikkeet
+  Gaming Set: Pelisetti
+  Herbalism Kit: Yrttitarvikkeet
+  Musical Instrument: Soitin
+  Navigator’s Tools: Navigoijan työkalut
+  Poisoner’s Kit: Myrkyttäjän tarvikkeet
+  Thieves’ Tools: Varkaantyökalut
+  Ability Score Increase: Ominaisuuspisteiden korotus
+  Age: Ikä
+  Alignment: Vakaumus
+  Size: Koko
+  Speed: Nopeus
+  Languages: Kielet
+  Subraces: Alarodut
+  Aberrations: Aberraatiot
+  Beasts: Pedot
+  Celestials: Taivaalliset
+  Constructs: Rakennelmat
+  Dragons: Lohikäärmeet
+  Elementals: Elementaalit
+  Fey: Keijuolennot
+  Fiends: Paholaiset
+  Giants: Jättiläiset
+  Humanoids: Humanoidit
+  Monstrosities: Hirvitykset
+  Oozes: Limat
+  Plants: Kasvit
+  Undead: Epäkuolleet
 names:
   str: Voima
   str-mod: Voima

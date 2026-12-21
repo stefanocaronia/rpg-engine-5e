@@ -229,6 +229,16 @@ fields:
   hit-die: نرد الحياة
   spellcasting: تقدم إلقاء التعويذات
   unarmored-ac: الدرع بلا درع
+  hands: اليدان
+  holds: السعة
+  ki-save-dc: صعوبة إنقاذ الكي
+  breath-save-dc: صعوبة إنقاذ النفَس
+  breath-d6: d6 النفَس
+  infernal-legacy: الإرث الجحيمي
+  infernal-rebuke: التوبيخ الجحيمي
+  infernal-darkness: الظلام الجحيمي
+  bonus-cantrips: تعاويذ صغرى إضافية
+  bonus-spells: تعويذات معروفة إضافية
 words:
   unhurt: سليم
   hurt: مصاب
@@ -765,6 +775,231 @@ words:
   vehicles: المركبات
   vehicles (land): المركبات (برية)
   vehicles (water): المركبات (مائية)
+  lawful: نظامي
+  chaotic: فوضوي
+  good: خيّر
+  evil: شرير
+  Lawful good creatures can be counted on to do the right thing as expected by society. Gold dragons, paladins, and most dwarves are lawful good.: يمكن الاعتماد على الكائنات الخيّرة النظامية في فعل الصواب كما يتوقعه المجتمع. التنانين الذهبية والبالادينات ومعظم الأقزام خيّرون نظاميون.
+  Neutral good folk do the best they can to help others according to their needs. Many celestials, some cloud giants, and most gnomes are neutral good.: يبذل الخيّرون المحايدون قصارى جهدهم لمساعدة الآخرين بحسب حاجتهم. كثير من السماويين وبعض عمالقة السحاب ومعظم الجنوم خيّرون محايدون.
+  Chaotic good creatures act as their conscience directs, with little regard for what others expect. Copper dragons, many elves, and unicorns are chaotic good.: تتصرف الكائنات الخيّرة الفوضوية كما يمليه عليها ضميرها، دون اكتراث كبير بما يتوقعه الآخرون. التنانين النحاسية وكثير من الجن وحيدات القرن خيّرون فوضويون.
+  Lawful neutral individuals act in accordance with law, tradition, or personal codes. Many monks and some wizards are lawful neutral.: يتصرف المحايدون النظاميون وفق القانون أو التقاليد أو المواثيق الشخصية. كثير من الرهبان وبعض السحرة محايدون نظاميون.
+  Neutral is the alignment of those who prefer to steer clear of moral questions and don't take sides, doing what seems best at the time. Lizardfolk, most druids, and many humans are neutral.: المحايد هو ميول من يفضلون تجنب المسائل الأخلاقية ولا ينحازون إلى أي طرف، فيفعلون ما يبدو الأفضل في حينه. بشر السحالي ومعظم الدرويد وكثير من البشر محايدون.
+  Chaotic neutral creatures follow their whims, holding their personal freedom above all else. Many barbarians and rogues, and some bards, are chaotic neutral.: تتبع الكائنات المحايدة الفوضوية نزواتها، وتضع حريتها الشخصية فوق كل شيء. كثير من الهمج واللصوص وبعض الشعراء محايدون فوضويون.
+  Lawful evil creatures methodically take what they want, within the limits of a code of tradition, loyalty, or order. Devils, blue dragons, and hobgoblins are lawful evil.: تأخذ الكائنات الشريرة النظامية ما تريد بمنهجية، ضمن حدود مواثيق التقاليد أو الولاء أو النظام. الأبالسة والتنانين الزرقاء وهوبغوبلين أشرار نظاميون.
+  Neutral evil is the alignment of those who do whatever they can get away with, without compassion or qualms. Many drow, some cloud giants, and goblins are neutral evil.: الشرير المحايد هو ميول من يفعلون كل ما يستطيعون الإفلات به، دون شفقة أو تردد. كثير من الدرو وبعض عمالقة السحاب والغوبلين أشرار محايدون.
+  Chaotic evil creatures act with arbitrary violence, spurred by their greed, hatred, or bloodlust. Demons, red dragons, and orcs are chaotic evil.: تتصرف الكائنات الشريرة الفوضوية بعنف عشوائي، يحركها الطمع أو الكراهية أو التعطش للدماء. العفاريت والتنانين الحمراء والأورك أشرار فوضويون.
+  Attack: هجوم
+  Cast a Spell: إلقاء تعويذة
+  Dash: اندفاع
+  Disengage: انسحاب
+  Dodge: مراوغة
+  Help: مساعدة
+  Hide: اختباء
+  Ready: استعداد
+  Search: بحث
+  Use an Object: استخدام غرض
+  Acid: حمضي
+  Bludgeoning: ساحق
+  Cold: بردي
+  Fire: ناري
+  Force: قوة
+  Lightning: صاعقة
+  Necrotic: نخري
+  Piercing: ثاقب
+  Poison: سم
+  Psychic: نفسي
+  Radiant: مشع
+  Slashing: قاطع
+  Thunder: رعدي
+  Carrying Capacity: سعة الحمل
+  Push, Drag, or Lift: الدفع والسحب والرفع
+  Size and Strength: الحجم والقوة
+  Burglar’s Pack (16 gp): حزمة اللص (16 ذه)
+  Diplomat’s Pack (39 gp): حزمة الدبلوماسي (39 ذه)
+  Dungeoneer’s Pack (12 gp): حزمة مستكشف الأقبية (12 ذه)
+  Entertainer’s Pack (40 gp): حزمة المؤدي (40 ذه)
+  Explorer’s Pack (10 gp): حزمة المستكشف (10 ذه)
+  Priest’s Pack (19 gp): حزمة الكاهن (19 ذه)
+  Scholar’s Pack (40 gp): حزمة العالِم (40 ذه)
+  Blindsight: الرؤية العمياء
+  Darkvision: الرؤية في الظلام
+  Tremorsense: استشعار الاهتزاز
+  Truesight: الرؤية الحقيقية
+  Burrow: الحفر
+  Climb: التسلق
+  Fly: الطيران
+  Swim: السباحة
+  Crafting: الصناعة
+  Practicing a Profession: ممارسة مهنة
+  Recuperating: التعافي
+  Researching: البحث والتقصي
+  Training: التدريب
+  Tags: الوسوم
+  Recharge X–Y: إعادة الشحن X–Y
+  Recharge after a Short or Long Rest: إعادة الشحن بعد راحة قصيرة أو طويلة
+  Alignment in the Multiverse: الميول في الأكوان المتعددة
+  Celtic Deities: آلهة كلتية
+  Greek Deities: آلهة إغريقية
+  Egyptian Deities: آلهة مصرية
+  Norse Deities: آلهة نورسية
+  Cone: مخروط
+  Cube: مكعب
+  Cylinder: أسطوانة
+  Line: خط
+  Sphere: كرة
+  Abjuration: الحجب
+  Conjuration: الاستدعاء
+  Divination: العرافة
+  Enchantment: الافتتان
+  Evocation: الاستحضار
+  Illusion: الوهم
+  Necromancy: السحر النخري
+  Transmutation: التحويل
+  Cackle Fever: حمى القهقهة
+  Sewer Plague: طاعون المجاري
+  Sight Rot: عفن البصر
+  Assassin’s Blood (Ingested): دم القاتل (ابتلاع)
+  Burnt Othur Fumes (Inhaled): أبخرة أوثور المحترق (استنشاق)
+  Crawler Mucus (Contact): مخاط الزاحف (تلامس)
+  Drow Poison (Injury): سم الدرو (جرح)
+  Essence of Ether (Inhaled): جوهر الإيثر (استنشاق)
+  Malice (Inhaled): الخبث (استنشاق)
+  Midnight Tears (Ingested): دموع منتصف الليل (ابتلاع)
+  Oil of Taggit (Contact): زيت تاغيت (تلامس)
+  Pale Tincture (Ingested): صبغة شاحبة (ابتلاع)
+  Purple Worm Poison (Injury): سم الدودة الأرجوانية (جرح)
+  Serpent Venom (Injury): سم الأفعى (جرح)
+  Torpor (Ingested): الخمول (ابتلاع)
+  Truth Serum (Ingested): مصل الحقيقة (ابتلاع)
+  Wyvern Poison (Injury): سم الويفرن (جرح)
+  Collapsing Roof: سقف منهار
+  Falling Net: شبكة ساقطة
+  Fire-Breathing Statue: تمثال نافث النار
+  Pits: حفر
+  Simple Pit: حفرة بسيطة
+  Hidden Pit: حفرة مخفية
+  Locking Pit: حفرة مقفلة
+  Spiked Pit: حفرة بالأوتاد
+  Poison Darts: سهام مسمومة
+  Poison Needle: إبرة مسمومة
+  Rolling Sphere: كرة متدحرجة
+  Sphere of Annihilation: كرة الإفناء
+  Contact: تلامس
+  Ingested: ابتلاع
+  Inhaled: استنشاق
+  Injury: جرح
+  Poisons: السموم
+  Sample Poisons: أمثلة على السموم
+  Ring Mail: درع حلقي
+  Chain Mail: درع حلقات
+  Splint: درع شرائح
+  Plate: درع صفائح
+  Don: ارتداء
+  Doff: خلع
+  Donning and Doffing Armor: ارتداء الدروع وخلعها
+  The Celtic Pantheon: مجمع الآلهة الكلتي
+  The Greek Pantheon: مجمع الآلهة الإغريقي
+  The Egyptian Pantheon: مجمع الآلهة المصري
+  The Norse Pantheon: مجمع الآلهة النورسي
+  Attack Rolls: رميات الهجوم
+  Unseen Attackers and Targets: مهاجمون وأهداف غير مرئيين
+  Ranged Attacks: هجمات بعيدة المدى
+  Melee Attacks: هجمات قريبة
+  Forced March: مسيرة قسرية
+  Mounts and Vehicles: المطايا والمركبات
+  Travel Pace: وتيرة السفر
+  Dim light: ضوء خافت
+  Darkness: الظلام
+  Neutral: محايد
+  Neutral evil: شرير محايد
+  Ammunition: ذخيرة
+  Finesse: دقيق
+  Heavy: ثقيل
+  Light: خفيف
+  Loading: تلقيم
+  Range: المدى
+  Reach: الامتداد
+  Special: خاص
+  Thrown: قذف
+  Two-Handed: بيدين
+  Versatile: متعدد الاستخدام
+  Improvised Weapons: أسلحة مرتجلة
+  Silvered Weapons: أسلحة مفضضة
+  Special Weapons: أسلحة خاصة
+  Lance: رمح الفارس
+  Net: شبكة
+  Weapons: الأسلحة
+  Adventuring Gear: عتاد المغامرة
+  Alchemist’s Fire: نار الكيميائي
+  Antitoxin: ترياق
+  Arcane Focus: بؤرة سحرية
+  Ball Bearings: كريات معدنية
+  Block and Tackle: بكرة ورافعة
+  Book: كتاب
+  Caltrops: شوك حديدي
+  Case, Crossbow Bolt: علبة، سهام القوس المستعرض
+  Case, Map or Scroll: علبة، خريطة أو لفافة
+  Chain: سلسلة
+  Climber’s Kit: عدة المتسلق
+  Component Pouch: كيس المكوّنات
+  Crowbar: عتلة
+  Druidic Focus: بؤرة درويدية
+  Fishing Tackle: عدة الصيد
+  Healer’s Kit: عدة المعالج
+  Holy Symbol: رمز مقدس
+  Holy Water: ماء مقدس
+  Hunting Trap: فخ صيد
+  Lantern, Bullseye: فانوس، مركّز الشعاع
+  Lantern, Hooded: فانوس، مغطى
+  Lock: قفل
+  Magnifying Glass: عدسة مكبرة
+  Manacles: أصفاد
+  Mess Kit: عدة الطعام
+  Poison, Basic: سم، أساسي
+  Potion of Healing: جرعة الشفاء
+  Pouch: كيس
+  Quiver: جعبة
+  Ram, Portable: كبش اقتحام محمول
+  Rations: مؤن
+  Rope: حبل
+  Scale, Merchant’s: ميزان التاجر
+  Spellbook: كتاب التعويذات
+  Spyglass: منظار
+  Tent: خيمة
+  Tinderbox: علبة الإشعال
+  Container Capacity: سعة الحاويات
+  Equipment Packs: حزم المعدات
+  Tools: الأدوات
+  Artisan’s Tools: أدوات الحرفي
+  Disguise Kit: عدة التنكر
+  Forgery Kit: عدة التزوير
+  Gaming Set: طقم ألعاب
+  Herbalism Kit: عدة الأعشاب
+  Musical Instrument: آلة موسيقية
+  Navigator’s Tools: أدوات الملاح
+  Poisoner’s Kit: عدة السمّام
+  Thieves’ Tools: أدوات اللصوص
+  Ability Score Increase: زيادة درجات القدرات
+  Age: العمر
+  Alignment: الميول
+  Size: الحجم
+  Speed: السرعة
+  Languages: اللغات
+  Subraces: الأعراق الفرعية
+  Aberrations: المسوخ
+  Beasts: الوحوش
+  Celestials: السماويون
+  Constructs: المصنَّعات
+  Dragons: التنانين
+  Elementals: العنصريون
+  Fey: الجنيات
+  Fiends: الشياطين
+  Giants: العمالقة
+  Humanoids: الشبيهون بالبشر
+  Monstrosities: الكائنات المسخ
+  Oozes: الهلاميات
+  Plants: النباتات
+  Undead: الموتى الأحياء
 names:
   str: القوة
   str-mod: القوة

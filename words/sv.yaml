@@ -229,6 +229,16 @@ fields:
   hit-die: livstärning
   spellcasting: besvärjelsekastning
   unarmored-ac: PK utan rustning
+  hands: händer
+  holds: rymmer
+  ki-save-dc: svårighet för ki
+  breath-save-dc: svårighet för andedräkt
+  breath-d6: andedräkt d6
+  infernal-legacy: infernaliskt arv
+  infernal-rebuke: infernalisk tillrättavisning
+  infernal-darkness: infernalt mörker
+  bonus-cantrips: bonustrick
+  bonus-spells: bonusbesvärjelser
 words:
   unhurt: oskadd
   hurt: skadad
@@ -765,6 +775,231 @@ words:
   vehicles: fordon
   vehicles (land): fordon (land)
   vehicles (water): fordon (vatten)
+  lawful: laglig
+  chaotic: kaotisk
+  good: god
+  evil: ond
+  Lawful good creatures can be counted on to do the right thing as expected by society. Gold dragons, paladins, and most dwarves are lawful good.: Lagliga goda varelser kan man lita på att göra det rätta, så som samhället förväntar sig. Guldrakar, paladiner och de flesta dvärgar är lagliga goda.
+  Neutral good folk do the best they can to help others according to their needs. Many celestials, some cloud giants, and most gnomes are neutral good.: Neutrala goda varelser gör sitt bästa för att hjälpa andra efter deras behov. Många himmelska varelser, vissa molnjättar och de flesta gnomer är neutrala goda.
+  Chaotic good creatures act as their conscience directs, with little regard for what others expect. Copper dragons, many elves, and unicorns are chaotic good.: Kaotiska goda varelser handlar som deras samvete bjuder, med föga hänsyn till vad andra förväntar sig. Kopparrakar, många alver och enhörningar är kaotiska goda.
+  Lawful neutral individuals act in accordance with law, tradition, or personal codes. Many monks and some wizards are lawful neutral.: Lagliga neutrala individer handlar i enlighet med lag, tradition eller personliga koder. Många munkar och vissa magiker är lagliga neutrala.
+  Neutral is the alignment of those who prefer to steer clear of moral questions and don't take sides, doing what seems best at the time. Lizardfolk, most druids, and many humans are neutral.: Neutral är läggningen hos dem som helst håller sig borta från moraliska frågor och inte tar ställning, utan gör det som för stunden verkar bäst. Ödlefolk, de flesta druider och många människor är neutrala.
+  Chaotic neutral creatures follow their whims, holding their personal freedom above all else. Many barbarians and rogues, and some bards, are chaotic neutral.: Kaotiska neutrala varelser följer sina infall och värderar sin personliga frihet över allt annat. Många barbarer och skurkar, och vissa bardar, är kaotiska neutrala.
+  Lawful evil creatures methodically take what they want, within the limits of a code of tradition, loyalty, or order. Devils, blue dragons, and hobgoblins are lawful evil.: Lagliga onda varelser tar metodiskt vad de vill, inom ramarna för en kod av tradition, lojalitet eller ordning. Djävlar, blå drakar och hobgoblins är lagliga onda.
+  Neutral evil is the alignment of those who do whatever they can get away with, without compassion or qualms. Many drow, some cloud giants, and goblins are neutral evil.: Neutral ond är läggningen hos dem som gör vad de än kan komma undan med, utan medkänsla eller samvetskval. Många drow, vissa molnjättar och goblins är neutrala onda.
+  Chaotic evil creatures act with arbitrary violence, spurred by their greed, hatred, or bloodlust. Demons, red dragons, and orcs are chaotic evil.: Kaotiska onda varelser handlar med godtyckligt våld, drivna av girighet, hat eller blodtörst. Demoner, röda drakar och orker är kaotiska onda.
+  Attack: Attack
+  Cast a Spell: Kasta en besvärjelse
+  Dash: Spurta
+  Disengage: Frigöra sig
+  Dodge: Undvika
+  Help: Hjälpa
+  Hide: Gömma sig
+  Ready: Förbereda
+  Search: Söka
+  Use an Object: Använda ett föremål
+  Acid: Syra
+  Bludgeoning: Krossande
+  Cold: Kyla
+  Fire: Eld
+  Force: Kraft
+  Lightning: Blixt
+  Necrotic: Nekrotisk
+  Piercing: Genomborrande
+  Poison: Gift
+  Psychic: Psykisk
+  Radiant: Strålande
+  Slashing: Huggande
+  Thunder: Åska
+  Carrying Capacity: Bärförmåga
+  Push, Drag, or Lift: Skjuta, dra eller lyfta
+  Size and Strength: Storlek och Styrka
+  Burglar’s Pack (16 gp): Inbrottstjuvspaket (16 gm)
+  Diplomat’s Pack (39 gp): Diplomatpaket (39 gm)
+  Dungeoneer’s Pack (12 gp): Grottutforskarpaket (12 gm)
+  Entertainer’s Pack (40 gp): Underhållarpaket (40 gm)
+  Explorer’s Pack (10 gp): Upptäckarpaket (10 gm)
+  Priest’s Pack (19 gp): Prästpaket (19 gm)
+  Scholar’s Pack (40 gp): Lärdpaket (40 gm)
+  Blindsight: Blindsyn
+  Darkvision: Mörkerseende
+  Tremorsense: Vibrationssinne
+  Truesight: Sann syn
+  Burrow: Gräva
+  Climb: Klättra
+  Fly: Flyga
+  Swim: Simma
+  Crafting: Tillverkning
+  Practicing a Profession: Utöva ett yrke
+  Recuperating: Återhämta sig
+  Researching: Efterforska
+  Training: Träna
+  Tags: Etiketter
+  Recharge X–Y: Laddas om X–Y
+  Recharge after a Short or Long Rest: Laddas om efter en kort eller lång vila
+  Alignment in the Multiverse: Läggning i multiversum
+  Celtic Deities: Keltiska gudar
+  Greek Deities: Grekiska gudar
+  Egyptian Deities: Egyptiska gudar
+  Norse Deities: Nordiska gudar
+  Cone: Kon
+  Cube: Kub
+  Cylinder: Cylinder
+  Line: Linje
+  Sphere: Sfär
+  Abjuration: Avvärjning
+  Conjuration: Frammaning
+  Divination: Spådom
+  Enchantment: Förtrollning
+  Evocation: Evokation
+  Illusion: Illusion
+  Necromancy: Nekromantik
+  Transmutation: Transmutation
+  Cackle Fever: Kacklefeber
+  Sewer Plague: Kloakpest
+  Sight Rot: Synröta
+  Assassin’s Blood (Ingested): Lönnmördarblod (Förtärd)
+  Burnt Othur Fumes (Inhaled): Rök av bränd othur (Inandad)
+  Crawler Mucus (Contact): Krypares slem (Kontakt)
+  Drow Poison (Injury): Drowgift (Sår)
+  Essence of Ether (Inhaled): Eteressens (Inandad)
+  Malice (Inhaled): Ondska (Inandad)
+  Midnight Tears (Ingested): Midnattstårar (Förtärd)
+  Oil of Taggit (Contact): Taggitolja (Kontakt)
+  Pale Tincture (Ingested): Blek tinktur (Förtärd)
+  Purple Worm Poison (Injury): Lila maskens gift (Sår)
+  Serpent Venom (Injury): Ormgift (Sår)
+  Torpor (Ingested): Dvala (Förtärd)
+  Truth Serum (Ingested): Sanningsserum (Förtärd)
+  Wyvern Poison (Injury): Wyverngift (Sår)
+  Collapsing Roof: Rasande tak
+  Falling Net: Fallande nät
+  Fire-Breathing Statue: Eldsprutande staty
+  Pits: Fallgropar
+  Simple Pit: Enkel fallgrop
+  Hidden Pit: Dold fallgrop
+  Locking Pit: Låsande fallgrop
+  Spiked Pit: Fallgrop med pålar
+  Poison Darts: Giftiga kastpilar
+  Poison Needle: Giftnål
+  Rolling Sphere: Rullande sfär
+  Sphere of Annihilation: Förintelsesfär
+  Contact: Kontakt
+  Ingested: Förtärd
+  Inhaled: Inandad
+  Injury: Sår
+  Poisons: Gifter
+  Sample Poisons: Exempel på gifter
+  Ring Mail: Ringpansar
+  Chain Mail: Ringbrynja
+  Splint: Bandbrynja
+  Plate: Plåtrustning
+  Don: Ta på
+  Doff: Ta av
+  Donning and Doffing Armor: Ta på och av rustning
+  The Celtic Pantheon: Det keltiska panteonet
+  The Greek Pantheon: Det grekiska panteonet
+  The Egyptian Pantheon: Det egyptiska panteonet
+  The Norse Pantheon: Det nordiska panteonet
+  Attack Rolls: Attackslag
+  Unseen Attackers and Targets: Osedda attackerare och mål
+  Ranged Attacks: Avståndsattacker
+  Melee Attacks: Närstridsattacker
+  Forced March: Forcerad marsch
+  Mounts and Vehicles: Riddjur och fordon
+  Travel Pace: Reshastighet
+  Dim light: Svagt ljus
+  Darkness: Mörker
+  Neutral: Neutral
+  Neutral evil: Neutral ond
+  Ammunition: Ammunition
+  Finesse: Finess
+  Heavy: Tung
+  Light: Lätt
+  Loading: Laddning
+  Range: Räckvidd
+  Reach: Räckhåll
+  Special: Speciell
+  Thrown: Kastvapen
+  Two-Handed: Tvåhands
+  Versatile: Mångsidig
+  Improvised Weapons: Improviserade vapen
+  Silvered Weapons: Försilvrade vapen
+  Special Weapons: Speciella vapen
+  Lance: Lans
+  Net: Nät
+  Weapons: Vapen
+  Adventuring Gear: Äventyrsutrustning
+  Alchemist’s Fire: Alkemisteld
+  Antitoxin: Motgift
+  Arcane Focus: Arkant fokus
+  Ball Bearings: Kullager
+  Block and Tackle: Block och talja
+  Book: Bok
+  Caltrops: Fotanglar
+  Case, Crossbow Bolt: Fodral, armborstpilar
+  Case, Map or Scroll: Fodral, karta eller skriftrulle
+  Chain: Kedja
+  Climber’s Kit: Klätterutrustning
+  Component Pouch: Komponentpung
+  Crowbar: Kofot
+  Druidic Focus: Druidiskt fokus
+  Fishing Tackle: Fiskeredskap
+  Healer’s Kit: Helarutrustning
+  Holy Symbol: Heligt symbol
+  Holy Water: Heligt vatten
+  Hunting Trap: Jaktfälla
+  Lantern, Bullseye: Lykta, fokus
+  Lantern, Hooded: Lykta, skärmad
+  Lock: Lås
+  Magnifying Glass: Förstoringsglas
+  Manacles: Handbojor
+  Mess Kit: Matkärl
+  Poison, Basic: Gift, grundläggande
+  Potion of Healing: Helande dryck
+  Pouch: Pung
+  Quiver: Koger
+  Ram, Portable: Murbräcka, bärbar
+  Rations: Ransoner
+  Rope: Rep
+  Scale, Merchant’s: Våg, handelsmannens
+  Spellbook: Besvärjelsebok
+  Spyglass: Kikare
+  Tent: Tält
+  Tinderbox: Fnöskask
+  Container Capacity: Behållares rymd
+  Equipment Packs: Utrustningspaket
+  Tools: Verktyg
+  Artisan’s Tools: Hantverkarverktyg
+  Disguise Kit: Förklädnadsutrustning
+  Forgery Kit: Förfalskningsutrustning
+  Gaming Set: Spelset
+  Herbalism Kit: Örtkunskapsutrustning
+  Musical Instrument: Musikinstrument
+  Navigator’s Tools: Navigatörsverktyg
+  Poisoner’s Kit: Giftblandarutrustning
+  Thieves’ Tools: Tjuvverktyg
+  Ability Score Increase: Egenskapshöjning
+  Age: Ålder
+  Alignment: Läggning
+  Size: Storlek
+  Speed: Hastighet
+  Languages: Språk
+  Subraces: Underraser
+  Aberrations: Avvikelser
+  Beasts: Bestar
+  Celestials: Himmelska
+  Constructs: Konstruktioner
+  Dragons: Drakar
+  Elementals: Elementarer
+  Fey: Fe
+  Fiends: Djävulsväsen
+  Giants: Jättar
+  Humanoids: Humanoider
+  Monstrosities: Monstrositeter
+  Oozes: Geggor
+  Plants: Växter
+  Undead: Odöda
 names:
   str: Styrka
   str-mod: Styrka

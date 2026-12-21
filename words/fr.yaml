@@ -229,6 +229,16 @@ fields:
   hit-die: dé de vie
   spellcasting: incantation
   unarmored-ac: CA sans armure
+  hands: mains
+  holds: contenance
+  ki-save-dc: DD de sauvegarde de ki
+  breath-save-dc: DD de sauvegarde du souffle
+  breath-d6: d6 de souffle
+  infernal-legacy: héritage infernal
+  infernal-rebuke: réprimande infernale
+  infernal-darkness: ténèbres infernales
+  bonus-cantrips: sorts mineurs supplémentaires
+  bonus-spells: sorts connus supplémentaires
 words:
   unhurt: indemne
   hurt: blessé
@@ -935,6 +945,67 @@ words:
   vehicles: véhicules
   vehicles (land): véhicules (terrestres)
   vehicles (water): véhicules (aquatiques)
+  lawful: loyal
+  chaotic: chaotique
+  good: bon
+  evil: mauvais
+  Lawful good creatures can be counted on to do the right thing as expected by society. Gold dragons, paladins, and most dwarves are lawful good.: On peut compter sur les créatures loyales bonnes pour faire ce que la société attend d'elles. Les dragons d'or, les paladins et la plupart des nains sont loyaux bons.
+  Neutral good folk do the best they can to help others according to their needs. Many celestials, some cloud giants, and most gnomes are neutral good.: Les personnages neutres bons font de leur mieux pour aider les autres selon leurs besoins. Beaucoup de célestes, certains géants des nuages et la plupart des gnomes sont neutres bons.
+  Chaotic good creatures act as their conscience directs, with little regard for what others expect. Copper dragons, many elves, and unicorns are chaotic good.: Les créatures chaotiques bonnes agissent selon leur conscience, sans trop se soucier de ce que les autres attendent d'elles. Les dragons de cuivre, beaucoup d'elfes et les licornes sont chaotiques bons.
+  Lawful neutral individuals act in accordance with law, tradition, or personal codes. Many monks and some wizards are lawful neutral.: Les individus loyaux neutres agissent selon la loi, la tradition ou des codes personnels. Beaucoup de moines et certains magiciens sont loyaux neutres.
+  Neutral is the alignment of those who prefer to steer clear of moral questions and don't take sides, doing what seems best at the time. Lizardfolk, most druids, and many humans are neutral.: Neutre est l'alignement de ceux qui préfèrent éviter les questions morales et ne prennent pas parti, faisant ce qui leur semble le mieux sur le moment. Les hommes-lézards, la plupart des druides et beaucoup d'humains sont neutres.
+  Chaotic neutral creatures follow their whims, holding their personal freedom above all else. Many barbarians and rogues, and some bards, are chaotic neutral.: Les créatures chaotiques neutres suivent leurs caprices et placent leur liberté personnelle au-dessus de tout. Beaucoup de barbares et de roublards, et certains bardes, sont chaotiques neutres.
+  Lawful evil creatures methodically take what they want, within the limits of a code of tradition, loyalty, or order. Devils, blue dragons, and hobgoblins are lawful evil.: Les créatures loyales mauvaises prennent méthodiquement ce qu'elles veulent, dans les limites d'un code de tradition, de loyauté ou d'ordre. Les diables, les dragons bleus et les hobgobelins sont loyaux mauvais.
+  Neutral evil is the alignment of those who do whatever they can get away with, without compassion or qualms. Many drow, some cloud giants, and goblins are neutral evil.: Neutre mauvais est l'alignement de ceux qui font tout ce qu'ils peuvent faire impunément, sans compassion ni scrupules. Beaucoup de drows, certains géants des nuages et les gobelins sont neutres mauvais.
+  Chaotic evil creatures act with arbitrary violence, spurred by their greed, hatred, or bloodlust. Demons, red dragons, and orcs are chaotic evil.: Les créatures chaotiques mauvaises agissent avec une violence arbitraire, poussées par leur cupidité, leur haine ou leur soif de sang. Les démons, les dragons rouges et les orcs sont chaotiques mauvais.
+  Carrying Capacity: Capacité de charge
+  Push, Drag, or Lift: Pousser, traîner ou soulever
+  Size and Strength: Taille et Force
+  Alignment in the Multiverse: Les alignements dans le multivers
+  Celtic Deities: Divinités celtiques
+  Greek Deities: Divinités grecques
+  Egyptian Deities: Divinités égyptiennes
+  Norse Deities: Divinités nordiques
+  Abjuration: Abjuration
+  Conjuration: Invocation
+  Divination: Divination
+  Enchantment: Enchantement
+  Evocation: Évocation
+  Illusion: Illusion
+  Necromancy: Nécromancie
+  Transmutation: Transmutation
+  Ring Mail: Broigne
+  Chain Mail: Cotte de mailles
+  Splint: Clibanion
+  Plate: Harnois
+  Don: Enfiler
+  Doff: Retirer
+  Donning and Doffing Armor: Enfiler et retirer une armure
+  The Celtic Pantheon: Le panthéon celtique
+  The Greek Pantheon: Le panthéon grec
+  The Egyptian Pantheon: Le panthéon égyptien
+  The Norse Pantheon: Le panthéon nordique
+  Forced March: Marche forcée
+  Mounts and Vehicles: Montures et véhicules
+  Travel Pace: Allure de voyage
+  Dim light: Lumière faible
+  Darkness: Obscurité
+  Neutral: Neutre
+  Neutral evil: Neutre mauvais
+  Aberrations: Aberrations
+  Beasts: Bêtes
+  Celestials: Célestes
+  Constructs: Créatures artificielles
+  Dragons: Dragons
+  Elementals: Élémentaires
+  Fey: Fées
+  Fiends: Fiélons
+  Giants: Géants
+  Humanoids: Humanoïdes
+  Monstrosities: Monstruosités
+  Oozes: Vases
+  Plants: Plantes
+  Undead: Morts-vivants
 names:
   str: Force
   str-mod: Force

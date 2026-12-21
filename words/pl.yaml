@@ -229,6 +229,16 @@ fields:
   hit-die: kość wytrzymałości
   spellcasting: progresja czarowania
   unarmored-ac: KP bez pancerza
+  hands: ręce
+  holds: pojemność
+  ki-save-dc: ST ki
+  breath-save-dc: ST zionięcia
+  breath-d6: d6 zionięcia
+  infernal-legacy: piekielne dziedzictwo
+  infernal-rebuke: piekielna reprymenda
+  infernal-darkness: piekielna ciemność
+  bonus-cantrips: dodatkowe zaklęcia podstawowe
+  bonus-spells: dodatkowe znane czary
 words:
   unhurt: bez ran
   hurt: ranny
@@ -765,6 +775,231 @@ words:
   vehicles: pojazdy
   vehicles (land): pojazdy (lądowe)
   vehicles (water): pojazdy (wodne)
+  lawful: praworządny
+  chaotic: chaotyczny
+  good: dobry
+  evil: zły
+  Lawful good creatures can be counted on to do the right thing as expected by society. Gold dragons, paladins, and most dwarves are lawful good.: Na praworządne dobre istoty można liczyć, że postąpią właściwie, tak jak oczekuje tego społeczeństwo. Złote smoki, paladyni i większość krasnoludów są praworządni dobrzy.
+  Neutral good folk do the best they can to help others according to their needs. Many celestials, some cloud giants, and most gnomes are neutral good.: Neutralni dobrzy robią, co w ich mocy, by pomagać innym zgodnie z ich potrzebami. Wielu niebian, niektórzy olbrzymy chmur i większość gnomów jest neutralnych dobrych.
+  Chaotic good creatures act as their conscience directs, with little regard for what others expect. Copper dragons, many elves, and unicorns are chaotic good.: Chaotyczne dobre istoty działają tak, jak podpowiada im sumienie, nie zważając zbytnio na oczekiwania innych. Miedziane smoki, wielu elfów i jednorożce są chaotyczni dobrzy.
+  Lawful neutral individuals act in accordance with law, tradition, or personal codes. Many monks and some wizards are lawful neutral.: Praworządni neutralni działają zgodnie z prawem, tradycją lub osobistym kodeksem. Wielu mnichów i niektórzy czarodzieje są praworządni neutralni.
+  Neutral is the alignment of those who prefer to steer clear of moral questions and don't take sides, doing what seems best at the time. Lizardfolk, most druids, and many humans are neutral.: Neutralny to charakter tych, którzy wolą unikać kwestii moralnych i nie opowiadają się po żadnej stronie, robiąc to, co w danej chwili wydaje się najlepsze. Jaszczuroczłeki, większość druidów i wielu ludzi jest neutralnych.
+  Chaotic neutral creatures follow their whims, holding their personal freedom above all else. Many barbarians and rogues, and some bards, are chaotic neutral.: Chaotyczne neutralne istoty podążają za swoimi kaprysami, przedkładając osobistą wolność nad wszystko inne. Wielu barbarzyńców i łotrzyków oraz niektórzy bardowie są chaotyczni neutralni.
+  Lawful evil creatures methodically take what they want, within the limits of a code of tradition, loyalty, or order. Devils, blue dragons, and hobgoblins are lawful evil.: Praworządne złe istoty metodycznie zdobywają to, czego chcą, w granicach kodeksu tradycji, lojalności lub porządku. Diabły, niebieskie smoki i hobgobliny są praworządni źli.
+  Neutral evil is the alignment of those who do whatever they can get away with, without compassion or qualms. Many drow, some cloud giants, and goblins are neutral evil.: Neutralny zły to charakter tych, którzy robią wszystko, co ujdzie im na sucho, bez współczucia i skrupułów. Wielu drowów, niektórzy olbrzymy chmur i gobliny są neutralni źli.
+  Chaotic evil creatures act with arbitrary violence, spurred by their greed, hatred, or bloodlust. Demons, red dragons, and orcs are chaotic evil.: Chaotyczne złe istoty działają z bezwzględną przemocą, pobudzane chciwością, nienawiścią lub żądzą krwi. Demony, czerwone smoki i orkowie są chaotyczni źli.
+  Attack: Atak
+  Cast a Spell: Rzucenie czaru
+  Dash: Bieg
+  Disengage: Wycofanie się
+  Dodge: Unikanie
+  Help: Pomoc
+  Hide: Ukrywanie się
+  Ready: Przygotowanie
+  Search: Przeszukiwanie
+  Use an Object: Użycie przedmiotu
+  Acid: Kwas
+  Bludgeoning: Obuchowe
+  Cold: Zimno
+  Fire: Ogień
+  Force: Energia
+  Lightning: Błyskawice
+  Necrotic: Nekrotyczne
+  Piercing: Kłute
+  Poison: Trucizna
+  Psychic: Psychiczne
+  Radiant: Promieniste
+  Slashing: Cięte
+  Thunder: Grzmot
+  Carrying Capacity: Udźwig
+  Push, Drag, or Lift: Pchanie, ciągnięcie lub podnoszenie
+  Size and Strength: Rozmiar i Siła
+  Burglar’s Pack (16 gp): Zestaw włamywacza (16 zm)
+  Diplomat’s Pack (39 gp): Zestaw dyplomaty (39 zm)
+  Dungeoneer’s Pack (12 gp): Zestaw badacza lochów (12 zm)
+  Entertainer’s Pack (40 gp): Zestaw artysty (40 zm)
+  Explorer’s Pack (10 gp): Zestaw odkrywcy (10 zm)
+  Priest’s Pack (19 gp): Zestaw kapłana (19 zm)
+  Scholar’s Pack (40 gp): Zestaw uczonego (40 zm)
+  Blindsight: Ślepowidzenie
+  Darkvision: Widzenie w ciemności
+  Tremorsense: Wyczuwanie drgań
+  Truesight: Prawdziwe widzenie
+  Burrow: Kopanie
+  Climb: Wspinaczka
+  Fly: Latanie
+  Swim: Pływanie
+  Crafting: Wytwarzanie
+  Practicing a Profession: Wykonywanie zawodu
+  Recuperating: Rekonwalescencja
+  Researching: Badania
+  Training: Szkolenie
+  Tags: Znaczniki
+  Recharge X–Y: Odnowienie X–Y
+  Recharge after a Short or Long Rest: Odnowienie po krótkim lub długim odpoczynku
+  Alignment in the Multiverse: Charakter w multiświecie
+  Celtic Deities: Bóstwa celtyckie
+  Greek Deities: Bóstwa greckie
+  Egyptian Deities: Bóstwa egipskie
+  Norse Deities: Bóstwa nordyckie
+  Cone: Stożek
+  Cube: Sześcian
+  Cylinder: Walec
+  Line: Linia
+  Sphere: Kula
+  Abjuration: Odrzucanie
+  Conjuration: Przywołanie
+  Divination: Wieszczenie
+  Enchantment: Zauroczenie
+  Evocation: Ewokacja
+  Illusion: Iluzja
+  Necromancy: Nekromancja
+  Transmutation: Transmutacja
+  Cackle Fever: Śmiechowa gorączka
+  Sewer Plague: Zaraza kanałowa
+  Sight Rot: Gnicie wzroku
+  Assassin’s Blood (Ingested): Krew zabójcy (połknięcie)
+  Burnt Othur Fumes (Inhaled): Opary spalonego othuru (wdychanie)
+  Crawler Mucus (Contact): Śluz pełzacza (kontakt)
+  Drow Poison (Injury): Trucizna drowów (zranienie)
+  Essence of Ether (Inhaled): Esencja eteru (wdychanie)
+  Malice (Inhaled): Złośliwość (wdychanie)
+  Midnight Tears (Ingested): Łzy północy (połknięcie)
+  Oil of Taggit (Contact): Olej taggit (kontakt)
+  Pale Tincture (Ingested): Blada nalewka (połknięcie)
+  Purple Worm Poison (Injury): Trucizna purpurowego robaka (zranienie)
+  Serpent Venom (Injury): Jad węża (zranienie)
+  Torpor (Ingested): Odrętwienie (połknięcie)
+  Truth Serum (Ingested): Serum prawdy (połknięcie)
+  Wyvern Poison (Injury): Trucizna wiwerny (zranienie)
+  Collapsing Roof: Zawalający się dach
+  Falling Net: Spadająca sieć
+  Fire-Breathing Statue: Posąg zionący ogniem
+  Pits: Doły
+  Simple Pit: Prosty dół
+  Hidden Pit: Ukryty dół
+  Locking Pit: Zamykany dół
+  Spiked Pit: Dół z kolcami
+  Poison Darts: Zatrute strzałki
+  Poison Needle: Zatruta igła
+  Rolling Sphere: Toczona kula
+  Sphere of Annihilation: Kula unicestwienia
+  Contact: Kontakt
+  Ingested: Połknięcie
+  Inhaled: Wdychanie
+  Injury: Zranienie
+  Poisons: Trucizny
+  Sample Poisons: Przykładowe trucizny
+  Ring Mail: Pancerz pierścieniowy
+  Chain Mail: Kolczuga
+  Splint: Pancerz listwowy
+  Plate: Pancerz płytowy
+  Don: Wkładanie
+  Doff: Zdejmowanie
+  Donning and Doffing Armor: Wkładanie i zdejmowanie pancerza
+  The Celtic Pantheon: Panteon celtycki
+  The Greek Pantheon: Panteon grecki
+  The Egyptian Pantheon: Panteon egipski
+  The Norse Pantheon: Panteon nordycki
+  Attack Rolls: Rzuty ataku
+  Unseen Attackers and Targets: Niewidoczni atakujący i cele
+  Ranged Attacks: Ataki dystansowe
+  Melee Attacks: Ataki w zwarciu
+  Forced March: Marsz forsowny
+  Mounts and Vehicles: Wierzchowce i pojazdy
+  Travel Pace: Tempo podróży
+  Dim light: Przyćmione światło
+  Darkness: Ciemność
+  Neutral: Neutralny
+  Neutral evil: Neutralny zły
+  Ammunition: Amunicja
+  Finesse: Finezyjna
+  Heavy: Ciężka
+  Light: Lekka
+  Loading: Ładowanie
+  Range: Zasięg
+  Reach: Rozciągłość
+  Special: Specjalna
+  Thrown: Do rzucania
+  Two-Handed: Dwuręczna
+  Versatile: Uniwersalna
+  Improvised Weapons: Bronie improwizowane
+  Silvered Weapons: Bronie srebrzone
+  Special Weapons: Bronie specjalne
+  Lance: Kopia
+  Net: Sieć
+  Weapons: Bronie
+  Adventuring Gear: Wyposażenie przygodowe
+  Alchemist’s Fire: Ogień alchemiczny
+  Antitoxin: Antytoksyna
+  Arcane Focus: Fokus tajemny
+  Ball Bearings: Łożyska kulkowe
+  Block and Tackle: Wielokrążek
+  Book: Księga
+  Caltrops: Kolce
+  Case, Crossbow Bolt: Futerał na bełty
+  Case, Map or Scroll: Futerał na mapy lub zwoje
+  Chain: Łańcuch
+  Climber’s Kit: Zestaw wspinaczkowy
+  Component Pouch: Sakiewka na komponenty
+  Crowbar: Łom
+  Druidic Focus: Fokus druidzki
+  Fishing Tackle: Sprzęt wędkarski
+  Healer’s Kit: Zestaw uzdrowiciela
+  Holy Symbol: Symbol święty
+  Holy Water: Woda święcona
+  Hunting Trap: Pułapka myśliwska
+  Lantern, Bullseye: Latarnia soczewkowa
+  Lantern, Hooded: Latarnia zasłaniana
+  Lock: Zamek
+  Magnifying Glass: Szkło powiększające
+  Manacles: Kajdany
+  Mess Kit: Zestaw jadalny
+  Poison, Basic: Trucizna podstawowa
+  Potion of Healing: Mikstura leczenia
+  Pouch: Sakiewka
+  Quiver: Kołczan
+  Ram, Portable: Taran przenośny
+  Rations: Racje żywnościowe
+  Rope: Lina
+  Scale, Merchant’s: Waga kupiecka
+  Spellbook: Księga czarów
+  Spyglass: Luneta
+  Tent: Namiot
+  Tinderbox: Krzesiwo
+  Container Capacity: Pojemność pojemników
+  Equipment Packs: Zestawy wyposażenia
+  Tools: Narzędzia
+  Artisan’s Tools: Narzędzia rzemieślnicze
+  Disguise Kit: Zestaw do charakteryzacji
+  Forgery Kit: Zestaw fałszerza
+  Gaming Set: Zestaw do gier
+  Herbalism Kit: Zestaw zielarski
+  Musical Instrument: Instrument muzyczny
+  Navigator’s Tools: Narzędzia nawigatora
+  Poisoner’s Kit: Zestaw truciciela
+  Thieves’ Tools: Narzędzia złodziejskie
+  Ability Score Increase: Wzrost cech
+  Age: Wiek
+  Alignment: Charakter
+  Size: Rozmiar
+  Speed: Szybkość
+  Languages: Języki
+  Subraces: Podrasy
+  Aberrations: Aberracje
+  Beasts: Bestie
+  Celestials: Niebianie
+  Constructs: Konstrukty
+  Dragons: Smoki
+  Elementals: Żywiołaki
+  Fey: Istoty baśniowe
+  Fiends: Pomioty
+  Giants: Olbrzymy
+  Humanoids: Humanoidy
+  Monstrosities: Potwory
+  Oozes: Szlamy
+  Plants: Rośliny
+  Undead: Nieumarli
 names:
   str: Siła
   str-mod: Siła

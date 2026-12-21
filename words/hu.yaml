@@ -229,6 +229,16 @@ fields:
   hit-die: életkocka
   spellcasting: varázslás
   unarmored-ac: VÉ páncél nélkül
+  hands: kezek
+  holds: befogadóképesség
+  ki-save-dc: ki NK
+  breath-save-dc: lehelet NK
+  breath-d6: lehelet d6
+  infernal-legacy: pokoli örökség
+  infernal-rebuke: pokoli megrovás
+  infernal-darkness: pokoli sötétség
+  bonus-cantrips: bónusz trükkök
+  bonus-spells: bónusz varázslatok
 words:
   unhurt: sértetlen
   hurt: sebesült
@@ -765,6 +775,231 @@ words:
   vehicles: járművek
   vehicles (land): járművek (szárazföldi)
   vehicles (water): járművek (vízi)
+  lawful: törvényes
+  chaotic: kaotikus
+  good: jó
+  evil: gonosz
+  Lawful good creatures can be counted on to do the right thing as expected by society. Gold dragons, paladins, and most dwarves are lawful good.: A törvényes jó lényekre számítani lehet, hogy azt teszik, amit a társadalom helyesnek tart. Az arany sárkányok, a paladinok és a legtöbb törp törvényes jó.
+  Neutral good folk do the best they can to help others according to their needs. Many celestials, some cloud giants, and most gnomes are neutral good.: A semleges jó lények a tőlük telhető legjobbat teszik, hogy segítsenek másokon, szükségleteiknek megfelelően. Sok mennyei, néhány felhőóriás és a legtöbb gnóm semleges jó.
+  Chaotic good creatures act as their conscience directs, with little regard for what others expect. Copper dragons, many elves, and unicorns are chaotic good.: A kaotikus jó lények a lelkiismeretük szerint cselekszenek, keveset törődve mások elvárásaival. A réz sárkányok, sok elf és az egyszarvúak kaotikus jók.
+  Lawful neutral individuals act in accordance with law, tradition, or personal codes. Many monks and some wizards are lawful neutral.: A törvényes semleges egyének a törvény, a hagyomány vagy személyes kódexek szerint cselekszenek. Sok szerzetes és néhány varázsló törvényes semleges.
+  Neutral is the alignment of those who prefer to steer clear of moral questions and don't take sides, doing what seems best at the time. Lizardfolk, most druids, and many humans are neutral.: A semleges azok jelleme, akik inkább kerülik az erkölcsi kérdéseket, nem választanak oldalt, és azt teszik, ami az adott pillanatban a legjobbnak tűnik. A gyíkemberek, a legtöbb druida és sok ember semleges.
+  Chaotic neutral creatures follow their whims, holding their personal freedom above all else. Many barbarians and rogues, and some bards, are chaotic neutral.: A kaotikus semleges lények a szeszélyeiket követik, és a személyes szabadságukat mindennél előrébb valónak tartják. Sok barbár és zsivány, valamint néhány bárd kaotikus semleges.
+  Lawful evil creatures methodically take what they want, within the limits of a code of tradition, loyalty, or order. Devils, blue dragons, and hobgoblins are lawful evil.: A törvényes gonosz lények módszeresen elveszik, amit akarnak, a hagyomány, a hűség vagy a rend kódexének keretein belül. Az ördögök, a kék sárkányok és a hobgoblinok törvényes gonoszak.
+  Neutral evil is the alignment of those who do whatever they can get away with, without compassion or qualms. Many drow, some cloud giants, and goblins are neutral evil.: A semleges gonosz azok jelleme, akik bármit megtesznek, amit megúsznak, együttérzés és lelkiismeret-furdalás nélkül. Sok drow, néhány felhőóriás és a goblinok semleges gonoszak.
+  Chaotic evil creatures act with arbitrary violence, spurred by their greed, hatred, or bloodlust. Demons, red dragons, and orcs are chaotic evil.: A kaotikus gonosz lények önkényes erőszakkal cselekszenek, kapzsiságuk, gyűlöletük vagy vérszomjuk hajtja őket. A démonok, a vörös sárkányok és az orkok kaotikus gonoszak.
+  Attack: Támadás
+  Cast a Spell: Varázslat megidézése
+  Dash: Futás
+  Disengage: Elszakadás
+  Dodge: Elhajolás
+  Help: Segítség
+  Hide: Elrejtőzés
+  Ready: Felkészülés
+  Search: Keresés
+  Use an Object: Tárgy használata
+  Acid: Sav
+  Bludgeoning: Zúzó
+  Cold: Hideg
+  Fire: Tűz
+  Force: Erőhatás
+  Lightning: Villám
+  Necrotic: Nekrotikus
+  Piercing: Szúró
+  Poison: Méreg
+  Psychic: Pszichikus
+  Radiant: Sugárzó
+  Slashing: Vágó
+  Thunder: Mennydörgés
+  Carrying Capacity: Teherbírás
+  Push, Drag, or Lift: Tolás, húzás vagy emelés
+  Size and Strength: Méret és erő
+  Burglar’s Pack (16 gp): Betörő csomagja (16 ap)
+  Diplomat’s Pack (39 gp): Diplomata csomagja (39 ap)
+  Dungeoneer’s Pack (12 gp): Kazamatakutató csomagja (12 ap)
+  Entertainer’s Pack (40 gp): Szórakoztató csomagja (40 ap)
+  Explorer’s Pack (10 gp): Felfedező csomagja (10 ap)
+  Priest’s Pack (19 gp): Pap csomagja (19 ap)
+  Scholar’s Pack (40 gp): Tudós csomagja (40 ap)
+  Blindsight: Vaklátás
+  Darkvision: Sötétlátás
+  Tremorsense: Rezgésérzékelés
+  Truesight: Valódi látás
+  Burrow: Ásás
+  Climb: Mászás
+  Fly: Repülés
+  Swim: Úszás
+  Crafting: Készítés
+  Practicing a Profession: Szakma gyakorlása
+  Recuperating: Lábadozás
+  Researching: Kutatás
+  Training: Edzés
+  Tags: Címkék
+  Recharge X–Y: Újratöltés X–Y
+  Recharge after a Short or Long Rest: Újratöltés rövid vagy hosszú pihenés után
+  Alignment in the Multiverse: Jellemek a multiverzumban
+  Celtic Deities: Kelta istenségek
+  Greek Deities: Görög istenségek
+  Egyptian Deities: Egyiptomi istenségek
+  Norse Deities: Skandináv istenségek
+  Cone: Kúp
+  Cube: Kocka
+  Cylinder: Henger
+  Line: Vonal
+  Sphere: Gömb
+  Abjuration: Elhárítás
+  Conjuration: Idézés
+  Divination: Jóslás
+  Enchantment: Elmebűvölés
+  Evocation: Evokáció
+  Illusion: Illúzió
+  Necromancy: Nekromancia
+  Transmutation: Átváltoztatás
+  Cackle Fever: Kacagó láz
+  Sewer Plague: Csatornadögvész
+  Sight Rot: Látásrothadás
+  Assassin’s Blood (Ingested): Bérgyilkos vére (lenyelés)
+  Burnt Othur Fumes (Inhaled): Égő othur gőzei (belélegzés)
+  Crawler Mucus (Contact): Kúszó nyálka (érintkezés)
+  Drow Poison (Injury): Drow méreg (sérülés)
+  Essence of Ether (Inhaled): Éterkivonat (belélegzés)
+  Malice (Inhaled): Rosszindulat (belélegzés)
+  Midnight Tears (Ingested): Éjféli könnyek (lenyelés)
+  Oil of Taggit (Contact): Taggit olaja (érintkezés)
+  Pale Tincture (Ingested): Sápadt tinktúra (lenyelés)
+  Purple Worm Poison (Injury): Bíborféreg-méreg (sérülés)
+  Serpent Venom (Injury): Kígyóméreg (sérülés)
+  Torpor (Ingested): Bénultság (lenyelés)
+  Truth Serum (Ingested): Igazságszérum (lenyelés)
+  Wyvern Poison (Injury): Wyvern-méreg (sérülés)
+  Collapsing Roof: Beomló mennyezet
+  Falling Net: Lehulló háló
+  Fire-Breathing Statue: Tüzet lehelő szobor
+  Pits: Gödrök
+  Simple Pit: Egyszerű gödör
+  Hidden Pit: Rejtett gödör
+  Locking Pit: Záródó gödör
+  Spiked Pit: Tüskés gödör
+  Poison Darts: Mérgezett hajítónyilak
+  Poison Needle: Mérgezett tű
+  Rolling Sphere: Gördülő gömb
+  Sphere of Annihilation: Megsemmisítés gömbje
+  Contact: Érintkezés
+  Ingested: Lenyelés
+  Inhaled: Belélegzés
+  Injury: Sérülés
+  Poisons: Mérgek
+  Sample Poisons: Példamérgek
+  Ring Mail: Gyűrűspáncél
+  Chain Mail: Láncpáncél
+  Splint: Csíkpáncél
+  Plate: Lemezpáncél
+  Don: Felvétel
+  Doff: Levétel
+  Donning and Doffing Armor: Páncél felvétele és levétele
+  The Celtic Pantheon: A kelta panteon
+  The Greek Pantheon: A görög panteon
+  The Egyptian Pantheon: Az egyiptomi panteon
+  The Norse Pantheon: A skandináv panteon
+  Attack Rolls: Támadódobások
+  Unseen Attackers and Targets: Láthatatlan támadók és célpontok
+  Ranged Attacks: Távolsági támadások
+  Melee Attacks: Közelharci támadások
+  Forced March: Erőltetett menet
+  Mounts and Vehicles: Hátasok és járművek
+  Travel Pace: Utazási tempó
+  Dim light: Homály
+  Darkness: Sötétség
+  Neutral: Semleges
+  Neutral evil: Semleges gonosz
+  Ammunition: Lőszer
+  Finesse: Finomság
+  Heavy: Nehéz
+  Light: Könnyű
+  Loading: Tölthető
+  Range: Hatótáv
+  Reach: Elérés
+  Special: Különleges
+  Thrown: Hajítható
+  Two-Handed: Kétkezes
+  Versatile: Sokoldalú
+  Improvised Weapons: Rögtönzött fegyverek
+  Silvered Weapons: Ezüstözött fegyverek
+  Special Weapons: Különleges fegyverek
+  Lance: Lovaslándzsa
+  Net: Háló
+  Weapons: Fegyverek
+  Adventuring Gear: Kalandozófelszerelés
+  Alchemist’s Fire: Alkimista tüze
+  Antitoxin: Ellenméreg
+  Arcane Focus: Arkánus fókusz
+  Ball Bearings: Golyóscsapágy-golyók
+  Block and Tackle: Csigasor
+  Book: Könyv
+  Caltrops: Lábangolok
+  Case, Crossbow Bolt: Tok, számszeríjnyíl
+  Case, Map or Scroll: Tok, térkép vagy tekercs
+  Chain: Lánc
+  Climber’s Kit: Hegymászókészlet
+  Component Pouch: Komponenstáska
+  Crowbar: Feszítővas
+  Druidic Focus: Druida fókusz
+  Fishing Tackle: Horgászfelszerelés
+  Healer’s Kit: Gyógyítókészlet
+  Holy Symbol: Szent jelkép
+  Holy Water: Szentelt víz
+  Hunting Trap: Vadászcsapda
+  Lantern, Bullseye: Lámpás, fénykévés
+  Lantern, Hooded: Lámpás, zárható
+  Lock: Zár
+  Magnifying Glass: Nagyító
+  Manacles: Bilincs
+  Mess Kit: Étkészlet
+  Poison, Basic: Méreg, alap
+  Potion of Healing: Gyógyital
+  Pouch: Erszény
+  Quiver: Tegez
+  Ram, Portable: Faltörő kos, hordozható
+  Rations: Élelmiszeradag
+  Rope: Kötél
+  Scale, Merchant’s: Kereskedői mérleg
+  Spellbook: Varázskönyv
+  Spyglass: Távcső
+  Tent: Sátor
+  Tinderbox: Tűzszerszám
+  Container Capacity: Tárolók kapacitása
+  Equipment Packs: Felszerelés-csomagok
+  Tools: Szerszámok
+  Artisan’s Tools: Kézműves-szerszámok
+  Disguise Kit: Álcázókészlet
+  Forgery Kit: Hamisítókészlet
+  Gaming Set: Játékkészlet
+  Herbalism Kit: Gyógynövény-készlet
+  Musical Instrument: Hangszer
+  Navigator’s Tools: Navigátorszerszámok
+  Poisoner’s Kit: Méregkeverő-készlet
+  Thieves’ Tools: Tolvajszerszámok
+  Ability Score Increase: Tulajdonságnövekedés
+  Age: Kor
+  Alignment: Jellem
+  Size: Méret
+  Speed: Sebesség
+  Languages: Nyelvek
+  Subraces: Alfajok
+  Aberrations: Torzszülöttek
+  Beasts: Vadállatok
+  Celestials: Mennyeiek
+  Constructs: Konstrukciók
+  Dragons: Sárkányok
+  Elementals: Elemiek
+  Fey: Tündérek
+  Fiends: Pokolfajzatok
+  Giants: Óriások
+  Humanoids: Humanoidok
+  Monstrosities: Szörnyetegek
+  Oozes: Iszapok
+  Plants: Növények
+  Undead: Élőhalottak
 names:
   str: Erő
   str-mod: Erő
