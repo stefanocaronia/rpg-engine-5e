@@ -354,6 +354,12 @@ turn-uses:
   legendary action: {needs: legendary-actions, most: legendary-actions, any-turn: true}
 # The most a sheet holds (D-449): an ability score 20 (p. 76), Primal Champion's Strength and Constitution 24 (p. 9), more by what raises the most, as
 # a manual or a tome, given with an effect without end; no more spells prepared than the class allows.
+# Two hands for what one wields (Equipment: Shields; Weapon Properties, Two-Handed): each weapon and shield its hands; worn armor none (LIM-4).
+capacity:
+  equipped: {most: 2, each: hands}
+  # What a container holds by weight (Equipment: Container Capacity; a quiver's 20 arrows, a bolt case's 20 bolts, as their weight; a Bag of Holding
+  # 500 lb, a Handy Haversack its pouches' 120 lb), weighed as the load weighs it; its volume, and which pouch, stay text.
+  contains: {most: holds, each: weight}
 at-most:
   str: 20 + 4 * has(features, Primal Champion) + bonus-str-max
   dex: 20 + bonus-dex-max
@@ -361,7 +367,8 @@ at-most:
   int: 20 + bonus-int-max
   wis: 20 + bonus-wis-max
   cha: 20 + bonus-cha-max
-  prepared: max-prepared
+  # In multiclass, each class prepares its own spells (p. 57): the most is what each gives, added up.
+  prepared: sum(classes, max-prepared)
   # The spells a bard, ranger, sorcerer or warlock knows, cantrips included, and a warlock's invocations, from the class's table (pp. 12, 36, 42, 46); none
   # for who keeps a spellbook or prepares, nor in multiclass, whose columns are one per class (PRO-2).
   spells: best(cantrips-known, 0) + spells-known
@@ -377,7 +384,9 @@ keeping: {counter: hp, conditions: [Incapacitated, Paralyzed, Petrified, Stunned
 # (p. 358), never a turn skipped.
 combat: {track: hp, in-words: [unhurt, hurt, bloodied, down], inactive: [Incapacitated, Paralyzed, Petrified, Stunned, Unconscious]}
 # Down at 0 hit points (p. 98); the death saves, what they do and how the dashboard draws them, are the 5e's code (src/dying.ts, src/page.tsx, D-448, D-516).
-down: {at: hp 0}
+# An effect that gives hp with its maximum is a form, as a beast's with Wild Shape or Polymorph: it holds the beast's hit points and armor class, ends at 0, and
+# what goes past comes off the character's own hit points (DIE-8).
+down: {at: hp 0, forms: carry}
 # Its widgets, as an extension's (D-511, D-514), drawn by its page module (src/page.tsx): on each of the party at 0 hit points the word of their state and
 # their death saves, with the line of the heart; the card a death save is asked in, and the card the hit dice of a rest are spent in.
 icons:
@@ -561,12 +570,15 @@ fields:
   mystic-arcanum-9: counter
   signature-spell-1: counter
   signature-spell-2: counter
+  # full, half, or third on a subclass that casts with a third of its class's levels (p. 58).
   spellcasting: text
   spells: list
   prepared: list
   cost: text
   damage: text
   weight: text
+  hands: number
+  holds: text
   properties: list
   length: text
   # What is sold by the bundle and counted in pieces, as Arrows (20) (p. 69, STK-2): cost and weight are the bundle's.
@@ -831,10 +843,11 @@ computed:
   ac:
     - armor-class + armor-class-bonus + has(fighting-styles, Defense) + bonus-ac
     - best((10 + dex-mod) / min(1, count(classes)), unarmored-base + dex-mod, unarmored-ac) + armor-class-bonus + bonus-ac
-  # The caster level for spell slots (p. 58): every level in a full caster's class, half in a half caster's, rounded down; with a single spellcasting
-  # class, a half caster's is its own table, rounded up from 2nd level. No value without a spellcasting class, so no slots. A paladin and a ranger together
-  # count half the sum of their levels, as p. 58 reads (half of each, rounded down, is another reading).
-  caster-level: "(sum(classes, spellcasting = full) + floor(sum(classes, spellcasting = half) / 2) + (min(1, count(classes, spellcasting = full) + count(classes, spellcasting = half)) - min(1, max(0, count(classes, spellcasting = full) + count(classes, spellcasting = half) - 1))) * (ceil(sum(classes, spellcasting = half) / 2) - floor(sum(classes, spellcasting = half) / 2)) * min(1, floor(sum(classes, spellcasting = half) / 2))) / min(1, count(classes, spellcasting = full) + count(classes, spellcasting = half))"
+  # The caster level for spell slots (p. 58): every level in a full caster's class, half in a half caster's, a third in the class of a subclass that casts
+  # (spellcasting: third, which reads with its class's level), each rounded down; with a single spellcasting class or subclass, a half caster's and a third
+  # caster's are their own table, rounded up from 2nd and 3rd level. No value without one, so no slots. A paladin and a ranger together count half the sum
+  # of their levels, as p. 58 reads (half of each, rounded down, is another reading).
+  caster-level: "(sum(classes, spellcasting = full) + floor(sum(classes, spellcasting = half) / 2) + floor(best(sum(subclasses, spellcasting = third), 0) / 3) + (min(1, count(classes, spellcasting = full) + count(classes, spellcasting = half) + count(subclasses, spellcasting = third)) - min(1, max(0, count(classes, spellcasting = full) + count(classes, spellcasting = half) + count(subclasses, spellcasting = third) - 1))) * ((ceil(sum(classes, spellcasting = half) / 2) - floor(sum(classes, spellcasting = half) / 2)) * min(1, floor(sum(classes, spellcasting = half) / 2)) + ceil(best(sum(subclasses, spellcasting = third), 0) / 3) - floor(best(sum(subclasses, spellcasting = third), 0) / 3))) / min(1, count(classes, spellcasting = full) + count(classes, spellcasting = half) + count(subclasses, spellcasting = third))"
 # The hit point maximum (each class's Hit Points, pp. 8–55; p. 56): what the dice gave, and at every level the Constitution modifier, which follows it when it changes, and the hit
 # points a race adds; at every sorcerer level the Draconic Bloodline's hit point (p. 45). A hit die for each level in a class, of that class's die, counted
 # only for a character with classes, from the die its page writes, of the system or the campaign (p. 56, D-215); inspiration, which a character has or has not (p. 60).

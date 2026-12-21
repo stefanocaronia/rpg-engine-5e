@@ -2,6 +2,7 @@
 category: wondrous item
 rarity: uncommon
 weight: 15 lb
+holds: 500 lb
 extradimensional: true
 image: "[[swap-bag.svg]]"
 ---

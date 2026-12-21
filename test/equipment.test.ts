@@ -143,14 +143,20 @@ describe("the attacks (D-231, D-232)", () => {
         await ok("write", "Spada", "--set", "magic=[[Weapon, +1, +2, or +3]]", "--set", "bonus=+1");
         expect(await ok("show", "Gara")).toContain("Attacks: Spada +6, 1d8+6 slashing");
         expect(await ok("show", "Gara#Attacks")).toContain("Spada: attack +6: str-mod +3, proficiency +2, martial weapons in weapon-proficiencies, bonus +1; damage-roll 1d8+6 slashing");
-        await ok("write", "Gara", "--add", "equipped=[[Balestra]]", "--add", "equipped=[[Pugnale]]");
-        expect(await ok("show", "Gara")).toContain("Attacks: Spada +6, 1d8+6 slashing · Balestra +4, 1d8+2 piercing · Pugnale +5, 1d4+5 piercing");
+        // Two hands (LIM-4): the sword and the dagger, then the crossbow alone.
+        await ok("write", "Gara", "--add", "equipped=[[Pugnale]]");
+        expect(await ok("show", "Gara")).toContain("Attacks: Spada +6, 1d8+6 slashing · Pugnale +5, 1d4+5 piercing");
+        await ok("write", "Gara", "--set", "equipped=[[Balestra]]");
+        expect(await ok("show", "Gara")).toContain("Attacks: Balestra +4, 1d8+2 piercing");
     });
 
     it("adds no proficiency the character lacks, Archery to a ranged weapon, and the better of Strength and Dexterity to a finesse one", async () => {
         await character("Ada", "classes=[[Wizard]] 1", "weapon-proficiencies=[daggers, light crossbows]", "str=8");
-        await carry("Ada", { Spada: "Longsword", Balestra: "Light Crossbow", Dardo: "Dart" }, ["Spada", "Balestra", "Dardo"]);
-        expect(await ok("show", "Ada")).toContain("Attacks: Spada -1, 1d8-1 slashing · Balestra +4, 1d8+2 piercing · Dardo +2, 1d4+2 piercing");
+        await carry("Ada", { Spada: "Longsword", Balestra: "Light Crossbow", Dardo: "Dart" }, ["Spada", "Dardo"]);
+        expect(await ok("show", "Ada")).toContain("Attacks: Spada -1, 1d8-1 slashing · Dardo +2, 1d4+2 piercing");
+        await ok("write", "Ada", "--set", "equipped=[[Balestra]]");
+        expect(await ok("show", "Ada")).toContain("Attacks: Balestra +4, 1d8+2 piercing");
+        await ok("write", "Ada", "--set", "equipped=[[Dardo]]");
         expect(await ok("show", "Ada#Attacks")).toContain("Dardo: attack +2: dex-mod +2; damage-roll 1d4+2 piercing: dex-mod +2");
         await character("Lyra", "classes=[[Ranger]] 2", "weapon-proficiencies=[simple weapons, martial weapons]", "fighting-styles=[[Ranger#Archery]]");
         await carry("Lyra", { Arco: "Longbow" }, ["Arco"]);
@@ -159,8 +165,10 @@ describe("the attacks (D-231, D-232)", () => {
 
     it("gives a monk's weapons Dexterity with Martial Arts (p. 26)", async () => {
         await character("Kai", "classes=[[Monk]] 1", "str=12", "dex=18", "weapon-proficiencies=[simple weapons, shortswords]");
-        await carry("Kai", { Bastone: "Quarterstaff", Ascia: "Greataxe" }, ["Bastone", "Ascia"]);
-        expect(await ok("show", "Kai")).toContain("Attacks: Bastone +6, 1d6+4 bludgeoning · Ascia +1, 1d12+1 slashing");
+        await carry("Kai", { Bastone: "Quarterstaff", Ascia: "Greataxe" }, ["Ascia"]);
+        expect(await ok("show", "Kai")).toContain("Attacks: Ascia +1, 1d12+1 slashing");
+        await ok("write", "Kai", "--set", "equipped=[[Bastone]]");
+        expect(await ok("show", "Kai")).toContain("Attacks: Bastone +6, 1d6+4 bludgeoning");
         expect(await ok("show", "Kai#Attacks")).toContain("Bastone: attack +6: dex-mod +4, Martial Arts in features, proficiency +2, simple weapons in weapon-proficiencies;");
     });
 
@@ -204,13 +212,13 @@ describe("the unarmed strike and the Martial Arts die (D-235)", () => {
 
     it("lets a monk roll the Martial Arts die with Dexterity in its place, and a monk weapon too when the die is larger (p. 26)", async () => {
         await character("Kai", "classes=[[Monk]] 1", "str=12", "dex=18", "weapon-proficiencies=[simple weapons, shortswords]");
-        await carry("Kai", { Pugnale: "Dagger", Bastone: "Quarterstaff", Lama: "Shortsword" }, ["Pugnale", "Bastone", "Lama"]);
-        expect(await ok("show", "Kai")).toContain("Attacks: Pugnale +6, 1d4+4 piercing · Bastone +6, 1d6+4 bludgeoning · Lama +6, 1d6+4 piercing · Unarmed Strike +6, 1d4+4 bludgeoning\n");
+        await carry("Kai", { Pugnale: "Dagger", Bastone: "Quarterstaff", Lama: "Shortsword" }, ["Pugnale", "Lama"]);
+        expect(await ok("show", "Kai")).toContain("Attacks: Pugnale +6, 1d4+4 piercing · Lama +6, 1d6+4 piercing · Unarmed Strike +6, 1d4+4 bludgeoning\n");
         expect(await ok("show", "Kai#Attacks")).toContain("Unarmed Strike: attack +6: dex-mod +4, Martial Arts in features, proficiency +2; damage-roll 1d4+4 bludgeoning: martial-arts 1d4, dex-mod +4, Martial Arts in features");
         await ok("write", "Kai", "--set", "classes=[[Monk]] 5");
-        expect(await ok("show", "Kai")).toContain("Attacks: Pugnale +7, 1d6+4 piercing · Bastone +7, 1d6+4 bludgeoning · Lama +7, 1d6+4 piercing · Unarmed Strike +7, 1d6+4 bludgeoning\n");
+        expect(await ok("show", "Kai")).toContain("Attacks: Pugnale +7, 1d6+4 piercing · Lama +7, 1d6+4 piercing · Unarmed Strike +7, 1d6+4 bludgeoning\n");
         expect(await ok("show", "Kai#Attacks")).toContain("Pugnale: attack +7: dex-mod +4, proficiency +3, simple weapons in weapon-proficiencies; damage-roll 1d6+4 piercing: martial-arts 1d6, dex-mod +4");
-        await ok("write", "Kai", "--set", "classes=[[Monk]] 11");
+        await ok("write", "Kai", "--set", "classes=[[Monk]] 11", "--set", "equipped=[[Bastone]]");
         expect(await ok("show", "Kai")).toContain("Bastone +8, 1d8+4 bludgeoning");
         // Who is no monk keeps the weapon's die.
         await character("Gara", "classes=[[Fighter]] 5", "weapon-proficiencies=[simple weapons, martial weapons]");

@@ -1,5 +1,6 @@
 ---
 category: martial melee weapon
+hands: 1
 cost: 10 gp
 damage: 1d6 piercing
 weight: 2 lb

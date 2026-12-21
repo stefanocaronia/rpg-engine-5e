@@ -160,18 +160,23 @@ describe("the dying", () => {
         expect(await ok("change", "Ettore", "hp", "--by=5")).toContain("Ettore is no longer dying");
     });
 
-    it("leaves a party member as they are when a form that gives hit points goes to 0, what goes past for its text to say (DIE-8, D-454)", async () => {
-        await ok("effect", "add", "Ettore", "Forma selvatica", "--set", "hp=11/11");
-        const hit = await ok("change", "Ettore", "hp", "--by=-15");
-        expect(hit).toContain("4 went past 0 in Forma selvatica");
+    it("ends a form that gives hit points at 0 and takes what goes past from the character's own, who falls only at 0 of theirs (DIE-8, DIE-1)", async () => {
+        await ok("effect", "add", "Ettore", "Forma selvatica", "--set", "hp=34/34", "--set", "ac=11");
+        expect(await ok("show", "Ettore")).toContain("hp 34/34");
+        const hit = await ok("change", "Ettore", "hp", "--by=-38", "--damage", "slashing");
+        expect(hit).toContain("Ettore: Forma selvatica ended at 0 hp; hp 0/34 → 10/20");
+        expect(hit).toContain("Ettore: hp 10/20 → 6/20: 4 went past 0 in Forma selvatica.");
         expect(hit).not.toContain("Unconscious");
         expect(hit).not.toContain("dies at once");
-        expect(await ok("show", "Ettore")).not.toContain("Unconscious");
-        expect(await ok("effect", "end", "Ettore", "Forma selvatica")).toContain("hp 0/11 → 10/20");
+        expect(await ok("show", "Ettore")).not.toContain("Forma selvatica");
+        await ok("effect", "add", "Ettore", "Forma selvatica", "--set", "hp=5/5");
+        const fell = await ok("change", "Ettore", "hp", "--by=-12");
+        expect(fell).toContain("Ettore: hp 6/20 → 0/20: 7 went past 0 in Forma selvatica.");
+        expect(fell).toContain("Ettore is Unconscious while hp is 0.");
     });
 
     it("rolls a companion's death save as its turn starts, told as the mentor setting asks; three successes make it stable (DIE-5, D-460)", async () => {
-        await ok("write", "Lena", "--type", "character", "--set", "role=companion", "--set", "hp=3/12");
+        await ok("write", "Lena", "--type", "character", "--set", "role=companion", "--set", "classes=[[Fighter]] 1", "--set", "hp=3/12");
         await ok("change", "Lena", "hp", "--by=-5");
         await ok("scene", "open", "--title", "Il guado", "--type", "combat", "--with", "Ettore", "--with", "Lena");
         await ok("scene", "order", "--order", "Ettore", "--order", "Lena");
@@ -190,6 +195,18 @@ describe("the dying", () => {
         expect(fifteen.output).not.toContain("To stabilize");
         await ok("scene", "next");
         expect(await ok("scene", "next")).not.toContain("death save");
+    });
+
+    it("gives no death saves to a companion without a class, as a familiar: it drops as its page, or the spell that made it, says (DIE-1)", async () => {
+        await ok("write", "Gufo", "--type", "character", "--set", "role=companion", "--set", "creature=[[Owl]]", "--set", "hp=1/1");
+        const hit = await ok("change", "Gufo", "hp", "--by=-3");
+        expect(hit).toContain("Gufo is at 0 hp, with no class to make death saves: it drops, vanishes or dies as its page, or the spell that made it, says; write status=dead when it is gone.");
+        expect(hit).not.toContain("Unconscious");
+        await ok("scene", "open", "--title", "Il guado", "--type", "combat", "--with", "Ettore", "--with", "Gufo");
+        await ok("scene", "order", "--order", "Ettore", "--order", "Gufo");
+        await ok("scene", "next");
+        expect(await ok("scene", "next")).not.toContain("death save");
+        expect(await ok("change", "Gufo", "hp", "--by=-1")).not.toContain("death-failures");
     });
 
     it("leaves the death save of every player character to the player, the second too, on its own card (DIE-4, DIE-5, D-450)", async () => {

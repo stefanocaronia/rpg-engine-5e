@@ -2,6 +2,7 @@
 category: adventuring gear
 cost: 5 sp
 weight: 1 lb
+holds: 6 lb
 image: "[[powder-bag.svg]]"
 ---
 

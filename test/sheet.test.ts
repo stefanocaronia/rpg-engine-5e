@@ -349,13 +349,13 @@ describe("what the review of 7 October put right", () => {
         expect(pageText("Ettore")).toContain("inspiration: 1/1");
     });
 
-    it("adds a bonus an effect gives with its sign, and refuses an effect that gives a maximum the system works out otherwise", async () => {
+    it("adds a bonus an effect gives with its sign, and takes an effect that gives hit points with a maximum as a form, saying what raises the maximum instead (DIE-8)", async () => {
         await ok("effect", "add", "Ettore", "Ring of Protection", "--set", "bonus-saves=+1");
         await ok("effect", "add", "Ettore", "Cloak of Protection", "--set", "bonus-saves=1");
         expect(await ok("show", "Ettore")).toContain("wis-save +7");
-        expect(await refused("effect", "add", "Ettore", "Aid", "--set", "hp=25/31")).toBe(
-            "The maximum of hp on Ettore is worked out by the system 5e: 24, from hp-base, classes, con, hp-per-level, subclasses, exhaustion. Give the effect the current value alone, such as hp=25, "
-                + "or one of those fields, such as hp-base. Nothing changed.",
+        expect(await ok("effect", "add", "Ettore", "Aid", "--set", "hp=25/31")).toContain(
+            "Aid is a form: its hp holds in place of Ettore's own while it lasts; at 0 it ends, and what goes past comes off Ettore's own hp. To raise Ettore's own maximum for a while instead, "
+                + "give the effect hp-base in place of hp.",
         );
     });
 

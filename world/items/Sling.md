@@ -1,5 +1,6 @@
 ---
 category: simple ranged weapon
+hands: 1
 cost: 1 sp
 damage: 1d4 bludgeoning
 properties: [ammunition (range 30/120)]

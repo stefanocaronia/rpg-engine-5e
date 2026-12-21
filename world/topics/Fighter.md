@@ -1,5 +1,7 @@
 ---
 category: class
+spell-save-dc: "(8 + proficiency + int-mod + bonus-spell-dc) / count(subclasses, spellcasting = third)"
+spell-attack: "(proficiency + int-mod + bonus-spell-attack) / count(subclasses, spellcasting = third)"
 hit-die: d10
 save-proficiencies: [str, con]
 armor-proficiencies: [all armor, shields]

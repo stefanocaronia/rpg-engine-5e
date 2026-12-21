@@ -168,9 +168,12 @@ describe("thresholds (DAT-3)", () => {
         expect(await ok("change", "Lupo 1", "hp", "--by=-20")).not.toContain("read rules");
     });
 
-    it("say when the value is an effect's", async () => {
+    it("say when the value is an effect's, never a form's, which ends at 0 (D-454, DIE-8)", async () => {
+        await ok("effect", "add", "Ennio", "Prosciugato", "--set", "hp=10");
+        expect(await ok("change", "Ennio", "hp", "--by=-12")).toContain('hp is at 0 in Prosciugato, 2 beyond: read rules "Dropping to 0 Hit Points".');
+        await ok("effect", "end", "Ennio", "Prosciugato");
         await ok("effect", "add", "Ennio", "Forma d'orso", "--set", "hp=10/34");
-        expect(await ok("change", "Ennio", "hp", "--by=-12")).toContain('hp is at 0 in Forma d\'orso, 2 beyond: read rules "Dropping to 0 Hit Points".');
+        expect(await ok("change", "Ennio", "hp", "--by=-12")).not.toContain("in Forma d'orso, 2 beyond: read rules");
     });
 });
 
@@ -214,7 +217,7 @@ describe("recipes (DAT-4, DAT-5)", () => {
         expect(output).toContain(
             "Ennio: hp 20/34 → 34/34 (in Forma d'orso). Still on Ennio, with no end: Forma d'orso. Read in their text whether a rest asks for something.\n"
                 // At 0 hit points when the rest begins, no benefit (p. 87, D-449).
-                + "Lena: nothing changed. At 0 hp when it began, Lena gains nothing from it. Still on Lena, with no end: Unconscious. Read in their text whether a rest asks for something.\n",
+                + "Lena: nothing changed. At 0 hp when it began, Lena gains nothing from it.\n",
         );
         expect(output).not.toContain("Bruno");
         expect(character("Ennio")).toContain("hp: 5/12\n");

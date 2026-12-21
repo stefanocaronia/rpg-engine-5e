@@ -1,5 +1,6 @@
 ---
 category: simple melee weapon
+hands: 1
 cost: 5 sp
 damage: 1d6 piercing
 weight: 2 lb

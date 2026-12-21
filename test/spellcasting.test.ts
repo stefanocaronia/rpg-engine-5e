@@ -163,3 +163,33 @@ describe("the spells a subclass keeps prepared (PRO-7, pp. 16, 32)", () => {
         expect(await caster("Ada", "[[Wizard]] 2")).not.toContain("always, from");
     });
 });
+
+describe("the prepared spells of a multiclass, and a subclass that casts (FOR-2, PRO-3, p. 57)", () => {
+    it("lets a multiclass prepare what each class gives, added up", async () => {
+        await caster("Elara", "[[Cleric]] 3, [[Wizard]] 2");
+        // Cleric 3 + wis 3 = 6, Wizard 2 + int 3 = 5: 11 spells prepared at most, not the first class's 6.
+        const eleven = ["Bless", "Cure Wounds", "Guiding Bolt", "Healing Word", "Sanctuary", "Shield of Faith", "Aid", "Magic Missile", "Sleep", "Shield (spell)", "Mage Armor"];
+        await ok("write", "Elara", "--set", `prepared=${eleven.map((spell) => `[[${spell}]]`).join(", ")}`);
+        const refusal = await refused("write", "Elara", "--set", `prepared=${[...eleven, "Detect Magic"].map((spell) => `[[${spell}]]`).join(", ")}`);
+        expect(refusal).toContain("Elara would have 12 in prepared, more than 11");
+    });
+
+    it("gives a subclass that casts a third of its class's levels, rounded up alone and down beside another spellcasting class", async () => {
+        // A subclass made up for the test: the SRD has none that casts.
+        await ok("write", "Runeblade", "--type", "topic", "--set", "category=subclass", "--set", "class=[[Fighter]]", "--set", "spellcasting=third");
+        await caster("Bran", "[[Fighter]] 2");
+        expect(await ok("show", "Bran")).not.toMatch(/caster-level|spell-save-dc/);
+        await ok("write", "Bran", "--set", "classes=[[Fighter]] 4", "--set", "subclasses=[[Runeblade]]");
+        expect(await ok("show", "Bran#Spells")).toContain("caster-level 2");
+        expect(await ok("show", "Bran")).toContain("spell-save-dc 13 · spell-attack +5 · slots-1 3/3");
+        await ok("write", "Bran", "--set", "classes=[[Fighter]] 7");
+        expect(await ok("show", "Bran")).toMatch(/caster-level 3 .*slots-1 4\/4 · slots-2 2\/2/);
+        // Beside a wizard, a third of 4 rounded down: 1 + 2.
+        await ok("write", "Bran", "--set", "classes=[[Fighter]] 4, [[Wizard]] 2");
+        expect(await ok("show", "Bran#Spells")).toContain("caster-level 3");
+        // A fighter without such a subclass casts nothing.
+        await ok("write", "Bran", "--set", "subclasses=[[Champion]]");
+        expect(await ok("show", "Bran#Spells")).toContain("caster-level 2");
+        expect(await ok("show", "Bran")).not.toContain("spell-save-dc Fighter");
+    });
+});

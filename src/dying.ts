@@ -47,7 +47,14 @@ export const dyingCode: PackageCode = {
 function isDying(page: GamePage | undefined): page is GamePage
 {
     const counter = page?.counter(hp);
-    return page !== undefined && page.party && counter !== undefined && counter.value <= 0 && counted(page, successes.field) < successes.most && !isDead(page);
+    return page !== undefined && savesFromDeath(page) && counter !== undefined && counter.value <= 0 && counted(page, successes.field) < successes.most && !isDead(page);
+}
+
+/** Whether one makes death saves at 0 (DIE-1): the player character, and a companion with a class; a familiar, a steed or a summoned creature falls as its page, or the spell that made it, says. */
+function savesFromDeath(page: GamePage): boolean
+{
+    const classes = page.value("classes");
+    return page.pc || (page.party && classes !== undefined && (Array.isArray(classes) ? classes.length > 0 : String(classes).trim() !== ""));
 }
 
 /** Whether one of the party is dead (DIE-7): at their most failures, or written dead, as the master writes status=dead. */
@@ -74,6 +81,12 @@ function afterHitPoints(change: CounterChange, game: Game): string[]
     }
 
     const name = page.name;
+
+    // Without a class, no death saves: at 0 it drops, vanishes or dies as its page, or the spell that made it, says (DIE-1).
+    if (!savesFromDeath(page)) {
+        return change.before > 0 && change.after <= 0 ? [`${name} is at 0 ${hp}, with no class to make death saves: it drops, vanishes or dies as its page, or the spell that made it, says; write status=dead when it is gone.`] : [];
+    }
+
     const failed = counted(page, failures.field);
 
     // The dead are not brought back by hit points: they go back to 0, and only what the rules say brings them back (DIE-7).
@@ -281,7 +294,7 @@ function stateOf(page: GamePage | undefined): DyingState | undefined
 {
     const counter = page?.counter(hp);
 
-    if (page === undefined || !page.party || counter === undefined || counter.value > 0 || page.value("status") === "dead") {
+    if (page === undefined || !savesFromDeath(page) || counter === undefined || counter.value > 0 || page.value("status") === "dead") {
         return undefined;
     }
 

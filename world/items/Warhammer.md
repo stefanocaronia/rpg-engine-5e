@@ -1,5 +1,6 @@
 ---
 category: martial melee weapon
+hands: 1
 cost: 15 gp
 damage: 1d8 bludgeoning
 weight: 2 lb

@@ -1,5 +1,6 @@
 ---
 category: martial melee weapon
+hands: 2
 cost: 30 gp
 damage: 1d12 slashing
 weight: 7 lb

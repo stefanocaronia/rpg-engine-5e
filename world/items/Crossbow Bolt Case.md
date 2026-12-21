@@ -3,6 +3,7 @@ aliases: ["Case, crossbow bolt"]
 category: adventuring gear
 cost: 1 gp
 weight: 1 lb
+holds: 1.5 lb
 image: "[[quiver.svg]]"
 ---
 

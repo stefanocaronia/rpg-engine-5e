@@ -1,5 +1,6 @@
 ---
 category: martial ranged weapon
+hands: 1
 cost: 10 gp
 damage: 1 piercing
 weight: 1 lb

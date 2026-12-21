@@ -1,6 +1,7 @@
 ---
 aliases: ["Crossbow, light"]
 category: simple ranged weapon
+hands: 2
 cost: 25 gp
 damage: 1d8 piercing
 weight: 5 lb

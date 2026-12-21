@@ -1,5 +1,6 @@
 ---
 category: martial ranged weapon
+hands: 1
 cost: 1 gp
 weight: 3 lb
 properties: [special, thrown (range 5/15)]

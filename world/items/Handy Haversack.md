@@ -2,6 +2,7 @@
 category: wondrous item
 rarity: rare
 weight: 5 lb
+holds: 120 lb
 extradimensional: true
 image: "[[light-backpack.svg]]"
 ---

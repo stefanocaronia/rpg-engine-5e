@@ -1,6 +1,7 @@
 ---
 aliases: ["Crossbow, heavy"]
 category: martial ranged weapon
+hands: 2
 cost: 50 gp
 damage: 1d10 piercing
 weight: 18 lb

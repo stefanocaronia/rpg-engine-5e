@@ -109,3 +109,40 @@ describe("the class a spell is cast with in multiclass (p. 58)", () => {
         expect(await ok("show", "Elara#Spells")).toContain("Cure Wounds (Cleric)");
     });
 });
+
+describe("the resistances an effect gives, on the sheet (DMG-4)", () => {
+    it("shows a dwarf's poison with a rage's three, as damage reads them", async () => {
+        await ok("write", "Brok", "--type", "character", ...["role=pc", "creature=[[Dwarf]]", "classes=[[Barbarian]] 1", "str=16", "dex=12", "con=16", "int=8", "wis=10", "cha=8", "hp-base=12"].flatMap((field) => ["--set", field]));
+        await ok("effect", "add", "Brok", "Rage", "--set", "damage-resistances=bludgeoning, piercing, slashing");
+        expect(await ok("show", "Brok")).toMatch(/damage-resistances poison, bludgeoning, piercing, slashing/);
+        expect(await ok("change", "Brok", "hp", "--by=-6", "--damage", "poison")).toContain("poison 6 halved");
+    });
+});
+
+describe("what one wields holds two hands (LIM-4)", () => {
+    it("refuses a shield beside a greatsword, naming what holds the hands, and lets a longsword and a shield together", async () => {
+        await character("Bran", "Human", "[[Fighter]] 1");
+        await ok("write", "Bran", "--add", "inventory=[[Greatsword]], [[Shield]], [[Longsword]], [[Chain Mail]]");
+        await ok("write", "Bran", "--add", "equipped=[[Chain Mail]], [[Greatsword]]");
+        expect(await refused("write", "Bran", "--add", "equipped=[[Shield]]")).toContain(
+            "Bran has 2 hands for equipped, 0 free (Greatsword 2), and Shield takes 1: take something out of equipped first.",
+        );
+        await ok("write", "Bran", "--set", "equipped=[[Chain Mail]], [[Longsword]], [[Shield]]");
+        expect(await refused("write", "Bran", "--add", "equipped=[[Greatsword]]")).toContain("0 free (Longsword 1, Shield 1)");
+    });
+});
+
+describe("what a container holds by weight (LIM-3)", () => {
+    it("fills a backpack to 30 lb, a quiver to its 20 arrows, and weighs what a pouch inside holds", async () => {
+        await ok("write", "Zaino di Bran", "--type", "item", "--set", "item=[[Backpack]]");
+        expect(await refused("write", "Zaino di Bran", "--add", "contains=[[Chain Mail]]")).toContain(
+            "Zaino di Bran holds 30 lb, 30 free, and Chain Mail takes 55: move something out of it first, or put Chain Mail elsewhere.",
+        );
+        await ok("write", "Zaino di Bran", "--add", "contains=[[Bedroll]]", "--add", "contains=[[Rations]] 10");
+        await ok("write", "Borsa di Bran", "--type", "item", "--set", "item=[[Pouch]]", "--add", "contains=[[Rations]] 2");
+        // The bedroll 7, ten rations 20, the pouch 1 with its two rations 4: 32, past 30.
+        expect(await refused("write", "Zaino di Bran", "--add", "contains=[[Borsa di Bran]]")).toContain("3 free, and Borsa di Bran takes 5");
+        await ok("write", "Faretra di Bran", "--type", "item", "--set", "item=[[Quiver]]", "--add", "contains=[[Arrows]] 20");
+        expect(await refused("write", "Faretra di Bran", "--add", "contains=[[Arrows]] 1")).toContain("Faretra di Bran holds 1 lb, 0 free");
+    });
+});

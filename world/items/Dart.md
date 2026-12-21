@@ -1,5 +1,6 @@
 ---
 category: simple ranged weapon
+hands: 1
 cost: 5 cp
 damage: 1d4 piercing
 weight: 1/4 lb

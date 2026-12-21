@@ -1,5 +1,6 @@
 ---
 category: simple melee weapon
+hands: 1
 cost: 1 gp
 damage: 1d4 slashing
 weight: 2 lb

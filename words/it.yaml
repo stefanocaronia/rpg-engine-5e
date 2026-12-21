@@ -34,6 +34,8 @@ fields:
   age: Età
   height: Altezza
   weight: Peso
+  hands: Mani
+  holds: Capienza
   eyes: Occhi
   skin: Carnagione
   hair: Capelli

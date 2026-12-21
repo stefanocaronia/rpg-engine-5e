@@ -1,5 +1,6 @@
 ---
 category: simple melee weapon
+hands: 1
 cost: 2 sp
 damage: 1d6 bludgeoning
 weight: 4 lb
