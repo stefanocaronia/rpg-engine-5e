@@ -248,6 +248,9 @@ words:
   Successes: النجاحات
   Failures: الإخفاقات
   # The death save's card and the hit dice of a rest on the dashboard (D-461, D-492): drawn by the 5e's page module
+  "Death Saves": "رميات الإنقاذ من الموت"
+  "Death Saving Throw": "رمية إنقاذ من الموت"
+  "Hit Dice": "نرد الحياة"
   "Dying": "يحتضر"
   "Dead": "ميت"
   "Success": "نجاح"

@@ -248,6 +248,9 @@ words:
   Successes: Успіхи
   Failures: Невдачі
   # The death save's card and the hit dice of a rest on the dashboard (D-461, D-492): drawn by the 5e's page module
+  "Death Saves": "Рятівні кидки проти смерті"
+  "Death Saving Throw": "Рятівний кидок проти смерті"
+  "Hit Dice": "Кубики здоров'я"
   "Dying": "Конає"
   "Dead": "Смерть"
   "Success": "Успіх"

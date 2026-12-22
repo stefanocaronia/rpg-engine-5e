@@ -248,6 +248,9 @@ words:
   Successes: Успехи
   Failures: Провалы
   # The death save's card and the hit dice of a rest on the dashboard (D-461, D-492): drawn by the 5e's page module
+  "Death Saves": "Спасброски от смерти"
+  "Death Saving Throw": "Спасбросок от смерти"
+  "Hit Dice": "Кубики хитов"
   "Dying": "При смерти"
   "Dead": "Смерть"
   "Success": "Успех"

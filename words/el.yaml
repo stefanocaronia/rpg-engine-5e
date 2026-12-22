@@ -248,6 +248,9 @@ words:
   Successes: Επιτυχίες
   Failures: Αποτυχίες
   # The death save's card and the hit dice of a rest on the dashboard (D-461, D-492): drawn by the 5e's page module
+  "Death Saves": "Σωτήριες ρίψεις θανάτου"
+  "Death Saving Throw": "Σωτήρια ρίψη θανάτου"
+  "Hit Dice": "Ζάρια ζωής"
   "Dying": "Ετοιμοθάνατο"
   "Dead": "Νεκρό"
   "Success": "Επιτυχία"

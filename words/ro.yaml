@@ -248,6 +248,9 @@ words:
   Successes: Reușite
   Failures: Eșecuri
   # The death save's card and the hit dice of a rest on the dashboard (D-461, D-492): drawn by the 5e's page module
+  "Death Saves": "Aruncări de salvare contra morții"
+  "Death Saving Throw": "Aruncare de salvare contra morții"
+  "Hit Dice": "Zaruri de viață"
   "Dying": "Pe moarte"
   "Dead": "Mort"
   "Success": "Reușită"

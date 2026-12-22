@@ -248,6 +248,9 @@ words:
   Successes: Onnistumiset
   Failures: Epäonnistumiset
   # The death save's card and the hit dice of a rest on the dashboard (D-461, D-492): drawn by the 5e's page module
+  "Death Saves": "Kuolemanpelastusheitot"
+  "Death Saving Throw": "Kuolemanpelastusheitto"
+  "Hit Dice": "Osumanopat"
   "Dying": "Kuolemassa"
   "Dead": "Kuollut"
   "Success": "Onnistuminen"

@@ -248,6 +248,9 @@ words:
   Successes: सफलताएँ
   Failures: विफलताएँ
   # The death save's card and the hit dice of a rest on the dashboard (D-461, D-492): drawn by the 5e's page module
+  "Death Saves": "मृत्यु सेविंग थ्रो"
+  "Death Saving Throw": "मृत्यु सेविंग थ्रो"
+  "Hit Dice": "हिट पासे"
   "Dying": "मरणासन्न"
   "Dead": "मृत"
   "Success": "सफलता"

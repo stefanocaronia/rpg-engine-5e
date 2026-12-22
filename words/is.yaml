@@ -248,6 +248,9 @@ words:
   Successes: Árangur
   Failures: Mistök
   # The death save's card and the hit dice of a rest on the dashboard (D-461, D-492): drawn by the 5e's page module
+  "Death Saves": "Björgunarköst gegn dauða"
+  "Death Saving Throw": "Björgunarkast gegn dauða"
+  "Hit Dice": "Lífteningar"
   "Dying": "Að deyja"
   "Dead": "Dauði"
   "Success": "Árangur"

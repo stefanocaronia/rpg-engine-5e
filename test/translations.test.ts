@@ -91,6 +91,17 @@ describe.each(languages)("the text of the 5e in %s (D-542)", (code) => {
     });
 });
 
+describe("the widgets of the 5e", () => {
+    it("have their titles in every language of its words, as the card of a rest's hit dice shows its own once answered", () => {
+        const titles = Object.values(yamlOf<{ widgets: Record<string, { title: string; }>; }>("system.yaml").widgets).map((widget) => widget.title);
+        const lists = readdirSync(join(repository, "words")).filter((file) => file !== "en.yaml");
+        const lacking = lists.flatMap((file) => titles.filter((title) => !yamlOf<{ words: Record<string, string>; }>(`words/${file}`).words[title]).map((title) => `${file}: ${title}`));
+        expect(titles).toContain("Hit Dice");
+        expect(lists).toHaveLength(25);
+        expect(lacking).toEqual([]);
+    });
+});
+
 function files(folder: string, root = repository): string[]
 {
     const path = join(root, folder);
@@ -115,4 +126,10 @@ function links(text: string): string[]
 function isNames(value: unknown): value is string[]
 {
     return Array.isArray(value) && value.length > 0 && value.every((name) => typeof name === "string" && name.trim() !== "");
+}
+
+/** A YAML file of the 5e, read. */
+function yamlOf<Content>(path: string): Content
+{
+    return parse(readFileSync(join(repository, path), "utf8")) as Content;
 }

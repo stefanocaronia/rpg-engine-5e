@@ -248,6 +248,9 @@ words:
   Successes: Úspěchy
   Failures: Neúspěchy
   # The death save's card and the hit dice of a rest on the dashboard (D-461, D-492): drawn by the 5e's page module
+  "Death Saves": "Záchranné hody proti smrti"
+  "Death Saving Throw": "Záchranný hod proti smrti"
+  "Hit Dice": "Kostky životů"
   "Dying": "Umírání"
   "Dead": "Smrt"
   "Success": "Úspěch"

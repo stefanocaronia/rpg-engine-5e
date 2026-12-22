@@ -248,6 +248,9 @@ words:
   Successes: Éxitos
   Failures: Fallos
   # The death save's card and the hit dice of a rest on the dashboard (D-461, D-492): drawn by the 5e's page module
+  "Death Saves": "Tiradas de salvación contra muerte"
+  "Death Saving Throw": "Tirada de salvación contra muerte"
+  "Hit Dice": "Dados de golpe"
   "Dying": "Agonizando"
   "Dead": "Muerte"
   "Success": "Éxito"

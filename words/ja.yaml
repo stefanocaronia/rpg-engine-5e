@@ -248,6 +248,9 @@ words:
   Successes: 成功
   Failures: 失敗
   # The death save's card and the hit dice of a rest on the dashboard (D-461, D-492): drawn by the 5e's page module
+  "Death Saves": "死亡セーヴ"
+  "Death Saving Throw": "死亡セーヴ"
+  "Hit Dice": "ヒット・ダイス"
   "Dying": "瀕死"
   "Dead": "死亡"
   "Success": "成功"

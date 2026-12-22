@@ -248,6 +248,9 @@ words:
   Successes: 성공
   Failures: 실패
   # The death save's card and the hit dice of a rest on the dashboard (D-461, D-492): drawn by the 5e's page module
+  "Death Saves": "죽음 내성 굴림"
+  "Death Saving Throw": "죽음 내성 굴림"
+  "Hit Dice": "생명 주사위"
   "Dying": "빈사"
   "Dead": "사망"
   "Success": "성공"
