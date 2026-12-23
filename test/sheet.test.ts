@@ -1,6 +1,6 @@
 // The character sheet through the commands (D-204, D-206, D-207; DAT-2, DAT-8, SYS-8): show gives it in groups, write takes only the system's names in its
 // lists and says once what it lacks, and roll takes a value from it by name.
-import fc from "fast-check";
+import * as fc from "fast-check";
 import { readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 import type { TestCampaign } from "rpg-engine/testing";
@@ -484,7 +484,7 @@ describe("laws of rolls from the sheet", () => {
             face: fc.integer({ min: 1, max: 20 }),
         });
         await fc.assert(
-            fc.asyncProperty(sheet, async ({ scores, level, proficient, field, face }) => {
+            fc.property(sheet, async ({ scores, level, proficient, field, face }) => {
                 const abilities = ["str", "dex", "con", "int", "wis", "cha"].map((ability, index) => `${ability}=${scores[index]}`);
                 await ok("write", "Ettore", ...[...abilities, `level=${level}`, `skill-proficiencies=[${proficient.join(", ")}]`].flatMap((assignment) => ["--set", assignment]));
                 const shown = JSON.parse(await ok("show", "Ettore", "--json")) as { worked: { field: string; line: string; }[]; };

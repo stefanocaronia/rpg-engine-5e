@@ -1,6 +1,6 @@
 // What the 5e works out of a sheet, through the commands (FOR-3–FOR-8): the sheet of a cleric of the third level, counted as the SRD counts it, and the laws
 // of the worked-out sheet against the SRD's own counting.
-import fc from "fast-check";
+import * as fc from "fast-check";
 import { readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 import type { TestCampaign } from "rpg-engine/testing";
@@ -240,7 +240,7 @@ describe("the 5e's sheet", () => {
 
         it("works every value out as the SRD counts it, and keeps the written maximum in pair, after any writes and effects (FOR-3–FOR-6)", async () => {
             await fc.assert(
-                fc.asyncProperty(fc.array(step, { minLength: 1, maxLength: 6 }), async (steps) => {
+                fc.property(fc.array(step, { minLength: 1, maxLength: 6 }), async (steps) => {
                     await campaign.close();
                     campaign = await fifthEdition({ language: "it", play: false });
                     folder = campaign.folder;
@@ -308,7 +308,7 @@ describe("the 5e's sheet", () => {
         it("adds up the bonuses of effects in any order (FOR-5)", async () => {
             const effects = fc.uniqueArray(fc.record({ name: fc.constantFrom("Ring", "Cloak", "Stone", "Blessing"), bonus: fc.integer({ min: 1, max: 4 }) }), { selector: (effect) => effect.name, minLength: 1 });
             await fc.assert(
-                fc.asyncProperty(effects, async (given) => {
+                fc.property(effects, async (given) => {
                     for (const effect of ["Ring", "Cloak", "Stone", "Blessing"]) {
                         await campaign.run("effect", "end", "Ettore", effect);
                     }

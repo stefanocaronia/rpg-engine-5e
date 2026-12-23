@@ -1,5 +1,5 @@
 // The game system's data for the engine (MECCANICHE, DAT-1–DAT-7): the cases of the table, through the commands, in a campaign played in Italian with the system 5e.
-import fc from "fast-check";
+import * as fc from "fast-check";
 import { mkdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 import type { TestCampaign } from "rpg-engine/testing";
@@ -340,7 +340,7 @@ describe("laws on worlds at random", () => {
         );
         const runs = fc.record({ max: fc.integer({ min: 1, max: 20 }), start: fc.nat(20), steps: fc.array(step, { minLength: 1, maxLength: 6 }) });
         await fc.assert(
-            fc.asyncProperty(runs, async ({ max, start, steps }) => {
+            fc.property(runs, async ({ max, start, steps }) => {
                 await ok("change", "Ennio", "hp", "--to", `${Math.min(start, max)}/${max}`);
 
                 for (const given of steps) {
@@ -372,7 +372,7 @@ describe("laws on worlds at random", () => {
             recipe: fc.constantFrom("long rest", "short rest"),
         });
         await fc.assert(
-            fc.asyncProperty(runs, async ({ hp, tempHp, slots, lenaHp, effects, recipe }) => {
+            fc.property(runs, async ({ hp, tempHp, slots, lenaHp, effects, recipe }) => {
                 await campaign.close();
                 await atTheInn();
                 await ok("change", "Ennio", "hp", "--to", `${hp}/12`);
