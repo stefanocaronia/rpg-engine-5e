@@ -1,4 +1,4 @@
-// The official Spanish SRD 5.1 (SRD_CC_v5.1_ES.pdf) for translations.mjs: where its parts are, the words it writes them with, and what we add or correct.
+// The official Spanish SRD 5.1 (SRD_CC_v5.1_ES.pdf) for ../index.mjs: where its parts are, the words it writes them with, and what we add or correct.
 export default {
     name: "Spanish",
     pdf: "SRD_CC_v5.1_ES.pdf",

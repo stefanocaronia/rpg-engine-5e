@@ -3,10 +3,11 @@ import { readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 import type { TestCampaign } from "rpg-engine/testing";
 import { afterEach, beforeEach, describe, expect, it } from "vitest";
-import { fifthEdition } from "./support.ts";
+import { commandsOf, fifthEdition } from "./support.ts";
 
 describe("what the classes give, through the commands (PRO-1–PRO-4)", () => {
     let campaign: TestCampaign;
+    const { ok, refused } = commandsOf(() => campaign);
 
     beforeEach(async () => {
         campaign = await fifthEdition({ play: false });
@@ -21,20 +22,6 @@ describe("what the classes give, through the commands (PRO-1–PRO-4)", () => {
     });
 
     afterEach(() => campaign.close());
-
-    async function ok(...args: string[]): Promise<string>
-    {
-        const result = await campaign.run(...args);
-        expect(result.exitCode, result.output).toBe(0);
-        return result.output;
-    }
-
-    async function refused(...args: string[]): Promise<string>
-    {
-        const result = await campaign.run(...args);
-        expect(result.exitCode, result.output).toBe(1);
-        return result.output;
-    }
 
     it("gives the row of the class's table and the features up to the level, with the subclass's at the level of its class", async () => {
         const shown = await ok("show", "Brann");

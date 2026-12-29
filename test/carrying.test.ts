@@ -4,9 +4,10 @@ import { writeFileSync } from "node:fs";
 import { join } from "node:path";
 import type { TestCampaign } from "rpg-engine/testing";
 import { afterEach, beforeEach, describe, expect, it } from "vitest";
-import { fifthEdition } from "./support.ts";
+import { commandsOf, fifthEdition } from "./support.ts";
 
 let campaign: TestCampaign;
+const { ok, refused } = commandsOf(() => campaign);
 let folder: string;
 
 afterEach(() => campaign.close());
@@ -251,17 +252,3 @@ describe("the 5e's journeys", () => {
         expect(await ok("route", "Rocca")).toBe("Guadoscuro → Bivio → Rocca, 24 miles by Strada vecchia (8 miles) and Sentiero dei colli (16 miles).\nAt a normal pace (3 miles an hour): 8h of travel.");
     });
 });
-
-async function ok(...args: string[]): Promise<string>
-{
-    const result = await campaign.run(...args);
-    expect(result.exitCode, result.output).toBe(0);
-    return result.output;
-}
-
-async function refused(...args: string[]): Promise<string>
-{
-    const result = await campaign.run(...args);
-    expect(result.exitCode, result.output).toBe(1);
-    return result.output;
-}

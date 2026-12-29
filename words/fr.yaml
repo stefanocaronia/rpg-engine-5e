@@ -1009,6 +1009,230 @@ words:
   Oozes: Vases
   Plants: Plantes
   Undead: Morts-vivants
+  adventuring gear: équipement d'aventurier
+  ammunition: munitions
+  arcane focus: focaliseur arcanique
+  druidic focus: focaliseur druidique
+  holy symbol: symbole sacré
+  equipment pack: paquetage
+  artisan's tools: outils d'artisan
+  gaming set: boîte de jeux
+  musical instrument: instrument de musique
+  tool: outil
+  saddle: selle
+  tack and harness: harnachement
+  drawn vehicle: véhicule tracté
+  waterborne vehicle: véhicule aquatique
+  shield: bouclier
+  simple melee weapon: arme courante de corps à corps
+  simple ranged weapon: arme courante à distance
+  martial melee weapon: arme de guerre de corps à corps
+  martial ranged weapon: arme de guerre à distance
+  unarmed strike: frappe à mains nues
+  potion: potion
+  ring: anneau
+  rod: sceptre
+  scroll: parchemin
+  staff: bâton
+  wand: baguette
+  wondrous item: objet merveilleux
+  armor (light, medium, or heavy): armure (légère, intermédiaire ou lourde)
+  armor (medium or heavy, but not hide): armure (intermédiaire ou lourde, mais pas de peaux)
+  armor (chain shirt): armure (chemise de mailles)
+  armor (plate): armure (harnois)
+  armor (scale mail): armure (armure d'écailles)
+  armor (shield): armure (bouclier)
+  armor (studded leather): armure (cuir clouté)
+  weapon (any): arme (n'importe laquelle)
+  weapon (any ammunition): arme (n'importe quelle munition)
+  weapon (any axe): arme (n'importe quelle hache)
+  weapon (any axe or sword): arme (n'importe quelle hache ou épée)
+  weapon (any sword): arme (n'importe quelle épée)
+  weapon (any sword that deals slashing damage): arme (n'importe quelle épée infligeant des dégâts tranchants)
+  weapon (arrow): arme (flèche)
+  weapon (dagger): arme (dague)
+  weapon (javelin): arme (javeline)
+  weapon (longbow): arme (arc long)
+  weapon (longsword): arme (épée longue)
+  weapon (mace): arme (masse d'armes)
+  weapon (maul): arme (maillet d'armes)
+  weapon (scimitar): arme (cimeterre)
+  weapon (trident): arme (trident)
+  weapon (warhammer): arme (marteau de guerre)
+  common: commun
+  uncommon: peu commun
+  rare: rare
+  very rare: très rare
+  legendary: légendaire
+  artifact: artefact
+  varies: variable
+  by figurine: selon la figurine
+  very rare or legendary: très rare ou légendaire
+  uncommon (+1), rare (+2), or very rare (+3): peu commun (+1), rare (+2) ou très rare (+3)
+  rare (+1), very rare (+2), or legendary (+3): rare (+1), très rare (+2) ou légendaire (+3)
+  rare (silver or brass), very rare (bronze), or legendary (iron): rare (argent ou laiton), très rare (bronze) ou légendaire (fer)
+  by a spellcaster: par un lanceur de sorts
+  by a druid: par un druide
+  by a dwarf: par un nain
+  by a paladin: par un paladin
+  by a bard, cleric, or druid: par un barde, un clerc ou un druide
+  by a cleric, druid, or paladin: par un clerc, un druide ou un paladin
+  by a cleric, druid, or warlock: par un clerc, un druide ou un occultiste
+  by a sorcerer, warlock, or wizard: par un ensorceleur, un occultiste ou un magicien
+  by a druid, sorcerer, warlock, or wizard: par un druide, un ensorceleur, un occultiste ou un magicien
+  by a bard, cleric, druid, sorcerer, warlock, or wizard: par un barde, un clerc, un druide, un ensorceleur, un occultiste ou un magicien
+  by a creature of good alignment: par une créature d'alignement bon
+  by a creature of evil alignment: par une créature d'alignement mauvais
+  outdoors at night: en extérieur la nuit
+  finesse: finesse
+  heavy: lourde
+  light: légère
+  loading: chargement
+  range: portée
+  reach: allonge
+  special: spéciale
+  thrown: lancer
+  two-handed: à deux mains
+  versatile: polyvalente
+  spell: sort
+  abjuration: abjuration
+  conjuration: invocation
+  divination: divination
+  enchantment: enchantement
+  evocation: évocation
+  illusion: illusion
+  necromancy: nécromancie
+  transmutation: transmutation
+  1 action or 8 hours: 1 action ou 8 heures
+  1 round: 1 round
+  1 minute: 1 minute
+  10 minutes: 10 minutes
+  1 hour: 1 heure
+  8 hours: 8 heures
+  12 hours: 12 heures
+  24 hours: 24 heures
+  1 day: 1 jour
+  7 days: 7 jours
+  10 days: 10 jours
+  30 days: 30 jours
+  Instantaneous: Instantanée
+  Until dispelled: Jusqu'à dissipation
+  Until dispelled or triggered: Jusqu'à dissipation ou déclenchement
+  Up to 1 minute: Jusqu'à 1 minute
+  Up to 1 hour: Jusqu'à 1 heure
+  Up to 8 hours: Jusqu'à 8 heures
+  Concentration, up to 1 round: Concentration, jusqu'à 1 round
+  Concentration, up to 1 minute: Concentration, jusqu'à 1 minute
+  Concentration, up to one minute: Concentration, jusqu'à 1 minute
+  Concentration, up to 10 minutes: Concentration, jusqu'à 10 minutes
+  Concentration up to 10 minutes: Concentration, jusqu'à 10 minutes
+  Concentration, up to 1 hour: Concentration, jusqu'à 1 heure
+  Concentration, up to 2 hours: Concentration, jusqu'à 2 heures
+  Concentration, up to 8 hours: Concentration, jusqu'à 8 heures
+  Concentration, up to 24 hours: Concentration, jusqu'à 24 heures
+  Concentration, up to 1 day: Concentration, jusqu'à 1 jour
+  Self: Personnelle
+  Sight: Vue
+  Touch: Contact
+  Unlimited: Illimitée
+  background: historique
+  class: classe
+  subclass: sous-classe
+  spell list: liste de sorts
+  feat: don
+  race: race
+  full: complet
+  half: demi
+  all: tous
+  telepathy: télépathie
+  Blink Dog: Chien esquiveur
+  Giant Eagle: Aigle géant
+  Giant Elk: Cervidé géant
+  Giant Owl: Chouette géante
+  Gnoll: Gnoll
+  Otyugh: Otyugh
+  Sahuagin: Sahuagin
+  Sphinx: Sphinx
+  Winter Wolf: Loup arctique
+  Worg: Worg
+  any one language: une langue au choix
+  any one language (usually Common): une langue au choix (généralement le Commun)
+  any two languages: deux langues au choix
+  any four languages: quatre langues au choix
+  any six languages: six langues au choix
+  any languages it knew in life: toutes les langues qu'il connaissait de son vivant
+  the languages it knew in life: les langues qu'il connaissait de son vivant
+  one language known by its creator: une langue connue de son créateur
+  Common plus up to five other languages: Commun plus jusqu'à cinq autres langues
+  Druidic plus any two languages: Druidique plus deux langues au choix
+  Thieves’ cant plus any two languages: Argot des voleurs plus deux langues au choix
+  Common (can’t speak in bear form): Commun (ne peut pas parler sous forme d'ours)
+  Common (can’t speak in boar form): Commun (ne peut pas parler sous forme de sanglier)
+  Common (can’t speak in rat form): Commun (ne peut pas parler sous forme de rat)
+  Common (can’t speak in tiger form): Commun (ne peut pas parler sous forme de tigre)
+  Common (can’t speak in wolf form): Commun (ne peut pas parler sous forme de loup)
+  understands Abyssal but can’t speak: comprend l'Abyssal mais ne peut pas parler
+  understands Abyssal, Celestial, Infernal, and Primordial but can’t speak: comprend l'Abyssal, le Céleste, l'Infernal et le Primordial mais ne peut pas parler
+  understands Abyssal, Common, and Infernal but can’t speak: comprend l'Abyssal, le Commun et l'Infernal mais ne peut pas parler
+  understands all languages it knew in life but can’t speak: comprend toutes les langues qu'il connaissait de son vivant mais ne peut pas parler
+  understands Celestial, Common, Elvish, and Sylvan but can’t speak: comprend le Céleste, le Commun, l'Elfique et le Sylvestre mais ne peut pas parler
+  understands commands given in any language but can’t speak: comprend les ordres donnés dans n'importe quelle langue mais ne peut pas parler
+  understands Common and Auran but can’t speak them: comprend le Commun et l'Aérien mais ne peut pas les parler
+  understands Common and Draconic but can’t speak: comprend le Commun et le Draconique mais ne peut pas parler
+  understands Common and Giant but can’t speak: comprend le Commun et le Géant mais ne peut pas parler
+  understands Common but can’t speak: comprend le Commun mais ne peut pas parler
+  understands Common but doesn’t speak it: comprend le Commun mais ne le parle pas
+  understands Common, Elvish, and Sylvan but can’t speak them: comprend le Commun, l'Elfique et le Sylvestre mais ne peut pas les parler
+  understands Deep Speech but can’t speak: comprend le Parler des profondeurs mais ne peut pas parler
+  understands Draconic but can’t speak: comprend le Draconique mais ne peut pas parler
+  understands Infernal but can’t speak: comprend l'Infernal mais ne peut pas parler
+  understands Infernal but can’t speak it: comprend l'Infernal mais ne peut pas le parler
+  understands Sylvan but can’t speak it: comprend le Sylvestre mais ne peut pas le parler
+  understands the languages it knew in life but can’t speak: comprend les langues qu'il connaissait de son vivant mais ne peut pas parler
+  understands the languages of its creator but can’t speak: comprend les langues de son créateur mais ne peut pas parler
+  works only with creatures that understand Abyssal: ne fonctionne qu'avec les créatures qui comprennent l'Abyssal
+  hover: vol stationnaire
+  blind beyond this radius: aveugle au-delà de ce rayon
+  rat form only: uniquement sous forme de rat
+  humanoid (merfolk): humanoïde (homme-poisson)
+  15 with mage armor: 15 avec armure du mage
+  16 with barkskin: 16 avec peau d'écorce
+  natural armor, 11 while prone: armure naturelle, 11 à terre
+  armor scraps: restes d'armure
+  barding scraps: restes de caparaçon
+  patchwork armor: armure de fortune
+  in humanoid form, 11 (natural armor) in bear and hybrid form: sous forme humanoïde, 11 (armure naturelle) sous forme d'ours et hybride
+  in humanoid form, 11 (natural armor) in boar or hybrid form: sous forme humanoïde, 11 (armure naturelle) sous forme de sanglier ou hybride
+  in humanoid form, 12 (natural armor) in wolf or hybrid form: sous forme humanoïde, 12 (armure naturelle) sous forme de loup ou hybride
+  bludgeoning, piercing, and slashing from nonmagical attacks not made with silvered weapons: contondant, perforant et tranchant issus d'attaques non magiques non effectuées avec des armes en argent
+  bludgeoning, piercing, and slashing from nonmagical attacks that aren’t silvered: contondant, perforant et tranchant issus d'attaques non magiques non effectuées avec des armes en argent
+  bludgeoning, piercing, and slashing from nonmagical attacks that aren’t adamantine: contondant, perforant et tranchant issus d'attaques non magiques non effectuées avec des armes en adamantium
+  piercing and slashing from nonmagical attacks that aren’t adamantine: perforant et tranchant issus d'attaques non magiques non effectuées avec des armes en adamantium
+  nonmagical bludgeoning, piercing, and slashing (from stoneskin): contondant, perforant et tranchant non magiques (de peau de pierre)
+  piercing from magic weapons wielded by good creatures: perforant issu d'armes magiques maniées par des créatures bonnes
+  damage from ranged weapon attacks: dégâts issus d'attaques d'armes à distance
+  damage from spells: dégâts issus de sorts
+  nonmagical damage: dégâts non magiques
+  1 action: 1 action
+  1 bonus action: 1 action bonus
+  1 reaction, which you take when you are hit by an attack or targeted by the magic missile spell: 1 réaction, que vous effectuez lorsque vous êtes touché par une attaque ou ciblé par le sort projectile magique
+  1 reaction, which you take when you see a creature within {length} of you casting a spell: 1 réaction, que vous effectuez lorsque vous voyez une créature située à {length} ou moins de vous lancer un sort
+  1 reaction, which you take when you or a creature within {length} of you falls: 1 réaction, que vous effectuez lorsque vous ou une créature située à {length} ou moins de vous tombez
+  1 reaction, which you take in response to being damaged by a creature within {length} of you that you can see: 1 réaction, que vous effectuez en réponse aux dégâts subis de la part d'une créature que vous voyez à {length} ou moins de vous
+  Self ({length} cone): Personnelle (cône de {length})
+  Self ({length} cube): Personnelle (cube de {length})
+  Self ({length} line): Personnelle (ligne de {length})
+  Self ({length} radius): Personnelle (rayon de {length})
+  Self ({length} radius hemisphere): Personnelle (hémisphère de {length} de rayon)
+  Self ({length} radius sphere): Personnelle (sphère de {length} de rayon)
+  feet: pieds
+  mile: mile
+  miles: miles
+  "{length} in boar form": "{length} sous forme de sanglier"
+  "{length} in tiger form": "{length} sous forme de tigre"
+  "{length} in wolf form": "{length} sous forme de loup"
+  "{length}, climb {length} in bear or hybrid form": "{length}, escalade {length} sous forme d'ours ou hybride"
+  "{length} or {length} while deafened": "{length} ou {length} si assourdi"
 names:
   str: Force
   str-mod: Force

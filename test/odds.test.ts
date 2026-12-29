@@ -2,9 +2,10 @@
 // proficiency make worse; the engine's own odds are tested in its repository.
 import type { TestCampaign } from "rpg-engine/testing";
 import { afterEach, beforeEach, describe, expect, it } from "vitest";
-import { fifthEdition } from "./support.ts";
+import { commandsOf, fifthEdition } from "./support.ts";
 
 let campaign: TestCampaign;
+const { ok } = commandsOf(() => campaign);
 
 beforeEach(async () => {
     campaign = await fifthEdition({ language: "it" });
@@ -51,13 +52,6 @@ async function dice(field: string): Promise<string | undefined>
 {
     const sheet = JSON.parse(await ok("view", "Ettore", "--json")).sheet as { values: { field: string; roll?: { notation: string; }; }[]; }[];
     return sheet.flatMap((group) => group.values).find((value) => value.field === field)?.roll?.notation.replace(/[+-]\d+$/, "");
-}
-
-async function ok(...args: string[]): Promise<string>
-{
-    const result = await campaign.run(...args);
-    expect(result.exitCode, result.output).toBe(0);
-    return result.output;
 }
 
 describe("armor without proficiency, and the passives (D-449)", () => {

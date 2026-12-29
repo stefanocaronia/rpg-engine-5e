@@ -64,8 +64,10 @@ function nameOf(ethic: string, moral: string): string
 /** The alignment as a row of the card: its label, its icon and word beside the grid with its axes, and under them what it means. */
 function Alignment({ value, words, label, language }: { value: SheetNumber; words: GroupProps["words"]; label: string; language: string; })
 {
-    const said = words(value.text);
-    const description = descriptions[value.text.trim().toLowerCase()];
+    // In lower case, as the package's words write the nine: a sheet may say Lawful Good.
+    const name = value.text.trim().toLowerCase();
+    const said = words(name);
+    const description = descriptions[name];
     return (
         <div class="row row-text alignment" data-field="alignment">
             <span class="label">{label}</span>

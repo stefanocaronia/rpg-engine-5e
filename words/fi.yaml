@@ -1003,6 +1003,230 @@ words:
   Oozes: Limat
   Plants: Kasvit
   Undead: Epäkuolleet
+  adventuring gear: seikkailuvarusteet
+  ammunition: ammus
+  arcane focus: arkaaninen keskittymiskohde
+  druidic focus: druidinen keskittymiskohde
+  holy symbol: pyhä symboli
+  equipment pack: varustepaketti
+  artisan's tools: käsityöläisen työkalut
+  gaming set: pelisetti
+  musical instrument: soitin
+  tool: työkalu
+  saddle: satula
+  tack and harness: valjaat ja satulavarusteet
+  drawn vehicle: vedettävä ajoneuvo
+  waterborne vehicle: vesikulkuneuvo
+  shield: kilpi
+  simple melee weapon: yksinkertainen lähitaisteluase
+  simple ranged weapon: yksinkertainen kaukotaisteluase
+  martial melee weapon: sotilaallinen lähitaisteluase
+  martial ranged weapon: sotilaallinen kaukotaisteluase
+  unarmed strike: aseeton isku
+  potion: juoma
+  ring: sormus
+  rod: valtikka
+  scroll: käärö
+  staff: sauva
+  wand: taikasauva
+  wondrous item: ihmeellinen esine
+  armor (light, medium, or heavy): panssari (kevyt, keskiraskas tai raskas)
+  armor (medium or heavy, but not hide): panssari (keskiraskas tai raskas, ei turkis)
+  armor (chain shirt): panssari (rengaspaita)
+  armor (plate): panssari (levyhaarniska)
+  armor (scale mail): panssari (suomuspanssari)
+  armor (shield): panssari (kilpi)
+  armor (studded leather): panssari (nastoitettu nahka)
+  weapon (any): ase (mikä tahansa)
+  weapon (any ammunition): ase (mikä tahansa ammus)
+  weapon (any axe): ase (mikä tahansa kirves)
+  weapon (any axe or sword): ase (mikä tahansa kirves tai miekka)
+  weapon (any sword): ase (mikä tahansa miekka)
+  weapon (any sword that deals slashing damage): ase (mikä tahansa miekka, joka tekee viiltävää vahinkoa)
+  weapon (arrow): ase (nuoli)
+  weapon (dagger): ase (tikari)
+  weapon (javelin): ase (heittokeihäs)
+  weapon (longbow): ase (pitkäjousi)
+  weapon (longsword): ase (pitkämiekka)
+  weapon (mace): ase (maila)
+  weapon (maul): ase (moukari)
+  weapon (scimitar): ase (sapeli)
+  weapon (trident): ase (kolmikärki)
+  weapon (warhammer): ase (sotavasara)
+  common: tavallinen
+  uncommon: epätavallinen
+  rare: harvinainen
+  very rare: erittäin harvinainen
+  legendary: legendaarinen
+  artifact: artefakti
+  varies: vaihtelee
+  by figurine: figuriinin mukaan
+  very rare or legendary: erittäin harvinainen tai legendaarinen
+  uncommon (+1), rare (+2), or very rare (+3): epätavallinen (+1), harvinainen (+2) tai erittäin harvinainen (+3)
+  rare (+1), very rare (+2), or legendary (+3): harvinainen (+1), erittäin harvinainen (+2) tai legendaarinen (+3)
+  rare (silver or brass), very rare (bronze), or legendary (iron): harvinainen (hopea tai messinki), erittäin harvinainen (pronssi) tai legendaarinen (rauta)
+  by a spellcaster: loitsijalle
+  by a druid: druidille
+  by a dwarf: kääpiölle
+  by a paladin: paladiinille
+  by a bard, cleric, or druid: bardille, papille tai druidille
+  by a cleric, druid, or paladin: papille, druidille tai paladiinille
+  by a cleric, druid, or warlock: papille, druidille tai warlockille
+  by a sorcerer, warlock, or wizard: sorcererille, warlockille tai velholle
+  by a druid, sorcerer, warlock, or wizard: druidille, sorcererille, warlockille tai velholle
+  by a bard, cleric, druid, sorcerer, warlock, or wizard: bardille, papille, druidille, sorcererille, warlockille tai velholle
+  by a creature of good alignment: hyvän vakaumuksen olennolle
+  by a creature of evil alignment: pahan vakaumuksen olennolle
+  outdoors at night: ulkona yöllä
+  finesse: hienostunut
+  heavy: raskas
+  light: kevyt
+  loading: lataus
+  range: kantama
+  reach: ulottuvuus
+  special: erikois
+  thrown: heitettävä
+  two-handed: kaksikätinen
+  versatile: monikäyttöinen
+  spell: loitsu
+  abjuration: abjuraatio
+  conjuration: konjuraatio
+  divination: divinaatio
+  enchantment: enkantaatio
+  evocation: evokaatio
+  illusion: illuusio
+  necromancy: nekromantia
+  transmutation: transmutaatio
+  1 action or 8 hours: 1 toiminto tai 8 tuntia
+  1 round: 1 kierros
+  1 minute: 1 minuutti
+  10 minutes: 10 minuuttia
+  1 hour: 1 tunti
+  8 hours: 8 tuntia
+  12 hours: 12 tuntia
+  24 hours: 24 tuntia
+  1 day: 1 päivä
+  7 days: 7 päivää
+  10 days: 10 päivää
+  30 days: 30 päivää
+  Instantaneous: Välitön
+  Until dispelled: Kunnes puretaan
+  Until dispelled or triggered: Kunnes puretaan tai laukaistaan
+  Up to 1 minute: Enintään 1 minuutti
+  Up to 1 hour: Enintään 1 tunti
+  Up to 8 hours: Enintään 8 tuntia
+  Concentration, up to 1 round: Keskittyminen, enintään 1 kierros
+  Concentration, up to 1 minute: Keskittyminen, enintään 1 minuutti
+  Concentration, up to one minute: Keskittyminen, enintään 1 minuutti
+  Concentration, up to 10 minutes: Keskittyminen, enintään 10 minuuttia
+  Concentration up to 10 minutes: Keskittyminen, enintään 10 minuuttia
+  Concentration, up to 1 hour: Keskittyminen, enintään 1 tunti
+  Concentration, up to 2 hours: Keskittyminen, enintään 2 tuntia
+  Concentration, up to 8 hours: Keskittyminen, enintään 8 tuntia
+  Concentration, up to 24 hours: Keskittyminen, enintään 24 tuntia
+  Concentration, up to 1 day: Keskittyminen, enintään 1 päivä
+  Self: Itse
+  Sight: Näkö
+  Touch: Kosketus
+  Unlimited: Rajaton
+  background: tausta
+  class: luokka
+  subclass: alaluokka
+  spell list: loitsulista
+  feat: talentti
+  race: rotu
+  full: täysi
+  half: puolikas
+  all: kaikki
+  telepathy: telepatia
+  Blink Dog: Vilkkukoira
+  Giant Eagle: Jättiläiskotka
+  Giant Elk: Jättiläishirvi
+  Giant Owl: Jättiläispöllö
+  Gnoll: Gnolli
+  Otyugh: Otyugh
+  Sahuagin: Sahuagin
+  Sphinx: Sfinksi
+  Winter Wolf: Talvisusi
+  Worg: Worg
+  any one language: mikä tahansa yksi kieli
+  any one language (usually Common): mikä tahansa yksi kieli (yleensä yleiskieli)
+  any two languages: mitkä tahansa kaksi kieltä
+  any four languages: mitkä tahansa neljä kieltä
+  any six languages: mitkä tahansa kuusi kieltä
+  any languages it knew in life: kaikki kielet, jotka se osasi eläessään
+  the languages it knew in life: kielet, jotka se osasi eläessään
+  one language known by its creator: yksi luojansa osaama kieli
+  Common plus up to five other languages: yleiskieli sekä enintään viisi muuta kieltä
+  Druidic plus any two languages: druidikieli sekä mitkä tahansa kaksi kieltä
+  Thieves’ cant plus any two languages: varkaiden salakieli sekä mitkä tahansa kaksi kieltä
+  Common (can’t speak in bear form): yleiskieli (ei voi puhua karhumuodossa)
+  Common (can’t speak in boar form): yleiskieli (ei voi puhua villisikamuodossa)
+  Common (can’t speak in rat form): yleiskieli (ei voi puhua rottamuodossa)
+  Common (can’t speak in tiger form): yleiskieli (ei voi puhua tiikerimuodossa)
+  Common (can’t speak in wolf form): yleiskieli (ei voi puhua susimuodossa)
+  understands Abyssal but can’t speak: ymmärtää syvyyskieltä mutta ei voi puhua
+  understands Abyssal, Celestial, Infernal, and Primordial but can’t speak: ymmärtää syvyyskieltä, taivaallista, helvetinkieltä ja alkukieltä mutta ei voi puhua
+  understands Abyssal, Common, and Infernal but can’t speak: ymmärtää syvyyskieltä, yleiskieltä ja helvetinkieltä mutta ei voi puhua
+  understands all languages it knew in life but can’t speak: ymmärtää kaikkia kieliä, jotka se osasi eläessään, mutta ei voi puhua
+  understands Celestial, Common, Elvish, and Sylvan but can’t speak: ymmärtää taivaallista, yleiskieltä, haltiakieltä ja metsänkieltä mutta ei voi puhua
+  understands commands given in any language but can’t speak: ymmärtää millä tahansa kielellä annettuja käskyjä mutta ei voi puhua
+  understands Common and Auran but can’t speak them: ymmärtää yleiskieltä ja auraania mutta ei voi puhua niitä
+  understands Common and Draconic but can’t speak: ymmärtää yleiskieltä ja lohikäärmekieltä mutta ei voi puhua
+  understands Common and Giant but can’t speak: ymmärtää yleiskieltä ja jättiläiskieltä mutta ei voi puhua
+  understands Common but can’t speak: ymmärtää yleiskieltä mutta ei voi puhua
+  understands Common but doesn’t speak it: ymmärtää yleiskieltä mutta ei puhu sitä
+  understands Common, Elvish, and Sylvan but can’t speak them: ymmärtää yleiskieltä, haltiakieltä ja metsänkieltä mutta ei voi puhua niitä
+  understands Deep Speech but can’t speak: ymmärtää syvää puhetta mutta ei voi puhua
+  understands Draconic but can’t speak: ymmärtää lohikäärmekieltä mutta ei voi puhua
+  understands Infernal but can’t speak: ymmärtää helvetinkieltä mutta ei voi puhua
+  understands Infernal but can’t speak it: ymmärtää helvetinkieltä mutta ei voi puhua sitä
+  understands Sylvan but can’t speak it: ymmärtää metsänkieltä mutta ei voi puhua sitä
+  understands the languages it knew in life but can’t speak: ymmärtää kieliä, jotka se osasi eläessään, mutta ei voi puhua
+  understands the languages of its creator but can’t speak: ymmärtää luojansa kieliä mutta ei voi puhua
+  works only with creatures that understand Abyssal: toimii vain olentojen kanssa, jotka ymmärtävät syvyyskieltä
+  hover: leijuminen
+  blind beyond this radius: sokea tämän säteen ulkopuolella
+  rat form only: vain rottamuodossa
+  humanoid (merfolk): humanoidi (merenkansa)
+  15 with mage armor: 15 maagisella panssarilla
+  16 with barkskin: 16 kaarnaihon kanssa
+  natural armor, 11 while prone: luonnollinen panssari, 11 selällään ollessa
+  armor scraps: panssarinpalat
+  barding scraps: ratsun panssarin palat
+  patchwork armor: paikattu panssari
+  in humanoid form, 11 (natural armor) in bear and hybrid form: humanoidimuodossa, 11 (luonnollinen panssari) karhu- ja hybridimuodossa
+  in humanoid form, 11 (natural armor) in boar or hybrid form: humanoidimuodossa, 11 (luonnollinen panssari) villisika- tai hybridimuodossa
+  in humanoid form, 12 (natural armor) in wolf or hybrid form: humanoidimuodossa, 12 (luonnollinen panssari) susi- tai hybridimuodossa
+  bludgeoning, piercing, and slashing from nonmagical attacks not made with silvered weapons: murskaava, lävistävä ja viiltävä vahinko ei-maagisista hyökkäyksistä, jotka eivät ole hopeoidulla aseella tehtyjä
+  bludgeoning, piercing, and slashing from nonmagical attacks that aren’t silvered: murskaava, lävistävä ja viiltävä vahinko ei-maagisista hyökkäyksistä, jotka eivät ole hopeoidulla aseella tehtyjä
+  bludgeoning, piercing, and slashing from nonmagical attacks that aren’t adamantine: murskaava, lävistävä ja viiltävä vahinko ei-maagisista hyökkäyksistä, jotka eivät ole adamanttiaseella tehtyjä
+  piercing and slashing from nonmagical attacks that aren’t adamantine: lävistävä ja viiltävä vahinko ei-maagisista hyökkäyksistä, jotka eivät ole adamanttiaseella tehtyjä
+  nonmagical bludgeoning, piercing, and slashing (from stoneskin): ei-maaginen murskaava, lävistävä ja viiltävä vahinko (kivinahka-loitsusta)
+  piercing from magic weapons wielded by good creatures: lävistävä vahinko hyvien olentojen käyttämistä maagisista aseista
+  damage from ranged weapon attacks: vahinko kaukotaisteluaseiden hyökkäyksistä
+  damage from spells: vahinko loitsuista
+  nonmagical damage: ei-maaginen vahinko
+  1 action: 1 toiminto
+  1 bonus action: 1 bonustoiminto
+  1 reaction, which you take when you are hit by an attack or targeted by the magic missile spell: 1 reaktio, jonka teet, kun hyökkäys osuu sinuun tai taikaluoti-loitsu kohdistuu sinuun
+  1 reaction, which you take when you see a creature within {length} of you casting a spell: 1 reaktio, jonka teet, kun näet olennon, joka on enintään {length} päässä sinusta, lausuvan loitsun
+  1 reaction, which you take when you or a creature within {length} of you falls: 1 reaktio, jonka teet, kun sinä tai olento, joka on enintään {length} päässä sinusta, putoaa
+  1 reaction, which you take in response to being damaged by a creature within {length} of you that you can see: 1 reaktio, jonka teet vastauksena siihen, että enintään {length} päässä sinusta oleva näkemäsi olento vahingoittaa sinua
+  Self ({length} cone): Itse ({length} kartio)
+  Self ({length} cube): Itse ({length} kuutio)
+  Self ({length} line): Itse ({length} viiva)
+  Self ({length} radius): Itse ({length} säde)
+  Self ({length} radius hemisphere): Itse ({length} säteinen puolipallo)
+  Self ({length} radius sphere): Itse ({length} säteinen pallo)
+  feet: jalkaa
+  mile: maili
+  miles: mailia
+  "{length} in boar form": "{length} villisikamuodossa"
+  "{length} in tiger form": "{length} tiikerimuodossa"
+  "{length} in wolf form": "{length} susimuodossa"
+  "{length}, climb {length} in bear or hybrid form": "{length}, kiipeäminen {length} karhu- tai hybridimuodossa"
+  "{length} or {length} while deafened": "{length} tai {length} kuurottuneena"
 names:
   str: Voima
   str-mod: Voima

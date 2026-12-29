@@ -19,14 +19,16 @@ const srdAttribution = 'This work includes material taken from the System Refere
     + "https://dnd.wizards.com/resources/systems-reference-document. The SRD 5.1 is licensed under the Creative Commons Attribution 4.0 International License "
     + "available at https://creativecommons.org/licenses/by/4.0/legalcode.";
 // As page 1 of the SRD 5.2.1's PDF writes it, its curly quotes too (D-531 (7)).
+const iconsAttribution = "Icons from https://game-icons.net by Carl Olsen, Caro Asercion, Cathelineau, DarkZaitzev, Delapouite, Faithtoken, John Redman, Kier Heyl, Lorc, Pierre Leducq, "
+    + "Sbed, Skoll, Sparker, Willdabeast and Zajkonur, licensed under the Creative Commons Attribution 3.0 Unported License, available at https://creativecommons.org/licenses/by/3.0/.";
 const newerAttribution = "This work includes material from the System Reference Document 5.2.1 (“SRD 5.2.1”) by Wizards of the Coast LLC, available at https://www.dndbeyond.com/srd. "
     + "The SRD 5.2.1 is licensed under the Creative Commons Attribution 4.0 International License, available at https://creativecommons.org/licenses/by/4.0/legalcode.";
 
 describe("the 5e system", () => {
-    it("gives the attribution of the SRD 5.1, then of the SRD 5.2.1, in system.yaml and in its license, with no other mark of its publisher", async () => {
+    it("gives the attribution of the SRD 5.1, of the SRD 5.2.1 and of the icons, in system.yaml and in its license, with no other mark of its publisher", async () => {
         // The dashboard's view gives it, once there is a player character.
         await campaign.ok("write", "Hero", "--type", "character", "--set", "role=pc");
-        expect(JSON.parse(await campaign.ok("view", "--json")).system.attribution).toBe(`${srdAttribution}\n${newerAttribution}`);
+        expect(JSON.parse(await campaign.ok("view", "--json")).system.attribution).toBe(`${srdAttribution}\n${newerAttribution}\n${iconsAttribution}`);
         const license = readFileSync(join(folder, "LICENSE.md"), "utf8");
         expect(license).toContain(srdAttribution);
         expect(license).toContain(newerAttribution);
@@ -53,7 +55,7 @@ describe("the 5e system", () => {
         expect(fields("Half Plate Armor")).toMatchObject({ aliases: ["Half plate"], category: "medium armor", cost: "750 gp", "armor-class": "15 + min(dex-mod, 2) + bonus", "stealth-disadvantage": true, weight: "40 lb" });
         expect(fields("Plate Armor")).toMatchObject({ "armor-class": "18 + bonus", "strength-required": 15 });
         expect(fields("Studded Leather Armor")?.["armor-class"]).toBe("12 + dex-mod + bonus");
-        expect(fields("Light Crossbow")).toMatchObject({ aliases: ["Crossbow, light"], category: "simple ranged weapon", damage: "1d8 piercing", properties: ["ammunition (range 80/320)", "loading", "two-handed"] });
+        expect(fields("Light Crossbow")).toMatchObject({ aliases: ["Crossbow, light"], category: "simple ranged weapon", damage: "1d8 piercing", properties: ["ammunition (range 80/320 ft)", "loading", "two-handed"] });
         expect(fields("Rapier")?.attack).toBe("max(str-mod, dex-mod) + proficiency * max(has(weapon-proficiencies, martial weapons), has(weapon-proficiencies, Rapier), has(weapon-proficiencies, rapiers)) + bonus");
         expect(fields("Longbow")?.["damage-roll"]).toBe("1d8 + dex-mod + bonus piercing");
         expect(fields("Net")?.damage).toBeUndefined();

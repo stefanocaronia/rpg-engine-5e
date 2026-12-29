@@ -1003,6 +1003,230 @@ words:
   Oozes: लिजलिजे जीव
   Plants: वनस्पतियाँ
   Undead: अनडेड
+  adventuring gear: साहसिक अभियान का सामान
+  ammunition: गोला-बारूद
+  arcane focus: तांत्रिक फ़ोकस
+  druidic focus: ड्रुइड फ़ोकस
+  holy symbol: पवित्र प्रतीक
+  equipment pack: उपकरण पैक
+  artisan's tools: कारीगर के औज़ार
+  gaming set: खेल का सेट
+  musical instrument: वाद्य यंत्र
+  tool: औज़ार
+  saddle: ज़ीन
+  tack and harness: लगाम और साज
+  drawn vehicle: खींचा जाने वाला वाहन
+  waterborne vehicle: जल वाहन
+  shield: ढाल
+  simple melee weapon: साधारण आमने-सामने का हथियार
+  simple ranged weapon: साधारण दूरी का हथियार
+  martial melee weapon: युद्ध का आमने-सामने का हथियार
+  martial ranged weapon: युद्ध का दूरी का हथियार
+  unarmed strike: निहत्था वार
+  potion: औषधि
+  ring: अंगूठी
+  rod: दंड
+  scroll: खर्रा
+  staff: छड़ी
+  wand: वैंड
+  wondrous item: अद्भुत वस्तु
+  armor (light, medium, or heavy): कवच (हल्का, मध्यम या भारी)
+  armor (medium or heavy, but not hide): कवच (मध्यम या भारी, पर खाल का नहीं)
+  armor (chain shirt): कवच (जंजीर की कमीज़)
+  armor (plate): कवच (पटल कवच)
+  armor (scale mail): कवच (शल्क कवच)
+  armor (shield): कवच (ढाल)
+  armor (studded leather): कवच (कीलदार चमड़ा)
+  weapon (any): हथियार (कोई भी)
+  weapon (any ammunition): हथियार (कोई भी गोला-बारूद)
+  weapon (any axe): हथियार (कोई भी कुल्हाड़ी)
+  weapon (any axe or sword): हथियार (कोई भी कुल्हाड़ी या तलवार)
+  weapon (any sword): हथियार (कोई भी तलवार)
+  weapon (any sword that deals slashing damage): हथियार (कोई भी तलवार जो काटने वाला डैमेज देती है)
+  weapon (arrow): हथियार (तीर)
+  weapon (dagger): हथियार (खंजर)
+  weapon (javelin): हथियार (बरछा)
+  weapon (longbow): हथियार (लंबा धनुष)
+  weapon (longsword): हथियार (लंबी तलवार)
+  weapon (mace): हथियार (गदा-मुग्दर)
+  weapon (maul): हथियार (भारी हथौड़ा)
+  weapon (scimitar): हथियार (टेढ़ी तलवार)
+  weapon (trident): हथियार (त्रिशूल)
+  weapon (warhammer): हथियार (युद्ध-हथौड़ा)
+  common: आम
+  uncommon: असामान्य
+  rare: दुर्लभ
+  very rare: अति दुर्लभ
+  legendary: महान
+  artifact: आर्टिफ़ैक्ट
+  varies: बदलता है
+  by figurine: मूर्ति के अनुसार
+  very rare or legendary: अति दुर्लभ या महान
+  uncommon (+1), rare (+2), or very rare (+3): असामान्य (+1), दुर्लभ (+2) या अति दुर्लभ (+3)
+  rare (+1), very rare (+2), or legendary (+3): दुर्लभ (+1), अति दुर्लभ (+2) या महान (+3)
+  rare (silver or brass), very rare (bronze), or legendary (iron): दुर्लभ (चाँदी या पीतल), अति दुर्लभ (काँसा) या महान (लोहा)
+  by a spellcaster: मंत्रवाहक द्वारा
+  by a druid: ड्रुइड द्वारा
+  by a dwarf: ड्वार्फ़ द्वारा
+  by a paladin: पलाडिन द्वारा
+  by a bard, cleric, or druid: बार्ड, क्लेरिक या ड्रुइड द्वारा
+  by a cleric, druid, or paladin: क्लेरिक, ड्रुइड या पलाडिन द्वारा
+  by a cleric, druid, or warlock: क्लेरिक, ड्रुइड या वॉरलॉक द्वारा
+  by a sorcerer, warlock, or wizard: सॉर्सरर, वॉरलॉक या विज़ार्ड द्वारा
+  by a druid, sorcerer, warlock, or wizard: ड्रुइड, सॉर्सरर, वॉरलॉक या विज़ार्ड द्वारा
+  by a bard, cleric, druid, sorcerer, warlock, or wizard: बार्ड, क्लेरिक, ड्रुइड, सॉर्सरर, वॉरलॉक या विज़ार्ड द्वारा
+  by a creature of good alignment: अच्छे संरेखण वाले प्राणी द्वारा
+  by a creature of evil alignment: बुरे संरेखण वाले प्राणी द्वारा
+  outdoors at night: रात में खुले में
+  finesse: कुशलता
+  heavy: भारी
+  light: हल्का
+  loading: लोडिंग
+  range: सीमा
+  reach: पहुँच
+  special: विशेष
+  thrown: फेंकने योग्य
+  two-handed: दो हाथ वाला
+  versatile: बहुउपयोगी
+  spell: मंत्र
+  abjuration: अपवर्जन
+  conjuration: प्रकटीकरण
+  divination: भविष्यदर्शन
+  enchantment: वशीकरण
+  evocation: आह्वान
+  illusion: माया
+  necromancy: प्रेत-विद्या
+  transmutation: रूपांतरण
+  1 action or 8 hours: 1 क्रिया या 8 घंटे
+  1 round: 1 राउंड
+  1 minute: 1 मिनट
+  10 minutes: 10 मिनट
+  1 hour: 1 घंटा
+  8 hours: 8 घंटे
+  12 hours: 12 घंटे
+  24 hours: 24 घंटे
+  1 day: 1 दिन
+  7 days: 7 दिन
+  10 days: 10 दिन
+  30 days: 30 दिन
+  Instantaneous: तत्काल
+  Until dispelled: निष्प्रभावी किए जाने तक
+  Until dispelled or triggered: निष्प्रभावी किए जाने या सक्रिय होने तक
+  Up to 1 minute: 1 मिनट तक
+  Up to 1 hour: 1 घंटे तक
+  Up to 8 hours: 8 घंटे तक
+  Concentration, up to 1 round: एकाग्रता, 1 राउंड तक
+  Concentration, up to 1 minute: एकाग्रता, 1 मिनट तक
+  Concentration, up to one minute: एकाग्रता, 1 मिनट तक
+  Concentration, up to 10 minutes: एकाग्रता, 10 मिनट तक
+  Concentration up to 10 minutes: एकाग्रता, 10 मिनट तक
+  Concentration, up to 1 hour: एकाग्रता, 1 घंटे तक
+  Concentration, up to 2 hours: एकाग्रता, 2 घंटे तक
+  Concentration, up to 8 hours: एकाग्रता, 8 घंटे तक
+  Concentration, up to 24 hours: एकाग्रता, 24 घंटे तक
+  Concentration, up to 1 day: एकाग्रता, 1 दिन तक
+  Self: स्वयं
+  Sight: दृष्टि
+  Touch: स्पर्श
+  Unlimited: असीमित
+  background: पृष्ठभूमि
+  class: क्लास
+  subclass: सबक्लास
+  spell list: मंत्र सूची
+  feat: फ़ीट
+  race: प्रजाति
+  full: पूर्ण
+  half: आधा
+  all: सभी
+  telepathy: टेलीपैथी
+  Blink Dog: ब्लिंक डॉग
+  Giant Eagle: विशाल गरुड़
+  Giant Elk: विशाल एल्क
+  Giant Owl: विशाल उल्लू
+  Gnoll: नॉल
+  Otyugh: ओट्यूग
+  Sahuagin: साहुआगिन
+  Sphinx: स्फिंक्स
+  Winter Wolf: शीत भेड़िया
+  Worg: वर्ग
+  any one language: कोई भी एक भाषा
+  any one language (usually Common): कोई भी एक भाषा (आमतौर पर कॉमन)
+  any two languages: कोई भी दो भाषाएँ
+  any four languages: कोई भी चार भाषाएँ
+  any six languages: कोई भी छह भाषाएँ
+  any languages it knew in life: जीवित रहते हुए जानी हुई कोई भी भाषाएँ
+  the languages it knew in life: जीवित रहते हुए जानी हुई भाषाएँ
+  one language known by its creator: अपने रचयिता की जानी हुई एक भाषा
+  Common plus up to five other languages: कॉमन और अधिकतम पाँच अन्य भाषाएँ
+  Druidic plus any two languages: ड्रुइडिक और कोई भी दो भाषाएँ
+  Thieves’ cant plus any two languages: चोरों की बोली और कोई भी दो भाषाएँ
+  Common (can’t speak in bear form): कॉमन (भालू के रूप में बोल नहीं सकता)
+  Common (can’t speak in boar form): कॉमन (सूअर के रूप में बोल नहीं सकता)
+  Common (can’t speak in rat form): कॉमन (चूहे के रूप में बोल नहीं सकता)
+  Common (can’t speak in tiger form): कॉमन (बाघ के रूप में बोल नहीं सकता)
+  Common (can’t speak in wolf form): कॉमन (भेड़िये के रूप में बोल नहीं सकता)
+  understands Abyssal but can’t speak: एबिसल समझता है पर बोल नहीं सकता
+  understands Abyssal, Celestial, Infernal, and Primordial but can’t speak: एबिसल, सेलेस्टियल, इन्फ़र्नल और प्राइमोर्डियल समझता है पर बोल नहीं सकता
+  understands Abyssal, Common, and Infernal but can’t speak: एबिसल, कॉमन और इन्फ़र्नल समझता है पर बोल नहीं सकता
+  understands all languages it knew in life but can’t speak: जीवित रहते हुए जानी हुई सभी भाषाएँ समझता है पर बोल नहीं सकता
+  understands Celestial, Common, Elvish, and Sylvan but can’t speak: सेलेस्टियल, कॉमन, एल्विश और सिल्वन समझता है पर बोल नहीं सकता
+  understands commands given in any language but can’t speak: किसी भी भाषा में दिए गए आदेश समझता है पर बोल नहीं सकता
+  understands Common and Auran but can’t speak them: कॉमन और ऑरान समझता है पर बोल नहीं सकता
+  understands Common and Draconic but can’t speak: कॉमन और ड्रैकोनिक समझता है पर बोल नहीं सकता
+  understands Common and Giant but can’t speak: कॉमन और जायंट समझता है पर बोल नहीं सकता
+  understands Common but can’t speak: कॉमन समझता है पर बोल नहीं सकता
+  understands Common but doesn’t speak it: कॉमन समझता है पर बोलता नहीं
+  understands Common, Elvish, and Sylvan but can’t speak them: कॉमन, एल्विश और सिल्वन समझता है पर बोल नहीं सकता
+  understands Deep Speech but can’t speak: डीप स्पीच समझता है पर बोल नहीं सकता
+  understands Draconic but can’t speak: ड्रैकोनिक समझता है पर बोल नहीं सकता
+  understands Infernal but can’t speak: इन्फ़र्नल समझता है पर बोल नहीं सकता
+  understands Infernal but can’t speak it: इन्फ़र्नल समझता है पर बोल नहीं सकता
+  understands Sylvan but can’t speak it: सिल्वन समझता है पर बोल नहीं सकता
+  understands the languages it knew in life but can’t speak: जीवित रहते हुए जानी हुई भाषाएँ समझता है पर बोल नहीं सकता
+  understands the languages of its creator but can’t speak: अपने रचयिता की भाषाएँ समझता है पर बोल नहीं सकता
+  works only with creatures that understand Abyssal: केवल उन प्राणियों पर काम करता है जो एबिसल समझते हैं
+  hover: मँडराना
+  blind beyond this radius: इस दायरे के पार अंधा
+  rat form only: केवल चूहे के रूप में
+  humanoid (merfolk): मानवाकार (जलमानव)
+  15 with mage armor: मैज आर्मर के साथ 15
+  16 with barkskin: बार्कस्किन के साथ 16
+  natural armor, 11 while prone: प्राकृतिक कवच, चित होने पर 11
+  armor scraps: कवच के टुकड़े
+  barding scraps: सवारी-कवच के टुकड़े
+  patchwork armor: पैबंद लगा कवच
+  in humanoid form, 11 (natural armor) in bear and hybrid form: मानवाकार रूप में, भालू और संकर रूप में 11 (प्राकृतिक कवच)
+  in humanoid form, 11 (natural armor) in boar or hybrid form: मानवाकार रूप में, सूअर या संकर रूप में 11 (प्राकृतिक कवच)
+  in humanoid form, 12 (natural armor) in wolf or hybrid form: मानवाकार रूप में, भेड़िये या संकर रूप में 12 (प्राकृतिक कवच)
+  bludgeoning, piercing, and slashing from nonmagical attacks not made with silvered weapons: चाँदी चढ़े हथियारों से न किए गए गैर-जादुई हमलों से कुचलने वाला, भेदने वाला और काटने वाला
+  bludgeoning, piercing, and slashing from nonmagical attacks that aren’t silvered: चाँदी न चढ़े गैर-जादुई हमलों से कुचलने वाला, भेदने वाला और काटने वाला
+  bludgeoning, piercing, and slashing from nonmagical attacks that aren’t adamantine: एडमेंटाइन के न होने वाले गैर-जादुई हमलों से कुचलने वाला, भेदने वाला और काटने वाला
+  piercing and slashing from nonmagical attacks that aren’t adamantine: एडमेंटाइन के न होने वाले गैर-जादुई हमलों से भेदने वाला और काटने वाला
+  nonmagical bludgeoning, piercing, and slashing (from stoneskin): गैर-जादुई कुचलने वाला, भेदने वाला और काटने वाला (स्टोनस्किन से)
+  piercing from magic weapons wielded by good creatures: अच्छे प्राणियों के चलाए जादुई हथियारों से भेदने वाला
+  damage from ranged weapon attacks: दूरी के हथियार के हमलों से डैमेज
+  damage from spells: मंत्रों से डैमेज
+  nonmagical damage: गैर-जादुई डैमेज
+  1 action: 1 क्रिया
+  1 bonus action: 1 बोनस क्रिया
+  1 reaction, which you take when you are hit by an attack or targeted by the magic missile spell: 1 प्रतिक्रिया, जो आप तब करते हैं जब आप पर कोई हमला लग जाए या मैजिक मिसाइल मंत्र आपको निशाना बनाए
+  1 reaction, which you take when you see a creature within {length} of you casting a spell: 1 प्रतिक्रिया, जो आप तब करते हैं जब आप अपने {length} के भीतर किसी प्राणी को मंत्र चलाते देखते हैं
+  1 reaction, which you take when you or a creature within {length} of you falls: 1 प्रतिक्रिया, जो आप तब करते हैं जब आप या आपके {length} के भीतर कोई प्राणी गिरता है
+  1 reaction, which you take in response to being damaged by a creature within {length} of you that you can see: 1 प्रतिक्रिया, जो आप तब करते हैं जब आपके {length} के भीतर कोई प्राणी, जिसे आप देख सकते हैं, आपको डैमेज पहुँचाता है
+  Self ({length} cone): स्वयं ({length} का शंकु)
+  Self ({length} cube): स्वयं ({length} का घन)
+  Self ({length} line): स्वयं ({length} की रेखा)
+  Self ({length} radius): स्वयं ({length} का दायरा)
+  Self ({length} radius hemisphere): स्वयं ({length} दायरे का अर्धगोला)
+  Self ({length} radius sphere): स्वयं ({length} दायरे का गोला)
+  feet: फ़ुट
+  mile: मील
+  miles: मील
+  "{length} in boar form": सूअर के रूप में {length}
+  "{length} in tiger form": बाघ के रूप में {length}
+  "{length} in wolf form": भेड़िये के रूप में {length}
+  "{length}, climb {length} in bear or hybrid form": "{length}, भालू या संकर रूप में {length} चढ़ना"
+  "{length} or {length} while deafened": "{length} या बहरा होने पर {length}"
 names:
   str: शक्ति
   str-mod: शक्ति

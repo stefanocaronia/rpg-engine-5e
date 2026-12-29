@@ -4,9 +4,10 @@ import { readdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 import type { TestCampaign } from "rpg-engine/testing";
 import { afterEach, beforeEach, describe, expect, it } from "vitest";
-import { fifthEdition, repository } from "./support.ts";
+import { commandsOf, fifthEdition, repository } from "./support.ts";
 
 let campaign: TestCampaign;
+const { ok, refused } = commandsOf(() => campaign);
 let folder: string;
 
 beforeEach(async () => {
@@ -15,20 +16,6 @@ beforeEach(async () => {
 });
 
 afterEach(() => campaign.close());
-
-async function ok(...args: string[]): Promise<string>
-{
-    const result = await campaign.run(...args);
-    expect(result.exitCode, result.output).toBe(0);
-    return result.output;
-}
-
-async function refused(...args: string[]): Promise<string>
-{
-    const result = await campaign.run(...args);
-    expect(result.exitCode, result.output).toBe(1);
-    return result.output;
-}
 
 /** A character of the party: str 16, dex 14, con 14, int 10, wis 14, cha 10 (+3, +2, +2, +0, +2, +0), unless the fields say otherwise. */
 async function character(name: string, ...fields: string[]): Promise<void>

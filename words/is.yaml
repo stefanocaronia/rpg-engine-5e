@@ -1003,6 +1003,230 @@ words:
   Oozes: Slím
   Plants: Plöntur
   Undead: Ódauðir
+  adventuring gear: ævintýrabúnaður
+  ammunition: skotfæri
+  arcane focus: galdrafókus
+  druidic focus: drúðafókus
+  holy symbol: heilagt tákn
+  equipment pack: búnaðarpakki
+  artisan's tools: handverksverkfæri
+  gaming set: leikjasett
+  musical instrument: hljóðfæri
+  tool: verkfæri
+  saddle: hnakkur
+  tack and harness: reiðtygi og aktygi
+  drawn vehicle: dregið farartæki
+  waterborne vehicle: farartæki á vatni
+  shield: skjöldur
+  simple melee weapon: einfalt návígisvopn
+  simple ranged weapon: einfalt fjarvopn
+  martial melee weapon: návígishervopn
+  martial ranged weapon: fjarhervopn
+  unarmed strike: högg án vopna
+  potion: drykkur
+  ring: hringur
+  rod: veldissproti
+  scroll: bókrolla
+  staff: stafur
+  wand: töfrasproti
+  wondrous item: undragripur
+  armor (light, medium, or heavy): brynja (létt, miðlungs eða þung)
+  armor (medium or heavy, but not hide): brynja (miðlungs eða þung, en ekki skinnbrynja)
+  armor (chain shirt): brynja (hringjaskyrta)
+  armor (plate): brynja (plötubrynja)
+  armor (scale mail): brynja (hreisturbrynja)
+  armor (shield): brynja (skjöldur)
+  armor (studded leather): brynja (nagluð leðurbrynja)
+  weapon (any): vopn (hvaða sem er)
+  weapon (any ammunition): vopn (hvaða skotfæri sem er)
+  weapon (any axe): vopn (hvaða öxi sem er)
+  weapon (any axe or sword): vopn (hvaða öxi eða sverð sem er)
+  weapon (any sword): vopn (hvaða sverð sem er)
+  weapon (any sword that deals slashing damage): vopn (hvaða sverð sem er sem veldur skurðskaða)
+  weapon (arrow): vopn (ör)
+  weapon (dagger): vopn (rýtingur)
+  weapon (javelin): vopn (kastspjót)
+  weapon (longbow): vopn (langbogi)
+  weapon (longsword): vopn (langsverð)
+  weapon (mace): vopn (gaddakylfa)
+  weapon (maul): vopn (sleggja)
+  weapon (scimitar): vopn (bogasverð)
+  weapon (trident): vopn (þrítindur)
+  weapon (warhammer): vopn (stríðshamar)
+  common: algengt
+  uncommon: óalgengt
+  rare: sjaldgæft
+  very rare: mjög sjaldgæft
+  legendary: goðsagnakennt
+  artifact: forngripur
+  varies: breytilegt
+  by figurine: eftir styttu
+  very rare or legendary: mjög sjaldgæft eða goðsagnakennt
+  uncommon (+1), rare (+2), or very rare (+3): óalgengt (+1), sjaldgæft (+2) eða mjög sjaldgæft (+3)
+  rare (+1), very rare (+2), or legendary (+3): sjaldgæft (+1), mjög sjaldgæft (+2) eða goðsagnakennt (+3)
+  rare (silver or brass), very rare (bronze), or legendary (iron): sjaldgæft (silfur eða messing), mjög sjaldgæft (brons) eða goðsagnakennt (járn)
+  by a spellcaster: af galdraiðkara
+  by a druid: af drúða
+  by a dwarf: af dverg
+  by a paladin: af paladín
+  by a bard, cleric, or druid: af skáldi, klerki eða drúða
+  by a cleric, druid, or paladin: af klerki, drúða eða paladín
+  by a cleric, druid, or warlock: af klerki, drúða eða særingamanni
+  by a sorcerer, warlock, or wizard: af galdramanni, særingamanni eða töframanni
+  by a druid, sorcerer, warlock, or wizard: af drúða, galdramanni, særingamanni eða töframanni
+  by a bard, cleric, druid, sorcerer, warlock, or wizard: af skáldi, klerki, drúða, galdramanni, særingamanni eða töframanni
+  by a creature of good alignment: af veru með góða hneigð
+  by a creature of evil alignment: af veru með illa hneigð
+  outdoors at night: utandyra að nóttu
+  finesse: fínleg
+  heavy: þung
+  light: létt
+  loading: hleðsla
+  range: drægi
+  reach: seilidd
+  special: sérstakt
+  thrown: kast
+  two-handed: tvíhent
+  versatile: fjölhæft
+  spell: galdur
+  abjuration: verndargaldrar
+  conjuration: kallgaldrar
+  divination: spágaldrar
+  enchantment: heillunargaldrar
+  evocation: bráðagaldrar
+  illusion: blekkingargaldrar
+  necromancy: dauðagaldrar
+  transmutation: umbreytingargaldrar
+  1 action or 8 hours: 1 aðgerð eða 8 klukkustundir
+  1 round: 1 umferð
+  1 minute: 1 mínúta
+  10 minutes: 10 mínútur
+  1 hour: 1 klukkustund
+  8 hours: 8 klukkustundir
+  12 hours: 12 klukkustundir
+  24 hours: 24 klukkustundir
+  1 day: 1 dagur
+  7 days: 7 dagar
+  10 days: 10 dagar
+  30 days: 30 dagar
+  Instantaneous: Samstundis
+  Until dispelled: Þar til hann er upphafinn
+  Until dispelled or triggered: Þar til hann er upphafinn eða leystur úr læðingi
+  Up to 1 minute: Allt að 1 mínútu
+  Up to 1 hour: Allt að 1 klukkustund
+  Up to 8 hours: Allt að 8 klukkustundum
+  Concentration, up to 1 round: Einbeiting, allt að 1 umferð
+  Concentration, up to 1 minute: Einbeiting, allt að 1 mínútu
+  Concentration, up to one minute: Einbeiting, allt að einni mínútu
+  Concentration, up to 10 minutes: Einbeiting, allt að 10 mínútum
+  Concentration up to 10 minutes: Einbeiting, allt að 10 mínútum
+  Concentration, up to 1 hour: Einbeiting, allt að 1 klukkustund
+  Concentration, up to 2 hours: Einbeiting, allt að 2 klukkustundum
+  Concentration, up to 8 hours: Einbeiting, allt að 8 klukkustundum
+  Concentration, up to 24 hours: Einbeiting, allt að 24 klukkustundum
+  Concentration, up to 1 day: Einbeiting, allt að 1 degi
+  Self: Sjálfur
+  Sight: Sjón
+  Touch: Snerting
+  Unlimited: Ótakmarkað
+  background: bakgrunnur
+  class: stétt
+  subclass: undirstétt
+  spell list: galdralisti
+  feat: kostur
+  race: kyn
+  full: heill
+  half: hálfur
+  all: allir
+  telepathy: hugskeyti
+  Blink Dog: Blikkhundur
+  Giant Eagle: Risaörn
+  Giant Elk: Risaelgur
+  Giant Owl: Risaugla
+  Gnoll: Gnolli
+  Otyugh: Otyugh
+  Sahuagin: Sahuagin
+  Sphinx: Sfinx
+  Winter Wolf: Vetrarúlfur
+  Worg: Worg
+  any one language: eitt tungumál að eigin vali
+  any one language (usually Common): eitt tungumál að eigin vali (venjulega Almenna)
+  any two languages: tvö tungumál að eigin vali
+  any four languages: fjögur tungumál að eigin vali
+  any six languages: sex tungumál að eigin vali
+  any languages it knew in life: öll tungumál sem það kunni í lífinu
+  the languages it knew in life: tungumálin sem það kunni í lífinu
+  one language known by its creator: eitt tungumál sem skapari þess kann
+  Common plus up to five other languages: Almenna auk allt að fimm annarra tungumála
+  Druidic plus any two languages: Drúðamál auk tveggja tungumála að eigin vali
+  Thieves’ cant plus any two languages: Þjófamál auk tveggja tungumála að eigin vali
+  Common (can’t speak in bear form): Almenna (getur ekki talað í bjarnarham)
+  Common (can’t speak in boar form): Almenna (getur ekki talað í göltsham)
+  Common (can’t speak in rat form): Almenna (getur ekki talað í rottuham)
+  Common (can’t speak in tiger form): Almenna (getur ekki talað í tígrisham)
+  Common (can’t speak in wolf form): Almenna (getur ekki talað í úlfsham)
+  understands Abyssal but can’t speak: skilur Undirdjúpamál en getur ekki talað það
+  understands Abyssal, Celestial, Infernal, and Primordial but can’t speak: skilur Undirdjúpamál, Himnamál, Vítismál og Frummál en getur ekki talað þau
+  understands Abyssal, Common, and Infernal but can’t speak: skilur Undirdjúpamál, Almennu og Vítismál en getur ekki talað þau
+  understands all languages it knew in life but can’t speak: skilur öll tungumál sem það kunni í lífinu en getur ekki talað þau
+  understands Celestial, Common, Elvish, and Sylvan but can’t speak: skilur Himnamál, Almennu, Álfamál og Skógarmál en getur ekki talað þau
+  understands commands given in any language but can’t speak: skilur skipanir á hvaða tungumáli sem er en getur ekki talað
+  understands Common and Auran but can’t speak them: skilur Almennu og Loftmál en getur ekki talað þau
+  understands Common and Draconic but can’t speak: skilur Almennu og Drekamál en getur ekki talað þau
+  understands Common and Giant but can’t speak: skilur Almennu og Risamál en getur ekki talað þau
+  understands Common but can’t speak: skilur Almennu en getur ekki talað hana
+  understands Common but doesn’t speak it: skilur Almennu en talar hana ekki
+  understands Common, Elvish, and Sylvan but can’t speak them: skilur Almennu, Álfamál og Skógarmál en getur ekki talað þau
+  understands Deep Speech but can’t speak: skilur Djúpmál en getur ekki talað það
+  understands Draconic but can’t speak: skilur Drekamál en getur ekki talað það
+  understands Infernal but can’t speak: skilur Vítismál en getur ekki talað það
+  understands Infernal but can’t speak it: skilur Vítismál en getur ekki talað það
+  understands Sylvan but can’t speak it: skilur Skógarmál en getur ekki talað það
+  understands the languages it knew in life but can’t speak: skilur tungumálin sem það kunni í lífinu en getur ekki talað þau
+  understands the languages of its creator but can’t speak: skilur tungumál skapara síns en getur ekki talað þau
+  works only with creatures that understand Abyssal: virkar aðeins á verur sem skilja Undirdjúpamál
+  hover: svífa
+  blind beyond this radius: blindur utan þessa geisla
+  rat form only: aðeins í rottuham
+  humanoid (merfolk): mannvera (sjávarfólk)
+  15 with mage armor: 15 með töfrabrynju
+  16 with barkskin: 16 með berkishúð
+  natural armor, 11 while prone: náttúruleg brynja, 11 þegar liggjandi
+  armor scraps: brynjuleifar
+  barding scraps: hestabrynjuleifar
+  patchwork armor: bútabrynja
+  in humanoid form, 11 (natural armor) in bear and hybrid form: í mannverumynd, 11 (náttúruleg brynja) í bjarnarham og blendingsham
+  in humanoid form, 11 (natural armor) in boar or hybrid form: í mannverumynd, 11 (náttúruleg brynja) í göltsham eða blendingsham
+  in humanoid form, 12 (natural armor) in wolf or hybrid form: í mannverumynd, 12 (náttúruleg brynja) í úlfsham eða blendingsham
+  bludgeoning, piercing, and slashing from nonmagical attacks not made with silvered weapons: barsmíðar, stungur og skurðir frá ógöldróttum árásum sem ekki eru gerðar með silfruðum vopnum
+  bludgeoning, piercing, and slashing from nonmagical attacks that aren’t silvered: barsmíðar, stungur og skurðir frá ógöldróttum árásum sem ekki eru gerðar með silfruðum vopnum
+  bludgeoning, piercing, and slashing from nonmagical attacks that aren’t adamantine: barsmíðar, stungur og skurðir frá ógöldróttum árásum sem ekki eru gerðar með vopnum úr adamanti
+  piercing and slashing from nonmagical attacks that aren’t adamantine: stungur og skurðir frá ógöldróttum árásum sem ekki eru gerðar með vopnum úr adamanti
+  nonmagical bludgeoning, piercing, and slashing (from stoneskin): ógöldróttar barsmíðar, stungur og skurðir (frá steinhúð)
+  piercing from magic weapons wielded by good creatures: stungur frá göldróttum vopnum í höndum góðra vera
+  damage from ranged weapon attacks: skaði frá fjarárásum með vopnum
+  damage from spells: skaði frá göldrum
+  nonmagical damage: ógöldróttur skaði
+  1 action: 1 aðgerð
+  1 bonus action: 1 bónusaðgerð
+  1 reaction, which you take when you are hit by an attack or targeted by the magic missile spell: 1 viðbragð, sem þú framkvæmir þegar árás hæfir þig eða galdurinn töfraskeyti beinist að þér
+  1 reaction, which you take when you see a creature within {length} of you casting a spell: 1 viðbragð, sem þú framkvæmir þegar þú sérð veru innan {length} frá þér kasta galdri
+  1 reaction, which you take when you or a creature within {length} of you falls: 1 viðbragð, sem þú framkvæmir þegar þú eða vera innan {length} frá þér fellur
+  1 reaction, which you take in response to being damaged by a creature within {length} of you that you can see: 1 viðbragð, sem þú framkvæmir þegar vera innan {length} frá þér sem þú getur séð veldur þér skaða
+  Self ({length} cone): Sjálfur (keila, {length})
+  Self ({length} cube): Sjálfur (kubbur, {length})
+  Self ({length} line): Sjálfur (lína, {length})
+  Self ({length} radius): Sjálfur (geisli, {length})
+  Self ({length} radius hemisphere): Sjálfur (hálfkúla með {length} geisla)
+  Self ({length} radius sphere): Sjálfur (kúla með {length} geisla)
+  feet: fet
+  mile: míla
+  miles: mílur
+  "{length} in boar form": "{length} í göltsham"
+  "{length} in tiger form": "{length} í tígrisham"
+  "{length} in wolf form": "{length} í úlfsham"
+  "{length}, climb {length} in bear or hybrid form": "{length}, klifur {length} í bjarnarham eða blendingsham"
+  "{length} or {length} while deafened": "{length} eða {length} meðan heyrnarlaus"
 names:
   str: Styrkur
   str-mod: Styrkur

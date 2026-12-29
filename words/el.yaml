@@ -1003,6 +1003,230 @@ words:
   Oozes: Βλέννες
   Plants: Φυτά
   Undead: Νεκροζώντανοι
+  adventuring gear: εξοπλισμός περιπέτειας
+  ammunition: πυρομαχικά
+  arcane focus: αρκάνα εστία
+  druidic focus: δρυιδική εστία
+  holy symbol: ιερό σύμβολο
+  equipment pack: πακέτο εξοπλισμού
+  artisan's tools: εργαλεία τεχνίτη
+  gaming set: σετ παιχνιδιού
+  musical instrument: μουσικό όργανο
+  tool: εργαλείο
+  saddle: σέλα
+  tack and harness: ιπποσκευή
+  drawn vehicle: όχημα με έλξη
+  waterborne vehicle: υδάτινο όχημα
+  shield: ασπίδα
+  simple melee weapon: απλό όπλο σώμα με σώμα
+  simple ranged weapon: απλό όπλο από απόσταση
+  martial melee weapon: πολεμικό όπλο σώμα με σώμα
+  martial ranged weapon: πολεμικό όπλο από απόσταση
+  unarmed strike: χτύπημα χωρίς όπλο
+  potion: φίλτρο
+  ring: δαχτυλίδι
+  rod: σκήπτρο
+  scroll: πάπυρος
+  staff: ράβδος
+  wand: ραβδί
+  wondrous item: θαυμαστό αντικείμενο
+  armor (light, medium, or heavy): πανοπλία (ελαφριά, μεσαία ή βαριά)
+  armor (medium or heavy, but not hide): πανοπλία (μεσαία ή βαριά, αλλά όχι από δέρμα ζώου)
+  armor (chain shirt): πανοπλία (αλυσιδωτός χιτώνας)
+  armor (plate): πανοπλία (ολόσωμη πανοπλία)
+  armor (scale mail): πανοπλία (λεπιδωτή πανοπλία)
+  armor (shield): πανοπλία (ασπίδα)
+  armor (studded leather): πανοπλία (ενισχυμένο δέρμα)
+  weapon (any): όπλο (οποιοδήποτε)
+  weapon (any ammunition): όπλο (οποιαδήποτε πυρομαχικά)
+  weapon (any axe): όπλο (οποιοδήποτε τσεκούρι)
+  weapon (any axe or sword): όπλο (οποιοδήποτε τσεκούρι ή σπαθί)
+  weapon (any sword): όπλο (οποιοδήποτε σπαθί)
+  weapon (any sword that deals slashing damage): όπλο (οποιοδήποτε σπαθί που προκαλεί κοπτική ζημιά)
+  weapon (arrow): όπλο (βέλος)
+  weapon (dagger): όπλο (στιλέτο)
+  weapon (javelin): όπλο (ακόντιο)
+  weapon (longbow): όπλο (μακρύ τόξο)
+  weapon (longsword): όπλο (μακρύ σπαθί)
+  weapon (mace): όπλο (κορύνα)
+  weapon (maul): όπλο (βαριοπούλα)
+  weapon (scimitar): όπλο (γιαταγάνι)
+  weapon (trident): όπλο (τρίαινα)
+  weapon (warhammer): όπλο (πολεμικό σφυρί)
+  common: κοινό
+  uncommon: ασυνήθιστο
+  rare: σπάνιο
+  very rare: πολύ σπάνιο
+  legendary: θρυλικό
+  artifact: τεχνούργημα
+  varies: ποικίλλει
+  by figurine: ανάλογα με το αγαλματίδιο
+  very rare or legendary: πολύ σπάνιο ή θρυλικό
+  uncommon (+1), rare (+2), or very rare (+3): ασυνήθιστο (+1), σπάνιο (+2) ή πολύ σπάνιο (+3)
+  rare (+1), very rare (+2), or legendary (+3): σπάνιο (+1), πολύ σπάνιο (+2) ή θρυλικό (+3)
+  rare (silver or brass), very rare (bronze), or legendary (iron): σπάνιο (ασήμι ή ορείχαλκος), πολύ σπάνιο (μπρούντζος) ή θρυλικό (σίδηρος)
+  by a spellcaster: από ξορκιστή
+  by a druid: από δρυίδη
+  by a dwarf: από νάνο
+  by a paladin: από παλαντίνο
+  by a bard, cleric, or druid: από βάρδο, κληρικό ή δρυίδη
+  by a cleric, druid, or paladin: από κληρικό, δρυίδη ή παλαντίνο
+  by a cleric, druid, or warlock: από κληρικό, δρυίδη ή γουόρλοκ
+  by a sorcerer, warlock, or wizard: από γόη, γουόρλοκ ή μάγο
+  by a druid, sorcerer, warlock, or wizard: από δρυίδη, γόη, γουόρλοκ ή μάγο
+  by a bard, cleric, druid, sorcerer, warlock, or wizard: από βάρδο, κληρικό, δρυίδη, γόη, γουόρλοκ ή μάγο
+  by a creature of good alignment: από πλάσμα αγαθής ευθυγράμμισης
+  by a creature of evil alignment: από πλάσμα κακής ευθυγράμμισης
+  outdoors at night: σε εξωτερικό χώρο τη νύχτα
+  finesse: λεπτότητα
+  heavy: βαρύ
+  light: ελαφρύ
+  loading: γέμισμα
+  range: εμβέλεια
+  reach: απόσταση επαφής
+  special: ειδικό
+  thrown: ριπτόμενο
+  two-handed: δίχειρο
+  versatile: ευέλικτο
+  spell: ξόρκι
+  abjuration: αποκήρυξη
+  conjuration: κλήση
+  divination: μαντεία
+  enchantment: γοητεία
+  evocation: επίκληση
+  illusion: ψευδαίσθηση
+  necromancy: νεκρομαντεία
+  transmutation: μεταμόρφωση
+  1 action or 8 hours: 1 ενέργεια ή 8 ώρες
+  1 round: 1 γύρος
+  1 minute: 1 λεπτό
+  10 minutes: 10 λεπτά
+  1 hour: 1 ώρα
+  8 hours: 8 ώρες
+  12 hours: 12 ώρες
+  24 hours: 24 ώρες
+  1 day: 1 ημέρα
+  7 days: 7 ημέρες
+  10 days: 10 ημέρες
+  30 days: 30 ημέρες
+  Instantaneous: Στιγμιαίο
+  Until dispelled: Έως ότου διαλυθεί
+  Until dispelled or triggered: Έως ότου διαλυθεί ή ενεργοποιηθεί
+  Up to 1 minute: Έως 1 λεπτό
+  Up to 1 hour: Έως 1 ώρα
+  Up to 8 hours: Έως 8 ώρες
+  Concentration, up to 1 round: Συγκέντρωση, έως 1 γύρος
+  Concentration, up to 1 minute: Συγκέντρωση, έως 1 λεπτό
+  Concentration, up to one minute: Συγκέντρωση, έως 1 λεπτό
+  Concentration, up to 10 minutes: Συγκέντρωση, έως 10 λεπτά
+  Concentration up to 10 minutes: Συγκέντρωση, έως 10 λεπτά
+  Concentration, up to 1 hour: Συγκέντρωση, έως 1 ώρα
+  Concentration, up to 2 hours: Συγκέντρωση, έως 2 ώρες
+  Concentration, up to 8 hours: Συγκέντρωση, έως 8 ώρες
+  Concentration, up to 24 hours: Συγκέντρωση, έως 24 ώρες
+  Concentration, up to 1 day: Συγκέντρωση, έως 1 ημέρα
+  Self: Εαυτός
+  Sight: Όραση
+  Touch: Επαφή
+  Unlimited: Απεριόριστη
+  background: υπόβαθρο
+  class: τάξη
+  subclass: υποτάξη
+  spell list: λίστα ξορκιών
+  feat: ικανότητα ταλέντου
+  race: φυλή
+  full: πλήρης
+  half: μισός
+  all: όλα
+  telepathy: τηλεπάθεια
+  Blink Dog: Σκύλος του αναβοσβήματος
+  Giant Eagle: Γιγαντιαίος αετός
+  Giant Elk: Γιγαντιαία άλκη
+  Giant Owl: Γιγαντιαία κουκουβάγια
+  Gnoll: Γκνολ
+  Otyugh: Οτιούγκ
+  Sahuagin: Σαχουαγκίν
+  Sphinx: Σφίγγα
+  Winter Wolf: Χειμερινός λύκος
+  Worg: Γουόργκ
+  any one language: οποιαδήποτε μία γλώσσα
+  any one language (usually Common): οποιαδήποτε μία γλώσσα (συνήθως η Κοινή)
+  any two languages: οποιεσδήποτε δύο γλώσσες
+  any four languages: οποιεσδήποτε τέσσερις γλώσσες
+  any six languages: οποιεσδήποτε έξι γλώσσες
+  any languages it knew in life: οποιεσδήποτε γλώσσες γνώριζε όσο ζούσε
+  the languages it knew in life: οι γλώσσες που γνώριζε όσο ζούσε
+  one language known by its creator: μία γλώσσα που γνωρίζει ο δημιουργός του
+  Common plus up to five other languages: Κοινή και έως πέντε άλλες γλώσσες
+  Druidic plus any two languages: Δρυιδική και οποιεσδήποτε δύο γλώσσες
+  Thieves’ cant plus any two languages: Κρυφή γλώσσα των κλεφτών και οποιεσδήποτε δύο γλώσσες
+  Common (can’t speak in bear form): Κοινή (δεν μπορεί να μιλήσει σε μορφή αρκούδας)
+  Common (can’t speak in boar form): Κοινή (δεν μπορεί να μιλήσει σε μορφή κάπρου)
+  Common (can’t speak in rat form): Κοινή (δεν μπορεί να μιλήσει σε μορφή αρουραίου)
+  Common (can’t speak in tiger form): Κοινή (δεν μπορεί να μιλήσει σε μορφή τίγρης)
+  Common (can’t speak in wolf form): Κοινή (δεν μπορεί να μιλήσει σε μορφή λύκου)
+  understands Abyssal but can’t speak: καταλαβαίνει την Αβυσσαλέα αλλά δεν μπορεί να μιλήσει
+  understands Abyssal, Celestial, Infernal, and Primordial but can’t speak: καταλαβαίνει την Αβυσσαλέα, την Ουράνια, τη Διαβολική και την Αρχέγονη αλλά δεν μπορεί να μιλήσει
+  understands Abyssal, Common, and Infernal but can’t speak: καταλαβαίνει την Αβυσσαλέα, την Κοινή και τη Διαβολική αλλά δεν μπορεί να μιλήσει
+  understands all languages it knew in life but can’t speak: καταλαβαίνει όλες τις γλώσσες που γνώριζε όσο ζούσε αλλά δεν μπορεί να μιλήσει
+  understands Celestial, Common, Elvish, and Sylvan but can’t speak: καταλαβαίνει την Ουράνια, την Κοινή, την Ξωτική και τη Δασική αλλά δεν μπορεί να μιλήσει
+  understands commands given in any language but can’t speak: καταλαβαίνει εντολές σε οποιαδήποτε γλώσσα αλλά δεν μπορεί να μιλήσει
+  understands Common and Auran but can’t speak them: καταλαβαίνει την Κοινή και τον Αουράν αλλά δεν μπορεί να τα μιλήσει
+  understands Common and Draconic but can’t speak: καταλαβαίνει την Κοινή και τη Δρακονική αλλά δεν μπορεί να μιλήσει
+  understands Common and Giant but can’t speak: καταλαβαίνει την Κοινή και τη Γιγαντιαία αλλά δεν μπορεί να μιλήσει
+  understands Common but can’t speak: καταλαβαίνει την Κοινή αλλά δεν μπορεί να μιλήσει
+  understands Common but doesn’t speak it: καταλαβαίνει την Κοινή αλλά δεν τη μιλά
+  understands Common, Elvish, and Sylvan but can’t speak them: καταλαβαίνει την Κοινή, την Ξωτική και τη Δασική αλλά δεν μπορεί να τις μιλήσει
+  understands Deep Speech but can’t speak: καταλαβαίνει τη Βαθιά Ομιλία αλλά δεν μπορεί να μιλήσει
+  understands Draconic but can’t speak: καταλαβαίνει τη Δρακονική αλλά δεν μπορεί να μιλήσει
+  understands Infernal but can’t speak: καταλαβαίνει τη Διαβολική αλλά δεν μπορεί να μιλήσει
+  understands Infernal but can’t speak it: καταλαβαίνει τη Διαβολική αλλά δεν μπορεί να τη μιλήσει
+  understands Sylvan but can’t speak it: καταλαβαίνει τη Δασική αλλά δεν μπορεί να τη μιλήσει
+  understands the languages it knew in life but can’t speak: καταλαβαίνει τις γλώσσες που γνώριζε όσο ζούσε αλλά δεν μπορεί να μιλήσει
+  understands the languages of its creator but can’t speak: καταλαβαίνει τις γλώσσες του δημιουργού του αλλά δεν μπορεί να μιλήσει
+  works only with creatures that understand Abyssal: λειτουργεί μόνο με πλάσματα που καταλαβαίνουν την Αβυσσαλέα
+  hover: αιώρηση
+  blind beyond this radius: τυφλός πέρα από αυτή την ακτίνα
+  rat form only: μόνο σε μορφή αρουραίου
+  humanoid (merfolk): ανθρωποειδές (γοργονοάνθρωπος)
+  15 with mage armor: 15 με μαγική πανοπλία
+  16 with barkskin: 16 με φλοιό δέντρου
+  natural armor, 11 while prone: φυσική πανοπλία, 11 όταν είναι πρηνής
+  armor scraps: υπολείμματα πανοπλίας
+  barding scraps: υπολείμματα θωράκισης ίππου
+  patchwork armor: πανοπλία από μπαλώματα
+  in humanoid form, 11 (natural armor) in bear and hybrid form: σε ανθρωποειδή μορφή, 11 (φυσική πανοπλία) σε μορφή αρκούδας και υβριδική μορφή
+  in humanoid form, 11 (natural armor) in boar or hybrid form: σε ανθρωποειδή μορφή, 11 (φυσική πανοπλία) σε μορφή κάπρου ή υβριδική μορφή
+  in humanoid form, 12 (natural armor) in wolf or hybrid form: σε ανθρωποειδή μορφή, 12 (φυσική πανοπλία) σε μορφή λύκου ή υβριδική μορφή
+  bludgeoning, piercing, and slashing from nonmagical attacks not made with silvered weapons: κρουστικό, διατρητικό και κοπτικό από μη μαγικές επιθέσεις που δεν γίνονται με επαργυρωμένα όπλα
+  bludgeoning, piercing, and slashing from nonmagical attacks that aren’t silvered: κρουστικό, διατρητικό και κοπτικό από μη μαγικές επιθέσεις που δεν είναι επαργυρωμένες
+  bludgeoning, piercing, and slashing from nonmagical attacks that aren’t adamantine: κρουστικό, διατρητικό και κοπτικό από μη μαγικές επιθέσεις που δεν είναι από αδαμάντιο
+  piercing and slashing from nonmagical attacks that aren’t adamantine: διατρητικό και κοπτικό από μη μαγικές επιθέσεις που δεν είναι από αδαμάντιο
+  nonmagical bludgeoning, piercing, and slashing (from stoneskin): μη μαγικό κρουστικό, διατρητικό και κοπτικό (από πέτρινο δέρμα)
+  piercing from magic weapons wielded by good creatures: διατρητικό από μαγικά όπλα που κρατούν αγαθά πλάσματα
+  damage from ranged weapon attacks: ζημιά από επιθέσεις με όπλα από απόσταση
+  damage from spells: ζημιά από ξόρκια
+  nonmagical damage: μη μαγική ζημιά
+  1 action: 1 ενέργεια
+  1 bonus action: 1 επιπλέον ενέργεια
+  1 reaction, which you take when you are hit by an attack or targeted by the magic missile spell: 1 αντίδραση, την οποία εκτελείς όταν σε χτυπά μια επίθεση ή γίνεσαι στόχος του ξορκιού μαγικό βλήμα
+  1 reaction, which you take when you see a creature within {length} of you casting a spell: 1 αντίδραση, την οποία εκτελείς όταν βλέπεις ένα πλάσμα σε απόσταση έως {length} από εσένα να ρίχνει ένα ξόρκι
+  1 reaction, which you take when you or a creature within {length} of you falls: 1 αντίδραση, την οποία εκτελείς όταν εσύ ή ένα πλάσμα σε απόσταση έως {length} από εσένα πέφτει
+  1 reaction, which you take in response to being damaged by a creature within {length} of you that you can see: 1 αντίδραση, την οποία εκτελείς ως απάντηση σε ζημιά που σου προκαλεί ένα πλάσμα σε απόσταση έως {length} από εσένα, το οποίο μπορείς να δεις
+  Self ({length} cone): Εαυτός (κώνος {length})
+  Self ({length} cube): Εαυτός (κύβος {length})
+  Self ({length} line): Εαυτός (γραμμή {length})
+  Self ({length} radius): Εαυτός (ακτίνα {length})
+  Self ({length} radius hemisphere): Εαυτός (ημισφαίριο ακτίνας {length})
+  Self ({length} radius sphere): Εαυτός (σφαίρα ακτίνας {length})
+  feet: πόδια
+  mile: μίλι
+  miles: μίλια
+  "{length} in boar form": "{length} σε μορφή κάπρου"
+  "{length} in tiger form": "{length} σε μορφή τίγρης"
+  "{length} in wolf form": "{length} σε μορφή λύκου"
+  "{length}, climb {length} in bear or hybrid form": "{length}, αναρρίχηση {length} σε μορφή αρκούδας ή υβριδική μορφή"
+  "{length} or {length} while deafened": "{length} ή {length} ενώ είναι κουφός"
 names:
   str: Δύναμη
   str-mod: Δύναμη

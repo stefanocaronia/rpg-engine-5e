@@ -1,9 +1,7 @@
-// The dying point of the fifth edition (SRD 5.1, Combat, Dropping to 0 Hit Points; DIE-1–DIE-6, D-454, D-460, D-463): at 0 hit points a party member falls Unconscious; damage there is
-// a failure, two on a critical hit, and damage past 0 as large as the maximum kills at once; the death save at the start of each of its turns, the player's
-// for their character, the engine's for the others; three successes, or Stable given, make it stable; hit points regained end it all, never for the dead.
-// On the dashboard (D-511, D-516) its widgets: on each of the party at 0, their state and death saves; the cards a death save is asked in and the hit dice
-// of a rest are spent in, which its page module draws (page.tsx).
-import type { CounterChange, Game, GamePage, GameView, PackageCode, Rolled, Widget } from "rpg-engine";
+// The dying point of the fifth edition (SRD 5.1, Combat, Dropping to 0 Hit Points; DIE-1–DIE-7, D-454, D-460, D-463): what hit points at 0, damage there, a
+// death save and Stable write on one of the party. On the dashboard (D-511, D-516), the panel on each of them at 0, the card a death save is asked in and the
+// one of a rest's hit dice, which the page module draws (page.tsx).
+import type { Asking, CounterChange, Game, GamePage, GameView, PackageCode, Rolled, RolledFor, Widget } from "rpg-engine";
 import type { DyingData, DyingState, SaveData } from "./shown.ts";
 
 // The game's numbers and names (p. 98), constants of its code: the sheet shows the same counters, as the system's data gives them to the dashboard.
@@ -18,9 +16,6 @@ const rules = { instant: "Instant Death", saves: "Death Saving Throws" };
 const hitDice = "hit-dice-";
 // The words of each state on the dashboard, translated by the 5e's words.
 const stateWords: Record<DyingState, string> = { dying: "Dying", stable: "Stable", dead: "Dead" };
-
-/** A roll made for someone, as the rolled hook gets it. */
-type RollMade = Rolled & { who: string; };
 
 // The cards asked so far in this process: each key ends with its number, as one asked again on the same day with the same counts is still another card.
 let cardsAsked = 0;
@@ -105,7 +100,7 @@ function afterHitPoints(change: CounterChange, game: Game): string[]
         return back(page, game);
     }
 
-    // Nor do the dead take more failures, or die again (review of 17 October).
+    // Nor do the dead take more failures, or die again.
     if (change.after > 0 || isDead(page)) {
         return [];
     }
@@ -172,7 +167,7 @@ function turnOf(who: string, game: Game): string[]
     }
 
     const read = ` Read rules ${rules.saves}.`;
-    // The master set the counters by hand before Stable, which sets them itself (playtest 11).
+    // Said here, or the master sets the counters by hand, which Stable sets itself.
     const stabilize = ` To stabilize ${page.name}, as Medicine or a spell does: effect add ${page.name} ${stableEffect}, which sets the death saves itself.`;
 
     if (page.pc) {
@@ -180,7 +175,7 @@ function turnOf(who: string, game: Game): string[]
     }
 
     const rolled = game.roll(save.dice, { who: page.name, why: "death save" });
-    const lines = saved(page, { ...rolled, who: page.name }, game);
+    const lines = saved(page, rolled, game);
     const still = isDying(game.page(page.name)) ? stabilize : "";
     return [`${page.name} is dying: the engine rolled its death save, ${rolled.text}, so never roll it again. ${lines.join(" ")} ${tellingOf(game.setting("mentor"))}${still}${read}`];
 }
@@ -189,7 +184,7 @@ function turnOf(who: string, game: Game): string[]
  * The death save the player rolled for their character, with ask or roll (DIE-4); anyone else's is rolled as its turn starts (DIE-5). A d20 with a number added
  * is not counted, and the master is told so.
  */
-function playersSave(roll: RollMade, game: Game): string[]
+function playersSave(roll: RolledFor, game: Game): string[]
 {
     const page = game.page(roll.who);
 
@@ -208,12 +203,12 @@ function playersSave(roll: RollMade, game: Game): string[]
 }
 
 /**
- * A death save rolled for one dying (DIE-4, DIE-6): a total of at least 10 is a success, the third making it stable, its failures gone; less is a failure, two
- * on a 1; a 20 brings 1 hit point back, which ends the dying.
+ * A death save rolled for one dying (DIE-4, DIE-6): a total of at least 10 is a success, the third making it stable, its failures gone; less is a failure; a 1
+ * on the die is two failures whatever dice add to it, and a 20 brings 1 hit point back, which ends the dying.
  */
-function saved(page: GamePage, roll: RollMade, game: Game): string[]
+function saved(page: GamePage, roll: Rolled, game: Game): string[]
 {
-    const natural = roll.dice.find((die) => die.sides === save.sides && die.dropped !== true)?.value;
+    const natural = roll.dice.find((die) => die.sides === save.sides)?.value;
 
     if (!isDying(page) || natural === undefined || !isSaveRoll(roll.notation)) {
         return [];
@@ -228,7 +223,7 @@ function saved(page: GamePage, roll: RollMade, game: Game): string[]
         return [`${name}'s death save: ${natural}, the highest face: ${hp} ${shown(own?.value ?? 0)} → ${shown(save.highest.value)}.`, ...back(page, game)];
     }
 
-    if (roll.total >= save.atLeast) {
+    if (natural !== 1 && roll.total >= save.atLeast) {
         const before = counted(page, successes.field);
         const after = Math.min(before + 1, successes.most);
         const failed = counted(page, failures.field);
@@ -270,7 +265,7 @@ function stabilized(name: string, game: Game): string[]
 }
 
 /** The death save a question asks of a dying player character (D-460): every check the save's die, asked in its card, forced. */
-function saveAsking(who: string, notations: string[], game: GameView): { card: { widget: string; key: string; }; decline: false; } | undefined
+function saveAsking(who: string, notations: string[], game: GameView): Asking | undefined
 {
     const page = game.page(who);
 

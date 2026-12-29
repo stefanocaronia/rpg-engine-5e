@@ -1003,6 +1003,230 @@ words:
   Oozes: Mâzgi
   Plants: Plante
   Undead: Morți-vii
+  adventuring gear: echipament de aventură
+  ammunition: muniție
+  arcane focus: focar arcan
+  druidic focus: focar druidic
+  holy symbol: simbol sfânt
+  equipment pack: pachet de echipament
+  artisan's tools: unelte de meșteșugar
+  gaming set: set de joc
+  musical instrument: instrument muzical
+  tool: unealtă
+  saddle: șa
+  tack and harness: harnașament
+  drawn vehicle: vehicul tractat
+  waterborne vehicle: vehicul acvatic
+  shield: scut
+  simple melee weapon: armă simplă de corp la corp
+  simple ranged weapon: armă simplă la distanță
+  martial melee weapon: armă marțială de corp la corp
+  martial ranged weapon: armă marțială la distanță
+  unarmed strike: lovitură fără arme
+  potion: poțiune
+  ring: inel
+  rod: tijă
+  scroll: sul
+  staff: toiag
+  wand: baghetă
+  wondrous item: obiect minunat
+  armor (light, medium, or heavy): armură (ușoară, medie sau grea)
+  armor (medium or heavy, but not hide): armură (medie sau grea, dar nu de blană)
+  armor (chain shirt): armură (cămașă de zale)
+  armor (plate): armură (armură de plăci)
+  armor (scale mail): armură (armură de solzi)
+  armor (shield): armură (scut)
+  armor (studded leather): armură (piele cu ținte)
+  weapon (any): armă (orice)
+  weapon (any ammunition): armă (orice muniție)
+  weapon (any axe): armă (orice topor)
+  weapon (any axe or sword): armă (orice topor sau sabie)
+  weapon (any sword): armă (orice sabie)
+  weapon (any sword that deals slashing damage): armă (orice sabie care provoacă daune tăietoare)
+  weapon (arrow): armă (săgeată)
+  weapon (dagger): armă (pumnal)
+  weapon (javelin): armă (suliță de aruncat)
+  weapon (longbow): armă (arc lung)
+  weapon (longsword): armă (sabie lungă)
+  weapon (mace): armă (buzdugan)
+  weapon (maul): armă (mai)
+  weapon (scimitar): armă (iatagan)
+  weapon (trident): armă (trident)
+  weapon (warhammer): armă (ciocan de război)
+  common: comun
+  uncommon: neobișnuit
+  rare: rar
+  very rare: foarte rar
+  legendary: legendar
+  artifact: artefact
+  varies: variază
+  by figurine: în funcție de statuetă
+  very rare or legendary: foarte rar sau legendar
+  uncommon (+1), rare (+2), or very rare (+3): neobișnuit (+1), rar (+2) sau foarte rar (+3)
+  rare (+1), very rare (+2), or legendary (+3): rar (+1), foarte rar (+2) sau legendar (+3)
+  rare (silver or brass), very rare (bronze), or legendary (iron): rar (argint sau alamă), foarte rar (bronz) sau legendar (fier)
+  by a spellcaster: de un lansator de vrăji
+  by a druid: de un druid
+  by a dwarf: de un pitic
+  by a paladin: de un paladin
+  by a bard, cleric, or druid: de un bard, cleric sau druid
+  by a cleric, druid, or paladin: de un cleric, druid sau paladin
+  by a cleric, druid, or warlock: de un cleric, druid sau warlock
+  by a sorcerer, warlock, or wizard: de un vrăjitor, warlock sau mag
+  by a druid, sorcerer, warlock, or wizard: de un druid, vrăjitor, warlock sau mag
+  by a bard, cleric, druid, sorcerer, warlock, or wizard: de un bard, cleric, druid, vrăjitor, warlock sau mag
+  by a creature of good alignment: de o creatură cu aliniere bună
+  by a creature of evil alignment: de o creatură cu aliniere rea
+  outdoors at night: în aer liber noaptea
+  finesse: finețe
+  heavy: grea
+  light: ușoară
+  loading: încărcare
+  range: rază de acțiune
+  reach: întindere
+  special: specială
+  thrown: de aruncat
+  two-handed: cu două mâini
+  versatile: versatilă
+  spell: vrajă
+  abjuration: abjurare
+  conjuration: conjurare
+  divination: divinație
+  enchantment: fermecare
+  evocation: evocare
+  illusion: iluzie
+  necromancy: necromanție
+  transmutation: transmutare
+  1 action or 8 hours: 1 acțiune sau 8 ore
+  1 round: 1 rundă
+  1 minute: 1 minut
+  10 minutes: 10 minute
+  1 hour: 1 oră
+  8 hours: 8 ore
+  12 hours: 12 ore
+  24 hours: 24 de ore
+  1 day: 1 zi
+  7 days: 7 zile
+  10 days: 10 zile
+  30 days: 30 de zile
+  Instantaneous: Instantanee
+  Until dispelled: Până la disipare
+  Until dispelled or triggered: Până la disipare sau declanșare
+  Up to 1 minute: Până la 1 minut
+  Up to 1 hour: Până la 1 oră
+  Up to 8 hours: Până la 8 ore
+  Concentration, up to 1 round: Concentrare, până la 1 rundă
+  Concentration, up to 1 minute: Concentrare, până la 1 minut
+  Concentration, up to one minute: Concentrare, până la 1 minut
+  Concentration, up to 10 minutes: Concentrare, până la 10 minute
+  Concentration up to 10 minutes: Concentrare, până la 10 minute
+  Concentration, up to 1 hour: Concentrare, până la 1 oră
+  Concentration, up to 2 hours: Concentrare, până la 2 ore
+  Concentration, up to 8 hours: Concentrare, până la 8 ore
+  Concentration, up to 24 hours: Concentrare, până la 24 de ore
+  Concentration, up to 1 day: Concentrare, până la 1 zi
+  Self: Personal
+  Sight: Vedere
+  Touch: Atingere
+  Unlimited: Nelimitată
+  background: origine
+  class: clasă
+  subclass: subclasă
+  spell list: listă de vrăji
+  feat: atuu
+  race: rasă
+  full: completă
+  half: pe jumătate
+  all: toate
+  telepathy: telepatie
+  Blink Dog: Câine intermitent
+  Giant Eagle: Vultur uriaș
+  Giant Elk: Elan uriaș
+  Giant Owl: Bufniță uriașă
+  Gnoll: Gnoll
+  Otyugh: Otyugh
+  Sahuagin: Sahuagin
+  Sphinx: Sfinx
+  Winter Wolf: Lup de iarnă
+  Worg: Worg
+  any one language: orice limbă
+  any one language (usually Common): orice limbă (de obicei Comună)
+  any two languages: oricare două limbi
+  any four languages: oricare patru limbi
+  any six languages: oricare șase limbi
+  any languages it knew in life: toate limbile pe care le cunoștea în viață
+  the languages it knew in life: limbile pe care le cunoștea în viață
+  one language known by its creator: o limbă cunoscută de creatorul său
+  Common plus up to five other languages: Comună plus până la alte cinci limbi
+  Druidic plus any two languages: Druidică plus oricare două limbi
+  Thieves’ cant plus any two languages: Argoul hoților plus oricare două limbi
+  Common (can’t speak in bear form): Comună (nu poate vorbi în formă de urs)
+  Common (can’t speak in boar form): Comună (nu poate vorbi în formă de mistreț)
+  Common (can’t speak in rat form): Comună (nu poate vorbi în formă de șobolan)
+  Common (can’t speak in tiger form): Comună (nu poate vorbi în formă de tigru)
+  Common (can’t speak in wolf form): Comună (nu poate vorbi în formă de lup)
+  understands Abyssal but can’t speak: înțelege Abisala, dar nu poate vorbi
+  understands Abyssal, Celestial, Infernal, and Primordial but can’t speak: înțelege Abisala, Cereasca, Infernala și Primordiala, dar nu poate vorbi
+  understands Abyssal, Common, and Infernal but can’t speak: înțelege Abisala, Comuna și Infernala, dar nu poate vorbi
+  understands all languages it knew in life but can’t speak: înțelege toate limbile pe care le cunoștea în viață, dar nu poate vorbi
+  understands Celestial, Common, Elvish, and Sylvan but can’t speak: înțelege Cereasca, Comuna, Elfa și Silvana, dar nu poate vorbi
+  understands commands given in any language but can’t speak: înțelege comenzile date în orice limbă, dar nu poate vorbi
+  understands Common and Auran but can’t speak them: înțelege Comuna și Auran, dar nu le poate vorbi
+  understands Common and Draconic but can’t speak: înțelege Comuna și Draconica, dar nu poate vorbi
+  understands Common and Giant but can’t speak: înțelege Comuna și Giganta, dar nu poate vorbi
+  understands Common but can’t speak: înțelege Comuna, dar nu poate vorbi
+  understands Common but doesn’t speak it: înțelege Comuna, dar nu o vorbește
+  understands Common, Elvish, and Sylvan but can’t speak them: înțelege Comuna, Elfa și Silvana, dar nu le poate vorbi
+  understands Deep Speech but can’t speak: înțelege Vorbirea adâncurilor, dar nu poate vorbi
+  understands Draconic but can’t speak: înțelege Draconica, dar nu poate vorbi
+  understands Infernal but can’t speak: înțelege Infernala, dar nu poate vorbi
+  understands Infernal but can’t speak it: înțelege Infernala, dar nu o poate vorbi
+  understands Sylvan but can’t speak it: înțelege Silvana, dar nu o poate vorbi
+  understands the languages it knew in life but can’t speak: înțelege limbile pe care le cunoștea în viață, dar nu poate vorbi
+  understands the languages of its creator but can’t speak: înțelege limbile creatorului său, dar nu poate vorbi
+  works only with creatures that understand Abyssal: funcționează doar cu creaturi care înțeleg Abisala
+  hover: plutire
+  blind beyond this radius: orb dincolo de această rază
+  rat form only: doar în formă de șobolan
+  humanoid (merfolk): umanoid (om-pește)
+  15 with mage armor: 15 cu armura magului
+  16 with barkskin: 16 cu piele de copac
+  natural armor, 11 while prone: armură naturală, 11 când e doborât
+  armor scraps: resturi de armură
+  barding scraps: resturi de armură pentru animale
+  patchwork armor: armură improvizată din petice
+  in humanoid form, 11 (natural armor) in bear and hybrid form: în formă umanoidă, 11 (armură naturală) în formă de urs și hibridă
+  in humanoid form, 11 (natural armor) in boar or hybrid form: în formă umanoidă, 11 (armură naturală) în formă de mistreț sau hibridă
+  in humanoid form, 12 (natural armor) in wolf or hybrid form: în formă umanoidă, 12 (armură naturală) în formă de lup sau hibridă
+  bludgeoning, piercing, and slashing from nonmagical attacks not made with silvered weapons: contondente, perforante și tăietoare din atacuri nemagice efectuate cu arme neargintate
+  bludgeoning, piercing, and slashing from nonmagical attacks that aren’t silvered: contondente, perforante și tăietoare din atacuri nemagice care nu sunt argintate
+  bludgeoning, piercing, and slashing from nonmagical attacks that aren’t adamantine: contondente, perforante și tăietoare din atacuri nemagice care nu sunt din adamantiu
+  piercing and slashing from nonmagical attacks that aren’t adamantine: perforante și tăietoare din atacuri nemagice care nu sunt din adamantiu
+  nonmagical bludgeoning, piercing, and slashing (from stoneskin): contondente, perforante și tăietoare nemagice (din piele de piatră)
+  piercing from magic weapons wielded by good creatures: perforante din arme magice mânuite de creaturi bune
+  damage from ranged weapon attacks: daune din atacuri cu arme la distanță
+  damage from spells: daune din vrăji
+  nonmagical damage: daune nemagice
+  1 action: 1 acțiune
+  1 bonus action: 1 acțiune bonus
+  1 reaction, which you take when you are hit by an attack or targeted by the magic missile spell: 1 reacție, pe care o execuți când ești lovit de un atac sau ești ținta vrăjii proiectil magic
+  1 reaction, which you take when you see a creature within {length} of you casting a spell: 1 reacție, pe care o execuți când vezi o creatură aflată la maximum {length} de tine lansând o vrajă
+  1 reaction, which you take when you or a creature within {length} of you falls: 1 reacție, pe care o execuți când tu sau o creatură aflată la maximum {length} de tine cazi
+  1 reaction, which you take in response to being damaged by a creature within {length} of you that you can see: 1 reacție, pe care o execuți ca răspuns la daunele primite de la o creatură aflată la maximum {length} de tine pe care o poți vedea
+  Self ({length} cone): Personal (con de {length})
+  Self ({length} cube): Personal (cub de {length})
+  Self ({length} line): Personal (linie de {length})
+  Self ({length} radius): Personal (rază de {length})
+  Self ({length} radius hemisphere): Personal (emisferă cu raza de {length})
+  Self ({length} radius sphere): Personal (sferă cu raza de {length})
+  feet: picioare
+  mile: milă
+  miles: mile
+  "{length} in boar form": "{length} în formă de mistreț"
+  "{length} in tiger form": "{length} în formă de tigru"
+  "{length} in wolf form": "{length} în formă de lup"
+  "{length}, climb {length} in bear or hybrid form": "{length}, cățărare {length} în formă de urs sau hibridă"
+  "{length} or {length} while deafened": "{length} sau {length} cât timp este asurzit"
 names:
   str: Forță
   str-mod: Forță

@@ -1003,6 +1003,230 @@ words:
   Oozes: الهلاميات
   Plants: النباتات
   Undead: الموتى الأحياء
+  adventuring gear: عتاد المغامرة
+  ammunition: ذخيرة
+  arcane focus: بؤرة سحرية
+  druidic focus: بؤرة درويدية
+  holy symbol: رمز مقدس
+  equipment pack: حزمة معدات
+  artisan's tools: أدوات الحرفي
+  gaming set: طقم ألعاب
+  musical instrument: آلة موسيقية
+  tool: أداة
+  saddle: سرج
+  tack and harness: عدة الركوب والتسخير
+  drawn vehicle: مركبة مجرورة
+  waterborne vehicle: مركبة مائية
+  shield: ترس
+  simple melee weapon: سلاح قريب بسيط
+  simple ranged weapon: سلاح بعيد المدى بسيط
+  martial melee weapon: سلاح قريب حربي
+  martial ranged weapon: سلاح بعيد المدى حربي
+  unarmed strike: ضربة بلا سلاح
+  potion: جرعة
+  ring: خاتم
+  rod: قضيب
+  scroll: لفافة
+  staff: عصا
+  wand: عصا سحرية
+  wondrous item: غرض عجيب
+  armor (light, medium, or heavy): درع (خفيف أو متوسط أو ثقيل)
+  armor (medium or heavy, but not hide): درع (متوسط أو ثقيل، عدا درع الجلود)
+  armor (chain shirt): درع (قميص حلقات)
+  armor (plate): درع (درع صفائح)
+  armor (scale mail): درع (درع حراشف)
+  armor (shield): درع (ترس)
+  armor (studded leather): درع (جلد مرصَّع)
+  weapon (any): سلاح (أي سلاح)
+  weapon (any ammunition): سلاح (أي ذخيرة)
+  weapon (any axe): سلاح (أي فأس)
+  weapon (any axe or sword): سلاح (أي فأس أو سيف)
+  weapon (any sword): سلاح (أي سيف)
+  weapon (any sword that deals slashing damage): سلاح (أي سيف يسبب ضررًا قاطعًا)
+  weapon (arrow): سلاح (سهم)
+  weapon (dagger): سلاح (خنجر)
+  weapon (javelin): سلاح (رمح قصير)
+  weapon (longbow): سلاح (قوس طويل)
+  weapon (longsword): سلاح (سيف طويل)
+  weapon (mace): سلاح (صولجان)
+  weapon (maul): سلاح (مطرقة ثقيلة)
+  weapon (scimitar): سلاح (سيف معقوف)
+  weapon (trident): سلاح (رمح ثلاثي)
+  weapon (warhammer): سلاح (مطرقة حرب)
+  common: شائع
+  uncommon: غير شائع
+  rare: نادر
+  very rare: نادر جدًا
+  legendary: أسطوري
+  artifact: قطعة أثرية
+  varies: متغير
+  by figurine: حسب التمثال الصغير
+  very rare or legendary: نادر جدًا أو أسطوري
+  uncommon (+1), rare (+2), or very rare (+3): غير شائع (+1) أو نادر (+2) أو نادر جدًا (+3)
+  rare (+1), very rare (+2), or legendary (+3): نادر (+1) أو نادر جدًا (+2) أو أسطوري (+3)
+  rare (silver or brass), very rare (bronze), or legendary (iron): نادر (فضة أو نحاس أصفر) أو نادر جدًا (برونز) أو أسطوري (حديد)
+  by a spellcaster: بواسطة ملقي تعويذات
+  by a druid: بواسطة درويد
+  by a dwarf: بواسطة قزم
+  by a paladin: بواسطة بالادين
+  by a bard, cleric, or druid: بواسطة شاعر أو كاهن أو درويد
+  by a cleric, druid, or paladin: بواسطة كاهن أو درويد أو بالادين
+  by a cleric, druid, or warlock: بواسطة كاهن أو درويد أو وارلوك
+  by a sorcerer, warlock, or wizard: بواسطة ساحر فطري أو وارلوك أو ساحر
+  by a druid, sorcerer, warlock, or wizard: بواسطة درويد أو ساحر فطري أو وارلوك أو ساحر
+  by a bard, cleric, druid, sorcerer, warlock, or wizard: بواسطة شاعر أو كاهن أو درويد أو ساحر فطري أو وارلوك أو ساحر
+  by a creature of good alignment: بواسطة كائن خيّر الميول
+  by a creature of evil alignment: بواسطة كائن شرير الميول
+  outdoors at night: في العراء ليلًا
+  finesse: دقيق
+  heavy: ثقيل
+  light: خفيف
+  loading: تلقيم
+  range: المدى
+  reach: الامتداد
+  special: خاص
+  thrown: قذف
+  two-handed: بيدين
+  versatile: متعدد الاستخدام
+  spell: تعويذة
+  abjuration: الحجب
+  conjuration: الاستدعاء
+  divination: العرافة
+  enchantment: الافتتان
+  evocation: الاستحضار
+  illusion: الوهم
+  necromancy: السحر النخري
+  transmutation: التحويل
+  1 action or 8 hours: إجراء واحد أو 8 ساعات
+  1 round: جولة واحدة
+  1 minute: دقيقة واحدة
+  10 minutes: 10 دقائق
+  1 hour: ساعة واحدة
+  8 hours: 8 ساعات
+  12 hours: 12 ساعة
+  24 hours: 24 ساعة
+  1 day: يوم واحد
+  7 days: 7 أيام
+  10 days: 10 أيام
+  30 days: 30 يومًا
+  Instantaneous: فورية
+  Until dispelled: حتى يُبطَل
+  Until dispelled or triggered: حتى يُبطَل أو يُفعَّل
+  Up to 1 minute: حتى دقيقة واحدة
+  Up to 1 hour: حتى ساعة واحدة
+  Up to 8 hours: حتى 8 ساعات
+  Concentration, up to 1 round: التركيز، حتى جولة واحدة
+  Concentration, up to 1 minute: التركيز، حتى دقيقة واحدة
+  Concentration, up to one minute: التركيز، حتى دقيقة واحدة
+  Concentration, up to 10 minutes: التركيز، حتى 10 دقائق
+  Concentration up to 10 minutes: التركيز، حتى 10 دقائق
+  Concentration, up to 1 hour: التركيز، حتى ساعة واحدة
+  Concentration, up to 2 hours: التركيز، حتى ساعتين
+  Concentration, up to 8 hours: التركيز، حتى 8 ساعات
+  Concentration, up to 24 hours: التركيز، حتى 24 ساعة
+  Concentration, up to 1 day: التركيز، حتى يوم واحد
+  Self: النفس
+  Sight: البصر
+  Touch: اللمس
+  Unlimited: غير محدود
+  background: الخلفية
+  class: الصنف
+  subclass: صنف فرعي
+  spell list: قائمة التعويذات
+  feat: موهبة
+  race: عرق
+  full: كامل
+  half: نصف
+  all: الكل
+  telepathy: التخاطر
+  Blink Dog: كلب الومضة
+  Giant Eagle: نسر عملاق
+  Giant Elk: أيل عملاق
+  Giant Owl: بومة عملاقة
+  Gnoll: غنول
+  Otyugh: أوتيغ
+  Sahuagin: ساهواجين
+  Sphinx: أبو الهول
+  Winter Wolf: ذئب الشتاء
+  Worg: وورغ
+  any one language: أي لغة واحدة
+  any one language (usually Common): أي لغة واحدة (عادةً المشتركة)
+  any two languages: أي لغتين
+  any four languages: أي أربع لغات
+  any six languages: أي ست لغات
+  any languages it knew in life: أي لغات عرفها في حياته
+  the languages it knew in life: اللغات التي عرفها في حياته
+  one language known by its creator: لغة واحدة يعرفها خالقه
+  Common plus up to five other languages: المشتركة وحتى خمس لغات أخرى
+  Druidic plus any two languages: الدرويدية وأي لغتين
+  Thieves’ cant plus any two languages: لغة اللصوص وأي لغتين
+  Common (can’t speak in bear form): المشتركة (لا يستطيع التكلم بهيئة الدب)
+  Common (can’t speak in boar form): المشتركة (لا يستطيع التكلم بهيئة الخنزير البري)
+  Common (can’t speak in rat form): المشتركة (لا يستطيع التكلم بهيئة الفأر)
+  Common (can’t speak in tiger form): المشتركة (لا يستطيع التكلم بهيئة النمر)
+  Common (can’t speak in wolf form): المشتركة (لا يستطيع التكلم بهيئة الذئب)
+  understands Abyssal but can’t speak: يفهم الهاوية لكنه لا يستطيع التكلم
+  understands Abyssal, Celestial, Infernal, and Primordial but can’t speak: يفهم الهاوية والسماوية والجحيمية والأولية لكنه لا يستطيع التكلم
+  understands Abyssal, Common, and Infernal but can’t speak: يفهم الهاوية والمشتركة والجحيمية لكنه لا يستطيع التكلم
+  understands all languages it knew in life but can’t speak: يفهم جميع اللغات التي عرفها في حياته لكنه لا يستطيع التكلم
+  understands Celestial, Common, Elvish, and Sylvan but can’t speak: يفهم السماوية والمشتركة والجنية والغابية لكنه لا يستطيع التكلم
+  understands commands given in any language but can’t speak: يفهم الأوامر الموجهة بأي لغة لكنه لا يستطيع التكلم
+  understands Common and Auran but can’t speak them: يفهم المشتركة والهوائية لكنه لا يستطيع التكلم بهما
+  understands Common and Draconic but can’t speak: يفهم المشتركة والتنينية لكنه لا يستطيع التكلم
+  understands Common and Giant but can’t speak: يفهم المشتركة والعملاقية لكنه لا يستطيع التكلم
+  understands Common but can’t speak: يفهم المشتركة لكنه لا يستطيع التكلم
+  understands Common but doesn’t speak it: يفهم المشتركة لكنه لا يتكلمها
+  understands Common, Elvish, and Sylvan but can’t speak them: يفهم المشتركة والجنية والغابية لكنه لا يستطيع التكلم بها
+  understands Deep Speech but can’t speak: يفهم لغة الأعماق لكنه لا يستطيع التكلم
+  understands Draconic but can’t speak: يفهم التنينية لكنه لا يستطيع التكلم
+  understands Infernal but can’t speak: يفهم الجحيمية لكنه لا يستطيع التكلم
+  understands Infernal but can’t speak it: يفهم الجحيمية لكنه لا يستطيع التكلم بها
+  understands Sylvan but can’t speak it: يفهم الغابية لكنه لا يستطيع التكلم بها
+  understands the languages it knew in life but can’t speak: يفهم اللغات التي عرفها في حياته لكنه لا يستطيع التكلم
+  understands the languages of its creator but can’t speak: يفهم لغات خالقه لكنه لا يستطيع التكلم
+  works only with creatures that understand Abyssal: يعمل فقط مع الكائنات التي تفهم الهاوية
+  hover: التحليق
+  blind beyond this radius: أعمى خارج هذا النطاق
+  rat form only: بهيئة الفأر فقط
+  humanoid (merfolk): شبيه بشري (بشر البحر)
+  15 with mage armor: 15 مع درع الساحر
+  16 with barkskin: 16 مع جلد اللحاء
+  natural armor, 11 while prone: درع طبيعي، 11 عند الانبطاح
+  armor scraps: بقايا درع
+  barding scraps: بقايا درع الخيل
+  patchwork armor: درع مرقَّع
+  in humanoid form, 11 (natural armor) in bear and hybrid form: بالهيئة الشبيهة بالبشر، و11 (درع طبيعي) بهيئة الدب والهيئة الهجينة
+  in humanoid form, 11 (natural armor) in boar or hybrid form: بالهيئة الشبيهة بالبشر، و11 (درع طبيعي) بهيئة الخنزير البري أو الهيئة الهجينة
+  in humanoid form, 12 (natural armor) in wolf or hybrid form: بالهيئة الشبيهة بالبشر، و12 (درع طبيعي) بهيئة الذئب أو الهيئة الهجينة
+  bludgeoning, piercing, and slashing from nonmagical attacks not made with silvered weapons: ساحق وثاقب وقاطع من هجمات غير سحرية بأسلحة غير مفضضة
+  bludgeoning, piercing, and slashing from nonmagical attacks that aren’t silvered: ساحق وثاقب وقاطع من هجمات غير سحرية بأسلحة غير مفضضة
+  bludgeoning, piercing, and slashing from nonmagical attacks that aren’t adamantine: ساحق وثاقب وقاطع من هجمات غير سحرية بأسلحة ليست من الأدامانتيوم
+  piercing and slashing from nonmagical attacks that aren’t adamantine: ثاقب وقاطع من هجمات غير سحرية بأسلحة ليست من الأدامانتيوم
+  nonmagical bludgeoning, piercing, and slashing (from stoneskin): ساحق وثاقب وقاطع غير سحري (من جلد الحجر)
+  piercing from magic weapons wielded by good creatures: ثاقب من أسلحة سحرية يحملها كائنات خيّرة
+  damage from ranged weapon attacks: ضرر من هجمات الأسلحة بعيدة المدى
+  damage from spells: ضرر من التعويذات
+  nonmagical damage: ضرر غير سحري
+  1 action: إجراء واحد
+  1 bonus action: إجراء إضافي واحد
+  1 reaction, which you take when you are hit by an attack or targeted by the magic missile spell: رد فعل واحد، تقوم به عندما تُصاب بهجوم أو تُستهدف بتعويذة السهم السحري
+  1 reaction, which you take when you see a creature within {length} of you casting a spell: رد فعل واحد، تقوم به عندما ترى كائنًا ضمن {length} منك يلقي تعويذة
+  1 reaction, which you take when you or a creature within {length} of you falls: رد فعل واحد، تقوم به عندما تسقط أنت أو كائن ضمن {length} منك
+  1 reaction, which you take in response to being damaged by a creature within {length} of you that you can see: رد فعل واحد، تقوم به ردًا على تلقي ضرر من كائن ضمن {length} منك تستطيع رؤيته
+  Self ({length} cone): النفس (مخروط {length})
+  Self ({length} cube): النفس (مكعب {length})
+  Self ({length} line): النفس (خط {length})
+  Self ({length} radius): النفس (نصف قطر {length})
+  Self ({length} radius hemisphere): النفس (نصف كرة بنصف قطر {length})
+  Self ({length} radius sphere): النفس (كرة بنصف قطر {length})
+  feet: قدم
+  mile: ميل
+  miles: أميال
+  "{length} in boar form": "{length} بهيئة الخنزير البري"
+  "{length} in tiger form": "{length} بهيئة النمر"
+  "{length} in wolf form": "{length} بهيئة الذئب"
+  "{length}, climb {length} in bear or hybrid form": "{length}، والتسلق {length} بهيئة الدب أو الهيئة الهجينة"
+  "{length} or {length} while deafened": "{length} أو {length} عند الإصابة بالصمم"
 names:
   str: القوة
   str-mod: القوة

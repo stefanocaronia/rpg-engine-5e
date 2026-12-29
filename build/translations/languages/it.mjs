@@ -1,4 +1,4 @@
-// The official Italian SRD 5.1 (SRD_CC_v5.1_IT.pdf) for translations.mjs: where its parts are, the words it writes them with, and what we add or correct.
+// The official Italian SRD 5.1 (SRD_CC_v5.1_IT.pdf) for ../index.mjs: where its parts are, the words it writes them with, and what we add or correct.
 export default {
     name: "Italian",
     pdf: "SRD_CC_v5.1_IT.pdf",
@@ -50,13 +50,31 @@ export default {
             },
         ],
     },
-    // The errors of the SRD that change a rule, against the English SRD: in a file written, its wrong text, every time, and the right one.
+    // The errors of the SRD that change a rule or name the wrong thing, against the English SRD: in a file written, its wrong text, every time, and the right one.
     errata: [
         {
             file: "world/creatures/Dragonborn.md",
             wrong: "(TS Conoscenza)",
             right: "(TS Costituzione)",
             why: "the breath of the silver, white and green ancestries: a Constitution saving throw (Con. save) in English; Conoscenza is no ability",
+        },
+        {
+            file: "world/creatures/Halfling.md",
+            wrong: "La velocità base sul terreno di un nano",
+            right: "La velocità base sul terreno di un halfling",
+            why: "the halfling's speed names a dwarf",
+        },
+        {
+            file: "world/creatures/Human.md",
+            wrong: "La velocità base sul terreno di un elfo",
+            right: "La velocità base sul terreno di un umano",
+            why: "the human's speed names an elf",
+        },
+        {
+            file: "world/topics/Bard.md",
+            wrong: "Ispirazione Bardica (d10) Maestria",
+            right: "Ispirazione Bardica (d10), Maestria",
+            why: "the features of the 10th level, two run into one without the comma",
         },
         {
             file: "world/items/Orb of Dragonkind.md",

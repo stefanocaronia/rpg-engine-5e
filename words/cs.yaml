@@ -1003,6 +1003,230 @@ words:
   Oozes: Kaly
   Plants: Rostliny
   Undead: Nemrtví
+  adventuring gear: dobrodružné vybavení
+  ammunition: střelivo
+  arcane focus: arkánní ohnisko
+  druidic focus: druidské ohnisko
+  holy symbol: svatý symbol
+  equipment pack: balíček vybavení
+  artisan's tools: řemeslnické nářadí
+  gaming set: herní sada
+  musical instrument: hudební nástroj
+  tool: nástroj
+  saddle: sedlo
+  tack and harness: postroj
+  drawn vehicle: tažené vozidlo
+  waterborne vehicle: vodní vozidlo
+  shield: štít
+  simple melee weapon: jednoduchá zbraň nablízko
+  simple ranged weapon: jednoduchá zbraň na dálku
+  martial melee weapon: vojenská zbraň nablízko
+  martial ranged weapon: vojenská zbraň na dálku
+  unarmed strike: útok beze zbraně
+  potion: lektvar
+  ring: prsten
+  rod: žezlo
+  scroll: svitek
+  staff: hůl
+  wand: hůlka
+  wondrous item: podivuhodný předmět
+  armor (light, medium, or heavy): zbroj (lehká, střední nebo těžká)
+  armor (medium or heavy, but not hide): zbroj (střední nebo těžká, ale ne z kožešin)
+  armor (chain shirt): zbroj (kroužková košile)
+  armor (plate): zbroj (plátová zbroj)
+  armor (scale mail): zbroj (šupinová zbroj)
+  armor (shield): zbroj (štít)
+  armor (studded leather): zbroj (pobíjená kožená zbroj)
+  weapon (any): zbraň (libovolná)
+  weapon (any ammunition): zbraň (libovolné střelivo)
+  weapon (any axe): zbraň (libovolná sekera)
+  weapon (any axe or sword): zbraň (libovolná sekera nebo meč)
+  weapon (any sword): zbraň (libovolný meč)
+  weapon (any sword that deals slashing damage): zbraň (libovolný meč působící sečné zranění)
+  weapon (arrow): zbraň (šíp)
+  weapon (dagger): zbraň (dýka)
+  weapon (javelin): zbraň (vrhací oštěp)
+  weapon (longbow): zbraň (dlouhý luk)
+  weapon (longsword): zbraň (dlouhý meč)
+  weapon (mace): zbraň (palcát)
+  weapon (maul): zbraň (těžké kladivo)
+  weapon (scimitar): zbraň (šavle)
+  weapon (trident): zbraň (trojzubec)
+  weapon (warhammer): zbraň (válečné kladivo)
+  common: běžný
+  uncommon: neobvyklý
+  rare: vzácný
+  very rare: velmi vzácný
+  legendary: legendární
+  artifact: artefakt
+  varies: různé
+  by figurine: podle figurky
+  very rare or legendary: velmi vzácný nebo legendární
+  uncommon (+1), rare (+2), or very rare (+3): neobvyklý (+1), vzácný (+2) nebo velmi vzácný (+3)
+  rare (+1), very rare (+2), or legendary (+3): vzácný (+1), velmi vzácný (+2) nebo legendární (+3)
+  rare (silver or brass), very rare (bronze), or legendary (iron): vzácný (stříbro nebo mosaz), velmi vzácný (bronz) nebo legendární (železo)
+  by a spellcaster: sesílatelem kouzel
+  by a druid: druidem
+  by a dwarf: trpaslíkem
+  by a paladin: paladinem
+  by a bard, cleric, or druid: bardem, klerikem nebo druidem
+  by a cleric, druid, or paladin: klerikem, druidem nebo paladinem
+  by a cleric, druid, or warlock: klerikem, druidem nebo černokněžníkem
+  by a sorcerer, warlock, or wizard: čarodějem, černokněžníkem nebo kouzelníkem
+  by a druid, sorcerer, warlock, or wizard: druidem, čarodějem, černokněžníkem nebo kouzelníkem
+  by a bard, cleric, druid, sorcerer, warlock, or wizard: bardem, klerikem, druidem, čarodějem, černokněžníkem nebo kouzelníkem
+  by a creature of good alignment: tvorem dobrého přesvědčení
+  by a creature of evil alignment: tvorem zlého přesvědčení
+  outdoors at night: venku v noci
+  finesse: obratná
+  heavy: těžká
+  light: lehká
+  loading: nabíjecí
+  range: dosah
+  reach: prodloužený dosah
+  special: zvláštní
+  thrown: vrhací
+  two-handed: obouruční
+  versatile: univerzální
+  spell: kouzlo
+  abjuration: abjurace
+  conjuration: konjurace
+  divination: divinace
+  enchantment: očarování
+  evocation: evokace
+  illusion: iluze
+  necromancy: nekromancie
+  transmutation: transmutace
+  1 action or 8 hours: 1 akce nebo 8 hodin
+  1 round: 1 kolo
+  1 minute: 1 minuta
+  10 minutes: 10 minut
+  1 hour: 1 hodina
+  8 hours: 8 hodin
+  12 hours: 12 hodin
+  24 hours: 24 hodin
+  1 day: 1 den
+  7 days: 7 dní
+  10 days: 10 dní
+  30 days: 30 dní
+  Instantaneous: Okamžité
+  Until dispelled: Do zrušení
+  Until dispelled or triggered: Do zrušení nebo spuštění
+  Up to 1 minute: Až 1 minuta
+  Up to 1 hour: Až 1 hodina
+  Up to 8 hours: Až 8 hodin
+  Concentration, up to 1 round: Soustředění, až 1 kolo
+  Concentration, up to 1 minute: Soustředění, až 1 minuta
+  Concentration, up to one minute: Soustředění, až 1 minuta
+  Concentration, up to 10 minutes: Soustředění, až 10 minut
+  Concentration up to 10 minutes: Soustředění, až 10 minut
+  Concentration, up to 1 hour: Soustředění, až 1 hodina
+  Concentration, up to 2 hours: Soustředění, až 2 hodiny
+  Concentration, up to 8 hours: Soustředění, až 8 hodin
+  Concentration, up to 24 hours: Soustředění, až 24 hodin
+  Concentration, up to 1 day: Soustředění, až 1 den
+  Self: Sesílatel
+  Sight: Dohled
+  Touch: Dotek
+  Unlimited: Neomezený
+  background: zázemí
+  class: povolání
+  subclass: podpovolání
+  spell list: seznam kouzel
+  feat: talent
+  race: rasa
+  full: plný
+  half: poloviční
+  all: všechny
+  telepathy: telepatie
+  Blink Dog: Přeskakující pes
+  Giant Eagle: Obří orel
+  Giant Elk: Obří los
+  Giant Owl: Obří sova
+  Gnoll: Gnol
+  Otyugh: Otyugh
+  Sahuagin: Sahuagin
+  Sphinx: Sfinga
+  Winter Wolf: Zimní vlk
+  Worg: Worg
+  any one language: libovolný jeden jazyk
+  any one language (usually Common): libovolný jeden jazyk (obvykle Obecná řeč)
+  any two languages: libovolné dva jazyky
+  any four languages: libovolné čtyři jazyky
+  any six languages: libovolných šest jazyků
+  any languages it knew in life: libovolné jazyky, které znal za života
+  the languages it knew in life: jazyky, které znal za života
+  one language known by its creator: jeden jazyk známý jeho stvořiteli
+  Common plus up to five other languages: Obecná řeč a až pět dalších jazyků
+  Druidic plus any two languages: Druidština a libovolné dva jazyky
+  Thieves’ cant plus any two languages: Zlodějská hantýrka a libovolné dva jazyky
+  Common (can’t speak in bear form): Obecná řeč (v podobě medvěda nemůže mluvit)
+  Common (can’t speak in boar form): Obecná řeč (v podobě kance nemůže mluvit)
+  Common (can’t speak in rat form): Obecná řeč (v podobě krysy nemůže mluvit)
+  Common (can’t speak in tiger form): Obecná řeč (v podobě tygra nemůže mluvit)
+  Common (can’t speak in wolf form): Obecná řeč (v podobě vlka nemůže mluvit)
+  understands Abyssal but can’t speak: rozumí Propastné řeči, ale nemůže mluvit
+  understands Abyssal, Celestial, Infernal, and Primordial but can’t speak: rozumí Propastné řeči, Nebeské řeči, Pekelné řeči a Prvotní řeči, ale nemůže mluvit
+  understands Abyssal, Common, and Infernal but can’t speak: rozumí Propastné řeči, Obecné řeči a Pekelné řeči, ale nemůže mluvit
+  understands all languages it knew in life but can’t speak: rozumí všem jazykům, které znal za života, ale nemůže mluvit
+  understands Celestial, Common, Elvish, and Sylvan but can’t speak: rozumí Nebeské řeči, Obecné řeči, Elfštině a Lesní řeči, ale nemůže mluvit
+  understands commands given in any language but can’t speak: rozumí příkazům v libovolném jazyce, ale nemůže mluvit
+  understands Common and Auran but can’t speak them: rozumí Obecné řeči a Auránu, ale nemůže jimi mluvit
+  understands Common and Draconic but can’t speak: rozumí Obecné řeči a Dračí řeči, ale nemůže mluvit
+  understands Common and Giant but can’t speak: rozumí Obecné řeči a Obří řeči, ale nemůže mluvit
+  understands Common but can’t speak: rozumí Obecné řeči, ale nemůže mluvit
+  understands Common but doesn’t speak it: rozumí Obecné řeči, ale nemluví jí
+  understands Common, Elvish, and Sylvan but can’t speak them: rozumí Obecné řeči, Elfštině a Lesní řeči, ale nemůže jimi mluvit
+  understands Deep Speech but can’t speak: rozumí Hlubinné řeči, ale nemůže mluvit
+  understands Draconic but can’t speak: rozumí Dračí řeči, ale nemůže mluvit
+  understands Infernal but can’t speak: rozumí Pekelné řeči, ale nemůže mluvit
+  understands Infernal but can’t speak it: rozumí Pekelné řeči, ale nemůže jí mluvit
+  understands Sylvan but can’t speak it: rozumí Lesní řeči, ale nemůže jí mluvit
+  understands the languages it knew in life but can’t speak: rozumí jazykům, které znal za života, ale nemůže mluvit
+  understands the languages of its creator but can’t speak: rozumí jazykům svého stvořitele, ale nemůže mluvit
+  works only with creatures that understand Abyssal: funguje jen na tvory, kteří rozumí Propastné řeči
+  hover: vznášení se
+  blind beyond this radius: za tímto poloměrem slepý
+  rat form only: pouze v podobě krysy
+  humanoid (merfolk): humanoid (mořan)
+  15 with mage armor: 15 s kouzlem magická zbroj
+  16 with barkskin: 16 s kouzlem kůra
+  natural armor, 11 while prone: přirozená zbroj, 11 když je sražený k zemi
+  armor scraps: zbytky zbroje
+  barding scraps: zbytky koňské zbroje
+  patchwork armor: slátaná zbroj
+  in humanoid form, 11 (natural armor) in bear and hybrid form: v humanoidní podobě, 11 (přirozená zbroj) v podobě medvěda a hybridní podobě
+  in humanoid form, 11 (natural armor) in boar or hybrid form: v humanoidní podobě, 11 (přirozená zbroj) v podobě kance nebo hybridní podobě
+  in humanoid form, 12 (natural armor) in wolf or hybrid form: v humanoidní podobě, 12 (přirozená zbroj) v podobě vlka nebo hybridní podobě
+  bludgeoning, piercing, and slashing from nonmagical attacks not made with silvered weapons: drtivé, bodné a sečné z nemagických útoků provedených nepostříbřenými zbraněmi
+  bludgeoning, piercing, and slashing from nonmagical attacks that aren’t silvered: drtivé, bodné a sečné z nemagických útoků provedených nepostříbřenými zbraněmi
+  bludgeoning, piercing, and slashing from nonmagical attacks that aren’t adamantine: drtivé, bodné a sečné z nemagických útoků provedených neadamantovými zbraněmi
+  piercing and slashing from nonmagical attacks that aren’t adamantine: bodné a sečné z nemagických útoků provedených neadamantovými zbraněmi
+  nonmagical bludgeoning, piercing, and slashing (from stoneskin): nemagické drtivé, bodné a sečné (od kamenné kůže)
+  piercing from magic weapons wielded by good creatures: bodné z magických zbraní třímaných dobrými tvory
+  damage from ranged weapon attacks: zranění z útoků zbraněmi na dálku
+  damage from spells: zranění z kouzel
+  nonmagical damage: nemagické zranění
+  1 action: 1 akce
+  1 bonus action: 1 bonusová akce
+  1 reaction, which you take when you are hit by an attack or targeted by the magic missile spell: 1 reakce, kterou provedeš, když tě zasáhne útok nebo když se staneš cílem kouzla magický projektil
+  1 reaction, which you take when you see a creature within {length} of you casting a spell: 1 reakce, kterou provedeš, když uvidíš tvora do {length} od sebe sesílat kouzlo
+  1 reaction, which you take when you or a creature within {length} of you falls: 1 reakce, kterou provedeš, když ty nebo tvor do {length} od tebe padáš
+  1 reaction, which you take in response to being damaged by a creature within {length} of you that you can see: 1 reakce, kterou provedeš v reakci na zranění od tvora do {length} od tebe, kterého vidíš
+  Self ({length} cone): Sesílatel (kužel {length})
+  Self ({length} cube): Sesílatel (krychle {length})
+  Self ({length} line): Sesílatel (čára {length})
+  Self ({length} radius): Sesílatel (poloměr {length})
+  Self ({length} radius hemisphere): Sesílatel (polokoule o poloměru {length})
+  Self ({length} radius sphere): Sesílatel (koule o poloměru {length})
+  feet: stopy
+  mile: míle
+  miles: míle
+  "{length} in boar form": "{length} v podobě kance"
+  "{length} in tiger form": "{length} v podobě tygra"
+  "{length} in wolf form": "{length} v podobě vlka"
+  "{length}, climb {length} in bear or hybrid form": "{length}, šplhání {length} v podobě medvěda nebo hybridní podobě"
+  "{length} or {length} while deafened": "{length} nebo {length} když je ohluchlý"
 names:
   str: Síla
   str-mod: Síla

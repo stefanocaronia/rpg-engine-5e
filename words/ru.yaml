@@ -1003,6 +1003,230 @@ words:
   Oozes: Слизи
   Plants: Растения
   Undead: Нежить
+  adventuring gear: снаряжение для приключений
+  ammunition: боеприпас
+  arcane focus: магическая фокусировка
+  druidic focus: друидическая фокусировка
+  holy symbol: священный символ
+  equipment pack: набор снаряжения
+  artisan's tools: инструменты ремесленника
+  gaming set: игровой набор
+  musical instrument: музыкальный инструмент
+  tool: инструмент
+  saddle: седло
+  tack and harness: сбруя и упряжь
+  drawn vehicle: гужевой транспорт
+  waterborne vehicle: водный транспорт
+  shield: щит
+  simple melee weapon: простое рукопашное оружие
+  simple ranged weapon: простое дальнобойное оружие
+  martial melee weapon: воинское рукопашное оружие
+  martial ranged weapon: воинское дальнобойное оружие
+  unarmed strike: безоружный удар
+  potion: зелье
+  ring: кольцо
+  rod: жезл
+  scroll: свиток
+  staff: посох
+  wand: волшебная палочка
+  wondrous item: чудесный предмет
+  armor (light, medium, or heavy): доспех (лёгкий, средний или тяжёлый)
+  armor (medium or heavy, but not hide): доспех (средний или тяжёлый, но не шкурный)
+  armor (chain shirt): доспех (кольчужная рубаха)
+  armor (plate): доспех (латы)
+  armor (scale mail): доспех (чешуйчатый доспех)
+  armor (shield): доспех (щит)
+  armor (studded leather): доспех (проклёпанная кожа)
+  weapon (any): оружие (любое)
+  weapon (any ammunition): оружие (любой боеприпас)
+  weapon (any axe): оружие (любой топор)
+  weapon (any axe or sword): оружие (любой топор или меч)
+  weapon (any sword): оружие (любой меч)
+  weapon (any sword that deals slashing damage): оружие (любой меч, наносящий рубящий урон)
+  weapon (arrow): оружие (стрела)
+  weapon (dagger): оружие (кинжал)
+  weapon (javelin): оружие (метательное копьё)
+  weapon (longbow): оружие (длинный лук)
+  weapon (longsword): оружие (длинный меч)
+  weapon (mace): оружие (булава)
+  weapon (maul): оружие (кувалда)
+  weapon (scimitar): оружие (скимитар)
+  weapon (trident): оружие (трезубец)
+  weapon (warhammer): оружие (боевой молот)
+  common: обычный
+  uncommon: необычный
+  rare: редкий
+  very rare: очень редкий
+  legendary: легендарный
+  artifact: артефакт
+  varies: различается
+  by figurine: в зависимости от фигурки
+  very rare or legendary: очень редкий или легендарный
+  uncommon (+1), rare (+2), or very rare (+3): необычный (+1), редкий (+2) или очень редкий (+3)
+  rare (+1), very rare (+2), or legendary (+3): редкий (+1), очень редкий (+2) или легендарный (+3)
+  rare (silver or brass), very rare (bronze), or legendary (iron): редкий (серебро или латунь), очень редкий (бронза) или легендарный (железо)
+  by a spellcaster: заклинателем
+  by a druid: друидом
+  by a dwarf: дварфом
+  by a paladin: паладином
+  by a bard, cleric, or druid: бардом, жрецом или друидом
+  by a cleric, druid, or paladin: жрецом, друидом или паладином
+  by a cleric, druid, or warlock: жрецом, друидом или колдуном
+  by a sorcerer, warlock, or wizard: чародеем, колдуном или волшебником
+  by a druid, sorcerer, warlock, or wizard: друидом, чародеем, колдуном или волшебником
+  by a bard, cleric, druid, sorcerer, warlock, or wizard: бардом, жрецом, друидом, чародеем, колдуном или волшебником
+  by a creature of good alignment: существом доброго мировоззрения
+  by a creature of evil alignment: существом злого мировоззрения
+  outdoors at night: на открытом воздухе ночью
+  finesse: фехтовальное
+  heavy: тяжёлое
+  light: лёгкое
+  loading: перезарядка
+  range: дистанция
+  reach: досягаемость
+  special: особое
+  thrown: метательное
+  two-handed: двуручное
+  versatile: универсальное
+  spell: заклинание
+  abjuration: ограждение
+  conjuration: вызов
+  divination: прорицание
+  enchantment: очарование
+  evocation: воплощение
+  illusion: иллюзия
+  necromancy: некромантия
+  transmutation: преобразование
+  1 action or 8 hours: 1 действие или 8 часов
+  1 round: 1 раунд
+  1 minute: 1 минута
+  10 minutes: 10 минут
+  1 hour: 1 час
+  8 hours: 8 часов
+  12 hours: 12 часов
+  24 hours: 24 часа
+  1 day: 1 день
+  7 days: 7 дней
+  10 days: 10 дней
+  30 days: 30 дней
+  Instantaneous: Мгновенная
+  Until dispelled: Пока не рассеется
+  Until dispelled or triggered: Пока не рассеется или не сработает
+  Up to 1 minute: До 1 минуты
+  Up to 1 hour: До 1 часа
+  Up to 8 hours: До 8 часов
+  Concentration, up to 1 round: Концентрация, до 1 раунда
+  Concentration, up to 1 minute: Концентрация, до 1 минуты
+  Concentration, up to one minute: Концентрация, до 1 минуты
+  Concentration, up to 10 minutes: Концентрация, до 10 минут
+  Concentration up to 10 minutes: Концентрация, до 10 минут
+  Concentration, up to 1 hour: Концентрация, до 1 часа
+  Concentration, up to 2 hours: Концентрация, до 2 часов
+  Concentration, up to 8 hours: Концентрация, до 8 часов
+  Concentration, up to 24 hours: Концентрация, до 24 часов
+  Concentration, up to 1 day: Концентрация, до 1 дня
+  Self: На себя
+  Sight: Обзор
+  Touch: Касание
+  Unlimited: Неограниченная
+  background: предыстория
+  class: класс
+  subclass: подкласс
+  spell list: список заклинаний
+  feat: черта
+  race: раса
+  full: полная
+  half: половинная
+  all: все
+  telepathy: телепатия
+  Blink Dog: Мигающая собака
+  Giant Eagle: Гигантский орёл
+  Giant Elk: Гигантский лось
+  Giant Owl: Гигантская сова
+  Gnoll: Гнолл
+  Otyugh: Отиуг
+  Sahuagin: Сахуагин
+  Sphinx: Сфинкс
+  Winter Wolf: Зимний волк
+  Worg: Варг
+  any one language: любой один язык
+  any one language (usually Common): любой один язык (обычно Общий)
+  any two languages: любые два языка
+  any four languages: любые четыре языка
+  any six languages: любые шесть языков
+  any languages it knew in life: любые языки, которые знало при жизни
+  the languages it knew in life: языки, которые знало при жизни
+  one language known by its creator: один язык, известный создателю
+  Common plus up to five other languages: Общий и до пяти других языков
+  Druidic plus any two languages: Друидический и любые два языка
+  Thieves’ cant plus any two languages: Воровской жаргон и любые два языка
+  Common (can’t speak in bear form): Общий (не может говорить в облике медведя)
+  Common (can’t speak in boar form): Общий (не может говорить в облике кабана)
+  Common (can’t speak in rat form): Общий (не может говорить в облике крысы)
+  Common (can’t speak in tiger form): Общий (не может говорить в облике тигра)
+  Common (can’t speak in wolf form): Общий (не может говорить в облике волка)
+  understands Abyssal but can’t speak: понимает язык Бездны, но не может говорить
+  understands Abyssal, Celestial, Infernal, and Primordial but can’t speak: понимает язык Бездны, Небесный, Инфернальный и Первичный, но не может говорить
+  understands Abyssal, Common, and Infernal but can’t speak: понимает язык Бездны, Общий и Инфернальный, но не может говорить
+  understands all languages it knew in life but can’t speak: понимает все языки, которые знало при жизни, но не может говорить
+  understands Celestial, Common, Elvish, and Sylvan but can’t speak: понимает Небесный, Общий, Эльфийский и Лесной, но не может говорить
+  understands commands given in any language but can’t speak: понимает команды на любом языке, но не может говорить
+  understands Common and Auran but can’t speak them: понимает Общий и Ауран, но не может на них говорить
+  understands Common and Draconic but can’t speak: понимает Общий и Драконий, но не может говорить
+  understands Common and Giant but can’t speak: понимает Общий и Великаний, но не может говорить
+  understands Common but can’t speak: понимает Общий, но не может говорить
+  understands Common but doesn’t speak it: понимает Общий, но не говорит на нём
+  understands Common, Elvish, and Sylvan but can’t speak them: понимает Общий, Эльфийский и Лесной, но не может на них говорить
+  understands Deep Speech but can’t speak: понимает Глубинную речь, но не может говорить
+  understands Draconic but can’t speak: понимает Драконий, но не может говорить
+  understands Infernal but can’t speak: понимает Инфернальный, но не может говорить
+  understands Infernal but can’t speak it: понимает Инфернальный, но не может на нём говорить
+  understands Sylvan but can’t speak it: понимает Лесной, но не может на нём говорить
+  understands the languages it knew in life but can’t speak: понимает языки, которые знало при жизни, но не может говорить
+  understands the languages of its creator but can’t speak: понимает языки своего создателя, но не может говорить
+  works only with creatures that understand Abyssal: действует только на существ, понимающих язык Бездны
+  hover: парение
+  blind beyond this radius: слеп за пределами этого радиуса
+  rat form only: только в облике крысы
+  humanoid (merfolk): гуманоид (мерфолк)
+  15 with mage armor: 15 с доспехом мага
+  16 with barkskin: 16 с дубовой корой
+  natural armor, 11 while prone: природный доспех, 11 лёжа ничком
+  armor scraps: обрывки доспеха
+  barding scraps: обрывки конского доспеха
+  patchwork armor: лоскутный доспех
+  in humanoid form, 11 (natural armor) in bear and hybrid form: в гуманоидном облике, 11 (природный доспех) в облике медведя и гибридном облике
+  in humanoid form, 11 (natural armor) in boar or hybrid form: в гуманоидном облике, 11 (природный доспех) в облике кабана или гибридном облике
+  in humanoid form, 12 (natural armor) in wolf or hybrid form: в гуманоидном облике, 12 (природный доспех) в облике волка или гибридном облике
+  bludgeoning, piercing, and slashing from nonmagical attacks not made with silvered weapons: дробящий, колющий и рубящий от немагических атак, совершённых несеребряным оружием
+  bludgeoning, piercing, and slashing from nonmagical attacks that aren’t silvered: дробящий, колющий и рубящий от немагических атак, совершённых несеребряным оружием
+  bludgeoning, piercing, and slashing from nonmagical attacks that aren’t adamantine: дробящий, колющий и рубящий от немагических атак, совершённых неадамантовым оружием
+  piercing and slashing from nonmagical attacks that aren’t adamantine: колющий и рубящий от немагических атак, совершённых неадамантовым оружием
+  nonmagical bludgeoning, piercing, and slashing (from stoneskin): немагический дробящий, колющий и рубящий (от каменной кожи)
+  piercing from magic weapons wielded by good creatures: колющий от магического оружия в руках добрых существ
+  damage from ranged weapon attacks: урон от дальних атак оружием
+  damage from spells: урон от заклинаний
+  nonmagical damage: немагический урон
+  1 action: 1 действие
+  1 bonus action: 1 бонусное действие
+  1 reaction, which you take when you are hit by an attack or targeted by the magic missile spell: 1 реакция, которую вы совершаете, когда по вам попадает атака или вы становитесь целью заклинания волшебная стрела
+  1 reaction, which you take when you see a creature within {length} of you casting a spell: 1 реакция, которую вы совершаете, когда видите, как существо в пределах {length} от вас накладывает заклинание
+  1 reaction, which you take when you or a creature within {length} of you falls: 1 реакция, которую вы совершаете, когда вы или существо в пределах {length} от вас падаете
+  1 reaction, which you take in response to being damaged by a creature within {length} of you that you can see: 1 реакция, которую вы совершаете в ответ на получение урона от существа в пределах {length} от вас, которое вы можете видеть
+  Self ({length} cone): На себя (конус {length})
+  Self ({length} cube): На себя (куб {length})
+  Self ({length} line): На себя (линия {length})
+  Self ({length} radius): На себя (радиус {length})
+  Self ({length} radius hemisphere): На себя (полусфера радиусом {length})
+  Self ({length} radius sphere): На себя (сфера радиусом {length})
+  feet: фт.
+  mile: миля
+  miles: миль
+  "{length} in boar form": "{length} в облике кабана"
+  "{length} in tiger form": "{length} в облике тигра"
+  "{length} in wolf form": "{length} в облике волка"
+  "{length}, climb {length} in bear or hybrid form": "{length}, лазание {length} в облике медведя или гибридном облике"
+  "{length} or {length} while deafened": "{length} или {length}, пока оглохший"
 names:
   str: Сила
   str-mod: Сила

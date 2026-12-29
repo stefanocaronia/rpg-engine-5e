@@ -1003,6 +1003,230 @@ words:
   Oozes: Слизи
   Plants: Рослини
   Undead: Нежить
+  adventuring gear: спорядження для пригод
+  ammunition: боєприпаси
+  arcane focus: магічний фокус
+  druidic focus: друїдичний фокус
+  holy symbol: священний символ
+  equipment pack: набір спорядження
+  artisan's tools: інструменти ремісника
+  gaming set: ігровий набір
+  musical instrument: музичний інструмент
+  tool: інструмент
+  saddle: сідло
+  tack and harness: збруя
+  drawn vehicle: гужовий транспорт
+  waterborne vehicle: водний транспорт
+  shield: щит
+  simple melee weapon: проста зброя ближнього бою
+  simple ranged weapon: проста дистанційна зброя
+  martial melee weapon: воєнна зброя ближнього бою
+  martial ranged weapon: воєнна дистанційна зброя
+  unarmed strike: удар без зброї
+  potion: зілля
+  ring: перстень
+  rod: жезл
+  scroll: сувій
+  staff: посох
+  wand: чарівна паличка
+  wondrous item: чудесний предмет
+  armor (light, medium, or heavy): броня (легка, середня або важка)
+  armor (medium or heavy, but not hide): броня (середня або важка, але не зі шкур)
+  armor (chain shirt): броня (кольчужна сорочка)
+  armor (plate): броня (латна броня)
+  armor (scale mail): броня (лускатий панцир)
+  armor (shield): броня (щит)
+  armor (studded leather): броня (клепана шкіряна броня)
+  weapon (any): зброя (будь-яка)
+  weapon (any ammunition): зброя (будь-які боєприпаси)
+  weapon (any axe): зброя (будь-яка сокира)
+  weapon (any axe or sword): зброя (будь-яка сокира або меч)
+  weapon (any sword): зброя (будь-який меч)
+  weapon (any sword that deals slashing damage): зброя (будь-який меч, що завдає рубаної шкоди)
+  weapon (arrow): зброя (стріла)
+  weapon (dagger): зброя (кинджал)
+  weapon (javelin): зброя (метальний спис)
+  weapon (longbow): зброя (довгий лук)
+  weapon (longsword): зброя (довгий меч)
+  weapon (mace): зброя (булава)
+  weapon (maul): зброя (довбня)
+  weapon (scimitar): зброя (ятаган)
+  weapon (trident): зброя (тризуб)
+  weapon (warhammer): зброя (бойовий молот)
+  common: звичайний
+  uncommon: незвичайний
+  rare: рідкісний
+  very rare: дуже рідкісний
+  legendary: легендарний
+  artifact: артефакт
+  varies: різниться
+  by figurine: залежно від фігурки
+  very rare or legendary: дуже рідкісний або легендарний
+  uncommon (+1), rare (+2), or very rare (+3): незвичайний (+1), рідкісний (+2) або дуже рідкісний (+3)
+  rare (+1), very rare (+2), or legendary (+3): рідкісний (+1), дуже рідкісний (+2) або легендарний (+3)
+  rare (silver or brass), very rare (bronze), or legendary (iron): рідкісний (срібло або латунь), дуже рідкісний (бронза) або легендарний (залізо)
+  by a spellcaster: заклиначем
+  by a druid: друїдом
+  by a dwarf: дварфом
+  by a paladin: паладином
+  by a bard, cleric, or druid: бардом, жерцем або друїдом
+  by a cleric, druid, or paladin: жерцем, друїдом або паладином
+  by a cleric, druid, or warlock: жерцем, друїдом або чорнокнижником
+  by a sorcerer, warlock, or wizard: чародієм, чорнокнижником або магом
+  by a druid, sorcerer, warlock, or wizard: друїдом, чародієм, чорнокнижником або магом
+  by a bard, cleric, druid, sorcerer, warlock, or wizard: бардом, жерцем, друїдом, чародієм, чорнокнижником або магом
+  by a creature of good alignment: істотою доброго світогляду
+  by a creature of evil alignment: істотою злого світогляду
+  outdoors at night: просто неба вночі
+  finesse: витонченість
+  heavy: важка
+  light: легка
+  loading: заряджання
+  range: дистанція
+  reach: досяжність
+  special: особлива
+  thrown: метальна
+  two-handed: дворучна
+  versatile: універсальна
+  spell: закляття
+  abjuration: абʼюрація
+  conjuration: виклик
+  divination: віщування
+  enchantment: зачарування
+  evocation: евокація
+  illusion: ілюзія
+  necromancy: некромантія
+  transmutation: трансмутація
+  1 action or 8 hours: 1 дія або 8 годин
+  1 round: 1 раунд
+  1 minute: 1 хвилина
+  10 minutes: 10 хвилин
+  1 hour: 1 година
+  8 hours: 8 годин
+  12 hours: 12 годин
+  24 hours: 24 години
+  1 day: 1 день
+  7 days: 7 днів
+  10 days: 10 днів
+  30 days: 30 днів
+  Instantaneous: Миттєво
+  Until dispelled: До розсіювання
+  Until dispelled or triggered: До розсіювання або спрацювання
+  Up to 1 minute: До 1 хвилини
+  Up to 1 hour: До 1 години
+  Up to 8 hours: До 8 годин
+  Concentration, up to 1 round: Концентрація, до 1 раунду
+  Concentration, up to 1 minute: Концентрація, до 1 хвилини
+  Concentration, up to one minute: Концентрація, до 1 хвилини
+  Concentration, up to 10 minutes: Концентрація, до 10 хвилин
+  Concentration up to 10 minutes: Концентрація, до 10 хвилин
+  Concentration, up to 1 hour: Концентрація, до 1 години
+  Concentration, up to 2 hours: Концентрація, до 2 годин
+  Concentration, up to 8 hours: Концентрація, до 8 годин
+  Concentration, up to 24 hours: Концентрація, до 24 годин
+  Concentration, up to 1 day: Концентрація, до 1 дня
+  Self: На себе
+  Sight: Зір
+  Touch: Дотик
+  Unlimited: Необмежено
+  background: передісторія
+  class: клас
+  subclass: підклас
+  spell list: список заклять
+  feat: талант
+  race: раса
+  full: повна
+  half: половинна
+  all: усі
+  telepathy: телепатія
+  Blink Dog: Блінк-пес
+  Giant Eagle: Велетенський орел
+  Giant Elk: Велетенський лось
+  Giant Owl: Велетенська сова
+  Gnoll: Гнол
+  Otyugh: Отюг
+  Sahuagin: Сахуагін
+  Sphinx: Сфінкс
+  Winter Wolf: Зимовий вовк
+  Worg: Варг
+  any one language: будь-яка одна мова
+  any one language (usually Common): будь-яка одна мова (зазвичай Загальна)
+  any two languages: будь-які дві мови
+  any four languages: будь-які чотири мови
+  any six languages: будь-які шість мов
+  any languages it knew in life: будь-які мови, які знав за життя
+  the languages it knew in life: мови, які знав за життя
+  one language known by its creator: одна мова, відома його творцеві
+  Common plus up to five other languages: Загальна та до п'яти інших мов
+  Druidic plus any two languages: Друїдична та будь-які дві мови
+  Thieves’ cant plus any two languages: Злодійський жаргон та будь-які дві мови
+  Common (can’t speak in bear form): Загальна (не може говорити у формі ведмедя)
+  Common (can’t speak in boar form): Загальна (не може говорити у формі кабана)
+  Common (can’t speak in rat form): Загальна (не може говорити у формі щура)
+  Common (can’t speak in tiger form): Загальна (не може говорити у формі тигра)
+  Common (can’t speak in wolf form): Загальна (не може говорити у формі вовка)
+  understands Abyssal but can’t speak: розуміє Безодню, але не може говорити
+  understands Abyssal, Celestial, Infernal, and Primordial but can’t speak: розуміє Безодню, Небесну, Інфернальну та Первісну, але не може говорити
+  understands Abyssal, Common, and Infernal but can’t speak: розуміє Безодню, Загальну та Інфернальну, але не може говорити
+  understands all languages it knew in life but can’t speak: розуміє всі мови, які знав за життя, але не може говорити
+  understands Celestial, Common, Elvish, and Sylvan but can’t speak: розуміє Небесну, Загальну, Ельфійську та Сильванську, але не може говорити
+  understands commands given in any language but can’t speak: розуміє накази будь-якою мовою, але не може говорити
+  understands Common and Auran but can’t speak them: розуміє Загальну та Ауран, але не може ними говорити
+  understands Common and Draconic but can’t speak: розуміє Загальну та Драконячу, але не може говорити
+  understands Common and Giant but can’t speak: розуміє Загальну та Велетенську, але не може говорити
+  understands Common but can’t speak: розуміє Загальну, але не може говорити
+  understands Common but doesn’t speak it: розуміє Загальну, але не говорить нею
+  understands Common, Elvish, and Sylvan but can’t speak them: розуміє Загальну, Ельфійську та Сильванську, але не може ними говорити
+  understands Deep Speech but can’t speak: розуміє Глибинну мову, але не може говорити
+  understands Draconic but can’t speak: розуміє Драконячу, але не може говорити
+  understands Infernal but can’t speak: розуміє Інфернальну, але не може говорити
+  understands Infernal but can’t speak it: розуміє Інфернальну, але не може нею говорити
+  understands Sylvan but can’t speak it: розуміє Сильванську, але не може нею говорити
+  understands the languages it knew in life but can’t speak: розуміє мови, які знав за життя, але не може говорити
+  understands the languages of its creator but can’t speak: розуміє мови свого творця, але не може говорити
+  works only with creatures that understand Abyssal: діє лише на істот, які розуміють Безодню
+  hover: ширяння
+  blind beyond this radius: сліпий за межами цього радіуса
+  rat form only: лише у формі щура
+  humanoid (merfolk): гуманоїд (мерфолк)
+  15 with mage armor: 15 з магічною бронею
+  16 with barkskin: 16 з корою дерева
+  natural armor, 11 while prone: природна броня, 11 у лежачому стані
+  armor scraps: уламки броні
+  barding scraps: уламки кінської броні
+  patchwork armor: клаптева броня
+  in humanoid form, 11 (natural armor) in bear and hybrid form: у формі гуманоїда; 11 (природна броня) у формі ведмедя та гібридній формі
+  in humanoid form, 11 (natural armor) in boar or hybrid form: у формі гуманоїда; 11 (природна броня) у формі кабана або гібридній формі
+  in humanoid form, 12 (natural armor) in wolf or hybrid form: у формі гуманоїда; 12 (природна броня) у формі вовка або гібридній формі
+  bludgeoning, piercing, and slashing from nonmagical attacks not made with silvered weapons: дробильна, колюча та рубана від немагічних атак не посрібленою зброєю
+  bludgeoning, piercing, and slashing from nonmagical attacks that aren’t silvered: дробильна, колюча та рубана від немагічних атак не посрібленою зброєю
+  bludgeoning, piercing, and slashing from nonmagical attacks that aren’t adamantine: дробильна, колюча та рубана від немагічних атак не адамантовою зброєю
+  piercing and slashing from nonmagical attacks that aren’t adamantine: колюча та рубана від немагічних атак не адамантовою зброєю
+  nonmagical bludgeoning, piercing, and slashing (from stoneskin): немагічна дробильна, колюча та рубана (від кам'яної шкіри)
+  piercing from magic weapons wielded by good creatures: колюча від магічної зброї в руках добрих істот
+  damage from ranged weapon attacks: шкода від атак дистанційною зброєю
+  damage from spells: шкода від заклять
+  nonmagical damage: немагічна шкода
+  1 action: 1 дія
+  1 bonus action: 1 бонусна дія
+  1 reaction, which you take when you are hit by an attack or targeted by the magic missile spell: 1 реакція, яку ви виконуєте, коли в вас влучає атака або ви стаєте ціллю закляття магічна стріла
+  1 reaction, which you take when you see a creature within {length} of you casting a spell: 1 реакція, яку ви виконуєте, коли бачите істоту в межах {length} від вас, що накладає закляття
+  1 reaction, which you take when you or a creature within {length} of you falls: 1 реакція, яку ви виконуєте, коли ви або істота в межах {length} від вас падає
+  1 reaction, which you take in response to being damaged by a creature within {length} of you that you can see: 1 реакція, яку ви виконуєте у відповідь на шкоду від істоти, яку ви бачите, в межах {length} від вас
+  Self ({length} cone): На себе (конус {length})
+  Self ({length} cube): На себе (куб {length})
+  Self ({length} line): На себе (лінія {length})
+  Self ({length} radius): На себе (радіус {length})
+  Self ({length} radius hemisphere): На себе (півсфера радіусом {length})
+  Self ({length} radius sphere): На себе (сфера радіусом {length})
+  feet: футів
+  mile: миля
+  miles: миль
+  "{length} in boar form": "{length} у формі кабана"
+  "{length} in tiger form": "{length} у формі тигра"
+  "{length} in wolf form": "{length} у формі вовка"
+  "{length}, climb {length} in bear or hybrid form": "{length}, лазіння {length} у формі ведмедя або гібридній формі"
+  "{length} or {length} while deafened": "{length} або {length} в оглухлому стані"
 names:
   str: Сила
   str-mod: Сила

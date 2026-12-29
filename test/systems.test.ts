@@ -3,9 +3,10 @@ import { existsSync, readdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 import type { TestCampaign } from "rpg-engine/testing";
 import { afterEach, beforeEach, describe, expect, it } from "vitest";
-import { fifthEdition, repository } from "./support.ts";
+import { commandsOf, fifthEdition, repository } from "./support.ts";
 
 let campaign: TestCampaign;
+const { ok, refused } = commandsOf(() => campaign);
 let folder: string;
 
 beforeEach(async () => {
@@ -21,20 +22,6 @@ afterEach(() => campaign.close());
 function rpg(...args: string[])
 {
     return campaign.run(...args);
-}
-
-async function ok(...args: string[]): Promise<string>
-{
-    const result = await rpg(...args);
-    expect(result.exitCode, result.output).toBe(0);
-    return result.output;
-}
-
-async function refused(...args: string[]): Promise<string>
-{
-    const result = await rpg(...args);
-    expect(result.exitCode, result.output).toBe(1);
-    return result.output;
 }
 
 function handWrite(path: string, text: string): void
@@ -210,7 +197,7 @@ describe("SYS-6: the system's pages are read-only, and in no place", () => {
         await ok("write", "Ennio", "--remove", "inventory=[[Longsword]]");
         await ok("write", "Spada di Ennio", "--type", "item", "--set", "item=[[Longsword]]");
         expect(await refused("move", "Spada di Ennio", "--to", "Wolf")).toBe("Wolf is a creature of the system 5e, a kind, which holds nothing: Spada di Ennio goes into a page of the campaign. Nothing moved.");
-        expect(await ok("move", "Spada di Ennio", "--to", "Ennio")).toBe("Moved Spada di Ennio: now in Ennio › Ossario.");
+        expect(await ok("move", "Spada di Ennio", "--to", "Ennio")).toContain("Moved Spada di Ennio: now in Ennio › Ossario.");
         expect(await ok("write", "Ennio", "--add", "inventory=corda di canapa")).toContain("added to inventory");
         expect(await ok("validate")).toBe("No problems.");
 

@@ -1012,6 +1012,230 @@ words:
   Oozes: Cienos
   Plants: Plantas
   Undead: Muertos vivientes
+  adventuring gear: equipo de aventureros
+  ammunition: munición
+  arcane focus: canalizador arcano
+  druidic focus: canalizador druídico
+  holy symbol: símbolo sagrado
+  equipment pack: paquete de equipo
+  artisan's tools: herramientas de artesano
+  gaming set: juego
+  musical instrument: instrumento musical
+  tool: herramienta
+  saddle: silla de montar
+  tack and harness: arreos
+  drawn vehicle: vehículo de tiro
+  waterborne vehicle: vehículo acuático
+  shield: escudo
+  simple melee weapon: arma simple cuerpo a cuerpo
+  simple ranged weapon: arma simple a distancia
+  martial melee weapon: arma marcial cuerpo a cuerpo
+  martial ranged weapon: arma marcial a distancia
+  unarmed strike: golpe sin armas
+  potion: poción
+  ring: anillo
+  rod: cetro
+  scroll: pergamino
+  staff: bastón
+  wand: varita
+  wondrous item: objeto maravilloso
+  armor (light, medium, or heavy): armadura (ligera, media o pesada)
+  armor (medium or heavy, but not hide): armadura (media o pesada, pero no de pieles)
+  armor (chain shirt): armadura (camisote de mallas)
+  armor (plate): armadura (armadura de placas)
+  armor (scale mail): armadura (cota de escamas)
+  armor (shield): armadura (escudo)
+  armor (studded leather): armadura (cuero tachonado)
+  weapon (any): arma (cualquiera)
+  weapon (any ammunition): arma (cualquier munición)
+  weapon (any axe): arma (cualquier hacha)
+  weapon (any axe or sword): arma (cualquier hacha o espada)
+  weapon (any sword): arma (cualquier espada)
+  weapon (any sword that deals slashing damage): arma (cualquier espada que inflija daño cortante)
+  weapon (arrow): arma (flecha)
+  weapon (dagger): arma (daga)
+  weapon (javelin): arma (jabalina)
+  weapon (longbow): arma (arco largo)
+  weapon (longsword): arma (espada larga)
+  weapon (mace): arma (maza)
+  weapon (maul): arma (maza a dos manos)
+  weapon (scimitar): arma (cimitarra)
+  weapon (trident): arma (tridente)
+  weapon (warhammer): arma (martillo de guerra)
+  common: común
+  uncommon: poco común
+  rare: raro
+  very rare: muy raro
+  legendary: legendario
+  artifact: artefacto
+  varies: varía
+  by figurine: según la figurilla
+  very rare or legendary: muy raro o legendario
+  uncommon (+1), rare (+2), or very rare (+3): poco común (+1), raro (+2) o muy raro (+3)
+  rare (+1), very rare (+2), or legendary (+3): raro (+1), muy raro (+2) o legendario (+3)
+  rare (silver or brass), very rare (bronze), or legendary (iron): raro (plata o latón), muy raro (bronce) o legendario (hierro)
+  by a spellcaster: por un lanzador de conjuros
+  by a druid: por un druida
+  by a dwarf: por un enano
+  by a paladin: por un paladín
+  by a bard, cleric, or druid: por un bardo, clérigo o druida
+  by a cleric, druid, or paladin: por un clérigo, druida o paladín
+  by a cleric, druid, or warlock: por un clérigo, druida o brujo
+  by a sorcerer, warlock, or wizard: por un hechicero, brujo o mago
+  by a druid, sorcerer, warlock, or wizard: por un druida, hechicero, brujo o mago
+  by a bard, cleric, druid, sorcerer, warlock, or wizard: por un bardo, clérigo, druida, hechicero, brujo o mago
+  by a creature of good alignment: por una criatura de alineamiento bueno
+  by a creature of evil alignment: por una criatura de alineamiento malvado
+  outdoors at night: al aire libre por la noche
+  finesse: sutil
+  heavy: pesada
+  light: ligera
+  loading: recarga
+  range: alcance
+  reach: gran alcance
+  special: especial
+  thrown: arrojadiza
+  two-handed: a dos manos
+  versatile: versátil
+  spell: conjuro
+  abjuration: abjuración
+  conjuration: conjuración
+  divination: adivinación
+  enchantment: encantamiento
+  evocation: evocación
+  illusion: ilusión
+  necromancy: nigromancia
+  transmutation: transmutación
+  1 action or 8 hours: 1 acción u 8 horas
+  1 round: 1 ronda
+  1 minute: 1 minuto
+  10 minutes: 10 minutos
+  1 hour: 1 hora
+  8 hours: 8 horas
+  12 hours: 12 horas
+  24 hours: 24 horas
+  1 day: 1 día
+  7 days: 7 días
+  10 days: 10 días
+  30 days: 30 días
+  Instantaneous: Instantáneo
+  Until dispelled: Hasta que se disipe
+  Until dispelled or triggered: Hasta que se disipe o se active
+  Up to 1 minute: Hasta 1 minuto
+  Up to 1 hour: Hasta 1 hora
+  Up to 8 hours: Hasta 8 horas
+  Concentration, up to 1 round: Concentración, hasta 1 ronda
+  Concentration, up to 1 minute: Concentración, hasta 1 minuto
+  Concentration, up to one minute: Concentración, hasta 1 minuto
+  Concentration, up to 10 minutes: Concentración, hasta 10 minutos
+  Concentration up to 10 minutes: Concentración, hasta 10 minutos
+  Concentration, up to 1 hour: Concentración, hasta 1 hora
+  Concentration, up to 2 hours: Concentración, hasta 2 horas
+  Concentration, up to 8 hours: Concentración, hasta 8 horas
+  Concentration, up to 24 hours: Concentración, hasta 24 horas
+  Concentration, up to 1 day: Concentración, hasta 1 día
+  Self: Personal
+  Sight: Visión
+  Touch: Toque
+  Unlimited: Ilimitado
+  background: trasfondo
+  class: clase
+  subclass: subclase
+  spell list: lista de conjuros
+  feat: dote
+  race: raza
+  full: completo
+  half: medio
+  all: todos
+  telepathy: telepatía
+  Blink Dog: Perro intermitente
+  Giant Eagle: Águila gigante
+  Giant Elk: Alce gigante
+  Giant Owl: Búho gigante
+  Gnoll: Gnoll
+  Otyugh: Otyugh
+  Sahuagin: Sahuagin
+  Sphinx: Esfinge
+  Winter Wolf: Lobo invernal
+  Worg: Huargo
+  any one language: cualquier idioma
+  any one language (usually Common): cualquier idioma (normalmente Común)
+  any two languages: dos idiomas cualesquiera
+  any four languages: cuatro idiomas cualesquiera
+  any six languages: seis idiomas cualesquiera
+  any languages it knew in life: todos los idiomas que conocía en vida
+  the languages it knew in life: los idiomas que conocía en vida
+  one language known by its creator: un idioma conocido por su creador
+  Common plus up to five other languages: Común más hasta otros cinco idiomas
+  Druidic plus any two languages: Druídico más dos idiomas cualesquiera
+  Thieves’ cant plus any two languages: Jerga de Ladrones más dos idiomas cualesquiera
+  Common (can’t speak in bear form): Común (no puede hablar en forma de oso)
+  Common (can’t speak in boar form): Común (no puede hablar en forma de jabalí)
+  Common (can’t speak in rat form): Común (no puede hablar en forma de rata)
+  Common (can’t speak in tiger form): Común (no puede hablar en forma de tigre)
+  Common (can’t speak in wolf form): Común (no puede hablar en forma de lobo)
+  understands Abyssal but can’t speak: entiende Abisal pero no puede hablar
+  understands Abyssal, Celestial, Infernal, and Primordial but can’t speak: entiende Abisal, Celestial, Infernal y Primordial pero no puede hablar
+  understands Abyssal, Common, and Infernal but can’t speak: entiende Abisal, Común e Infernal pero no puede hablar
+  understands all languages it knew in life but can’t speak: entiende todos los idiomas que conocía en vida pero no puede hablar
+  understands Celestial, Common, Elvish, and Sylvan but can’t speak: entiende Celestial, Común, Élfico y Silvano pero no puede hablar
+  understands commands given in any language but can’t speak: entiende órdenes dadas en cualquier idioma pero no puede hablar
+  understands Common and Auran but can’t speak them: entiende Común y Aurano pero no puede hablarlos
+  understands Common and Draconic but can’t speak: entiende Común y Dracónico pero no puede hablar
+  understands Common and Giant but can’t speak: entiende Común y Gigante pero no puede hablar
+  understands Common but can’t speak: entiende Común pero no puede hablar
+  understands Common but doesn’t speak it: entiende Común pero no lo habla
+  understands Common, Elvish, and Sylvan but can’t speak them: entiende Común, Élfico y Silvano pero no puede hablarlos
+  understands Deep Speech but can’t speak: entiende Habla de las profundidades pero no puede hablar
+  understands Draconic but can’t speak: entiende Dracónico pero no puede hablar
+  understands Infernal but can’t speak: entiende Infernal pero no puede hablar
+  understands Infernal but can’t speak it: entiende Infernal pero no puede hablarlo
+  understands Sylvan but can’t speak it: entiende Silvano pero no puede hablarlo
+  understands the languages it knew in life but can’t speak: entiende los idiomas que conocía en vida pero no puede hablar
+  understands the languages of its creator but can’t speak: entiende los idiomas de su creador pero no puede hablar
+  works only with creatures that understand Abyssal: solo funciona con criaturas que entienden Abisal
+  hover: flotar
+  blind beyond this radius: ciego más allá de este radio
+  rat form only: solo en forma de rata
+  humanoid (merfolk): humanoide (tritón)
+  15 with mage armor: 15 con armadura de mago
+  16 with barkskin: 16 con piel robliza
+  natural armor, 11 while prone: armadura natural, 11 si está derribado
+  armor scraps: restos de armadura
+  barding scraps: restos de barda
+  patchwork armor: armadura de retazos
+  in humanoid form, 11 (natural armor) in bear and hybrid form: en forma humanoide, 11 (armadura natural) en forma de oso e híbrida
+  in humanoid form, 11 (natural armor) in boar or hybrid form: en forma humanoide, 11 (armadura natural) en forma de jabalí o híbrida
+  in humanoid form, 12 (natural armor) in wolf or hybrid form: en forma humanoide, 12 (armadura natural) en forma de lobo o híbrida
+  bludgeoning, piercing, and slashing from nonmagical attacks not made with silvered weapons: contundente, perforante y cortante de ataques no mágicos no realizados con armas de plata
+  bludgeoning, piercing, and slashing from nonmagical attacks that aren’t silvered: contundente, perforante y cortante de ataques no mágicos no realizados con armas de plata
+  bludgeoning, piercing, and slashing from nonmagical attacks that aren’t adamantine: contundente, perforante y cortante de ataques no mágicos no realizados con armas de adamantina
+  piercing and slashing from nonmagical attacks that aren’t adamantine: perforante y cortante de ataques no mágicos no realizados con armas de adamantina
+  nonmagical bludgeoning, piercing, and slashing (from stoneskin): contundente, perforante y cortante no mágico (por piel pétrea)
+  piercing from magic weapons wielded by good creatures: perforante de armas mágicas empuñadas por criaturas buenas
+  damage from ranged weapon attacks: daño de ataques con armas a distancia
+  damage from spells: daño de conjuros
+  nonmagical damage: daño no mágico
+  1 action: 1 acción
+  1 bonus action: 1 acción adicional
+  1 reaction, which you take when you are hit by an attack or targeted by the magic missile spell: 1 reacción, que realizas cuando te alcanza un ataque o eres objetivo del conjuro proyectil mágico
+  1 reaction, which you take when you see a creature within {length} of you casting a spell: 1 reacción, que realizas cuando ves a una criatura a {length} o menos de ti lanzar un conjuro
+  1 reaction, which you take when you or a creature within {length} of you falls: 1 reacción, que realizas cuando tú o una criatura a {length} o menos de ti cae
+  1 reaction, which you take in response to being damaged by a creature within {length} of you that you can see: 1 reacción, que realizas como respuesta a recibir daño de una criatura a {length} o menos de ti que puedas ver
+  Self ({length} cone): Personal (cono de {length})
+  Self ({length} cube): Personal (cubo de {length})
+  Self ({length} line): Personal (línea de {length})
+  Self ({length} radius): Personal (radio de {length})
+  Self ({length} radius hemisphere): Personal (hemisferio de {length} de radio)
+  Self ({length} radius sphere): Personal (esfera de {length} de radio)
+  feet: pies
+  mile: milla
+  miles: millas
+  "{length} in boar form": "{length} en forma de jabalí"
+  "{length} in tiger form": "{length} en forma de tigre"
+  "{length} in wolf form": "{length} en forma de lobo"
+  "{length}, climb {length} in bear or hybrid form": "{length}, trepar {length} en forma de oso o híbrida"
+  "{length} or {length} while deafened": "{length} o {length} mientras esté ensordecido"
 names:
   str: Fuerza
   str-mod: Fuerza

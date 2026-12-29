@@ -1,5 +1,5 @@
-# Extracts a translated SRD 5.1 PDF (SRD_CC_v5.1_IT.pdf, _FR, _DE, _ES) for translations.mjs, with PyMuPDF:
-# python -I build/translation-lines.py <SRD_CC_v5.1_CODE.pdf> <srd51-code.jsonl>.
+# Extracts a translated SRD 5.1 PDF (SRD_CC_v5.1_IT.pdf, _FR, _DE, _ES) for index.mjs, with PyMuPDF:
+# python -I build/translations/lines.py <SRD_CC_v5.1_CODE.pdf> <srd51-code.jsonl>.
 # A JSON line for each line of text, in the order the PDF draws them, without the footer: page, column (0 left, 1 right), top, left edge and its spans,
 # each [text, font, size, x0, x1]; then a line for each page with its shaded rectangles ("fills"), the rows of its tables; then the outline ("outline").
 import json, sys, pathlib, pymupdf

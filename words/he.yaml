@@ -1003,6 +1003,230 @@ words:
   Oozes: רפשים
   Plants: צמחים
   Undead: מתים-חיים
+  adventuring gear: ציוד הרפתקאות
+  ammunition: תחמושת
+  arcane focus: מוקד מיסטי
+  druidic focus: מוקד דרואידי
+  holy symbol: סמל קדוש
+  equipment pack: חבילת ציוד
+  artisan's tools: כלי אומן
+  gaming set: ערכת משחק
+  musical instrument: כלי נגינה
+  tool: כלי
+  saddle: אוכף
+  tack and harness: רתמות וציוד רכיבה
+  drawn vehicle: כלי רכב רתום
+  waterborne vehicle: כלי שיט
+  shield: מגן
+  simple melee weapon: נשק פשוט לקרב מגע
+  simple ranged weapon: נשק פשוט לטווח
+  martial melee weapon: נשק צבאי לקרב מגע
+  martial ranged weapon: נשק צבאי לטווח
+  unarmed strike: מכה בלי נשק
+  potion: שיקוי
+  ring: טבעת
+  rod: מוט קסם
+  scroll: מגילה
+  staff: מטה
+  wand: שרביט
+  wondrous item: חפץ פלאי
+  armor (light, medium, or heavy): שריון (קל, בינוני או כבד)
+  armor (medium or heavy, but not hide): שריון (בינוני או כבד, אך לא שריון עורות)
+  armor (chain shirt): שריון (חולצת שרשראות)
+  armor (plate): שריון (שריון לוחות)
+  armor (scale mail): שריון (שריון קשקשים)
+  armor (shield): שריון (מגן)
+  armor (studded leather): שריון (עור מסומר)
+  weapon (any): נשק (כל סוג)
+  weapon (any ammunition): נשק (כל תחמושת)
+  weapon (any axe): נשק (כל גרזן)
+  weapon (any axe or sword): נשק (כל גרזן או חרב)
+  weapon (any sword): נשק (כל חרב)
+  weapon (any sword that deals slashing damage): נשק (כל חרב שגורמת נזק חיתוך)
+  weapon (arrow): נשק (חץ)
+  weapon (dagger): נשק (פגיון)
+  weapon (javelin): נשק (רומח)
+  weapon (longbow): נשק (קשת ארוכה)
+  weapon (longsword): נשק (חרב ארוכה)
+  weapon (mace): נשק (פטיש קרב)
+  weapon (maul): נשק (פטיש כבד)
+  weapon (scimitar): נשק (סייף עקום)
+  weapon (trident): נשק (קלשון)
+  weapon (warhammer): נשק (פטיש מלחמה)
+  common: נפוץ
+  uncommon: לא נפוץ
+  rare: נדיר
+  very rare: נדיר מאוד
+  legendary: אגדי
+  artifact: ארטיפקט
+  varies: משתנה
+  by figurine: לפי הפסלון
+  very rare or legendary: נדיר מאוד או אגדי
+  uncommon (+1), rare (+2), or very rare (+3): לא נפוץ (+1), נדיר (+2) או נדיר מאוד (+3)
+  rare (+1), very rare (+2), or legendary (+3): נדיר (+1), נדיר מאוד (+2) או אגדי (+3)
+  rare (silver or brass), very rare (bronze), or legendary (iron): נדיר (כסף או פליז), נדיר מאוד (ברונזה) או אגדי (ברזל)
+  by a spellcaster: בידי לוחש כישופים
+  by a druid: בידי דרואיד
+  by a dwarf: בידי גמד
+  by a paladin: בידי פלדין
+  by a bard, cleric, or druid: בידי בארד, כהן או דרואיד
+  by a cleric, druid, or paladin: בידי כהן, דרואיד או פלדין
+  by a cleric, druid, or warlock: בידי כהן, דרואיד או ווֹרלוק
+  by a sorcerer, warlock, or wizard: בידי מכשף, ווֹרלוק או קוסם
+  by a druid, sorcerer, warlock, or wizard: בידי דרואיד, מכשף, ווֹרלוק או קוסם
+  by a bard, cleric, druid, sorcerer, warlock, or wizard: בידי בארד, כהן, דרואיד, מכשף, ווֹרלוק או קוסם
+  by a creature of good alignment: בידי יצור ביישור טוב
+  by a creature of evil alignment: בידי יצור ביישור רע
+  outdoors at night: בחוץ בלילה
+  finesse: עדינות
+  heavy: כבד
+  light: קל
+  loading: טעינה
+  range: טווח
+  reach: טווח הגעה
+  special: מיוחד
+  thrown: זריקה
+  two-handed: שתי ידיים
+  versatile: רב-שימושי
+  spell: כישוף
+  abjuration: הרחקה
+  conjuration: זימון
+  divination: ניבוי
+  enchantment: הקסמה
+  evocation: הזעקה
+  illusion: אשליה
+  necromancy: נקרומנטיה
+  transmutation: המרה
+  1 action or 8 hours: פעולה אחת או 8 שעות
+  1 round: סבב אחד
+  1 minute: דקה אחת
+  10 minutes: 10 דקות
+  1 hour: שעה אחת
+  8 hours: 8 שעות
+  12 hours: 12 שעות
+  24 hours: 24 שעות
+  1 day: יום אחד
+  7 days: 7 ימים
+  10 days: 10 ימים
+  30 days: 30 ימים
+  Instantaneous: מיידי
+  Until dispelled: עד לביטול
+  Until dispelled or triggered: עד לביטול או הפעלה
+  Up to 1 minute: עד דקה אחת
+  Up to 1 hour: עד שעה אחת
+  Up to 8 hours: עד 8 שעות
+  Concentration, up to 1 round: ריכוז, עד סבב אחד
+  Concentration, up to 1 minute: ריכוז, עד דקה אחת
+  Concentration, up to one minute: ריכוז, עד דקה אחת
+  Concentration, up to 10 minutes: ריכוז, עד 10 דקות
+  Concentration up to 10 minutes: ריכוז, עד 10 דקות
+  Concentration, up to 1 hour: ריכוז, עד שעה אחת
+  Concentration, up to 2 hours: ריכוז, עד שעתיים
+  Concentration, up to 8 hours: ריכוז, עד 8 שעות
+  Concentration, up to 24 hours: ריכוז, עד 24 שעות
+  Concentration, up to 1 day: ריכוז, עד יום אחד
+  Self: עצמי
+  Sight: ראייה
+  Touch: מגע
+  Unlimited: ללא הגבלה
+  background: רקע
+  class: מקצוע
+  subclass: תת-מקצוע
+  spell list: רשימת כישופים
+  feat: כשרון
+  race: גזע
+  full: מלא
+  half: חצי
+  all: הכול
+  telepathy: טלפתיה
+  Blink Dog: כלב מהבהב
+  Giant Eagle: נשר ענק
+  Giant Elk: אייל ענק
+  Giant Owl: ינשוף ענק
+  Gnoll: גנול
+  Otyugh: אוטיוג
+  Sahuagin: סהואגין
+  Sphinx: ספינקס
+  Winter Wolf: זאב חורף
+  Worg: וורג
+  any one language: שפה אחת כלשהי
+  any one language (usually Common): שפה אחת כלשהי (בדרך כלל שפה משותפת)
+  any two languages: שתי שפות כלשהן
+  any four languages: ארבע שפות כלשהן
+  any six languages: שש שפות כלשהן
+  any languages it knew in life: כל השפות שהכיר בחייו
+  the languages it knew in life: השפות שהכיר בחייו
+  one language known by its creator: שפה אחת שיוצרו מכיר
+  Common plus up to five other languages: שפה משותפת ועוד עד חמש שפות אחרות
+  Druidic plus any two languages: דרואידית ועוד שתי שפות כלשהן
+  Thieves’ cant plus any two languages: שפת הגנבים ועוד שתי שפות כלשהן
+  Common (can’t speak in bear form): שפה משותפת (אינו יכול לדבר בצורת דוב)
+  Common (can’t speak in boar form): שפה משותפת (אינו יכול לדבר בצורת חזיר בר)
+  Common (can’t speak in rat form): שפה משותפת (אינו יכול לדבר בצורת חולדה)
+  Common (can’t speak in tiger form): שפה משותפת (אינו יכול לדבר בצורת נמר)
+  Common (can’t speak in wolf form): שפה משותפת (אינו יכול לדבר בצורת זאב)
+  understands Abyssal but can’t speak: מבין תהומית אך אינו יכול לדבר
+  understands Abyssal, Celestial, Infernal, and Primordial but can’t speak: מבין תהומית, שמימית, גיהנומית וקדמונית אך אינו יכול לדבר
+  understands Abyssal, Common, and Infernal but can’t speak: מבין תהומית, שפה משותפת וגיהנומית אך אינו יכול לדבר
+  understands all languages it knew in life but can’t speak: מבין את כל השפות שהכיר בחייו אך אינו יכול לדבר
+  understands Celestial, Common, Elvish, and Sylvan but can’t speak: מבין שמימית, שפה משותפת, אלפית וסילבנית אך אינו יכול לדבר
+  understands commands given in any language but can’t speak: מבין פקודות בכל שפה אך אינו יכול לדבר
+  understands Common and Auran but can’t speak them: מבין שפה משותפת ואורן אך אינו יכול לדבר בהן
+  understands Common and Draconic but can’t speak: מבין שפה משותפת ודרקונית אך אינו יכול לדבר
+  understands Common and Giant but can’t speak: מבין שפה משותפת וענקית אך אינו יכול לדבר
+  understands Common but can’t speak: מבין שפה משותפת אך אינו יכול לדבר
+  understands Common but doesn’t speak it: מבין שפה משותפת אך אינו מדבר בה
+  understands Common, Elvish, and Sylvan but can’t speak them: מבין שפה משותפת, אלפית וסילבנית אך אינו יכול לדבר בהן
+  understands Deep Speech but can’t speak: מבין שפת המעמקים אך אינו יכול לדבר
+  understands Draconic but can’t speak: מבין דרקונית אך אינו יכול לדבר
+  understands Infernal but can’t speak: מבין גיהנומית אך אינו יכול לדבר
+  understands Infernal but can’t speak it: מבין גיהנומית אך אינו יכול לדבר בה
+  understands Sylvan but can’t speak it: מבין סילבנית אך אינו יכול לדבר בה
+  understands the languages it knew in life but can’t speak: מבין את השפות שהכיר בחייו אך אינו יכול לדבר
+  understands the languages of its creator but can’t speak: מבין את שפות יוצרו אך אינו יכול לדבר
+  works only with creatures that understand Abyssal: פועל רק עם יצורים שמבינים תהומית
+  hover: ריחוף
+  blind beyond this radius: עיוור מעבר לרדיוס זה
+  rat form only: בצורת חולדה בלבד
+  humanoid (merfolk): הומנואיד (בני ים)
+  15 with mage armor: 15 עם שריון הקוסם
+  16 with barkskin: 16 עם עור עץ
+  natural armor, 11 while prone: שריון טבעי, 11 כששרוע
+  armor scraps: שאריות שריון
+  barding scraps: שאריות שריון לחיות רכיבה
+  patchwork armor: שריון טלאים
+  in humanoid form, 11 (natural armor) in bear and hybrid form: בצורה הומנואידית, 11 (שריון טבעי) בצורת דוב ובצורה מעורבת
+  in humanoid form, 11 (natural armor) in boar or hybrid form: בצורה הומנואידית, 11 (שריון טבעי) בצורת חזיר בר או בצורה מעורבת
+  in humanoid form, 12 (natural armor) in wolf or hybrid form: בצורה הומנואידית, 12 (שריון טבעי) בצורת זאב או בצורה מעורבת
+  bludgeoning, piercing, and slashing from nonmagical attacks not made with silvered weapons: מחץ, דקירה וחיתוך מהתקפות לא קסומות שאינן בנשק מכוסף
+  bludgeoning, piercing, and slashing from nonmagical attacks that aren’t silvered: מחץ, דקירה וחיתוך מהתקפות לא קסומות שאינן מכוספות
+  bludgeoning, piercing, and slashing from nonmagical attacks that aren’t adamantine: מחץ, דקירה וחיתוך מהתקפות לא קסומות שאינן מאדמנטיום
+  piercing and slashing from nonmagical attacks that aren’t adamantine: דקירה וחיתוך מהתקפות לא קסומות שאינן מאדמנטיום
+  nonmagical bludgeoning, piercing, and slashing (from stoneskin): מחץ, דקירה וחיתוך לא קסומים (מעור אבן)
+  piercing from magic weapons wielded by good creatures: דקירה מנשק קסום שמחזיקים בו יצורים טובים
+  damage from ranged weapon attacks: נזק מהתקפות נשק טווח
+  damage from spells: נזק מכישופים
+  nonmagical damage: נזק לא קסום
+  1 action: פעולה אחת
+  1 bonus action: פעולת בונוס אחת
+  1 reaction, which you take when you are hit by an attack or targeted by the magic missile spell: תגובה אחת, שאתם מבצעים כשפוגעים בכם בהתקפה או כשהכישוף טיל קסם מכוון אליכם
+  1 reaction, which you take when you see a creature within {length} of you casting a spell: תגובה אחת, שאתם מבצעים כשאתם רואים יצור במרחק {length} מכם מטיל כישוף
+  1 reaction, which you take when you or a creature within {length} of you falls: תגובה אחת, שאתם מבצעים כשאתם או יצור במרחק {length} מכם נופלים
+  1 reaction, which you take in response to being damaged by a creature within {length} of you that you can see: תגובה אחת, שאתם מבצעים בתגובה לנזק שגרם לכם יצור במרחק {length} מכם שאתם יכולים לראות
+  Self ({length} cone): עצמי (חרוט של {length})
+  Self ({length} cube): עצמי (קובייה של {length})
+  Self ({length} line): עצמי (קו של {length})
+  Self ({length} radius): עצמי (רדיוס {length})
+  Self ({length} radius hemisphere): עצמי (חצי כדור ברדיוס {length})
+  Self ({length} radius sphere): עצמי (כדור ברדיוס {length})
+  feet: רגל
+  mile: מייל
+  miles: מייל
+  "{length} in boar form": "{length} בצורת חזיר בר"
+  "{length} in tiger form": "{length} בצורת נמר"
+  "{length} in wolf form": "{length} בצורת זאב"
+  "{length}, climb {length} in bear or hybrid form": "{length}, טיפוס {length} בצורת דוב או בצורה מעורבת"
+  "{length} or {length} while deafened": "{length} או {length} כשחירש"
 names:
   str: כוח
   str-mod: כוח

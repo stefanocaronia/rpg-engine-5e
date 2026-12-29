@@ -1003,6 +1003,230 @@ words:
   Oozes: Slijmen
   Plants: Planten
   Undead: Ondoden
+  adventuring gear: avonturiersuitrusting
+  ammunition: munitie
+  arcane focus: arcaan focus
+  druidic focus: druïdische focus
+  holy symbol: heilig symbool
+  equipment pack: uitrustingspakket
+  artisan's tools: ambachtsgereedschap
+  gaming set: spelset
+  musical instrument: muziekinstrument
+  tool: gereedschap
+  saddle: zadel
+  tack and harness: tuig
+  drawn vehicle: getrokken voertuig
+  waterborne vehicle: watervoertuig
+  shield: schild
+  simple melee weapon: eenvoudig wapen voor melee
+  simple ranged weapon: eenvoudig wapen op afstand
+  martial melee weapon: krijgswapen voor melee
+  martial ranged weapon: krijgswapen op afstand
+  unarmed strike: ongewapende slag
+  potion: drankje
+  ring: ring
+  rod: roede
+  scroll: spreukrol
+  staff: staf
+  wand: toverstok
+  wondrous item: wonderbaarlijk voorwerp
+  armor (light, medium, or heavy): pantser (licht, middelzwaar of zwaar)
+  armor (medium or heavy, but not hide): pantser (middelzwaar of zwaar, maar niet huidenpantser)
+  armor (chain shirt): pantser (maliënhemd)
+  armor (plate): pantser (plaatpantser)
+  armor (scale mail): pantser (schubbenpantser)
+  armor (shield): pantser (schild)
+  armor (studded leather): pantser (beslagen leer)
+  weapon (any): wapen (elk)
+  weapon (any ammunition): wapen (elke munitie)
+  weapon (any axe): wapen (elke bijl)
+  weapon (any axe or sword): wapen (elke bijl of elk zwaard)
+  weapon (any sword): wapen (elk zwaard)
+  weapon (any sword that deals slashing damage): wapen (elk zwaard dat snijdende schade toebrengt)
+  weapon (arrow): wapen (pijl)
+  weapon (dagger): wapen (dolk)
+  weapon (javelin): wapen (werpspies)
+  weapon (longbow): wapen (lange boog)
+  weapon (longsword): wapen (langzwaard)
+  weapon (mace): wapen (knots)
+  weapon (maul): wapen (moker)
+  weapon (scimitar): wapen (kromzwaard)
+  weapon (trident): wapen (drietand)
+  weapon (warhammer): wapen (oorlogshamer)
+  common: gewoon
+  uncommon: ongewoon
+  rare: zeldzaam
+  very rare: zeer zeldzaam
+  legendary: legendarisch
+  artifact: artefact
+  varies: wisselend
+  by figurine: afhankelijk van het beeldje
+  very rare or legendary: zeer zeldzaam of legendarisch
+  uncommon (+1), rare (+2), or very rare (+3): ongewoon (+1), zeldzaam (+2) of zeer zeldzaam (+3)
+  rare (+1), very rare (+2), or legendary (+3): zeldzaam (+1), zeer zeldzaam (+2) of legendarisch (+3)
+  rare (silver or brass), very rare (bronze), or legendary (iron): zeldzaam (zilver of messing), zeer zeldzaam (brons) of legendarisch (ijzer)
+  by a spellcaster: door een spreukwerper
+  by a druid: door een druïde
+  by a dwarf: door een dwerg
+  by a paladin: door een paladijn
+  by a bard, cleric, or druid: door een bard, cleric of druïde
+  by a cleric, druid, or paladin: door een cleric, druïde of paladijn
+  by a cleric, druid, or warlock: door een cleric, druïde of warlock
+  by a sorcerer, warlock, or wizard: door een tovenaar, warlock of magiër
+  by a druid, sorcerer, warlock, or wizard: door een druïde, tovenaar, warlock of magiër
+  by a bard, cleric, druid, sorcerer, warlock, or wizard: door een bard, cleric, druïde, tovenaar, warlock of magiër
+  by a creature of good alignment: door een wezen met een goede gezindheid
+  by a creature of evil alignment: door een wezen met een slechte gezindheid
+  outdoors at night: buiten 's nachts
+  finesse: finesse
+  heavy: zwaar
+  light: licht
+  loading: laden
+  range: bereik
+  reach: reikwijdte
+  special: speciaal
+  thrown: werpwapen
+  two-handed: tweehandig
+  versatile: veelzijdig
+  spell: spreuk
+  abjuration: abjuratie
+  conjuration: conjuratie
+  divination: divinatie
+  enchantment: betovering
+  evocation: evocatie
+  illusion: illusie
+  necromancy: necromantie
+  transmutation: transmutatie
+  1 action or 8 hours: 1 actie of 8 uur
+  1 round: 1 ronde
+  1 minute: 1 minuut
+  10 minutes: 10 minuten
+  1 hour: 1 uur
+  8 hours: 8 uur
+  12 hours: 12 uur
+  24 hours: 24 uur
+  1 day: 1 dag
+  7 days: 7 dagen
+  10 days: 10 dagen
+  30 days: 30 dagen
+  Instantaneous: Onmiddellijk
+  Until dispelled: Tot het wordt verbannen
+  Until dispelled or triggered: Tot het wordt verbannen of geactiveerd
+  Up to 1 minute: Tot 1 minuut
+  Up to 1 hour: Tot 1 uur
+  Up to 8 hours: Tot 8 uur
+  Concentration, up to 1 round: Concentratie, tot 1 ronde
+  Concentration, up to 1 minute: Concentratie, tot 1 minuut
+  Concentration, up to one minute: Concentratie, tot 1 minuut
+  Concentration, up to 10 minutes: Concentratie, tot 10 minuten
+  Concentration up to 10 minutes: Concentratie, tot 10 minuten
+  Concentration, up to 1 hour: Concentratie, tot 1 uur
+  Concentration, up to 2 hours: Concentratie, tot 2 uur
+  Concentration, up to 8 hours: Concentratie, tot 8 uur
+  Concentration, up to 24 hours: Concentratie, tot 24 uur
+  Concentration, up to 1 day: Concentratie, tot 1 dag
+  Self: Zelf
+  Sight: Zicht
+  Touch: Aanraking
+  Unlimited: Onbeperkt
+  background: achtergrond
+  class: klasse
+  subclass: subklasse
+  spell list: spreuklijst
+  feat: talent
+  race: ras
+  full: volledig
+  half: half
+  all: alle
+  telepathy: telepathie
+  Blink Dog: Flikkerhond
+  Giant Eagle: Reuzenarend
+  Giant Elk: Reuzenelk
+  Giant Owl: Reuzenuil
+  Gnoll: Gnoll
+  Otyugh: Otyugh
+  Sahuagin: Sahuagin
+  Sphinx: Sfinx
+  Winter Wolf: Winterwolf
+  Worg: Worg
+  any one language: een willekeurige taal
+  any one language (usually Common): een willekeurige taal (meestal Algemeen)
+  any two languages: twee willekeurige talen
+  any four languages: vier willekeurige talen
+  any six languages: zes willekeurige talen
+  any languages it knew in life: alle talen die het in leven kende
+  the languages it knew in life: de talen die het in leven kende
+  one language known by its creator: een taal die zijn maker kent
+  Common plus up to five other languages: Algemeen plus maximaal vijf andere talen
+  Druidic plus any two languages: Druïdisch plus twee willekeurige talen
+  Thieves’ cant plus any two languages: Dieventaal plus twee willekeurige talen
+  Common (can’t speak in bear form): Algemeen (kan niet spreken in berenvorm)
+  Common (can’t speak in boar form): Algemeen (kan niet spreken in everzwijnvorm)
+  Common (can’t speak in rat form): Algemeen (kan niet spreken in rattenvorm)
+  Common (can’t speak in tiger form): Algemeen (kan niet spreken in tijgervorm)
+  Common (can’t speak in wolf form): Algemeen (kan niet spreken in wolfsvorm)
+  understands Abyssal but can’t speak: verstaat Abyssaal maar kan niet spreken
+  understands Abyssal, Celestial, Infernal, and Primordial but can’t speak: verstaat Abyssaal, Celestiaal, Infernaal en Oertaal maar kan niet spreken
+  understands Abyssal, Common, and Infernal but can’t speak: verstaat Abyssaal, Algemeen en Infernaal maar kan niet spreken
+  understands all languages it knew in life but can’t speak: verstaat alle talen die het in leven kende maar kan niet spreken
+  understands Celestial, Common, Elvish, and Sylvan but can’t speak: verstaat Celestiaal, Algemeen, Elfs en Sylvaans maar kan niet spreken
+  understands commands given in any language but can’t speak: verstaat bevelen in elke taal maar kan niet spreken
+  understands Common and Auran but can’t speak them: verstaat Algemeen en Auran maar kan ze niet spreken
+  understands Common and Draconic but can’t speak: verstaat Algemeen en Draconisch maar kan niet spreken
+  understands Common and Giant but can’t speak: verstaat Algemeen en Reuzentaal maar kan niet spreken
+  understands Common but can’t speak: verstaat Algemeen maar kan niet spreken
+  understands Common but doesn’t speak it: verstaat Algemeen maar spreekt het niet
+  understands Common, Elvish, and Sylvan but can’t speak them: verstaat Algemeen, Elfs en Sylvaans maar kan ze niet spreken
+  understands Deep Speech but can’t speak: verstaat Diepspraak maar kan niet spreken
+  understands Draconic but can’t speak: verstaat Draconisch maar kan niet spreken
+  understands Infernal but can’t speak: verstaat Infernaal maar kan niet spreken
+  understands Infernal but can’t speak it: verstaat Infernaal maar kan het niet spreken
+  understands Sylvan but can’t speak it: verstaat Sylvaans maar kan het niet spreken
+  understands the languages it knew in life but can’t speak: verstaat de talen die het in leven kende maar kan niet spreken
+  understands the languages of its creator but can’t speak: verstaat de talen van zijn maker maar kan niet spreken
+  works only with creatures that understand Abyssal: werkt alleen met wezens die Abyssaal verstaan
+  hover: zweven
+  blind beyond this radius: blind buiten dit bereik
+  rat form only: alleen in rattenvorm
+  humanoid (merfolk): humanoïde (meermens)
+  15 with mage armor: 15 met magisch pantser
+  16 with barkskin: 16 met schorshuid
+  natural armor, 11 while prone: natuurlijk pantser, 11 wanneer liggend
+  armor scraps: pantserresten
+  barding scraps: resten van paardenpantser
+  patchwork armor: samengeraapt pantser
+  in humanoid form, 11 (natural armor) in bear and hybrid form: in humanoïde vorm, 11 (natuurlijk pantser) in beren- en hybride vorm
+  in humanoid form, 11 (natural armor) in boar or hybrid form: in humanoïde vorm, 11 (natuurlijk pantser) in everzwijn- of hybride vorm
+  in humanoid form, 12 (natural armor) in wolf or hybrid form: in humanoïde vorm, 12 (natuurlijk pantser) in wolfs- of hybride vorm
+  bludgeoning, piercing, and slashing from nonmagical attacks not made with silvered weapons: stompend, stekend en snijdend van niet-magische aanvallen die niet met verzilverde wapens zijn gedaan
+  bludgeoning, piercing, and slashing from nonmagical attacks that aren’t silvered: stompend, stekend en snijdend van niet-magische aanvallen die niet verzilverd zijn
+  bludgeoning, piercing, and slashing from nonmagical attacks that aren’t adamantine: stompend, stekend en snijdend van niet-magische aanvallen die niet van adamantium zijn
+  piercing and slashing from nonmagical attacks that aren’t adamantine: stekend en snijdend van niet-magische aanvallen die niet van adamantium zijn
+  nonmagical bludgeoning, piercing, and slashing (from stoneskin): niet-magisch stompend, stekend en snijdend (van steenhuid)
+  piercing from magic weapons wielded by good creatures: stekend van magische wapens gehanteerd door goede wezens
+  damage from ranged weapon attacks: schade van aanvallen met afstandswapens
+  damage from spells: schade van spreuken
+  nonmagical damage: niet-magische schade
+  1 action: 1 actie
+  1 bonus action: 1 bonusactie
+  1 reaction, which you take when you are hit by an attack or targeted by the magic missile spell: 1 reactie, die je uitvoert wanneer je door een aanval wordt geraakt of het doelwit bent van de spreuk magische pijl
+  1 reaction, which you take when you see a creature within {length} of you casting a spell: 1 reactie, die je uitvoert wanneer je een wezen binnen {length} van je ziet die een spreuk werpt
+  1 reaction, which you take when you or a creature within {length} of you falls: 1 reactie, die je uitvoert wanneer jij of een wezen binnen {length} van je valt
+  1 reaction, which you take in response to being damaged by a creature within {length} of you that you can see: 1 reactie, die je uitvoert als reactie op schade van een wezen binnen {length} van je dat je kunt zien
+  Self ({length} cone): Zelf (kegel van {length})
+  Self ({length} cube): Zelf (kubus van {length})
+  Self ({length} line): Zelf (lijn van {length})
+  Self ({length} radius): Zelf (straal van {length})
+  Self ({length} radius hemisphere): Zelf (halve bol met straal van {length})
+  Self ({length} radius sphere): Zelf (bol met straal van {length})
+  feet: voet
+  mile: mijl
+  miles: mijl
+  "{length} in boar form": "{length} in everzwijnvorm"
+  "{length} in tiger form": "{length} in tijgervorm"
+  "{length} in wolf form": "{length} in wolfsvorm"
+  "{length}, climb {length} in bear or hybrid form": "{length}, klimmen {length} in berenvorm of hybride vorm"
+  "{length} or {length} while deafened": "{length} of {length} terwijl doof"
 names:
   str: Kracht
   str-mod: Kracht

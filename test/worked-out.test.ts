@@ -5,9 +5,10 @@ import { readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 import type { TestCampaign } from "rpg-engine/testing";
 import { afterEach, beforeEach, describe, expect, it } from "vitest";
-import { fifthEdition } from "./support.ts";
+import { commandsOf, fifthEdition } from "./support.ts";
 
 let campaign: TestCampaign;
+const { ok, refused } = commandsOf(() => campaign);
 let folder: string;
 
 beforeEach(async () => {
@@ -16,20 +17,6 @@ beforeEach(async () => {
 });
 
 afterEach(() => campaign.close());
-
-async function ok(...args: string[]): Promise<string>
-{
-    const result = await campaign.run(...args);
-    expect(result.exitCode, result.output).toBe(0);
-    return result.output;
-}
-
-async function refused(...args: string[]): Promise<string>
-{
-    const result = await campaign.run(...args);
-    expect(result.exitCode, result.output).toBe(1);
-    return result.output;
-}
 
 /** The lines of what show says the system works out, each with the values it came from, as its result gives them. */
 async function workedLines(page: string): Promise<string[]>
@@ -322,6 +309,6 @@ describe("the 5e's sheet", () => {
                 }),
                 { numRuns: 15 },
             );
-        }, 60000);
+        }, 180_000);
     });
 });

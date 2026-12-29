@@ -1003,6 +1003,230 @@ words:
   Oozes: Çamurlar
   Plants: Bitkiler
   Undead: Ölümsüzler
+  adventuring gear: macera ekipmanı
+  ammunition: mühimmat
+  arcane focus: arkan odak
+  druidic focus: druid odağı
+  holy symbol: kutsal sembol
+  equipment pack: ekipman paketi
+  artisan's tools: zanaatkâr aletleri
+  gaming set: oyun seti
+  musical instrument: müzik aleti
+  tool: alet
+  saddle: eyer
+  tack and harness: koşum takımı
+  drawn vehicle: çekilen araç
+  waterborne vehicle: su aracı
+  shield: kalkan
+  simple melee weapon: basit yakın dövüş silahı
+  simple ranged weapon: basit menzilli silah
+  martial melee weapon: yakın dövüş savaş silahı
+  martial ranged weapon: menzilli savaş silahı
+  unarmed strike: silahsız vuruş
+  potion: iksir
+  ring: yüzük
+  rod: çubuk
+  scroll: parşömen
+  staff: asa
+  wand: değnek
+  wondrous item: harika eşya
+  armor (light, medium, or heavy): zırh (hafif, orta veya ağır)
+  armor (medium or heavy, but not hide): zırh (orta veya ağır, ancak post değil)
+  armor (chain shirt): zırh (zincir gömlek)
+  armor (plate): zırh (plaka zırh)
+  armor (scale mail): zırh (pullu zırh)
+  armor (shield): zırh (kalkan)
+  armor (studded leather): zırh (çivili deri)
+  weapon (any): silah (herhangi biri)
+  weapon (any ammunition): silah (herhangi bir mühimmat)
+  weapon (any axe): silah (herhangi bir balta)
+  weapon (any axe or sword): silah (herhangi bir balta veya kılıç)
+  weapon (any sword): silah (herhangi bir kılıç)
+  weapon (any sword that deals slashing damage): silah (kesici hasar veren herhangi bir kılıç)
+  weapon (arrow): silah (ok)
+  weapon (dagger): silah (hançer)
+  weapon (javelin): silah (cirit)
+  weapon (longbow): silah (uzun yay)
+  weapon (longsword): silah (uzun kılıç)
+  weapon (mace): silah (gürz)
+  weapon (maul): silah (balyoz)
+  weapon (scimitar): silah (pala)
+  weapon (trident): silah (üç dişli mızrak)
+  weapon (warhammer): silah (savaş çekici)
+  common: yaygın
+  uncommon: az rastlanan
+  rare: nadir
+  very rare: çok nadir
+  legendary: efsanevi
+  artifact: artefakt
+  varies: değişir
+  by figurine: figürüne göre
+  very rare or legendary: çok nadir veya efsanevi
+  uncommon (+1), rare (+2), or very rare (+3): az rastlanan (+1), nadir (+2) veya çok nadir (+3)
+  rare (+1), very rare (+2), or legendary (+3): nadir (+1), çok nadir (+2) veya efsanevi (+3)
+  rare (silver or brass), very rare (bronze), or legendary (iron): nadir (gümüş veya pirinç), çok nadir (bronz) veya efsanevi (demir)
+  by a spellcaster: bir büyü yapıcı tarafından
+  by a druid: bir druid tarafından
+  by a dwarf: bir cüce tarafından
+  by a paladin: bir paladin tarafından
+  by a bard, cleric, or druid: bir ozan, rahip veya druid tarafından
+  by a cleric, druid, or paladin: bir rahip, druid veya paladin tarafından
+  by a cleric, druid, or warlock: bir rahip, druid veya warlock tarafından
+  by a sorcerer, warlock, or wizard: bir büyücü, warlock veya sihirbaz tarafından
+  by a druid, sorcerer, warlock, or wizard: bir druid, büyücü, warlock veya sihirbaz tarafından
+  by a bard, cleric, druid, sorcerer, warlock, or wizard: bir ozan, rahip, druid, büyücü, warlock veya sihirbaz tarafından
+  by a creature of good alignment: iyi hizalanmaya sahip bir yaratık tarafından
+  by a creature of evil alignment: kötü hizalanmaya sahip bir yaratık tarafından
+  outdoors at night: geceleyin açık havada
+  finesse: incelik
+  heavy: ağır
+  light: hafif
+  loading: doldurma
+  range: menzil
+  reach: erim
+  special: özel
+  thrown: fırlatma
+  two-handed: iki elli
+  versatile: çok yönlü
+  spell: büyü
+  abjuration: abjürasyon
+  conjuration: konjürasyon
+  divination: kehanet
+  enchantment: efsunlama
+  evocation: evokasyon
+  illusion: illüzyon
+  necromancy: nekromansi
+  transmutation: dönüşüm
+  1 action or 8 hours: 1 eylem veya 8 saat
+  1 round: 1 tur
+  1 minute: 1 dakika
+  10 minutes: 10 dakika
+  1 hour: 1 saat
+  8 hours: 8 saat
+  12 hours: 12 saat
+  24 hours: 24 saat
+  1 day: 1 gün
+  7 days: 7 gün
+  10 days: 10 gün
+  30 days: 30 gün
+  Instantaneous: Anlık
+  Until dispelled: Dağıtılana kadar
+  Until dispelled or triggered: Dağıtılana veya tetiklenene kadar
+  Up to 1 minute: En fazla 1 dakika
+  Up to 1 hour: En fazla 1 saat
+  Up to 8 hours: En fazla 8 saat
+  Concentration, up to 1 round: Konsantrasyon, en fazla 1 tur
+  Concentration, up to 1 minute: Konsantrasyon, en fazla 1 dakika
+  Concentration, up to one minute: Konsantrasyon, en fazla 1 dakika
+  Concentration, up to 10 minutes: Konsantrasyon, en fazla 10 dakika
+  Concentration up to 10 minutes: Konsantrasyon, en fazla 10 dakika
+  Concentration, up to 1 hour: Konsantrasyon, en fazla 1 saat
+  Concentration, up to 2 hours: Konsantrasyon, en fazla 2 saat
+  Concentration, up to 8 hours: Konsantrasyon, en fazla 8 saat
+  Concentration, up to 24 hours: Konsantrasyon, en fazla 24 saat
+  Concentration, up to 1 day: Konsantrasyon, en fazla 1 gün
+  Self: Kendisi
+  Sight: Görüş
+  Touch: Dokunma
+  Unlimited: Sınırsız
+  background: geçmiş
+  class: sınıf
+  subclass: alt sınıf
+  spell list: büyü listesi
+  feat: meziyet
+  race: ırk
+  full: tam
+  half: yarım
+  all: tümü
+  telepathy: telepati
+  Blink Dog: Işınlanan Köpek
+  Giant Eagle: Dev Kartal
+  Giant Elk: Dev Geyik
+  Giant Owl: Dev Baykuş
+  Gnoll: Gnoll
+  Otyugh: Otyugh
+  Sahuagin: Sahuagin
+  Sphinx: Sfenks
+  Winter Wolf: Kış Kurdu
+  Worg: Worg
+  any one language: herhangi bir dil
+  any one language (usually Common): herhangi bir dil (genellikle Ortak)
+  any two languages: herhangi iki dil
+  any four languages: herhangi dört dil
+  any six languages: herhangi altı dil
+  any languages it knew in life: yaşarken bildiği tüm diller
+  the languages it knew in life: yaşarken bildiği diller
+  one language known by its creator: yaratıcısının bildiği bir dil
+  Common plus up to five other languages: Ortak artı en fazla beş başka dil
+  Druidic plus any two languages: Druidce artı herhangi iki dil
+  Thieves’ cant plus any two languages: Hırsız Dili artı herhangi iki dil
+  Common (can’t speak in bear form): Ortak (ayı biçimindeyken konuşamaz)
+  Common (can’t speak in boar form): Ortak (yaban domuzu biçimindeyken konuşamaz)
+  Common (can’t speak in rat form): Ortak (sıçan biçimindeyken konuşamaz)
+  Common (can’t speak in tiger form): Ortak (kaplan biçimindeyken konuşamaz)
+  Common (can’t speak in wolf form): Ortak (kurt biçimindeyken konuşamaz)
+  understands Abyssal but can’t speak: Abisal'i anlar ama konuşamaz
+  understands Abyssal, Celestial, Infernal, and Primordial but can’t speak: Abisal, Göksel, Cehennemce ve İlkel'i anlar ama konuşamaz
+  understands Abyssal, Common, and Infernal but can’t speak: Abisal, Ortak ve Cehennemce'yi anlar ama konuşamaz
+  understands all languages it knew in life but can’t speak: yaşarken bildiği tüm dilleri anlar ama konuşamaz
+  understands Celestial, Common, Elvish, and Sylvan but can’t speak: Göksel, Ortak, Elfçe ve Orman Dili'ni anlar ama konuşamaz
+  understands commands given in any language but can’t speak: herhangi bir dilde verilen komutları anlar ama konuşamaz
+  understands Common and Auran but can’t speak them: Ortak ve Auran'ı anlar ama konuşamaz
+  understands Common and Draconic but can’t speak: Ortak ve Ejderce'yi anlar ama konuşamaz
+  understands Common and Giant but can’t speak: Ortak ve Devce'yi anlar ama konuşamaz
+  understands Common but can’t speak: Ortak'ı anlar ama konuşamaz
+  understands Common but doesn’t speak it: Ortak'ı anlar ama konuşmaz
+  understands Common, Elvish, and Sylvan but can’t speak them: Ortak, Elfçe ve Orman Dili'ni anlar ama konuşamaz
+  understands Deep Speech but can’t speak: Derin Konuşma'yı anlar ama konuşamaz
+  understands Draconic but can’t speak: Ejderce'yi anlar ama konuşamaz
+  understands Infernal but can’t speak: Cehennemce'yi anlar ama konuşamaz
+  understands Infernal but can’t speak it: Cehennemce'yi anlar ama konuşamaz
+  understands Sylvan but can’t speak it: Orman Dili'ni anlar ama konuşamaz
+  understands the languages it knew in life but can’t speak: yaşarken bildiği dilleri anlar ama konuşamaz
+  understands the languages of its creator but can’t speak: yaratıcısının dillerini anlar ama konuşamaz
+  works only with creatures that understand Abyssal: yalnızca Abisal'i anlayan yaratıklarla işler
+  hover: havada asılı durma
+  blind beyond this radius: bu yarıçapın ötesinde kör
+  rat form only: yalnızca sıçan biçiminde
+  humanoid (merfolk): insansı (denizkızı halkı)
+  15 with mage armor: büyücü zırhı ile 15
+  16 with barkskin: ağaç kabuğu derisi ile 16
+  natural armor, 11 while prone: doğal zırh, yüzüstüyken 11
+  armor scraps: zırh parçaları
+  barding scraps: at zırhı parçaları
+  patchwork armor: yama işi zırh
+  in humanoid form, 11 (natural armor) in bear and hybrid form: insansı biçimde; ayı ve melez biçimde 11 (doğal zırh)
+  in humanoid form, 11 (natural armor) in boar or hybrid form: insansı biçimde; yaban domuzu veya melez biçimde 11 (doğal zırh)
+  in humanoid form, 12 (natural armor) in wolf or hybrid form: insansı biçimde; kurt veya melez biçimde 12 (doğal zırh)
+  bludgeoning, piercing, and slashing from nonmagical attacks not made with silvered weapons: gümüş kaplı olmayan silahlarla yapılan büyülü olmayan saldırılardan gelen ezici, delici ve kesici
+  bludgeoning, piercing, and slashing from nonmagical attacks that aren’t silvered: gümüş kaplı olmayan büyülü olmayan saldırılardan gelen ezici, delici ve kesici
+  bludgeoning, piercing, and slashing from nonmagical attacks that aren’t adamantine: adamantin olmayan büyülü olmayan saldırılardan gelen ezici, delici ve kesici
+  piercing and slashing from nonmagical attacks that aren’t adamantine: adamantin olmayan büyülü olmayan saldırılardan gelen delici ve kesici
+  nonmagical bludgeoning, piercing, and slashing (from stoneskin): büyülü olmayan ezici, delici ve kesici (taş deri büyüsünden)
+  piercing from magic weapons wielded by good creatures: iyi yaratıkların kullandığı büyülü silahlardan gelen delici
+  damage from ranged weapon attacks: menzilli silah saldırılarından gelen hasar
+  damage from spells: büyülerden gelen hasar
+  nonmagical damage: büyülü olmayan hasar
+  1 action: 1 eylem
+  1 bonus action: 1 bonus eylem
+  1 reaction, which you take when you are hit by an attack or targeted by the magic missile spell: 1 tepki; bir saldırıyla vurulduğunda veya büyülü ok büyüsünün hedefi olduğunda kullanırsın
+  1 reaction, which you take when you see a creature within {length} of you casting a spell: 1 tepki; {length} mesafe içinde bir yaratığın büyü yaptığını gördüğünde kullanırsın
+  1 reaction, which you take when you or a creature within {length} of you falls: 1 tepki; sen veya {length} mesafe içindeki bir yaratık düştüğünde kullanırsın
+  1 reaction, which you take in response to being damaged by a creature within {length} of you that you can see: 1 tepki; {length} mesafe içinde görebildiğin bir yaratık sana hasar verdiğinde kullanırsın
+  Self ({length} cone): Kendisi ({length} koni)
+  Self ({length} cube): Kendisi ({length} küp)
+  Self ({length} line): Kendisi ({length} çizgi)
+  Self ({length} radius): Kendisi ({length} yarıçap)
+  Self ({length} radius hemisphere): Kendisi ({length} yarıçaplı yarım küre)
+  Self ({length} radius sphere): Kendisi ({length} yarıçaplı küre)
+  feet: fit
+  mile: mil
+  miles: mil
+  "{length} in boar form": yaban domuzu biçiminde {length}
+  "{length} in tiger form": kaplan biçiminde {length}
+  "{length} in wolf form": kurt biçiminde {length}
+  "{length}, climb {length} in bear or hybrid form": "{length}; ayı veya melez biçimde tırmanma {length}"
+  "{length} or {length} while deafened": "{length} veya sağırken {length}"
 names:
   str: Güç
   str-mod: Güç

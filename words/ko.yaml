@@ -1003,6 +1003,230 @@ words:
   Oozes: 점액
   Plants: 식물
   Undead: 언데드
+  adventuring gear: 모험 장비
+  ammunition: 탄환
+  arcane focus: 비전 집중구
+  druidic focus: 드루이드 집중구
+  holy symbol: 성표
+  equipment pack: 장비 꾸러미
+  artisan's tools: 장인 도구
+  gaming set: 게임 세트
+  musical instrument: 악기
+  tool: 도구
+  saddle: 안장
+  tack and harness: 마구
+  drawn vehicle: 견인 탈것
+  waterborne vehicle: 수상 탈것
+  shield: 방패
+  simple melee weapon: 단순 근접 무기
+  simple ranged weapon: 단순 원거리 무기
+  martial melee weapon: 군용 근접 무기
+  martial ranged weapon: 군용 원거리 무기
+  unarmed strike: 맨손 타격
+  potion: 물약
+  ring: 반지
+  rod: 막대
+  scroll: 두루마리
+  staff: 지팡이
+  wand: 완드
+  wondrous item: 경이로운 물건
+  armor (light, medium, or heavy): 방어구 (경장, 중간 또는 중장)
+  armor (medium or heavy, but not hide): 방어구 (중간 또는 중장, 모피 갑옷 제외)
+  armor (chain shirt): 방어구 (사슬 셔츠)
+  armor (plate): 방어구 (판금 갑옷)
+  armor (scale mail): 방어구 (비늘 갑옷)
+  armor (shield): 방어구 (방패)
+  armor (studded leather): 방어구 (징박은 가죽 갑옷)
+  weapon (any): 무기 (임의)
+  weapon (any ammunition): 무기 (임의의 탄환)
+  weapon (any axe): 무기 (임의의 도끼)
+  weapon (any axe or sword): 무기 (임의의 도끼 또는 검)
+  weapon (any sword): 무기 (임의의 검)
+  weapon (any sword that deals slashing damage): 무기 (참격 피해를 주는 임의의 검)
+  weapon (arrow): 무기 (화살)
+  weapon (dagger): 무기 (단검)
+  weapon (javelin): 무기 (투창)
+  weapon (longbow): 무기 (롱보우)
+  weapon (longsword): 무기 (롱소드)
+  weapon (mace): 무기 (메이스)
+  weapon (maul): 무기 (마울)
+  weapon (scimitar): 무기 (시미터)
+  weapon (trident): 무기 (트라이던트)
+  weapon (warhammer): 무기 (전쟁 망치)
+  common: 일반
+  uncommon: 비범
+  rare: 희귀
+  very rare: 매우 희귀
+  legendary: 전설
+  artifact: 유물
+  varies: 다양함
+  by figurine: 조각상에 따라 다름
+  very rare or legendary: 매우 희귀 또는 전설
+  uncommon (+1), rare (+2), or very rare (+3): 비범 (+1), 희귀 (+2) 또는 매우 희귀 (+3)
+  rare (+1), very rare (+2), or legendary (+3): 희귀 (+1), 매우 희귀 (+2) 또는 전설 (+3)
+  rare (silver or brass), very rare (bronze), or legendary (iron): 희귀 (은 또는 황동), 매우 희귀 (청동) 또는 전설 (철)
+  by a spellcaster: 주문 시전자
+  by a druid: 드루이드
+  by a dwarf: 드워프
+  by a paladin: 팔라딘
+  by a bard, cleric, or druid: 바드, 클레릭 또는 드루이드
+  by a cleric, druid, or paladin: 클레릭, 드루이드 또는 팔라딘
+  by a cleric, druid, or warlock: 클레릭, 드루이드 또는 워락
+  by a sorcerer, warlock, or wizard: 소서러, 워락 또는 위저드
+  by a druid, sorcerer, warlock, or wizard: 드루이드, 소서러, 워락 또는 위저드
+  by a bard, cleric, druid, sorcerer, warlock, or wizard: 바드, 클레릭, 드루이드, 소서러, 워락 또는 위저드
+  by a creature of good alignment: 선 성향 생물
+  by a creature of evil alignment: 악 성향 생물
+  outdoors at night: 야간 야외
+  finesse: 기교
+  heavy: 중량
+  light: 경량
+  loading: 장전
+  range: 사거리
+  reach: 리치
+  special: 특수
+  thrown: 투척
+  two-handed: 양손
+  versatile: 다용도
+  spell: 주문
+  abjuration: 방호
+  conjuration: 소환
+  divination: 예지
+  enchantment: 환혹
+  evocation: 방출
+  illusion: 환영
+  necromancy: 사령술
+  transmutation: 변환
+  1 action or 8 hours: 1행동 또는 8시간
+  1 round: 1라운드
+  1 minute: 1분
+  10 minutes: 10분
+  1 hour: 1시간
+  8 hours: 8시간
+  12 hours: 12시간
+  24 hours: 24시간
+  1 day: 1일
+  7 days: 7일
+  10 days: 10일
+  30 days: 30일
+  Instantaneous: 즉시
+  Until dispelled: 해제될 때까지
+  Until dispelled or triggered: 해제되거나 발동될 때까지
+  Up to 1 minute: 최대 1분
+  Up to 1 hour: 최대 1시간
+  Up to 8 hours: 최대 8시간
+  Concentration, up to 1 round: 집중, 최대 1라운드
+  Concentration, up to 1 minute: 집중, 최대 1분
+  Concentration, up to one minute: 집중, 최대 1분
+  Concentration, up to 10 minutes: 집중, 최대 10분
+  Concentration up to 10 minutes: 집중, 최대 10분
+  Concentration, up to 1 hour: 집중, 최대 1시간
+  Concentration, up to 2 hours: 집중, 최대 2시간
+  Concentration, up to 8 hours: 집중, 최대 8시간
+  Concentration, up to 24 hours: 집중, 최대 24시간
+  Concentration, up to 1 day: 집중, 최대 1일
+  Self: 자신
+  Sight: 시야
+  Touch: 접촉
+  Unlimited: 무제한
+  background: 배경
+  class: 클래스
+  subclass: 서브클래스
+  spell list: 주문 목록
+  feat: 재주
+  race: 종족
+  full: 전체
+  half: 절반
+  all: 모두
+  telepathy: 텔레파시
+  Blink Dog: 블링크 도그
+  Giant Eagle: 거대 독수리
+  Giant Elk: 거대 엘크
+  Giant Owl: 거대 올빼미
+  Gnoll: 놀
+  Otyugh: 오티우
+  Sahuagin: 사후아긴
+  Sphinx: 스핑크스
+  Winter Wolf: 겨울 늑대
+  Worg: 워그
+  any one language: 임의의 언어 하나
+  any one language (usually Common): 임의의 언어 하나 (보통 공용어)
+  any two languages: 임의의 언어 둘
+  any four languages: 임의의 언어 넷
+  any six languages: 임의의 언어 여섯
+  any languages it knew in life: 생전에 알던 모든 언어
+  the languages it knew in life: 생전에 알던 언어
+  one language known by its creator: 창조자가 아는 언어 하나
+  Common plus up to five other languages: 공용어와 최대 다섯 개의 다른 언어
+  Druidic plus any two languages: 드루이드어와 임의의 언어 둘
+  Thieves’ cant plus any two languages: 도둑 은어와 임의의 언어 둘
+  Common (can’t speak in bear form): 공용어 (곰 형태에서는 말할 수 없음)
+  Common (can’t speak in boar form): 공용어 (멧돼지 형태에서는 말할 수 없음)
+  Common (can’t speak in rat form): 공용어 (쥐 형태에서는 말할 수 없음)
+  Common (can’t speak in tiger form): 공용어 (호랑이 형태에서는 말할 수 없음)
+  Common (can’t speak in wolf form): 공용어 (늑대 형태에서는 말할 수 없음)
+  understands Abyssal but can’t speak: 심연어를 이해하지만 말할 수 없음
+  understands Abyssal, Celestial, Infernal, and Primordial but can’t speak: 심연어, 천상어, 지옥어, 원시어를 이해하지만 말할 수 없음
+  understands Abyssal, Common, and Infernal but can’t speak: 심연어, 공용어, 지옥어를 이해하지만 말할 수 없음
+  understands all languages it knew in life but can’t speak: 생전에 알던 모든 언어를 이해하지만 말할 수 없음
+  understands Celestial, Common, Elvish, and Sylvan but can’t speak: 천상어, 공용어, 엘프어, 요정어를 이해하지만 말할 수 없음
+  understands commands given in any language but can’t speak: 어떤 언어로 내린 명령이든 이해하지만 말할 수 없음
+  understands Common and Auran but can’t speak them: 공용어와 아우란어를 이해하지만 말할 수 없음
+  understands Common and Draconic but can’t speak: 공용어와 용언어를 이해하지만 말할 수 없음
+  understands Common and Giant but can’t speak: 공용어와 거인어를 이해하지만 말할 수 없음
+  understands Common but can’t speak: 공용어를 이해하지만 말할 수 없음
+  understands Common but doesn’t speak it: 공용어를 이해하지만 말하지 않음
+  understands Common, Elvish, and Sylvan but can’t speak them: 공용어, 엘프어, 요정어를 이해하지만 말할 수 없음
+  understands Deep Speech but can’t speak: 심층어를 이해하지만 말할 수 없음
+  understands Draconic but can’t speak: 용언어를 이해하지만 말할 수 없음
+  understands Infernal but can’t speak: 지옥어를 이해하지만 말할 수 없음
+  understands Infernal but can’t speak it: 지옥어를 이해하지만 말할 수 없음
+  understands Sylvan but can’t speak it: 요정어를 이해하지만 말할 수 없음
+  understands the languages it knew in life but can’t speak: 생전에 알던 언어를 이해하지만 말할 수 없음
+  understands the languages of its creator but can’t speak: 창조자의 언어를 이해하지만 말할 수 없음
+  works only with creatures that understand Abyssal: 심연어를 이해하는 생물에게만 작동함
+  hover: 부양
+  blind beyond this radius: 이 반경 밖은 보이지 않음
+  rat form only: 쥐 형태에서만
+  humanoid (merfolk): 인간형 (머폴크)
+  15 with mage armor: 마법사 갑옷 적용 시 15
+  16 with barkskin: 나무껍질 적용 시 16
+  natural armor, 11 while prone: 천연 방어구, 넘어짐 상태에서 11
+  armor scraps: 방어구 조각
+  barding scraps: 말 갑옷 조각
+  patchwork armor: 누더기 갑옷
+  in humanoid form, 11 (natural armor) in bear and hybrid form: 인간형 형태일 때, 곰 및 혼합 형태일 때 11 (천연 방어구)
+  in humanoid form, 11 (natural armor) in boar or hybrid form: 인간형 형태일 때, 멧돼지 또는 혼합 형태일 때 11 (천연 방어구)
+  in humanoid form, 12 (natural armor) in wolf or hybrid form: 인간형 형태일 때, 늑대 또는 혼합 형태일 때 12 (천연 방어구)
+  bludgeoning, piercing, and slashing from nonmagical attacks not made with silvered weapons: 은 도금 무기가 아닌 비마법 공격에 의한 타격, 관통, 참격
+  bludgeoning, piercing, and slashing from nonmagical attacks that aren’t silvered: 은 도금이 아닌 비마법 공격에 의한 타격, 관통, 참격
+  bludgeoning, piercing, and slashing from nonmagical attacks that aren’t adamantine: 아다만티움이 아닌 비마법 공격에 의한 타격, 관통, 참격
+  piercing and slashing from nonmagical attacks that aren’t adamantine: 아다만티움이 아닌 비마법 공격에 의한 관통, 참격
+  nonmagical bludgeoning, piercing, and slashing (from stoneskin): 비마법 타격, 관통, 참격 (돌 피부로 인한)
+  piercing from magic weapons wielded by good creatures: 선한 생물이 휘두르는 마법 무기에 의한 관통
+  damage from ranged weapon attacks: 원거리 무기 공격에 의한 피해
+  damage from spells: 주문에 의한 피해
+  nonmagical damage: 비마법 피해
+  1 action: 1행동
+  1 bonus action: 1보너스 행동
+  1 reaction, which you take when you are hit by an attack or targeted by the magic missile spell: 1반응 행동, 공격에 맞거나 마법 화살 주문의 목표가 되었을 때 사용
+  1 reaction, which you take when you see a creature within {length} of you casting a spell: 1반응 행동, {length} 이내의 생물이 주문을 시전하는 것을 보았을 때 사용
+  1 reaction, which you take when you or a creature within {length} of you falls: 1반응 행동, 자신 또는 {length} 이내의 생물이 낙하할 때 사용
+  1 reaction, which you take in response to being damaged by a creature within {length} of you that you can see: 1반응 행동, {length} 이내에서 볼 수 있는 생물에게 피해를 입었을 때 사용
+  Self ({length} cone): 자신 ({length} 원뿔)
+  Self ({length} cube): 자신 ({length} 정육면체)
+  Self ({length} line): 자신 ({length} 직선)
+  Self ({length} radius): 자신 ({length} 반경)
+  Self ({length} radius hemisphere): 자신 ({length} 반경 반구)
+  Self ({length} radius sphere): 자신 ({length} 반경 구)
+  feet: 피트
+  mile: 마일
+  miles: 마일
+  "{length} in boar form": 멧돼지 형태일 때 {length}
+  "{length} in tiger form": 호랑이 형태일 때 {length}
+  "{length} in wolf form": 늑대 형태일 때 {length}
+  "{length}, climb {length} in bear or hybrid form": "{length}, 곰 또는 혼합 형태일 때 등반 {length}"
+  "{length} or {length} while deafened": "{length}, 귀먹음 상태일 때 {length}"
 names:
   str: 근력
   str-mod: 근력

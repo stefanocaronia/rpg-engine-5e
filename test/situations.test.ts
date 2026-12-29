@@ -5,7 +5,7 @@ import { join } from "node:path";
 import type { TestCampaign } from "rpg-engine/testing";
 import { afterEach, beforeEach, describe, expect, it } from "vitest";
 import { parse } from "yaml";
-import { fifthEdition } from "./support.ts";
+import { commandsOf, fifthEdition } from "./support.ts";
 
 interface Situation
 {
@@ -22,6 +22,7 @@ interface Situation
 
 const situations = parse(readFileSync(join(import.meta.dirname, "situations.yaml"), "utf8")) as Situation[];
 let campaign: TestCampaign;
+const { ok } = commandsOf(() => campaign);
 
 beforeEach(async () => {
     campaign = await fifthEdition();
@@ -95,11 +96,4 @@ async function sheetValues(): Promise<Map<string, string>>
     }
 
     return values;
-}
-
-async function ok(...args: string[]): Promise<string>
-{
-    const result = await campaign.run(...args);
-    expect(result.exitCode, result.output).toBe(0);
-    return result.output;
 }

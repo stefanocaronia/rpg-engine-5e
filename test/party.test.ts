@@ -3,9 +3,10 @@
 // Each number is the one the SRD 5.1 gives, with its page; the steps run in order on the same campaign.
 import type { TestCampaign } from "rpg-engine/testing";
 import { afterAll, beforeAll, describe, expect, it } from "vitest";
-import { fifthEdition } from "./support.ts";
+import { commandsOf, fifthEdition } from "./support.ts";
 
 let campaign: TestCampaign;
+const { ok } = commandsOf(() => campaign);
 
 beforeAll(async () => {
     campaign = await fifthEdition({ language: "it" });
@@ -249,12 +250,5 @@ async function refused(who: string, uses: string): Promise<string>
 {
     const result = await campaign.run("scene", "use", "--who", who, "--uses", uses);
     expect(result.exitCode).toBe(1);
-    return result.output;
-}
-
-async function ok(...args: string[]): Promise<string>
-{
-    const result = await campaign.run(...args);
-    expect(result.exitCode, `${args.join(" ")}: ${result.output}`).toBe(0);
     return result.output;
 }

@@ -1,8 +1,9 @@
 // Gives each creature and each item its icon (D-267, D-431): node build/icons.mjs <game-icons.net's svg folder, ffffff/transparent/1x1>
-// creature-icons.json and item-icons.json name an icon, author/slug, for every page in world/creatures and world/items; the icons used are copied to images/<slug>.svg (<slug>-<author>.svg when two
+// icons/creatures.json and icons/items.json name an icon, author/slug, for every page in world/creatures and world/items; the icons used are copied to images/<slug>.svg (<slug>-<author>.svg when two
 // share a name), each page links its own in image, and LICENSE.md credits their authors. Run it again after monsters.mjs, gear.mjs, equipment.mjs or magic-items.mjs, which write the pages anew.
 import { copyFileSync, existsSync, mkdirSync, readdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
+import { readText } from "./pages.mjs";
 
 const system = join(import.meta.dirname, "..");
 const images = join(system, "images");
@@ -18,7 +19,7 @@ if (source === undefined || !existsSync(source)) {
 
 // Each kind of page with its folder and its icons.
 const kinds = ["creatures", "items"].map((folder) => {
-    const icons = JSON.parse(readFileSync(join(import.meta.dirname, `${folder.slice(0, -1)}-icons.json`), "utf8"));
+    const icons = JSON.parse(readFileSync(join(import.meta.dirname, "icons", `${folder}.json`), "utf8"));
     const pages = readdirSync(join(system, "world", folder)).filter((name) => name.endsWith(".md")).map((name) => name.slice(0, -3));
     checkMapping(folder, pages, icons);
     return { folder, icons, pages };
@@ -27,13 +28,15 @@ const kinds = ["creatures", "items"].map((folder) => {
 const used = [...new Set(kinds.flatMap((kind) => Object.values(kind.icons)))];
 const fileOf = new Map(used.map((icon) => [icon, fileName(icon, used)]));
 const authors = [...new Set(used.map((icon) => icon.split("/")[0]))];
-// Every author named before anything is written, so that a failure leaves the icons, the pages and the licence as they were.
+// The authors named and the pages read before anything is written, so that a failure leaves the icons, the pages and the licence as they were.
 const names = authorNames(join(source, "..", "..", "..", "license.txt"));
 const unnamed = authors.filter((folder) => !names.has(folderKey(folder)));
 
 if (unnamed.length > 0) {
     throw new Error(`license.txt does not name the author of ${unnamed.join(", ")}: choose icons by authors it credits.`);
 }
+
+const written = kinds.flatMap(({ folder, icons, pages }) => pages.map((page) => join(system, "world", folder, `${page}.md`)).map((path, index) => ({ path, text: withImage(path, fileOf.get(icons[pages[index]])) })));
 
 rmSync(images, { recursive: true, force: true });
 mkdirSync(images);
@@ -42,14 +45,11 @@ for (const icon of used) {
     copyFileSync(join(source, `${icon}.svg`), join(images, fileOf.get(icon)));
 }
 
-for (const { folder, icons, pages } of kinds) {
-    for (const page of pages) {
-        const path = join(system, "world", folder, `${page}.md`);
-        writeFileSync(path, withImage(readFileSync(path, "utf8"), fileOf.get(icons[page])));
-    }
+for (const { path, text } of written) {
+    writeFileSync(path, text);
 }
 
-writeFileSync(licensePath, withCredit(readFileSync(licensePath, "utf8"), authors.map((folder) => names.get(folderKey(folder)))));
+writeFileSync(licensePath, withCredit(readText(licensePath), authors.map((folder) => names.get(folderKey(folder)))));
 console.log(`${kinds.map((kind) => `${kind.pages.length} ${kind.folder}`).join(", ")}, ${used.length} icons by ${authors.length} authors.`);
 
 /** Every page of a kind has an icon, and every icon names a page and a file. */
@@ -60,7 +60,7 @@ function checkMapping(folder, pages, icons)
     const absent = Object.values(icons).filter((icon) => !existsSync(join(source, `${icon}.svg`)));
 
     if (missing.length + unknown.length + absent.length > 0) {
-        throw new Error(`${folder.slice(0, -1)}-icons.json: without an icon ${missing.join(", ") || "none"}; no such page ${unknown.join(", ") || "none"}; no such icon ${absent.join(", ") || "none"}.`);
+        throw new Error(`icons/${folder}.json: without an icon ${missing.join(", ") || "none"}; no such page ${unknown.join(", ") || "none"}; no such icon ${absent.join(", ") || "none"}.`);
     }
 }
 
@@ -72,13 +72,14 @@ function fileName(icon, used)
     return shared ? `${slug}-${author}.svg` : `${slug}.svg`;
 }
 
-/** The page with its image field set to the icon, the last field of its frontmatter. */
-function withImage(text, fileName)
+/** A page's text with its image field set to the icon, the last field of its frontmatter. */
+function withImage(path, fileName)
 {
+    const text = readText(path);
     const match = /^---\n([\s\S]*?\n)---\n/.exec(text);
 
     if (match === null) {
-        throw new Error("A page has no frontmatter.");
+        throw new Error(`${path} has no frontmatter: write it between two lines of ---, at the top of the page.`);
     }
 
     const fields = match[1].replace(/^image:.*\n/m, "");

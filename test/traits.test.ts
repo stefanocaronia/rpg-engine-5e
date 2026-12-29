@@ -2,29 +2,16 @@
 // Infernal Legacy, the spells, cantrips and invocations a class knows at most, and the class a spell is cast with in multiclass.
 import type { TestCampaign } from "rpg-engine/testing";
 import { afterEach, beforeEach, describe, expect, it } from "vitest";
-import { fifthEdition } from "./support.ts";
+import { commandsOf, fifthEdition } from "./support.ts";
 
 let campaign: TestCampaign;
+const { ok, refused } = commandsOf(() => campaign);
 
 beforeEach(async () => {
     campaign = await fifthEdition({ play: false });
 });
 
 afterEach(() => campaign.close());
-
-async function ok(...args: string[]): Promise<string>
-{
-    const result = await campaign.run(...args);
-    expect(result.exitCode, result.output).toBe(0);
-    return result.output;
-}
-
-async function refused(...args: string[]): Promise<string>
-{
-    const result = await campaign.run(...args);
-    expect(result.exitCode, result.output).toBe(1);
-    return result.output;
-}
 
 /** A character of the party: str 10, dex 14, con 14, int 16, wis 16, cha 14 (+0, +2, +2, +3, +3, +2). */
 async function character(name: string, race: string, classes: string): Promise<void>

@@ -1,11 +1,11 @@
 // Writes the spells of the SRD 5.1 as pages in world/topics, from the rows of its PDF: node build/spells.mjs <srd51.jsonl>
 // Its input comes from the SRD's PDF with pdfplumber: pdf.py writes each row of its text with its size and font, which give the spells' headings.
-import { readdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
+import { writeFileSync } from "node:fs";
 import { join } from "node:path";
-import { parse, stringify } from "yaml";
-import { readRows } from "./srd-rows.mjs";
+import { otherPageNames, pageName, removePages, scalar } from "./pages.mjs";
+import { readRows, sourcePath } from "./srd/source.mjs";
 
-const world = join(import.meta.dirname, "..", "world");
+const topics = join(import.meta.dirname, "..", "world", "topics");
 const listPages = { first: 105, last: 113 };
 const descriptionPages = { first: 114, last: 194 };
 // The header's labels, in order: Contagion writes "Component:".
@@ -99,31 +99,26 @@ const tables = {
     ],
 };
 
-const [pdfPath] = process.argv.slice(2);
-
-if (pdfPath === undefined) {
-    console.error("Usage: node build/spells.mjs <srd51.jsonl>, from python -I build/pdf.py <SRD_CC_v5.1.pdf> <srd51.jsonl>");
-    process.exit(1);
-}
-
-const rows = readRows(pdfPath);
+const rows = readRows(sourcePath("spells"));
 const pages = readPages(rows);
 const headings = readHeadings(rows);
 const spells = readSpells(linesOf(pages, descriptionPages), headings);
 const lists = readSpellLists(linesOf(pages, listPages), new Set(spells.map((spell) => spell.name)));
-const taken = otherPageNames();
-removeSpellPages();
+// The pages this script writes: the spells, and the classes' lists.
+const own = (page) => ["spell", "spell list"].includes(page.fields.category);
+const taken = otherPageNames(own);
+removePages(own);
 
 // A name another page has takes "(spell)", as Acolyte (background) does, and one a file cannot have keeps the SRD's as an alias.
 for (const spell of spells) {
     const shared = taken.has(spell.name.toLowerCase());
     const aliases = shared ? [`${spell.name} spell`] : spell.heading.includes("/") ? [spell.heading] : [];
-    writeFileSync(join(world, "topics", `${fileName(spell, taken)}.md`), pageText(spell, lists.get(spell.name) ?? [], aliases));
+    writeFileSync(join(topics, `${fileName(spell, taken)}.md`), pageText(spell, lists.get(spell.name) ?? [], aliases));
 }
 
 // Each class's list (pp. 105–113) as a page, a section for each level, linking its spells by their pages' names.
 for (const [owner, levels] of readClassLists(linesOf(pages, listPages))) {
-    writeFileSync(join(world, "topics", `${owner} Spells.md`), listText(owner, levels, (name) => fileName({ name }, taken)));
+    writeFileSync(join(topics, `${owner} Spells.md`), listText(owner, levels, (name) => fileName({ name }, taken)));
 }
 
 report(spells, lists, taken);
@@ -134,20 +129,7 @@ function readPages(rows)
     const result = new Map();
 
     for (const row of rows) {
-        result.set(row.page, [...(result.get(row.page) ?? []), oneHyphen(row)]);
-    }
-
-    return result;
-}
-
-/** A row with the SRD's hyphen, a hyphen-minus followed by up to three others, as one, and the style of each character beside it. */
-function oneHyphen({ text, styles })
-{
-    let result = { text: "", styles: "" };
-
-    for (let index = 0; index < text.length; index++) {
-        result = { text: result.text + text[index], styles: result.styles + styles[index] };
-        index += (/^-[­‐‑]+/.exec(text.slice(index))?.[0].length ?? 1) - 1;
+        result.set(row.page, [...(result.get(row.page) ?? []), row]);
     }
 
     return result;
@@ -462,7 +444,7 @@ function italicized(body, phrases)
 
 function standsAlone(text, index, length)
 {
-    return !/[w*’'-]/.test(text[index - 1] ?? "") && !/[w*’'-]/.test(text[index + length] ?? "");
+    return !/[\w*’'-]/.test(text[index - 1] ?? "") && !/[\w*’'-]/.test(text[index + length] ?? "");
 }
 
 /** The page: its fields in the order of the header, the lists that name it, and its description. */
@@ -473,47 +455,9 @@ function pageText(spell, classes, aliases)
     return `---\n${lines.join("\n")}\n---\n\n${spell.body}\n`;
 }
 
-/** A value as YAML writes it, in quotes only when it would not read back as itself. */
-function scalar(value)
-{
-    const text = stringify(value, { lineWidth: 0 }).trimEnd();
-    return parse(text) === value ? text : JSON.stringify(value);
-}
-
 function fileName(spell, taken)
 {
     return taken.has(spell.name.toLowerCase()) ? `${spell.name} (spell)` : spell.name;
-}
-
-/** The names of the system's other pages, in lower case: a spell that shares one takes "(spell)". */
-function otherPageNames()
-{
-    const names = new Set();
-
-    for (const folder of readdirSync(world, { withFileTypes: true }).filter((entry) => entry.isDirectory())) {
-        for (const file of readdirSync(join(world, folder.name)).filter((name) => name.endsWith(".md"))) {
-            if (!isSpellPage(join(world, folder.name, file))) {
-                names.add(file.slice(0, -3).toLowerCase());
-            }
-        }
-    }
-
-    return names;
-}
-
-function removeSpellPages()
-{
-    for (const file of readdirSync(join(world, "topics")).filter((name) => name.endsWith(".md"))) {
-        if (isSpellPage(join(world, "topics", file))) {
-            rmSync(join(world, "topics", file));
-        }
-    }
-}
-
-/** A page this script writes: a spell, or a class's spell list. */
-function isSpellPage(path)
-{
-    return /^---\n(?:.*\n)*?category: spell( list)?\n/.test(readFileSync(path, "utf8").replaceAll("\r\n", "\n"));
 }
 
 function report(spells, lists, taken)
@@ -523,14 +467,8 @@ function report(spells, lists, taken)
     console.log(`${spells.length} spells written; in no list: ${unlisted.join(", ") || "none"}; renamed: ${renamed.join(", ") || "none"}.`);
 }
 
-/** A line of the PDF text as markdown takes it: the SRD's hyphen, written as four characters, becomes one; spaces are single, and none before a comma (Heroes' Feast). */
+/** A line of the PDF text as markdown takes it: spaces are single, and none before a comma (Heroes' Feast). */
 function clean(text)
 {
-    return text.replaceAll("-\u00ad\u2010\u2011", "-").replace(/\s+/g, " ").replaceAll(" ,", ",").trim();
-}
-
-/** A page name: a straight apostrophe, as every page of the system has, and a hyphen for the slash a file name cannot hold (Blindness/Deafness). */
-function pageName(title)
-{
-    return title.replaceAll("’", "'").replaceAll("/", "-");
+    return text.replace(/\s+/g, " ").replaceAll(" ,", ",").trim();
 }

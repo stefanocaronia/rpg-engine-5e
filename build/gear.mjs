@@ -1,9 +1,10 @@
 // Writes the rest of the SRD 5.1's Equipment chapter, after the weapons (pp. 66–74), from the lines of its PDF: its text into rules/Equipment.md, and its
-// gear, equipment packs, tools, tack and vehicles as pages in world/items. node build/gear.mjs <srd51.jsonl>, from pdf.py.
-import { readFileSync, writeFileSync } from "node:fs";
+// gear, equipment packs, tools, tack and vehicles as pages in world/items. node build/gear.mjs <srd51.jsonl>, from srd/pdf.py.
+import { writeFileSync } from "node:fs";
 import { join } from "node:path";
-import { pageName, writePages } from "./pages.mjs";
-import { markdown, plainText, readBlocks, readLines, runsText } from "./srd-markdown.mjs";
+import { pageName, readText, writePages } from "./pages.mjs";
+import { markdown, plainText, readBlocks, readLines, runsText } from "./srd/markdown.mjs";
+import { sourcePath } from "./srd/source.mjs";
 
 // The tables of items, by caption: the category of their rows, unless a group gives its own (Arcane focus), and the field of each column after the name.
 // The Mounts and Other Animals table stays in the rules alone: at the table a mount is a creature, whose stat block the monsters bring.
@@ -37,7 +38,7 @@ const packContents = {
     "Scholar's Pack": ["Backpack", "Book", "Ink", "Ink Pen", "Parchment 10", "Bag of Sand", "Small Knife"],
 };
 // Our own pages, not from the SRD's tables: the things the packs' texts name that the Adventuring Gear table lacks, each with our line on what it is. The
-// SRD gives them no cost or weight, so neither do we; the translations give their names in languages/<code>.mjs, ourPages.
+// SRD gives them no cost or weight, so neither do we; the translations give their names in translations/languages/<code>.mjs, ourPages.
 const ourGear = {
     String: { fields: { length: "10 feet" }, body: "A length of thin cord, for tying, hanging or marking a way." },
     "Alms Box": { body: "A small box with a slot, in which the faithful leave their offerings." },
@@ -50,15 +51,8 @@ const ourGear = {
 // The words a name keeps in lower case, but at its start.
 const smallWords = new Set(["a", "an", "and", "in", "of", "or", "the", "to"]);
 
-const [linesPath] = process.argv.slice(2);
-
-if (linesPath === undefined) {
-    console.error("Usage: node build/gear.mjs <srd51.jsonl>, from python -I build/pdf.py <SRD_CC_v5.1.pdf> <srd51.jsonl>");
-    process.exit(1);
-}
-
 // From Adventuring Gear on, without the end of the Weapons table and its properties, which open p. 66 and which the chapter already holds.
-const lines = readLines(linesPath, 66, 74).filter((line) => !(line.page === 66 && line.words[0].size < 9.5));
+const lines = readLines(sourcePath("gear"), 66, 74).filter((line) => !(line.page === 66 && line.words[0].size < 9.5));
 const blocks = readBlocks(lines);
 
 if (blocks[0].kind !== "heading" || blocks[0].text !== "Adventuring Gear") {
@@ -77,7 +71,7 @@ console.log(`${written.length} pages written: ${written.map((page) => page.name)
 function writeChapter(text)
 {
     const path = join(import.meta.dirname, "..", "rules", "Equipment.md");
-    const chapter = readFileSync(path, "utf8").replaceAll("\r\n", "\n");
+    const chapter = readText(path);
     const end = chapter.indexOf("\n## Adventuring Gear\n");
     writeFileSync(path, `${(end === -1 ? chapter : chapter.slice(0, end)).trimEnd()}\n\n${text}\n`);
 }

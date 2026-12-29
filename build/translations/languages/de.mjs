@@ -1,4 +1,4 @@
-// The official German SRD 5.1 (SRD_CC_v5.1_DE.pdf) for translations.mjs: where its parts are, the words it writes them with, and what we add or correct.
+// The official German SRD 5.1 (SRD_CC_v5.1_DE.pdf) for ../index.mjs: where its parts are, the words it writes them with, and what we add or correct.
 export default {
     name: "German",
     pdf: "SRD_CC_v5.1_DE.pdf",

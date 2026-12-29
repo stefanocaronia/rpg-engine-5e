@@ -4,9 +4,10 @@ import { readdirSync } from "node:fs";
 import { join } from "node:path";
 import type { TestCampaign } from "rpg-engine/testing";
 import { afterEach, beforeEach, describe, expect, it } from "vitest";
-import { fifthEdition, repository } from "./support.ts";
+import { commandsOf, fifthEdition, repository } from "./support.ts";
 
 let campaign: TestCampaign;
+const { ok } = commandsOf(() => campaign);
 
 afterEach(() => campaign.close());
 
@@ -109,10 +110,3 @@ describe("the 5e in Italian", () => {
         expect((await campaign.run("effect", "add", "Zombie 1", "Avvelenato")).output).toBe("Zombie 1 is immune to Poisoned, in its condition-immunities: it does not take it. Nothing changed.");
     });
 });
-
-async function ok(...args: string[]): Promise<string>
-{
-    const result = await campaign.run(...args);
-    expect(result.exitCode, result.output).toBe(0);
-    return result.output;
-}

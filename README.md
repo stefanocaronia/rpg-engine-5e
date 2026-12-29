@@ -12,7 +12,7 @@ With RPG Engine 0.6.0 or later: the master offers it when a campaign is set up, 
 
 ## Languages
 
-The dashboard shows the system's words in 26 languages. In a campaign in Italian, French, German or Spanish, the master and the dashboard read the text of its pages and its rules in the official translation of the SRD 5.1 in that language (`translations/<code>/`, rebuilt with `build/translation-lines.py <pdf> <jsonl>` and `node build/translations.mjs <it|fr|de|es> <jsonl>`); the pages keep their English names and fields.
+The dashboard shows the system's words in 26 languages. In a campaign in Italian, French, German or Spanish, the master and the dashboard read the text of its pages and its rules in the official translation of the SRD 5.1 in that language (`translations/<code>/`, rebuilt with `build/translations/lines.py <pdf> <jsonl>` and `node build/translations/index.mjs <it|fr|de|es> <jsonl>`); the pages keep their English names and fields.
 
 ## Versions of the rules
 
@@ -31,7 +31,7 @@ npm install
 npm test
 ```
 
-`npm test` builds `dist/` first: the kit runs the system as the engine installs it, and its campaigns play this folder (`systems: ["."]`), not a copy the engine brings. To test against an engine you are changing, link it: `npm link` in the engine's folder, then `npm link rpg-engine` here; or keep the engine beside this repository and run `npm run test:downstream` from it, which builds the engine and runs these tests against it. `npm run lint` checks the types. `build/` holds the scripts that wrote the pages from the SRD's PDF, which is not here; they are not published.
+`npm test` builds `dist/` first: the kit runs the system as the engine installs it, and its campaigns play this folder (`systems: ["."]`), not one installed. To test against an engine you are changing, link it: `npm link` in the engine's folder, then `npm link rpg-engine` here; or keep the engine beside this repository and run `npm run test:downstream` from it, which builds the engine and runs these tests against it. `npm run lint` checks the types. `build/` holds the scripts that wrote the pages from the SRD's PDF, which is not here; they are not published. [docs/structure.md](docs/structure.md) says what each folder holds.
 
 ## Publish
 

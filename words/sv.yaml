@@ -1003,6 +1003,230 @@ words:
   Oozes: Geggor
   Plants: Växter
   Undead: Odöda
+  adventuring gear: äventyrsutrustning
+  ammunition: ammunition
+  arcane focus: arkant fokus
+  druidic focus: druidiskt fokus
+  holy symbol: heligt symbol
+  equipment pack: utrustningspaket
+  artisan's tools: hantverkarverktyg
+  gaming set: spelset
+  musical instrument: musikinstrument
+  tool: verktyg
+  saddle: sadel
+  tack and harness: sadeltyg och seldon
+  drawn vehicle: dragfordon
+  waterborne vehicle: vattenfordon
+  shield: sköld
+  simple melee weapon: enkelt vapen för närstrid
+  simple ranged weapon: enkelt vapen för avstånd
+  martial melee weapon: stridsvapen för närstrid
+  martial ranged weapon: stridsvapen för avstånd
+  unarmed strike: obeväpnad attack
+  potion: dryck
+  ring: ring
+  rod: spira
+  scroll: skriftrulle
+  staff: stav
+  wand: trollspö
+  wondrous item: underbart föremål
+  armor (light, medium, or heavy): rustning (lätt, medelstung eller tung)
+  armor (medium or heavy, but not hide): rustning (medelstung eller tung, men inte skinnrustning)
+  armor (chain shirt): rustning (brynjeskjorta)
+  armor (plate): rustning (plåtrustning)
+  armor (scale mail): rustning (fjällbrynja)
+  armor (shield): rustning (sköld)
+  armor (studded leather): rustning (nitat läder)
+  weapon (any): vapen (valfritt)
+  weapon (any ammunition): vapen (valfri ammunition)
+  weapon (any axe): vapen (valfri yxa)
+  weapon (any axe or sword): vapen (valfri yxa eller valfritt svärd)
+  weapon (any sword): vapen (valfritt svärd)
+  weapon (any sword that deals slashing damage): vapen (valfritt svärd som ger huggande skada)
+  weapon (arrow): vapen (pil)
+  weapon (dagger): vapen (dolk)
+  weapon (javelin): vapen (kastspjut)
+  weapon (longbow): vapen (långbåge)
+  weapon (longsword): vapen (långsvärd)
+  weapon (mace): vapen (stridsklubba)
+  weapon (maul): vapen (slägga)
+  weapon (scimitar): vapen (sabel)
+  weapon (trident): vapen (treudd)
+  weapon (warhammer): vapen (stridshammare)
+  common: vanlig
+  uncommon: ovanlig
+  rare: sällsynt
+  very rare: mycket sällsynt
+  legendary: legendarisk
+  artifact: artefakt
+  varies: varierar
+  by figurine: beroende på figuren
+  very rare or legendary: mycket sällsynt eller legendarisk
+  uncommon (+1), rare (+2), or very rare (+3): ovanlig (+1), sällsynt (+2) eller mycket sällsynt (+3)
+  rare (+1), very rare (+2), or legendary (+3): sällsynt (+1), mycket sällsynt (+2) eller legendarisk (+3)
+  rare (silver or brass), very rare (bronze), or legendary (iron): sällsynt (silver eller mässing), mycket sällsynt (brons) eller legendarisk (järn)
+  by a spellcaster: av en besvärjelsekastare
+  by a druid: av en druid
+  by a dwarf: av en dvärg
+  by a paladin: av en paladin
+  by a bard, cleric, or druid: av en bard, kleriker eller druid
+  by a cleric, druid, or paladin: av en kleriker, druid eller paladin
+  by a cleric, druid, or warlock: av en kleriker, druid eller warlock
+  by a sorcerer, warlock, or wizard: av en besvärjare, warlock eller magiker
+  by a druid, sorcerer, warlock, or wizard: av en druid, besvärjare, warlock eller magiker
+  by a bard, cleric, druid, sorcerer, warlock, or wizard: av en bard, kleriker, druid, besvärjare, warlock eller magiker
+  by a creature of good alignment: av en varelse med god läggning
+  by a creature of evil alignment: av en varelse med ond läggning
+  outdoors at night: utomhus på natten
+  finesse: finess
+  heavy: tung
+  light: lätt
+  loading: laddning
+  range: räckvidd
+  reach: räckhåll
+  special: speciell
+  thrown: kastvapen
+  two-handed: tvåhands
+  versatile: mångsidig
+  spell: besvärjelse
+  abjuration: avvärjning
+  conjuration: frammaning
+  divination: spådom
+  enchantment: förtrollning
+  evocation: evokation
+  illusion: illusion
+  necromancy: nekromantik
+  transmutation: transmutation
+  1 action or 8 hours: 1 handling eller 8 timmar
+  1 round: 1 runda
+  1 minute: 1 minut
+  10 minutes: 10 minuter
+  1 hour: 1 timme
+  8 hours: 8 timmar
+  12 hours: 12 timmar
+  24 hours: 24 timmar
+  1 day: 1 dag
+  7 days: 7 dagar
+  10 days: 10 dagar
+  30 days: 30 dagar
+  Instantaneous: Omedelbar
+  Until dispelled: Tills den skingras
+  Until dispelled or triggered: Tills den skingras eller utlöses
+  Up to 1 minute: Upp till 1 minut
+  Up to 1 hour: Upp till 1 timme
+  Up to 8 hours: Upp till 8 timmar
+  Concentration, up to 1 round: Koncentration, upp till 1 runda
+  Concentration, up to 1 minute: Koncentration, upp till 1 minut
+  Concentration, up to one minute: Koncentration, upp till 1 minut
+  Concentration, up to 10 minutes: Koncentration, upp till 10 minuter
+  Concentration up to 10 minutes: Koncentration, upp till 10 minuter
+  Concentration, up to 1 hour: Koncentration, upp till 1 timme
+  Concentration, up to 2 hours: Koncentration, upp till 2 timmar
+  Concentration, up to 8 hours: Koncentration, upp till 8 timmar
+  Concentration, up to 24 hours: Koncentration, upp till 24 timmar
+  Concentration, up to 1 day: Koncentration, upp till 1 dag
+  Self: Själv
+  Sight: Syn
+  Touch: Beröring
+  Unlimited: Obegränsad
+  background: bakgrund
+  class: klass
+  subclass: underklass
+  spell list: besvärjelselista
+  feat: bragd
+  race: ras
+  full: full
+  half: halv
+  all: alla
+  telepathy: telepati
+  Blink Dog: Blinkhund
+  Giant Eagle: Jätteörn
+  Giant Elk: Jätteälg
+  Giant Owl: Jätteuggla
+  Gnoll: Gnoll
+  Otyugh: Otyugh
+  Sahuagin: Sahuagin
+  Sphinx: Sfinx
+  Winter Wolf: Vintervarg
+  Worg: Worg
+  any one language: valfritt språk
+  any one language (usually Common): valfritt språk (vanligtvis Allmänspråk)
+  any two languages: två valfria språk
+  any four languages: fyra valfria språk
+  any six languages: sex valfria språk
+  any languages it knew in life: alla språk den kunde i livet
+  the languages it knew in life: de språk den kunde i livet
+  one language known by its creator: ett språk som dess skapare kan
+  Common plus up to five other languages: Allmänspråk plus upp till fem andra språk
+  Druidic plus any two languages: Druidiska plus två valfria språk
+  Thieves’ cant plus any two languages: Tjuvspråk plus två valfria språk
+  Common (can’t speak in bear form): Allmänspråk (kan inte tala i björnform)
+  Common (can’t speak in boar form): Allmänspråk (kan inte tala i galtform)
+  Common (can’t speak in rat form): Allmänspråk (kan inte tala i råttform)
+  Common (can’t speak in tiger form): Allmänspråk (kan inte tala i tigerform)
+  Common (can’t speak in wolf form): Allmänspråk (kan inte tala i vargform)
+  understands Abyssal but can’t speak: förstår Avgrundsspråk men kan inte tala
+  understands Abyssal, Celestial, Infernal, and Primordial but can’t speak: förstår Avgrundsspråk, Himmelska, Infernaliska och Urspråk men kan inte tala
+  understands Abyssal, Common, and Infernal but can’t speak: förstår Avgrundsspråk, Allmänspråk och Infernaliska men kan inte tala
+  understands all languages it knew in life but can’t speak: förstår alla språk den kunde i livet men kan inte tala
+  understands Celestial, Common, Elvish, and Sylvan but can’t speak: förstår Himmelska, Allmänspråk, Alviska och Silvanska men kan inte tala
+  understands commands given in any language but can’t speak: förstår kommandon på vilket språk som helst men kan inte tala
+  understands Common and Auran but can’t speak them: förstår Allmänspråk och Auran men kan inte tala dem
+  understands Common and Draconic but can’t speak: förstår Allmänspråk och Drakiska men kan inte tala
+  understands Common and Giant but can’t speak: förstår Allmänspråk och Jättespråk men kan inte tala
+  understands Common but can’t speak: förstår Allmänspråk men kan inte tala
+  understands Common but doesn’t speak it: förstår Allmänspråk men talar det inte
+  understands Common, Elvish, and Sylvan but can’t speak them: förstår Allmänspråk, Alviska och Silvanska men kan inte tala dem
+  understands Deep Speech but can’t speak: förstår Djupspråk men kan inte tala
+  understands Draconic but can’t speak: förstår Drakiska men kan inte tala
+  understands Infernal but can’t speak: förstår Infernaliska men kan inte tala
+  understands Infernal but can’t speak it: förstår Infernaliska men kan inte tala det
+  understands Sylvan but can’t speak it: förstår Silvanska men kan inte tala det
+  understands the languages it knew in life but can’t speak: förstår de språk den kunde i livet men kan inte tala
+  understands the languages of its creator but can’t speak: förstår sin skapares språk men kan inte tala
+  works only with creatures that understand Abyssal: fungerar bara med varelser som förstår Avgrundsspråk
+  hover: sväva
+  blind beyond this radius: blind bortom denna radie
+  rat form only: endast i råttform
+  humanoid (merfolk): humanoid (havsfolk)
+  15 with mage armor: 15 med magikerrustning
+  16 with barkskin: 16 med barkhud
+  natural armor, 11 while prone: naturlig rustning, 11 när liggande
+  armor scraps: rustningsrester
+  barding scraps: rester av hästrustning
+  patchwork armor: hoplappad rustning
+  in humanoid form, 11 (natural armor) in bear and hybrid form: i humanoid form, 11 (naturlig rustning) i björnform och hybridform
+  in humanoid form, 11 (natural armor) in boar or hybrid form: i humanoid form, 11 (naturlig rustning) i galtform eller hybridform
+  in humanoid form, 12 (natural armor) in wolf or hybrid form: i humanoid form, 12 (naturlig rustning) i vargform eller hybridform
+  bludgeoning, piercing, and slashing from nonmagical attacks not made with silvered weapons: krossande, genomborrande och huggande från icke-magiska attacker som inte görs med försilvrade vapen
+  bludgeoning, piercing, and slashing from nonmagical attacks that aren’t silvered: krossande, genomborrande och huggande från icke-magiska attacker som inte är försilvrade
+  bludgeoning, piercing, and slashing from nonmagical attacks that aren’t adamantine: krossande, genomborrande och huggande från icke-magiska attacker som inte är av adamantit
+  piercing and slashing from nonmagical attacks that aren’t adamantine: genomborrande och huggande från icke-magiska attacker som inte är av adamantit
+  nonmagical bludgeoning, piercing, and slashing (from stoneskin): icke-magisk krossande, genomborrande och huggande (från stenhud)
+  piercing from magic weapons wielded by good creatures: genomborrande från magiska vapen som förs av goda varelser
+  damage from ranged weapon attacks: skada från attacker med avståndsvapen
+  damage from spells: skada från besvärjelser
+  nonmagical damage: icke-magisk skada
+  1 action: 1 handling
+  1 bonus action: 1 bonushandling
+  1 reaction, which you take when you are hit by an attack or targeted by the magic missile spell: 1 reaktion, som du utför när du träffas av en attack eller är mål för besvärjelsen magisk projektil
+  1 reaction, which you take when you see a creature within {length} of you casting a spell: 1 reaktion, som du utför när du ser en varelse inom {length} från dig kasta en besvärjelse
+  1 reaction, which you take when you or a creature within {length} of you falls: 1 reaktion, som du utför när du eller en varelse inom {length} från dig faller
+  1 reaction, which you take in response to being damaged by a creature within {length} of you that you can see: 1 reaktion, som du utför när du skadas av en varelse inom {length} från dig som du kan se
+  Self ({length} cone): Själv ({length} kon)
+  Self ({length} cube): Själv ({length} kub)
+  Self ({length} line): Själv ({length} linje)
+  Self ({length} radius): Själv ({length} radie)
+  Self ({length} radius hemisphere): Själv (halvsfär med {length} radie)
+  Self ({length} radius sphere): Själv (sfär med {length} radie)
+  feet: fot
+  mile: engelsk mil
+  miles: engelska mil
+  "{length} in boar form": "{length} i galtform"
+  "{length} in tiger form": "{length} i tigerform"
+  "{length} in wolf form": "{length} i vargform"
+  "{length}, climb {length} in bear or hybrid form": "{length}, klättra {length} i björnform eller hybridform"
+  "{length} or {length} while deafened": "{length} eller {length} när döv"
 names:
   str: Styrka
   str-mod: Styrka

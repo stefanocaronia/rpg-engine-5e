@@ -3,7 +3,7 @@ category: martial ranged weapon
 hands: 1
 cost: 1 gp
 weight: 3 lb
-properties: [special, thrown (range 5/15)]
+properties: [special, thrown (range 5/15 ft)]
 bonus: 0
 attack: "dex-mod + proficiency * max(has(weapon-proficiencies, martial weapons), has(weapon-proficiencies, Net), has(weapon-proficiencies, nets)) + bonus + 2 * has(fighting-styles, Archery)"
 image: "[[fishing-net.svg]]"

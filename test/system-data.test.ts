@@ -4,9 +4,10 @@ import { mkdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 import type { TestCampaign } from "rpg-engine/testing";
 import { afterEach, beforeEach, describe, expect, it } from "vitest";
-import { fifthEdition } from "./support.ts";
+import { commandsOf, fifthEdition } from "./support.ts";
 
 let campaign: TestCampaign;
+const { ok, refused } = commandsOf(() => campaign);
 let folder: string;
 
 beforeEach(atTheInn);
@@ -23,20 +24,6 @@ async function atTheInn(): Promise<void>
     await ok("write", "Ennio", "--type", "character", "--set", "role=pc", "--set", "hp=5/12", "--set", "level=1", "--set", "ac=14");
     await ok("write", "Lena", "--type", "character", "--set", "role=companion", "--set", "creature=[[Commoner]]", "--set", "hp=2/4");
     await ok("write", "Locanda", "--add", "contains=[[Ennio]]", "--add", "contains=[[Lena]]");
-}
-
-async function ok(...args: string[]): Promise<string>
-{
-    const result = await campaign.run(...args);
-    expect(result.exitCode, result.output).toBe(0);
-    return result.output;
-}
-
-async function refused(...args: string[]): Promise<string>
-{
-    const result = await campaign.run(...args);
-    expect(result.exitCode, result.output).toBe(1);
-    return result.output;
 }
 
 describe("the coins of the system (DAT-1)", () => {

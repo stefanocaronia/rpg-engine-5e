@@ -1003,6 +1003,230 @@ words:
   Oozes: ウーズ
   Plants: 植物
   Undead: アンデッド
+  adventuring gear: 冒険用装備
+  ammunition: 矢弾
+  arcane focus: アーケイン・フォーカス
+  druidic focus: ドルイド・フォーカス
+  holy symbol: 聖印
+  equipment pack: 装備パック
+  artisan's tools: 職人道具
+  gaming set: ゲーム・セット
+  musical instrument: 楽器
+  tool: 道具
+  saddle: 鞍
+  tack and harness: 馬具
+  drawn vehicle: 牽引式の乗り物
+  waterborne vehicle: 水上の乗り物
+  shield: 盾
+  simple melee weapon: 単純近接武器
+  simple ranged weapon: 単純遠隔武器
+  martial melee weapon: 軍用近接武器
+  martial ranged weapon: 軍用遠隔武器
+  unarmed strike: 素手打撃
+  potion: ポーション
+  ring: 指輪
+  rod: ロッド
+  scroll: 巻物
+  staff: スタッフ
+  wand: ワンド
+  wondrous item: 不思議な品
+  armor (light, medium, or heavy): 鎧(軽鎧、中装鎧、または重鎧)
+  armor (medium or heavy, but not hide): 鎧(中装鎧または重鎧。ただしハイド・アーマーを除く)
+  armor (chain shirt): 鎧(チェイン・シャツ)
+  armor (plate): 鎧(プレート・アーマー)
+  armor (scale mail): 鎧(スケイル・メイル)
+  armor (shield): 鎧(盾)
+  armor (studded leather): 鎧(スタデッド・レザー)
+  weapon (any): 武器(任意)
+  weapon (any ammunition): 武器(任意の矢弾)
+  weapon (any axe): 武器(任意の斧)
+  weapon (any axe or sword): 武器(任意の斧または剣)
+  weapon (any sword): 武器(任意の剣)
+  weapon (any sword that deals slashing damage): 武器(斬撃ダメージを与える任意の剣)
+  weapon (arrow): 武器(矢)
+  weapon (dagger): 武器(ダガー)
+  weapon (javelin): 武器(ジャベリン)
+  weapon (longbow): 武器(ロングボウ)
+  weapon (longsword): 武器(ロングソード)
+  weapon (mace): 武器(メイス)
+  weapon (maul): 武器(モール)
+  weapon (scimitar): 武器(シミター)
+  weapon (trident): 武器(トライデント)
+  weapon (warhammer): 武器(ウォーハンマー)
+  common: コモン
+  uncommon: アンコモン
+  rare: レア
+  very rare: ベリー・レア
+  legendary: レジェンダリー
+  artifact: アーティファクト
+  varies: 様々
+  by figurine: 像によって異なる
+  very rare or legendary: ベリー・レアまたはレジェンダリー
+  uncommon (+1), rare (+2), or very rare (+3): アンコモン(+1)、レア(+2)、またはベリー・レア(+3)
+  rare (+1), very rare (+2), or legendary (+3): レア(+1)、ベリー・レア(+2)、またはレジェンダリー(+3)
+  rare (silver or brass), very rare (bronze), or legendary (iron): レア(銀または真鍮)、ベリー・レア(青銅)、またはレジェンダリー(鉄)
+  by a spellcaster: 呪文の使い手のみ
+  by a druid: ドルイドのみ
+  by a dwarf: ドワーフのみ
+  by a paladin: パラディンのみ
+  by a bard, cleric, or druid: バード、クレリック、またはドルイドのみ
+  by a cleric, druid, or paladin: クレリック、ドルイド、またはパラディンのみ
+  by a cleric, druid, or warlock: クレリック、ドルイド、またはウォーロックのみ
+  by a sorcerer, warlock, or wizard: ソーサラー、ウォーロック、またはウィザードのみ
+  by a druid, sorcerer, warlock, or wizard: ドルイド、ソーサラー、ウォーロック、またはウィザードのみ
+  by a bard, cleric, druid, sorcerer, warlock, or wizard: バード、クレリック、ドルイド、ソーサラー、ウォーロック、またはウィザードのみ
+  by a creature of good alignment: 善の属性のクリーチャーのみ
+  by a creature of evil alignment: 悪の属性のクリーチャーのみ
+  outdoors at night: 夜間の屋外のみ
+  finesse: 妙技
+  heavy: 重量
+  light: 軽量
+  loading: 装填
+  range: 射程
+  reach: 間合い
+  special: 特殊
+  thrown: 投擲
+  two-handed: 両手
+  versatile: 汎用
+  spell: 呪文
+  abjuration: 防御術
+  conjuration: 召喚術
+  divination: 占術
+  enchantment: 心術
+  evocation: 力術
+  illusion: 幻術
+  necromancy: 死霊術
+  transmutation: 変成術
+  1 action or 8 hours: 1アクションまたは8時間
+  1 round: 1ラウンド
+  1 minute: 1分
+  10 minutes: 10分
+  1 hour: 1時間
+  8 hours: 8時間
+  12 hours: 12時間
+  24 hours: 24時間
+  1 day: 1日
+  7 days: 7日
+  10 days: 10日
+  30 days: 30日
+  Instantaneous: 即時
+  Until dispelled: 解除されるまで
+  Until dispelled or triggered: 解除または発動するまで
+  Up to 1 minute: 最大1分
+  Up to 1 hour: 最大1時間
+  Up to 8 hours: 最大8時間
+  Concentration, up to 1 round: 精神集中、最大1ラウンド
+  Concentration, up to 1 minute: 精神集中、最大1分
+  Concentration, up to one minute: 精神集中、最大1分
+  Concentration, up to 10 minutes: 精神集中、最大10分
+  Concentration up to 10 minutes: 精神集中、最大10分
+  Concentration, up to 1 hour: 精神集中、最大1時間
+  Concentration, up to 2 hours: 精神集中、最大2時間
+  Concentration, up to 8 hours: 精神集中、最大8時間
+  Concentration, up to 24 hours: 精神集中、最大24時間
+  Concentration, up to 1 day: 精神集中、最大1日
+  Self: 自身
+  Sight: 視界内
+  Touch: 接触
+  Unlimited: 無制限
+  background: 背景
+  class: クラス
+  subclass: サブクラス
+  spell list: 呪文リスト
+  feat: 特技
+  race: 種族
+  full: 完全
+  half: 半分
+  all: すべて
+  telepathy: テレパシー
+  Blink Dog: ブリンク・ドッグ
+  Giant Eagle: ジャイアント・イーグル
+  Giant Elk: ジャイアント・エルク
+  Giant Owl: ジャイアント・オウル
+  Gnoll: ノール
+  Otyugh: オティュー
+  Sahuagin: サハギン
+  Sphinx: スフィンクス
+  Winter Wolf: ウィンター・ウルフ
+  Worg: ワーグ
+  any one language: 任意の1言語
+  any one language (usually Common): 任意の1言語(通常は共通語)
+  any two languages: 任意の2言語
+  any four languages: 任意の4言語
+  any six languages: 任意の6言語
+  any languages it knew in life: 生前に知っていた任意の言語
+  the languages it knew in life: 生前に知っていた言語
+  one language known by its creator: 創造者が知る1言語
+  Common plus up to five other languages: 共通語と、さらに最大5つの他の言語
+  Druidic plus any two languages: ドルイド語と任意の2言語
+  Thieves’ cant plus any two languages: 盗賊の符丁と任意の2言語
+  Common (can’t speak in bear form): 共通語(熊の姿では話せない)
+  Common (can’t speak in boar form): 共通語(猪の姿では話せない)
+  Common (can’t speak in rat form): 共通語(ネズミの姿では話せない)
+  Common (can’t speak in tiger form): 共通語(虎の姿では話せない)
+  Common (can’t speak in wolf form): 共通語(狼の姿では話せない)
+  understands Abyssal but can’t speak: 深淵語を理解するが話せない
+  understands Abyssal, Celestial, Infernal, and Primordial but can’t speak: 深淵語、天上語、地獄語、原始語を理解するが話せない
+  understands Abyssal, Common, and Infernal but can’t speak: 深淵語、共通語、地獄語を理解するが話せない
+  understands all languages it knew in life but can’t speak: 生前に知っていたすべての言語を理解するが話せない
+  understands Celestial, Common, Elvish, and Sylvan but can’t speak: 天上語、共通語、エルフ語、森語を理解するが話せない
+  understands commands given in any language but can’t speak: あらゆる言語で与えられた命令を理解するが話せない
+  understands Common and Auran but can’t speak them: 共通語と空界語を理解するが話せない
+  understands Common and Draconic but can’t speak: 共通語と竜語を理解するが話せない
+  understands Common and Giant but can’t speak: 共通語と巨人語を理解するが話せない
+  understands Common but can’t speak: 共通語を理解するが話せない
+  understands Common but doesn’t speak it: 共通語を理解するが話さない
+  understands Common, Elvish, and Sylvan but can’t speak them: 共通語、エルフ語、森語を理解するが話せない
+  understands Deep Speech but can’t speak: 深層語を理解するが話せない
+  understands Draconic but can’t speak: 竜語を理解するが話せない
+  understands Infernal but can’t speak: 地獄語を理解するが話せない
+  understands Infernal but can’t speak it: 地獄語を理解するが話せない
+  understands Sylvan but can’t speak it: 森語を理解するが話せない
+  understands the languages it knew in life but can’t speak: 生前に知っていた言語を理解するが話せない
+  understands the languages of its creator but can’t speak: 創造者の言語を理解するが話せない
+  works only with creatures that understand Abyssal: 深淵語を理解するクリーチャーにのみ作用する
+  hover: ホバリング
+  blind beyond this radius: この半径の外では盲目
+  rat form only: ネズミの姿のみ
+  humanoid (merfolk): 人型生物(マーフォーク)
+  15 with mage armor: メイジ・アーマーで15
+  16 with barkskin: バークスキンで16
+  natural armor, 11 while prone: 外皮、伏せ状態では11
+  armor scraps: 鎧の切れ端
+  barding scraps: 馬鎧の切れ端
+  patchwork armor: つぎはぎの鎧
+  in humanoid form, 11 (natural armor) in bear and hybrid form: 人型の姿では鎧なし、熊の姿とハイブリッド形態では11(外皮)
+  in humanoid form, 11 (natural armor) in boar or hybrid form: 人型の姿では鎧なし、猪の姿またはハイブリッド形態では11(外皮)
+  in humanoid form, 12 (natural armor) in wolf or hybrid form: 人型の姿では鎧なし、狼の姿またはハイブリッド形態では12(外皮)
+  bludgeoning, piercing, and slashing from nonmagical attacks not made with silvered weapons: 銀製でない武器による非魔法的な攻撃の殴打、刺突、斬撃
+  bludgeoning, piercing, and slashing from nonmagical attacks that aren’t silvered: 銀製でない非魔法的な攻撃による殴打、刺突、斬撃
+  bludgeoning, piercing, and slashing from nonmagical attacks that aren’t adamantine: アダマンティン製でない非魔法的な攻撃による殴打、刺突、斬撃
+  piercing and slashing from nonmagical attacks that aren’t adamantine: アダマンティン製でない非魔法的な攻撃による刺突と斬撃
+  nonmagical bludgeoning, piercing, and slashing (from stoneskin): 非魔法的な殴打、刺突、斬撃(ストーンスキンによる)
+  piercing from magic weapons wielded by good creatures: 善のクリーチャーが振るう魔法の武器による刺突
+  damage from ranged weapon attacks: 遠隔武器攻撃によるダメージ
+  damage from spells: 呪文によるダメージ
+  nonmagical damage: 非魔法的なダメージ
+  1 action: 1アクション
+  1 bonus action: 1ボーナス・アクション
+  1 reaction, which you take when you are hit by an attack or targeted by the magic missile spell: 1リアクション（攻撃を受けたとき、または呪文《マジック・ミサイル》の目標になったときに行う）
+  1 reaction, which you take when you see a creature within {length} of you casting a spell: 1リアクション（{length}以内のクリーチャーが呪文を唱えるのを見たときに行う）
+  1 reaction, which you take when you or a creature within {length} of you falls: 1リアクション（自分または{length}以内のクリーチャーが落下したときに行う）
+  1 reaction, which you take in response to being damaged by a creature within {length} of you that you can see: 1リアクション（{length}以内にいる目に見えるクリーチャーからダメージを受けたときに行う）
+  Self ({length} cone): 自身（{length}の円錐）
+  Self ({length} cube): 自身（一辺{length}の立方体）
+  Self ({length} line): 自身（{length}の直線）
+  Self ({length} radius): 自身（半径{length}）
+  Self ({length} radius hemisphere): 自身（半径{length}の半球）
+  Self ({length} radius sphere): 自身（半径{length}の球）
+  feet: フィート
+  mile: マイル
+  miles: マイル
+  "{length} in boar form": 猪の姿で{length}
+  "{length} in tiger form": 虎の姿で{length}
+  "{length} in wolf form": 狼の姿で{length}
+  "{length}, climb {length} in bear or hybrid form": "{length}、熊の姿またはハイブリッド形態では登攀{length}"
+  "{length} or {length} while deafened": "{length}、聴覚喪失状態では{length}"
 names:
   str: 筋力
   str-mod: 筋力

@@ -1,5 +1,5 @@
 // The text of the 5e in other languages (D-539, D-542): every page of world/ and chapter of rules/ has its file under translations/<code>, from the official
-// translation of the SRD 5.1 in that language (build/translations.mjs), but those the translation lacks; a page's file gives only its name, other names players
+// translation of the SRD 5.1 in that language (build/translations/index.mjs), but those the translation lacks; a page's file gives only its name, other names players
 // use (aliases, T-395) and its text.
 import { existsSync, readdirSync, readFileSync } from "node:fs";
 import { join } from "node:path";

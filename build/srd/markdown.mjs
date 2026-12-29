@@ -1,6 +1,6 @@
 // The text of the SRD 5.1 as markdown, from the lines of its PDF that pdf.py writes: headings by their size, paragraphs by their indent, run-in titles in
 // bold italics, italics and bold, lists, tables by the columns of their header, the sidebars, and the stat blocks set inside a text.
-import { readFileSync } from "node:fs";
+import { readWordLines } from "./source.mjs";
 
 // The left edge of each column, in points: positions are read from it. A line that starts 5 pt in or more is indented: a paragraph's first line, the rows
 // of a group in a table, and the lines after the first of a list item or of a line that opens with a label.
@@ -20,10 +20,8 @@ const shortLine = 150;
 /** The lines of the SRD's pages from first to last, as pdf.py writes them, without the footer of each page; positions are from the column's left edge. */
 export function readLines(path, first, last)
 {
-    return readFileSync(path, "utf8").split("\n").filter((text) => text !== "").map((text) => JSON.parse(text))
-        .filter((line) => line.words !== undefined && line.page >= first && line.page <= last)
-        .map((line) => ({ ...line, words: line.words.map(([text, x0, x1, font, size]) => ({ text: clean(text), x0: x0 - margins[line.column], x1: x1 - margins[line.column], font, size })) }))
-        .filter((line) => !/^System Reference Document 5\.1 \d+$/.test(line.words.map((word) => word.text).join(" ")));
+    return readWordLines(path, first, last)
+        .map((line) => ({ ...line, words: line.words.map(([text, x0, x1, font, size]) => ({ text: clean(text), x0: x0 - margins[line.column], x1: x1 - margins[line.column], font, size })) }));
 }
 
 /**
@@ -41,14 +39,14 @@ export function readBlocks(lines)
 
 /**
  * Blocks as markdown: a blank line between blocks, none between the items of a list. The blocks of a stat block are a quotation, with ">" on every line,
- * the blank ones too, so that the text after it does not read as its actions.
+ * the blank ones too, so that the text after it does not read as its actions. The translations write a block in their own way, given in textOf.
  */
-export function markdown(blocks)
+export function markdown(blocks, textOf = blockText)
 {
     return blocks.map((block, index) => {
         const previous = blocks[index - 1];
         const separator = previous === undefined ? "" : block.kind === "item" && previous.kind === "item" ? "\n" : block.quoted && previous.quoted ? "\n>\n" : "\n\n";
-        const text = blockText(block);
+        const text = textOf(block);
         return `${separator}${block.quoted ? text.split("\n").map((line) => (line === "" ? ">" : `> ${line}`)).join("\n") : text}`;
     }).join("").trim();
 }

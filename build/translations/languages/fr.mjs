@@ -1,4 +1,4 @@
-// The official French SRD 5.1 (SRD_CC_v5.1_FR.pdf) for translations.mjs: where its parts are, the words it writes them with, and what we add or correct.
+// The official French SRD 5.1 (SRD_CC_v5.1_FR.pdf) for ../index.mjs: where its parts are, the words it writes them with, and what we add or correct.
 const sizes = { TP: "Tiny", P: "Small", M: "Medium", G: "Large", TG: "Huge", Gig: "Gargantuan" };
 
 export default {

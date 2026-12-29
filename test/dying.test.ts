@@ -2,9 +2,10 @@
 // regained.
 import type { Player, Rows, TestCampaign } from "rpg-engine/testing";
 import { afterEach, beforeEach, describe, expect, it } from "vitest";
-import { fifthEdition, withContext } from "./support.ts";
+import { commandsOf, fifthEdition, withContext } from "./support.ts";
 
 let campaign: TestCampaign;
+const { ok } = commandsOf(() => campaign);
 
 beforeEach(async () => {
     campaign = await fifthEdition({ language: "it" });
@@ -55,6 +56,12 @@ describe("the dying", () => {
         await ok("change", "Ettore", "death-failures", "--to", "0");
         await ok("change", "Ettore", "death-successes", "--to", "0");
         expect(await save(20)).toContain("\nEttore's death save: 20, the highest face: hp 0/20 → 1/20.\nEttore is no longer dying: Unconscious ended.");
+    });
+
+    it("counts a 1 on the die as two failures though the dice added bring the total to a success, as Bless and an inspiration (SRD, p. 98)", async () => {
+        await ok("change", "Ettore", "hp", "--by=-10");
+        campaign.dice(1, 4, 6);
+        expect(await ok("roll", "1d20+1d4+1d6", "--who", "Ettore")).toContain("Ettore's death save: 11, the lowest face, 2 failures; death-failures 0 → 2.");
     });
 
     it("asks each death save in a card of its own, though one drops to 0 again on the same day with the same counts (the page took one for the other)", async () => {
@@ -236,10 +243,3 @@ describe("the dying", () => {
         );
     });
 });
-
-async function ok(...args: string[]): Promise<string>
-{
-    const result = await campaign.run(...args);
-    expect(result.exitCode, result.output).toBe(0);
-    return result.output;
-}

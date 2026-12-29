@@ -1003,6 +1003,230 @@ words:
   Oozes: 泥怪
   Plants: 植物
   Undead: 不死生物
+  adventuring gear: 冒险装备
+  ammunition: 弹药
+  arcane focus: 奥术法器
+  druidic focus: 德鲁伊法器
+  holy symbol: 圣徽
+  equipment pack: 装备包
+  artisan's tools: 工匠工具
+  gaming set: 游戏套组
+  musical instrument: 乐器
+  tool: 工具
+  saddle: 马鞍
+  tack and harness: 马具
+  drawn vehicle: 牵引载具
+  waterborne vehicle: 水上载具
+  shield: 盾牌
+  simple melee weapon: 简易近战武器
+  simple ranged weapon: 简易远程武器
+  martial melee weapon: 军用近战武器
+  martial ranged weapon: 军用远程武器
+  unarmed strike: 徒手打击
+  potion: 药水
+  ring: 戒指
+  rod: 权杖
+  scroll: 卷轴
+  staff: 法杖
+  wand: 魔杖
+  wondrous item: 奇物
+  armor (light, medium, or heavy): 护甲（轻甲、中甲或重甲）
+  armor (medium or heavy, but not hide): 护甲（中甲或重甲，但不含兽皮甲）
+  armor (chain shirt): 护甲（链甲衫）
+  armor (plate): 护甲（板甲）
+  armor (scale mail): 护甲（鳞甲）
+  armor (shield): 护甲（盾牌）
+  armor (studded leather): 护甲（镶钉皮甲）
+  weapon (any): 武器（任意）
+  weapon (any ammunition): 武器（任意弹药）
+  weapon (any axe): 武器（任意斧）
+  weapon (any axe or sword): 武器（任意斧或剑）
+  weapon (any sword): 武器（任意剑）
+  weapon (any sword that deals slashing damage): 武器（任意造成挥砍伤害的剑）
+  weapon (arrow): 武器（箭）
+  weapon (dagger): 武器（匕首）
+  weapon (javelin): 武器（标枪）
+  weapon (longbow): 武器（长弓）
+  weapon (longsword): 武器（长剑）
+  weapon (mace): 武器（硬头锤）
+  weapon (maul): 武器（巨槌）
+  weapon (scimitar): 武器（弯刀）
+  weapon (trident): 武器（三叉戟）
+  weapon (warhammer): 武器（战锤）
+  common: 普通
+  uncommon: 非普通
+  rare: 珍稀
+  very rare: 极珍稀
+  legendary: 传说
+  artifact: 神器
+  varies: 不定
+  by figurine: 视雕像而定
+  very rare or legendary: 极珍稀或传说
+  uncommon (+1), rare (+2), or very rare (+3): 非普通（+1）、珍稀（+2）或极珍稀（+3）
+  rare (+1), very rare (+2), or legendary (+3): 珍稀（+1）、极珍稀（+2）或传说（+3）
+  rare (silver or brass), very rare (bronze), or legendary (iron): 珍稀（银或黄铜）、极珍稀（青铜）或传说（铁）
+  by a spellcaster: 仅限施法者
+  by a druid: 仅限德鲁伊
+  by a dwarf: 仅限矮人
+  by a paladin: 仅限圣武士
+  by a bard, cleric, or druid: 仅限吟游诗人、牧师或德鲁伊
+  by a cleric, druid, or paladin: 仅限牧师、德鲁伊或圣武士
+  by a cleric, druid, or warlock: 仅限牧师、德鲁伊或魔契师
+  by a sorcerer, warlock, or wizard: 仅限术士、魔契师或法师
+  by a druid, sorcerer, warlock, or wizard: 仅限德鲁伊、术士、魔契师或法师
+  by a bard, cleric, druid, sorcerer, warlock, or wizard: 仅限吟游诗人、牧师、德鲁伊、术士、魔契师或法师
+  by a creature of good alignment: 仅限善良阵营的生物
+  by a creature of evil alignment: 仅限邪恶阵营的生物
+  outdoors at night: 夜间在户外
+  finesse: 灵巧
+  heavy: 重型
+  light: 轻型
+  loading: 装填
+  range: 射程
+  reach: 触及
+  special: 特殊
+  thrown: 投掷
+  two-handed: 双手
+  versatile: 多用
+  spell: 法术
+  abjuration: 防护
+  conjuration: 咒法
+  divination: 预言
+  enchantment: 惑控
+  evocation: 塑能
+  illusion: 幻术
+  necromancy: 死灵
+  transmutation: 变化
+  1 action or 8 hours: 1个动作或8小时
+  1 round: 1轮
+  1 minute: 1分钟
+  10 minutes: 10分钟
+  1 hour: 1小时
+  8 hours: 8小时
+  12 hours: 12小时
+  24 hours: 24小时
+  1 day: 1天
+  7 days: 7天
+  10 days: 10天
+  30 days: 30天
+  Instantaneous: 瞬间
+  Until dispelled: 直到被驱散
+  Until dispelled or triggered: 直到被驱散或触发
+  Up to 1 minute: 至多1分钟
+  Up to 1 hour: 至多1小时
+  Up to 8 hours: 至多8小时
+  Concentration, up to 1 round: 专注，至多1轮
+  Concentration, up to 1 minute: 专注，至多1分钟
+  Concentration, up to one minute: 专注，至多1分钟
+  Concentration, up to 10 minutes: 专注，至多10分钟
+  Concentration up to 10 minutes: 专注，至多10分钟
+  Concentration, up to 1 hour: 专注，至多1小时
+  Concentration, up to 2 hours: 专注，至多2小时
+  Concentration, up to 8 hours: 专注，至多8小时
+  Concentration, up to 24 hours: 专注，至多24小时
+  Concentration, up to 1 day: 专注，至多1天
+  Self: 自身
+  Sight: 视线
+  Touch: 触碰
+  Unlimited: 无限
+  background: 背景
+  class: 职业
+  subclass: 子职业
+  spell list: 法术列表
+  feat: 专长
+  race: 种族
+  full: 完整
+  half: 一半
+  all: 全部
+  telepathy: 心灵感应
+  Blink Dog: 闪现犬
+  Giant Eagle: 巨鹰
+  Giant Elk: 巨麋鹿
+  Giant Owl: 巨枭
+  Gnoll: 豺狼人
+  Otyugh: 奥提虫
+  Sahuagin: 沙鱼人
+  Sphinx: 斯芬克斯
+  Winter Wolf: 冬狼
+  Worg: 座狼
+  any one language: 任意一种语言
+  any one language (usually Common): 任意一种语言（通常为通用语）
+  any two languages: 任意两种语言
+  any four languages: 任意四种语言
+  any six languages: 任意六种语言
+  any languages it knew in life: 生前所知的任何语言
+  the languages it knew in life: 生前所知的语言
+  one language known by its creator: 其创造者所知的一种语言
+  Common plus up to five other languages: 通用语，外加至多五种其他语言
+  Druidic plus any two languages: 德鲁伊语，外加任意两种语言
+  Thieves’ cant plus any two languages: 盗贼黑话，外加任意两种语言
+  Common (can’t speak in bear form): 通用语（熊形态下无法说话）
+  Common (can’t speak in boar form): 通用语（野猪形态下无法说话）
+  Common (can’t speak in rat form): 通用语（鼠形态下无法说话）
+  Common (can’t speak in tiger form): 通用语（虎形态下无法说话）
+  Common (can’t speak in wolf form): 通用语（狼形态下无法说话）
+  understands Abyssal but can’t speak: 能听懂深渊语，但无法说话
+  understands Abyssal, Celestial, Infernal, and Primordial but can’t speak: 能听懂深渊语、天界语、地狱语和原初语，但无法说话
+  understands Abyssal, Common, and Infernal but can’t speak: 能听懂深渊语、通用语和地狱语，但无法说话
+  understands all languages it knew in life but can’t speak: 能听懂生前所知的所有语言，但无法说话
+  understands Celestial, Common, Elvish, and Sylvan but can’t speak: 能听懂天界语、通用语、精灵语和森林语，但无法说话
+  understands commands given in any language but can’t speak: 能听懂任何语言下达的命令，但无法说话
+  understands Common and Auran but can’t speak them: 能听懂通用语和空族语，但无法说话
+  understands Common and Draconic but can’t speak: 能听懂通用语和龙语，但无法说话
+  understands Common and Giant but can’t speak: 能听懂通用语和巨人语，但无法说话
+  understands Common but can’t speak: 能听懂通用语，但无法说话
+  understands Common but doesn’t speak it: 能听懂通用语，但不会说
+  understands Common, Elvish, and Sylvan but can’t speak them: 能听懂通用语、精灵语和森林语，但无法说话
+  understands Deep Speech but can’t speak: 能听懂深层语，但无法说话
+  understands Draconic but can’t speak: 能听懂龙语，但无法说话
+  understands Infernal but can’t speak: 能听懂地狱语，但无法说话
+  understands Infernal but can’t speak it: 能听懂地狱语，但无法说
+  understands Sylvan but can’t speak it: 能听懂森林语，但无法说
+  understands the languages it knew in life but can’t speak: 能听懂生前所知的语言，但无法说话
+  understands the languages of its creator but can’t speak: 能听懂其创造者的语言，但无法说话
+  works only with creatures that understand Abyssal: 仅对能听懂深渊语的生物有效
+  hover: 悬停
+  blind beyond this radius: 超出此半径即为目盲
+  rat form only: 仅限鼠形态
+  humanoid (merfolk): 类人生物（人鱼）
+  15 with mage armor: 施展法师护甲时为15
+  16 with barkskin: 施展树肤术时为16
+  natural armor, 11 while prone: 天生护甲，倒地时为11
+  armor scraps: 护甲碎片
+  barding scraps: 马铠碎片
+  patchwork armor: 拼凑护甲
+  in humanoid form, 11 (natural armor) in bear and hybrid form: 类人形态下如此，熊形态和混合形态下为11（天生护甲）
+  in humanoid form, 11 (natural armor) in boar or hybrid form: 类人形态下如此，野猪形态或混合形态下为11（天生护甲）
+  in humanoid form, 12 (natural armor) in wolf or hybrid form: 类人形态下如此，狼形态或混合形态下为12（天生护甲）
+  bludgeoning, piercing, and slashing from nonmagical attacks not made with silvered weapons: 来自非魔法攻击且非镀银武器造成的钝击、穿刺和挥砍
+  bludgeoning, piercing, and slashing from nonmagical attacks that aren’t silvered: 来自非镀银的非魔法攻击的钝击、穿刺和挥砍
+  bludgeoning, piercing, and slashing from nonmagical attacks that aren’t adamantine: 来自非精金的非魔法攻击的钝击、穿刺和挥砍
+  piercing and slashing from nonmagical attacks that aren’t adamantine: 来自非精金的非魔法攻击的穿刺和挥砍
+  nonmagical bludgeoning, piercing, and slashing (from stoneskin): 非魔法的钝击、穿刺和挥砍（来自石肤术）
+  piercing from magic weapons wielded by good creatures: 来自善良生物所持魔法武器的穿刺
+  damage from ranged weapon attacks: 来自远程武器攻击的伤害
+  damage from spells: 来自法术的伤害
+  nonmagical damage: 非魔法伤害
+  1 action: 1个动作
+  1 bonus action: 1个附赠动作
+  1 reaction, which you take when you are hit by an attack or targeted by the magic missile spell: 1个反应，在你被攻击命中或成为魔法飞弹法术的目标时使用
+  1 reaction, which you take when you see a creature within {length} of you casting a spell: 1个反应，在你看见{length}内的生物施放法术时使用
+  1 reaction, which you take when you or a creature within {length} of you falls: 1个反应，在你或{length}内的生物坠落时使用
+  1 reaction, which you take in response to being damaged by a creature within {length} of you that you can see: 1个反应，在你受到{length}内你能看见的生物伤害时使用
+  Self ({length} cone): 自身（{length}锥形）
+  Self ({length} cube): 自身（{length}立方体）
+  Self ({length} line): 自身（{length}直线）
+  Self ({length} radius): 自身（{length}半径）
+  Self ({length} radius hemisphere): 自身（{length}半径半球）
+  Self ({length} radius sphere): 自身（{length}半径球形）
+  feet: 英尺
+  mile: 英里
+  miles: 英里
+  "{length} in boar form": 野猪形态下{length}
+  "{length} in tiger form": 虎形态下{length}
+  "{length} in wolf form": 狼形态下{length}
+  "{length}, climb {length} in bear or hybrid form": "{length}，熊形态或混合形态下攀爬{length}"
+  "{length} or {length} while deafened": "{length}，耳聋时为{length}"
 names:
   str: 力量
   str-mod: 力量

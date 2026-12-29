@@ -1,26 +1,20 @@
 // Writes the SRD 5.1's Magic Items chapter (pp. 206–253) from the lines of its PDF: its rules into rules/Magic Items.md, and each magic item as a page in
-// world/items, with the category, rarity and attunement of its type line. node build/magic-items.mjs <srd51.jsonl>, from pdf.py.
+// world/items, with the category, rarity and attunement of its type line. node build/magic-items.mjs <srd51.jsonl>, from srd/pdf.py.
 import { writeFileSync } from "node:fs";
 import { join } from "node:path";
 import { pageName, writePages } from "./pages.mjs";
-import { markdown, plainText, readBlocks, readLines } from "./srd-markdown.mjs";
+import { markdown, plainText, readBlocks, readLines } from "./srd/markdown.mjs";
+import { sourcePath } from "./srd/source.mjs";
 
 // A name in natural order, where the SRD's gives another in parentheses.
 const names = { "Stone of Good Luck (Luckstone)": "Stone of Good Luck" };
-// Potion of Healing joins the adventuring gear entry (pp. 68–69): the price and weight of the common potion, and its sentence on drinking it, a paragraph after
-// the magic item's text.
 // Items whose charges the text gives each figurine of its own, not the item.
 const withoutCharges = ["Figurine of Wondrous Power"];
+// Potion of Healing joins the adventuring gear entry (pp. 68–69): the price and weight of the common potion, and its sentence on drinking it, a paragraph after
+// the magic item's text.
 const joined = { "Potion of Healing": { fields: { cost: "50 gp (common)", weight: "1/2 lb" }, text: "Drinking or administering a potion takes an action." } };
 
-const [linesPath] = process.argv.slice(2);
-
-if (linesPath === undefined) {
-    console.error("Usage: node build/magic-items.mjs <srd51.jsonl>, from python -I build/pdf.py <SRD_CC_v5.1.pdf> <srd51.jsonl>");
-    process.exit(1);
-}
-
-const blocks = readBlocks(readLines(linesPath, 206, 253));
+const blocks = readBlocks(readLines(sourcePath("magic-items"), 206, 253));
 const items = itemsOf(blocks);
 const inItems = new Set(items.flatMap((item) => item.blocks));
 writeFileSync(join(import.meta.dirname, "..", "rules", "Magic Items.md"), `${markdown(withoutEmptyHeadings(blocks.filter((block) => !inItems.has(block))))}\n`);

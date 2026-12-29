@@ -8,6 +8,10 @@ attribution: >-
 
   This work includes material from the System Reference Document 5.2.1 (“SRD 5.2.1”) by Wizards of the Coast LLC, available at https://www.dndbeyond.com/srd.
   The SRD 5.2.1 is licensed under the Creative Commons Attribution 4.0 International License, available at https://creativecommons.org/licenses/by/4.0/legalcode.
+
+  Icons from https://game-icons.net by Carl Olsen, Caro Asercion, Cathelineau, DarkZaitzev, Delapouite, Faithtoken, John Redman, Kier Heyl, Lorc, Pierre Leducq,
+  Sbed, Skoll, Sparker, Willdabeast and Zajkonur, licensed under the Creative Commons Attribution 3.0 Unported License, available at
+  https://creativecommons.org/licenses/by/3.0/.
 # The coins, as config takes them (Standard Exchange Rates, p. 62): the first counts the totals, a rare one is never given as change.
 coins: gp 100, pp 1000 rare, ep 50 rare, sp 10, cp 1
 # What each coin is made of (p. 62), as the dashboard draws it.

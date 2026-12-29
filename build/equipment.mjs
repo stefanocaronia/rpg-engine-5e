@@ -1,11 +1,10 @@
 // Writes the armor, shield and weapons of the SRD 5.1 as pages in world/items, from the tables of rules/Equipment.md (pp. 62–66): node build/equipment.mjs
 // Each armor gives its Armor Class and each weapon its attack and damage as formulas worked out on who has it equipped (PRO-5, D-231).
-import { readdirSync, readFileSync } from "node:fs";
 import { join } from "node:path";
-import { writePage } from "./pages.mjs";
+import { otherPageNames, readText, writePage } from "./pages.mjs";
 
 const system = join(import.meta.dirname, "..");
-const chapter = readFileSync(join(system, "rules", "Equipment.md"), "utf8").replaceAll("\r\n", "\n");
+const chapter = readText(join(system, "rules", "Equipment.md"));
 
 // The names in natural order, as the tables of play write them; the SRD's stays as an alias when it differs.
 const names = {
@@ -21,7 +20,7 @@ const names = {
     "Crossbow, heavy": "Heavy Crossbow",
 };
 
-const taken = otherPageNames();
+const taken = otherPageNames((page) => /^((light|medium|heavy) armor|shield|(simple|martial) (melee|ranged) weapon)$/.test(page.fields.category));
 const written = [...readTable("Armor").map(armorPage), ...readTable("Weapons").map(weaponPage)];
 
 for (const page of written) {
@@ -92,7 +91,8 @@ function weaponPage({ category, cells })
 {
     const [srdName, cost, damage, weight, properties] = cells;
     const name = names[srdName] ?? titled(srdName);
-    const kept = properties === "—" ? [] : properties.split(/,\s*(?![^()]*\))/).map((property) => property.toLowerCase());
+    // The table gives a range without its unit, always feet, as its property Range says.
+    const kept = properties === "—" ? [] : properties.split(/,\s*(?![^()]*\))/).map((property) => property.toLowerCase().replace(/range \d+\/\d+/, "$& ft"));
     const ranged = category.includes("ranged");
     // A monk's weapons, shortswords and simple melee ones neither two-handed nor heavy, take Dexterity with Martial Arts, a shortsword being a finesse weapon
     // already, and roll its die in place of their own when it is larger (p. 26, D-235).
@@ -151,22 +151,4 @@ function description(title)
     }
 
     return paragraphs.join("\n\n");
-}
-
-/** The names of the system's pages that are not armor or weapons, in lower case: an armor or weapon cannot take one. */
-function otherPageNames()
-{
-    const result = new Set();
-
-    for (const folder of readdirSync(join(system, "world"), { withFileTypes: true }).filter((entry) => entry.isDirectory())) {
-        for (const file of readdirSync(join(system, "world", folder.name)).filter((name) => name.endsWith(".md"))) {
-            const text = readFileSync(join(system, "world", folder.name, file), "utf8").replaceAll("\r\n", "\n");
-
-            if (!/^---\n(?:.*\n)*?category: (light armor|medium armor|heavy armor|shield|(simple|martial) (melee|ranged) weapon)\n/.test(text)) {
-                result.add(file.slice(0, -3).toLowerCase());
-            }
-        }
-    }
-
-    return result;
 }

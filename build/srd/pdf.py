@@ -1,8 +1,8 @@
-# Extracts the SRD 5.1 PDF for every converter, in one file: python -I build/pdf.py <SRD_CC_v5.1.pdf> <srd51.jsonl>. A JSON line for each line of text, in
+# Extracts the SRD 5.1 PDF for every converter, in one file: python -I build/srd/pdf.py <SRD_CC_v5.1.pdf> <srd51.jsonl>. A JSON line for each line of text, in
 # reading order: for each page the left column, then the right one. Two views of each column, as the converters read them:
 # - rows, for spells.mjs and monsters.mjs: the words whose tops round to the same third of a point, with the row's page, column, left edge, largest font
 #   size, first font, text, and the style of each character (r regular, i italic, b bold, x bold italic);
-# - lines, for srd-markdown.mjs: the words whose tops are within 3 pt of the line's first, as a bullet the PDF sets a little lower than its text, each word
+# - lines, for srd/markdown.mjs: the words whose tops are within 3 pt of the line's first, as a bullet the PDF sets a little lower than its text, each word
 #   split where its font changes, with its left and right edges, font and size.
 import json, sys, pathlib, pdfplumber
 from pdfplumber.utils.text import LIGATURES

@@ -1003,6 +1003,230 @@ words:
   Oozes: Slim
   Plants: Planter
   Undead: Udøde
+  adventuring gear: eventyrudstyr
+  ammunition: ammunition
+  arcane focus: arkan fokus
+  druidic focus: druidisk fokus
+  holy symbol: helligt symbol
+  equipment pack: udstyrspakke
+  artisan's tools: håndværkerværktøj
+  gaming set: spilsæt
+  musical instrument: musikinstrument
+  tool: værktøj
+  saddle: sadel
+  tack and harness: seletøj
+  drawn vehicle: trukket køretøj
+  waterborne vehicle: vandfartøj
+  shield: skjold
+  simple melee weapon: simpelt nærkampsvåben
+  simple ranged weapon: simpelt afstandsvåben
+  martial melee weapon: nærkampskrigsvåben
+  martial ranged weapon: afstandskrigsvåben
+  unarmed strike: ubevæbnet slag
+  potion: drik
+  ring: ring
+  rod: stang
+  scroll: skriftrulle
+  staff: stav
+  wand: tryllestav
+  wondrous item: vidunderlig genstand
+  armor (light, medium, or heavy): rustning (let, mellemtung eller tung)
+  armor (medium or heavy, but not hide): rustning (mellemtung eller tung, dog ikke skind)
+  armor (chain shirt): rustning (kædeskjorte)
+  armor (plate): rustning (pladerustning)
+  armor (scale mail): rustning (skælrustning)
+  armor (shield): rustning (skjold)
+  armor (studded leather): rustning (nitteret læder)
+  weapon (any): våben (vilkårligt)
+  weapon (any ammunition): våben (vilkårlig ammunition)
+  weapon (any axe): våben (vilkårlig økse)
+  weapon (any axe or sword): våben (vilkårlig økse eller vilkårligt sværd)
+  weapon (any sword): våben (vilkårligt sværd)
+  weapon (any sword that deals slashing damage): våben (vilkårligt sværd, der giver huggende skade)
+  weapon (arrow): våben (pil)
+  weapon (dagger): våben (dolk)
+  weapon (javelin): våben (kastespyd)
+  weapon (longbow): våben (langbue)
+  weapon (longsword): våben (langsværd)
+  weapon (mace): våben (stridskølle)
+  weapon (maul): våben (slaghammer)
+  weapon (scimitar): våben (krumsværd)
+  weapon (trident): våben (trefork)
+  weapon (warhammer): våben (krigshammer)
+  common: almindelig
+  uncommon: usædvanlig
+  rare: sjælden
+  very rare: meget sjælden
+  legendary: legendarisk
+  artifact: artefakt
+  varies: varierer
+  by figurine: afhængigt af figuren
+  very rare or legendary: meget sjælden eller legendarisk
+  uncommon (+1), rare (+2), or very rare (+3): usædvanlig (+1), sjælden (+2) eller meget sjælden (+3)
+  rare (+1), very rare (+2), or legendary (+3): sjælden (+1), meget sjælden (+2) eller legendarisk (+3)
+  rare (silver or brass), very rare (bronze), or legendary (iron): sjælden (sølv eller messing), meget sjælden (bronze) eller legendarisk (jern)
+  by a spellcaster: af en besværgelseskaster
+  by a druid: af en druide
+  by a dwarf: af en dværg
+  by a paladin: af en paladin
+  by a bard, cleric, or druid: af en bard, præst eller druide
+  by a cleric, druid, or paladin: af en præst, druide eller paladin
+  by a cleric, druid, or warlock: af en præst, druide eller warlock
+  by a sorcerer, warlock, or wizard: af en troldmand, warlock eller magiker
+  by a druid, sorcerer, warlock, or wizard: af en druide, troldmand, warlock eller magiker
+  by a bard, cleric, druid, sorcerer, warlock, or wizard: af en bard, præst, druide, troldmand, warlock eller magiker
+  by a creature of good alignment: af et væsen med godt sindelag
+  by a creature of evil alignment: af et væsen med ondt sindelag
+  outdoors at night: udendørs om natten
+  finesse: finesse
+  heavy: tung
+  light: let
+  loading: ladning
+  range: rækkevidde
+  reach: udstrækning
+  special: speciel
+  thrown: kast
+  two-handed: tohånds
+  versatile: alsidig
+  spell: besværgelse
+  abjuration: afværgelse
+  conjuration: fremmaning
+  divination: spådom
+  enchantment: fortryllelse
+  evocation: evokation
+  illusion: illusion
+  necromancy: nekromanti
+  transmutation: transmutation
+  1 action or 8 hours: 1 handling eller 8 timer
+  1 round: 1 runde
+  1 minute: 1 minut
+  10 minutes: 10 minutter
+  1 hour: 1 time
+  8 hours: 8 timer
+  12 hours: 12 timer
+  24 hours: 24 timer
+  1 day: 1 dag
+  7 days: 7 dage
+  10 days: 10 dage
+  30 days: 30 dage
+  Instantaneous: Øjeblikkelig
+  Until dispelled: Indtil den ophæves
+  Until dispelled or triggered: Indtil den ophæves eller udløses
+  Up to 1 minute: Op til 1 minut
+  Up to 1 hour: Op til 1 time
+  Up to 8 hours: Op til 8 timer
+  Concentration, up to 1 round: Koncentration, op til 1 runde
+  Concentration, up to 1 minute: Koncentration, op til 1 minut
+  Concentration, up to one minute: Koncentration, op til 1 minut
+  Concentration, up to 10 minutes: Koncentration, op til 10 minutter
+  Concentration up to 10 minutes: Koncentration, op til 10 minutter
+  Concentration, up to 1 hour: Koncentration, op til 1 time
+  Concentration, up to 2 hours: Koncentration, op til 2 timer
+  Concentration, up to 8 hours: Koncentration, op til 8 timer
+  Concentration, up to 24 hours: Koncentration, op til 24 timer
+  Concentration, up to 1 day: Koncentration, op til 1 dag
+  Self: Dig selv
+  Sight: Syn
+  Touch: Berøring
+  Unlimited: Ubegrænset
+  background: baggrund
+  class: klasse
+  subclass: underklasse
+  spell list: besværgelsesliste
+  feat: talent
+  race: race
+  full: fuld
+  half: halv
+  all: alle
+  telepathy: telepati
+  Blink Dog: Blinkhund
+  Giant Eagle: Kæmpeørn
+  Giant Elk: Kæmpeelg
+  Giant Owl: Kæmpeugle
+  Gnoll: Gnoll
+  Otyugh: Otyugh
+  Sahuagin: Sahuagin
+  Sphinx: Sfinks
+  Winter Wolf: Vinterulv
+  Worg: Worg
+  any one language: et vilkårligt sprog
+  any one language (usually Common): et vilkårligt sprog (som regel Fælles)
+  any two languages: to vilkårlige sprog
+  any four languages: fire vilkårlige sprog
+  any six languages: seks vilkårlige sprog
+  any languages it knew in life: alle sprog, det kendte i live
+  the languages it knew in life: de sprog, det kendte i live
+  one language known by its creator: ét sprog, som dets skaber kender
+  Common plus up to five other languages: Fælles plus op til fem andre sprog
+  Druidic plus any two languages: Druidisk plus to vilkårlige sprog
+  Thieves’ cant plus any two languages: Tyvesprog plus to vilkårlige sprog
+  Common (can’t speak in bear form): Fælles (kan ikke tale i bjørneskikkelse)
+  Common (can’t speak in boar form): Fælles (kan ikke tale i vildsvineskikkelse)
+  Common (can’t speak in rat form): Fælles (kan ikke tale i rotteskikkelse)
+  Common (can’t speak in tiger form): Fælles (kan ikke tale i tigerskikkelse)
+  Common (can’t speak in wolf form): Fælles (kan ikke tale i ulveskikkelse)
+  understands Abyssal but can’t speak: forstår Abyssal, men kan ikke tale
+  understands Abyssal, Celestial, Infernal, and Primordial but can’t speak: forstår Abyssal, Himmelsk, Infernalsk og Urtidssprog, men kan ikke tale
+  understands Abyssal, Common, and Infernal but can’t speak: forstår Abyssal, Fælles og Infernalsk, men kan ikke tale
+  understands all languages it knew in life but can’t speak: forstår alle sprog, det kendte i live, men kan ikke tale
+  understands Celestial, Common, Elvish, and Sylvan but can’t speak: forstår Himmelsk, Fælles, Alfisk og Sylvansk, men kan ikke tale
+  understands commands given in any language but can’t speak: forstår kommandoer givet på ethvert sprog, men kan ikke tale
+  understands Common and Auran but can’t speak them: forstår Fælles og Auran, men kan ikke tale dem
+  understands Common and Draconic but can’t speak: forstår Fælles og Drakonisk, men kan ikke tale
+  understands Common and Giant but can’t speak: forstår Fælles og Kæmpisk, men kan ikke tale
+  understands Common but can’t speak: forstår Fælles, men kan ikke tale
+  understands Common but doesn’t speak it: forstår Fælles, men taler det ikke
+  understands Common, Elvish, and Sylvan but can’t speak them: forstår Fælles, Alfisk og Sylvansk, men kan ikke tale dem
+  understands Deep Speech but can’t speak: forstår Dybsprog, men kan ikke tale
+  understands Draconic but can’t speak: forstår Drakonisk, men kan ikke tale
+  understands Infernal but can’t speak: forstår Infernalsk, men kan ikke tale
+  understands Infernal but can’t speak it: forstår Infernalsk, men kan ikke tale det
+  understands Sylvan but can’t speak it: forstår Sylvansk, men kan ikke tale det
+  understands the languages it knew in life but can’t speak: forstår de sprog, det kendte i live, men kan ikke tale
+  understands the languages of its creator but can’t speak: forstår dets skabers sprog, men kan ikke tale
+  works only with creatures that understand Abyssal: virker kun på væsener, der forstår Abyssal
+  hover: svæve
+  blind beyond this radius: blind uden for denne radius
+  rat form only: kun i rotteskikkelse
+  humanoid (merfolk): humanoid (havfolk)
+  15 with mage armor: 15 med magikerrustning
+  16 with barkskin: 16 med barkhud
+  natural armor, 11 while prone: naturlig rustning, 11 når liggende
+  armor scraps: rustningsrester
+  barding scraps: hestepanserrester
+  patchwork armor: lappet rustning
+  in humanoid form, 11 (natural armor) in bear and hybrid form: i humanoid skikkelse, 11 (naturlig rustning) i bjørne- og hybridskikkelse
+  in humanoid form, 11 (natural armor) in boar or hybrid form: i humanoid skikkelse, 11 (naturlig rustning) i vildsvine- eller hybridskikkelse
+  in humanoid form, 12 (natural armor) in wolf or hybrid form: i humanoid skikkelse, 12 (naturlig rustning) i ulve- eller hybridskikkelse
+  bludgeoning, piercing, and slashing from nonmagical attacks not made with silvered weapons: knusende, stikkende og huggende fra ikke-magiske angreb, der ikke er udført med sølvbelagte våben
+  bludgeoning, piercing, and slashing from nonmagical attacks that aren’t silvered: knusende, stikkende og huggende fra ikke-magiske angreb, der ikke er udført med sølvbelagte våben
+  bludgeoning, piercing, and slashing from nonmagical attacks that aren’t adamantine: knusende, stikkende og huggende fra ikke-magiske angreb, der ikke er udført med adamantvåben
+  piercing and slashing from nonmagical attacks that aren’t adamantine: stikkende og huggende fra ikke-magiske angreb, der ikke er udført med adamantvåben
+  nonmagical bludgeoning, piercing, and slashing (from stoneskin): ikke-magisk knusende, stikkende og huggende (fra stenhud)
+  piercing from magic weapons wielded by good creatures: stikkende fra magiske våben ført af gode væsener
+  damage from ranged weapon attacks: skade fra afstandsangreb med våben
+  damage from spells: skade fra besværgelser
+  nonmagical damage: ikke-magisk skade
+  1 action: 1 handling
+  1 bonus action: 1 bonushandling
+  1 reaction, which you take when you are hit by an attack or targeted by the magic missile spell: 1 reaktion, som du foretager, når du bliver ramt af et angreb eller er mål for besværgelsen magisk projektil
+  1 reaction, which you take when you see a creature within {length} of you casting a spell: 1 reaktion, som du foretager, når du ser et væsen inden for {length} fra dig kaste en besværgelse
+  1 reaction, which you take when you or a creature within {length} of you falls: 1 reaktion, som du foretager, når du eller et væsen inden for {length} fra dig falder
+  1 reaction, which you take in response to being damaged by a creature within {length} of you that you can see: 1 reaktion, som du foretager, når du tager skade fra et væsen inden for {length} fra dig, som du kan se
+  Self ({length} cone): Dig selv ({length} kegle)
+  Self ({length} cube): Dig selv ({length} kube)
+  Self ({length} line): Dig selv ({length} linje)
+  Self ({length} radius): Dig selv ({length} radius)
+  Self ({length} radius hemisphere): Dig selv (halvkugle med radius {length})
+  Self ({length} radius sphere): Dig selv (kugle med radius {length})
+  feet: fod
+  mile: engelsk mil
+  miles: engelske mil
+  "{length} in boar form": "{length} i vildsvineskikkelse"
+  "{length} in tiger form": "{length} i tigerskikkelse"
+  "{length} in wolf form": "{length} i ulveskikkelse"
+  "{length}, climb {length} in bear or hybrid form": "{length}, klatre {length} i bjørne- eller hybridskikkelse"
+  "{length} or {length} while deafened": "{length} eller {length}, mens døv"
 names:
   str: Styrke
   str-mod: Styrke

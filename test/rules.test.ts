@@ -6,10 +6,11 @@ import { mkdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 import type { TestCampaign } from "rpg-engine/testing";
 import { afterEach, beforeEach, describe, expect, it } from "vitest";
-import { fifthEdition, repository } from "./support.ts";
+import { commandsOf, fifthEdition, repository } from "./support.ts";
 
 describe("the rules command (RUL-2, RUL-6, RUL-7)", () => {
     let campaign: TestCampaign;
+    const { ok } = commandsOf(() => campaign);
     let folder: string;
 
     beforeEach(async () => {
@@ -18,13 +19,6 @@ describe("the rules command (RUL-2, RUL-6, RUL-7)", () => {
     });
 
     afterEach(() => campaign.close());
-
-    async function ok(...args: string[]): Promise<string>
-    {
-        const result = await campaign.run(...args);
-        expect(result.exitCode, result.output).toBe(0);
-        return result.output;
-    }
 
     function sectionOf(file: string, heading: string, next: string): string
     {
@@ -187,6 +181,7 @@ describe("the rules command (RUL-2, RUL-6, RUL-7)", () => {
 
 describe("the English book, in a campaign played in a language the system has words in but not its text (RUL-8)", () => {
     let campaign: TestCampaign;
+    const { ok } = commandsOf(() => campaign);
 
     beforeEach(async () => {
         // Dutch: the system has its words, not its text, which French, German, Italian and Spanish have (D-542).
@@ -194,13 +189,6 @@ describe("the English book, in a campaign played in a language the system has wo
     });
 
     afterEach(() => campaign.close());
-
-    async function ok(...args: string[]): Promise<string>
-    {
-        const result = await campaign.run(...args);
-        expect(result.exitCode, result.output).toBe(0);
-        return result.output;
-    }
 
     function sectionOf(file: string, heading: string, next: string): string
     {

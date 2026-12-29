@@ -2,13 +2,13 @@
 // Miscellaneous Creatures (pp. 366–394), and MM-B, Nonplayer Characters (pp. 395–403): node build/monsters.mjs <srd51.jsonl>
 // Its input comes from the SRD's PDF with pdfplumber: pdf.py writes each row of its text with its place, size and font, and the style of each character,
 // which keeps the SRD's italics.
-import { readdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
+import { writeFileSync } from "node:fs";
 import { join } from "node:path";
-import { parse, stringify } from "yaml";
-import { readRows } from "./srd-rows.mjs";
+import { parse } from "yaml";
+import { otherPageNames, pageName, removePages, scalar } from "./pages.mjs";
+import { readRows, sourcePath } from "./srd/source.mjs";
 
-const world = join(import.meta.dirname, "..", "world");
-const creatures = join(world, "creatures");
+const creatures = join(import.meta.dirname, "..", "world", "creatures");
 // The pages of the stat blocks: the Monsters chapter after its own rules (pp. 254–260), and the two appendices.
 const chapters = [{ first: 261, last: 357 }, { first: 366, last: 403 }];
 
@@ -41,16 +41,11 @@ const abilities = ["str", "dex", "con", "int", "wis", "cha"];
 const spellListLine = /^(At will|\d+\/day(?: each)?|Cantrips \(at will\)|\d+(?:st|nd|rd|th) level \(\d+ slots?\)):/;
 const slotsLine = /^(\d)(?:st|nd|rd|th) level \((\d+) slots?\):/;
 
-const [pdfPath] = process.argv.slice(2);
-
-if (pdfPath === undefined) {
-    console.error("Usage: node build/monsters.mjs <srd51.jsonl>, from python -I build/pdf.py <SRD_CC_v5.1.pdf> <srd51.jsonl>");
-    process.exit(1);
-}
-
-const { blocks, texts } = readSource(readLines(readRows(pdfPath)));
+const { blocks, texts } = readSource(readLines(readRows(sourcePath("monsters"))));
 const pages = blocks.map((block) => readCreature(block, texts));
-const taken = otherPageNames();
+// The pages this script writes: the creatures with a challenge, unlike the races.
+const own = (page) => page.folder === "creatures" && page.fields.cr !== undefined;
+const taken = otherPageNames(own);
 const written = new Set();
 
 for (const [heading, owner] of Object.entries(elsewhere)) {
@@ -59,7 +54,7 @@ for (const [heading, owner] of Object.entries(elsewhere)) {
     }
 }
 
-removeCreaturePages();
+removePages(own);
 
 for (const page of pages) {
     const name = fileName(page.name, taken);
@@ -77,9 +72,7 @@ report(pages, taken);
 /** The lines of the stat blocks' pages, a column after the other, without the pages' footers; each indented or not from the margin of its column. */
 function readLines(rows)
 {
-    const lines = rows.filter((row) => chapters.some((range) => row.page >= range.first && row.page <= range.last))
-        .map(({ page, column, x, size, font, text, styles }) => ({ page, column, x, size, font, ...cleaned(text, styles) }));
-
+    const lines = rows.filter((row) => chapters.some((range) => row.page >= range.first && row.page <= range.last));
     const margins = new Map();
 
     for (const line of lines) {
@@ -88,23 +81,6 @@ function readLines(rows)
     }
 
     return lines.map((line) => ({ ...line, indented: line.x - margins.get(`${line.page} ${line.column}`) > 4 }));
-}
-
-/** A line's text with the SRD's hyphen, written as three or four characters, as one, and the style of each character beside it. */
-function cleaned(text, styles)
-{
-    if (text.length !== styles.length) {
-        throw new Error(`The styles of a line do not match its text: ${text}`);
-    }
-
-    let result = { text: "", styles: "" };
-
-    for (let index = 0; index < text.length; index++) {
-        result = { text: result.text + text[index], styles: result.styles + styles[index] };
-        index += (/^-\u00ad\u2010\u2011?/.exec(text.slice(index))?.[0].length ?? 1) - 1;
-    }
-
-    return result;
 }
 
 /**
@@ -156,7 +132,7 @@ function readCreature(block, texts)
         throw new Error(`${block.name} (p. ${block.page}) has no Armor Class.`);
     }
 
-    const name = pageName(block.name);
+    const name = creatureName(block.name);
     const { entries, end } = readHeader(block.name, own.slice(start));
     const sections = readSections(block.name, own.slice(start + end));
     const type = own.slice(0, start).map((line) => line.text).join(" ");
@@ -578,13 +554,6 @@ function markdown(text, styles)
     }).join("");
 }
 
-/** A value as YAML writes it, in quotes only when it would not read back as itself. */
-function scalar(value)
-{
-    const text = stringify(value, { lineWidth: 0 }).trimEnd();
-    return parse(text) === value ? text : JSON.stringify(value);
-}
-
 /** An item of a list in brackets, in quotes only when the list would not read it back as itself, as one with commas. */
 function flowItem(value)
 {
@@ -602,14 +571,14 @@ function flowItem(value)
 }
 
 /**
- * A page name: in natural order, as the system writes names (LICENSE.md), with a straight apostrophe, as every page of the system has, and a hyphen for the
- * slash a file name cannot hold: "Elf, Drow" as Drow Elf, "Gnome, Deep (Svirfneblin)" as Deep Gnome (Svirfneblin), Succubus/Incubus as Succubus-Incubus.
+ * A creature's page name, in natural order, as the system writes names (LICENSE.md): "Elf, Drow" as Drow Elf, "Gnome, Deep (Svirfneblin)" as Deep Gnome
+ * (Svirfneblin).
  */
-function pageName(title)
+function creatureName(title)
 {
     const [, noun, modifier, rest] = /^([^,(]+), ([^(]+?)( \(.+\))?$/.exec(title) ?? [];
     const natural = noun === undefined ? title : `${modifier} ${noun}${rest ?? ""}`;
-    return natural.replaceAll("’", "'").replaceAll("/", "-");
+    return pageName(natural);
 }
 
 /** The file of a creature: its name, or with "(creature)" when another page has it, as expected; another name taken stops the script. */
@@ -634,37 +603,6 @@ function aliasesOf(page, file)
     }
 
     return comparable(page.heading) === comparable(page.name) ? [] : [page.heading];
-}
-
-/** The names of the system's other pages, in lower case: a creature cannot take one. */
-function otherPageNames()
-{
-    const names = new Set();
-
-    for (const folder of readdirSync(world, { withFileTypes: true }).filter((entry) => entry.isDirectory())) {
-        for (const file of readdirSync(join(world, folder.name)).filter((name) => name.endsWith(".md"))) {
-            if (!isCreaturePage(join(world, folder.name, file))) {
-                names.add(file.slice(0, -3).toLowerCase());
-            }
-        }
-    }
-
-    return names;
-}
-
-function removeCreaturePages()
-{
-    for (const file of readdirSync(creatures).filter((name) => name.endsWith(".md"))) {
-        if (isCreaturePage(join(creatures, file))) {
-            rmSync(join(creatures, file));
-        }
-    }
-}
-
-/** A page this script writes: a creature with a challenge, unlike a race. */
-function isCreaturePage(path)
-{
-    return /^---\n(?:.*\n)*?cr: /.test(readFileSync(path, "utf8").replaceAll("\r\n", "\n"));
 }
 
 function report(pages, taken)

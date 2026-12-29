@@ -4,9 +4,10 @@ import { writeFileSync } from "node:fs";
 import { join } from "node:path";
 import type { TestCampaign } from "rpg-engine/testing";
 import { afterEach, beforeEach, describe, expect, it } from "vitest";
-import { fifthEdition } from "./support.ts";
+import { commandsOf, fifthEdition } from "./support.ts";
 
 let campaign: TestCampaign;
+const { ok } = commandsOf(() => campaign);
 let folder: string;
 
 beforeEach(async () => {
@@ -117,10 +118,3 @@ describe("an attuned item worn or held (D-456, BND-4)", () => {
         expect(await ac()).toBe("ac 11");
     });
 });
-
-async function ok(...args: string[]): Promise<string>
-{
-    const result = await campaign.run(...args);
-    expect(result.exitCode, result.output).toBe(0);
-    return result.output;
-}

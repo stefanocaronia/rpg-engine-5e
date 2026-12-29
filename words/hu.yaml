@@ -1003,6 +1003,230 @@ words:
   Oozes: Iszapok
   Plants: Növények
   Undead: Élőhalottak
+  adventuring gear: kalandozófelszerelés
+  ammunition: lőszer
+  arcane focus: arkánus fókusz
+  druidic focus: druida fókusz
+  holy symbol: szent jelkép
+  equipment pack: felszerelés-csomag
+  artisan's tools: kézműves-szerszámok
+  gaming set: játékkészlet
+  musical instrument: hangszer
+  tool: szerszám
+  saddle: nyereg
+  tack and harness: lószerszám
+  drawn vehicle: vontatott jármű
+  waterborne vehicle: vízi jármű
+  shield: pajzs
+  simple melee weapon: egyszerű közelharci fegyver
+  simple ranged weapon: egyszerű távolsági fegyver
+  martial melee weapon: harci közelharci fegyver
+  martial ranged weapon: harci távolsági fegyver
+  unarmed strike: fegyvertelen csapás
+  potion: ital
+  ring: gyűrű
+  rod: rúd
+  scroll: tekercs
+  staff: bot
+  wand: pálca
+  wondrous item: csodás tárgy
+  armor (light, medium, or heavy): páncél (könnyű, közepes vagy nehéz)
+  armor (medium or heavy, but not hide): páncél (közepes vagy nehéz, de nem irhapáncél)
+  armor (chain shirt): páncél (láncing)
+  armor (plate): páncél (lemezpáncél)
+  armor (scale mail): páncél (pikkelypáncél)
+  armor (shield): páncél (pajzs)
+  armor (studded leather): páncél (szegecselt bőrpáncél)
+  weapon (any): fegyver (bármilyen)
+  weapon (any ammunition): fegyver (bármilyen lőszer)
+  weapon (any axe): fegyver (bármilyen bárd)
+  weapon (any axe or sword): fegyver (bármilyen bárd vagy kard)
+  weapon (any sword): fegyver (bármilyen kard)
+  weapon (any sword that deals slashing damage): fegyver (bármilyen kard, amely vágó sebzést okoz)
+  weapon (arrow): fegyver (nyíl)
+  weapon (dagger): fegyver (tőr)
+  weapon (javelin): fegyver (dárda)
+  weapon (longbow): fegyver (hosszú íj)
+  weapon (longsword): fegyver (hosszú kard)
+  weapon (mace): fegyver (buzogány)
+  weapon (maul): fegyver (pöröly)
+  weapon (scimitar): fegyver (handzsár)
+  weapon (trident): fegyver (szigony)
+  weapon (warhammer): fegyver (harci kalapács)
+  common: közönséges
+  uncommon: nem mindennapi
+  rare: ritka
+  very rare: nagyon ritka
+  legendary: legendás
+  artifact: ereklye
+  varies: változó
+  by figurine: figurától függően
+  very rare or legendary: nagyon ritka vagy legendás
+  uncommon (+1), rare (+2), or very rare (+3): nem mindennapi (+1), ritka (+2) vagy nagyon ritka (+3)
+  rare (+1), very rare (+2), or legendary (+3): ritka (+1), nagyon ritka (+2) vagy legendás (+3)
+  rare (silver or brass), very rare (bronze), or legendary (iron): ritka (ezüst vagy sárgaréz), nagyon ritka (bronz) vagy legendás (vas)
+  by a spellcaster: varázshasználó által
+  by a druid: druida által
+  by a dwarf: törp által
+  by a paladin: paladin által
+  by a bard, cleric, or druid: bárd, pap vagy druida által
+  by a cleric, druid, or paladin: pap, druida vagy paladin által
+  by a cleric, druid, or warlock: pap, druida vagy warlock által
+  by a sorcerer, warlock, or wizard: bűvölő, warlock vagy varázsló által
+  by a druid, sorcerer, warlock, or wizard: druida, bűvölő, warlock vagy varázsló által
+  by a bard, cleric, druid, sorcerer, warlock, or wizard: bárd, pap, druida, bűvölő, warlock vagy varázsló által
+  by a creature of good alignment: jó jellemű lény által
+  by a creature of evil alignment: gonosz jellemű lény által
+  outdoors at night: éjszaka a szabadban
+  finesse: finomság
+  heavy: nehéz
+  light: könnyű
+  loading: tölthető
+  range: hatótáv
+  reach: elérés
+  special: különleges
+  thrown: hajítható
+  two-handed: kétkezes
+  versatile: sokoldalú
+  spell: varázslat
+  abjuration: elhárítás
+  conjuration: idézés
+  divination: jóslás
+  enchantment: elmebűvölés
+  evocation: evokáció
+  illusion: illúzió
+  necromancy: nekromancia
+  transmutation: átváltoztatás
+  1 action or 8 hours: 1 akció vagy 8 óra
+  1 round: 1 forduló
+  1 minute: 1 perc
+  10 minutes: 10 perc
+  1 hour: 1 óra
+  8 hours: 8 óra
+  12 hours: 12 óra
+  24 hours: 24 óra
+  1 day: 1 nap
+  7 days: 7 nap
+  10 days: 10 nap
+  30 days: 30 nap
+  Instantaneous: Azonnali
+  Until dispelled: Megszüntetésig
+  Until dispelled or triggered: Megszüntetésig vagy kiváltásig
+  Up to 1 minute: Legfeljebb 1 perc
+  Up to 1 hour: Legfeljebb 1 óra
+  Up to 8 hours: Legfeljebb 8 óra
+  Concentration, up to 1 round: Koncentráció, legfeljebb 1 forduló
+  Concentration, up to 1 minute: Koncentráció, legfeljebb 1 perc
+  Concentration, up to one minute: Koncentráció, legfeljebb 1 perc
+  Concentration, up to 10 minutes: Koncentráció, legfeljebb 10 perc
+  Concentration up to 10 minutes: Koncentráció, legfeljebb 10 perc
+  Concentration, up to 1 hour: Koncentráció, legfeljebb 1 óra
+  Concentration, up to 2 hours: Koncentráció, legfeljebb 2 óra
+  Concentration, up to 8 hours: Koncentráció, legfeljebb 8 óra
+  Concentration, up to 24 hours: Koncentráció, legfeljebb 24 óra
+  Concentration, up to 1 day: Koncentráció, legfeljebb 1 nap
+  Self: Önmaga
+  Sight: Látótávolság
+  Touch: Érintés
+  Unlimited: Korlátlan
+  background: háttér
+  class: kaszt
+  subclass: alkaszt
+  spell list: varázslatlista
+  feat: talentum
+  race: faj
+  full: teljes
+  half: fél
+  all: mind
+  telepathy: telepátia
+  Blink Dog: Villanó kutya
+  Giant Eagle: Óriás sas
+  Giant Elk: Óriás jávorszarvas
+  Giant Owl: Óriás bagoly
+  Gnoll: Gnoll
+  Otyugh: Otyugh
+  Sahuagin: Sahuagin
+  Sphinx: Szfinx
+  Winter Wolf: Téli farkas
+  Worg: Worg
+  any one language: bármely egy nyelv
+  any one language (usually Common): bármely egy nyelv (általában Közös)
+  any two languages: bármely két nyelv
+  any four languages: bármely négy nyelv
+  any six languages: bármely hat nyelv
+  any languages it knew in life: minden nyelv, amelyet életében ismert
+  the languages it knew in life: az életében ismert nyelvek
+  one language known by its creator: egy nyelv, amelyet a teremtője ismer
+  Common plus up to five other languages: Közös és legfeljebb öt másik nyelv
+  Druidic plus any two languages: Druida és bármely két nyelv
+  Thieves’ cant plus any two languages: Tolvajnyelv és bármely két nyelv
+  Common (can’t speak in bear form): Közös (medve alakban nem tud beszélni)
+  Common (can’t speak in boar form): Közös (vaddisznó alakban nem tud beszélni)
+  Common (can’t speak in rat form): Közös (patkány alakban nem tud beszélni)
+  Common (can’t speak in tiger form): Közös (tigris alakban nem tud beszélni)
+  Common (can’t speak in wolf form): Közös (farkas alakban nem tud beszélni)
+  understands Abyssal but can’t speak: érti a Mélységi nyelvet, de nem tud beszélni
+  understands Abyssal, Celestial, Infernal, and Primordial but can’t speak: érti a Mélységi, Mennyei, Pokoli és Ősi nyelvet, de nem tud beszélni
+  understands Abyssal, Common, and Infernal but can’t speak: érti a Mélységi, Közös és Pokoli nyelvet, de nem tud beszélni
+  understands all languages it knew in life but can’t speak: érti az összes nyelvet, amelyet életében ismert, de nem tud beszélni
+  understands Celestial, Common, Elvish, and Sylvan but can’t speak: érti a Mennyei, Közös, Elf és Erdei nyelvet, de nem tud beszélni
+  understands commands given in any language but can’t speak: bármely nyelven adott parancsot megért, de nem tud beszélni
+  understands Common and Auran but can’t speak them: érti a Közös és Auran nyelvet, de nem tud beszélni
+  understands Common and Draconic but can’t speak: érti a Közös és Sárkány nyelvet, de nem tud beszélni
+  understands Common and Giant but can’t speak: érti a Közös és Óriás nyelvet, de nem tud beszélni
+  understands Common but can’t speak: érti a Közös nyelvet, de nem tud beszélni
+  understands Common but doesn’t speak it: érti a Közös nyelvet, de nem beszéli
+  understands Common, Elvish, and Sylvan but can’t speak them: érti a Közös, Elf és Erdei nyelvet, de nem tud beszélni
+  understands Deep Speech but can’t speak: érti a Mélynyelvet, de nem tud beszélni
+  understands Draconic but can’t speak: érti a Sárkány nyelvet, de nem tud beszélni
+  understands Infernal but can’t speak: érti a Pokoli nyelvet, de nem tud beszélni
+  understands Infernal but can’t speak it: érti a Pokoli nyelvet, de nem beszéli
+  understands Sylvan but can’t speak it: érti az Erdei nyelvet, de nem beszéli
+  understands the languages it knew in life but can’t speak: érti az életében ismert nyelveket, de nem tud beszélni
+  understands the languages of its creator but can’t speak: érti a teremtője nyelveit, de nem tud beszélni
+  works only with creatures that understand Abyssal: csak olyan lényekkel működik, akik értik a Mélységi nyelvet
+  hover: lebegés
+  blind beyond this radius: vak ezen a sugáron túl
+  rat form only: csak patkány alakban
+  humanoid (merfolk): humanoid (sellő)
+  15 with mage armor: 15 mágusi páncéllal
+  16 with barkskin: 16 kéregbőrrel
+  natural armor, 11 while prone: természetes páncél, 11 fekvő állapotban
+  armor scraps: páncéldarabok
+  barding scraps: lópáncél-darabok
+  patchwork armor: összetákolt páncél
+  in humanoid form, 11 (natural armor) in bear and hybrid form: humanoid alakban, 11 (természetes páncél) medve és hibrid alakban
+  in humanoid form, 11 (natural armor) in boar or hybrid form: humanoid alakban, 11 (természetes páncél) vaddisznó vagy hibrid alakban
+  in humanoid form, 12 (natural armor) in wolf or hybrid form: humanoid alakban, 12 (természetes páncél) farkas vagy hibrid alakban
+  bludgeoning, piercing, and slashing from nonmagical attacks not made with silvered weapons: zúzó, szúró és vágó nem mágikus támadásokból, amelyeket nem ezüstözött fegyverrel hajtottak végre
+  bludgeoning, piercing, and slashing from nonmagical attacks that aren’t silvered: zúzó, szúró és vágó nem mágikus támadásokból, amelyek nem ezüstözöttek
+  bludgeoning, piercing, and slashing from nonmagical attacks that aren’t adamantine: zúzó, szúró és vágó nem mágikus támadásokból, amelyek nem adamantitból vannak
+  piercing and slashing from nonmagical attacks that aren’t adamantine: szúró és vágó nem mágikus támadásokból, amelyek nem adamantitból vannak
+  nonmagical bludgeoning, piercing, and slashing (from stoneskin): nem mágikus zúzó, szúró és vágó (kőbőrből)
+  piercing from magic weapons wielded by good creatures: szúró jó lények által forgatott mágikus fegyverekből
+  damage from ranged weapon attacks: távolsági fegyveres támadások sebzése
+  damage from spells: varázslatok sebzése
+  nonmagical damage: nem mágikus sebzés
+  1 action: 1 akció
+  1 bonus action: 1 bónusz akció
+  1 reaction, which you take when you are hit by an attack or targeted by the magic missile spell: 1 reakció, amelyet akkor használsz, amikor támadás talál el, vagy a mágikus lövedék varázslat célpontjává válsz
+  1 reaction, which you take when you see a creature within {length} of you casting a spell: 1 reakció, amelyet akkor használsz, amikor látsz egy tőled {length} távolságon belüli lényt varázsolni
+  1 reaction, which you take when you or a creature within {length} of you falls: 1 reakció, amelyet akkor használsz, amikor te vagy egy tőled {length} távolságon belüli lény esni kezd
+  1 reaction, which you take in response to being damaged by a creature within {length} of you that you can see: 1 reakció, amelyet akkor használsz, amikor sebzést szenvedsz egy tőled {length} távolságon belüli, általad látható lénytől
+  Self ({length} cone): Önmaga ({length} kúp)
+  Self ({length} cube): Önmaga ({length} kocka)
+  Self ({length} line): Önmaga ({length} vonal)
+  Self ({length} radius): Önmaga ({length} sugarú)
+  Self ({length} radius hemisphere): Önmaga ({length} sugarú félgömb)
+  Self ({length} radius sphere): Önmaga ({length} sugarú gömb)
+  feet: láb
+  mile: mérföld
+  miles: mérföld
+  "{length} in boar form": "{length} vaddisznó alakban"
+  "{length} in tiger form": "{length} tigris alakban"
+  "{length} in wolf form": "{length} farkas alakban"
+  "{length}, climb {length} in bear or hybrid form": "{length}, mászás {length} medve vagy hibrid alakban"
+  "{length} or {length} while deafened": "{length} vagy {length} süket állapotban"
 names:
   str: Erő
   str-mod: Erő
