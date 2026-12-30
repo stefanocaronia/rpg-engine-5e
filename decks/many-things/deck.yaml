@@ -1,6 +1,7 @@
 # The cards of the Deck of Many Things, from the SRD 5.1; what each does is on the item's page.
 title: Deck of Many Things
 about: Twenty-two magic cards whose effects are on the page Deck of Many Things. In a deck of thirteen, first put away the cards its table marks.
+sealed: true
 cards:
   - name: Vizier
   - name: Sun
