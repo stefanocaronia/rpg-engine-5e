@@ -2,26 +2,27 @@
 title: Deck of Many Things
 about: Twenty-two magic cards whose effects are on the page Deck of Many Things. In a deck of thirteen, first put away the cards its table marks.
 sealed: true
+back: images/back.webp
 cards:
-  - name: Vizier
-  - name: Sun
-  - name: Moon
-  - name: Star
-  - name: Comet
-  - name: The Fates
-  - name: Throne
-  - name: Key
-  - name: Knight
-  - name: Gem
-  - name: Talons
-  - name: The Void
-  - name: Flames
-  - name: Skull
-  - name: Idiot
-  - name: Donjon
-  - name: Ruin
-  - name: Euryale
-  - name: Rogue
-  - name: Balance
-  - name: Fool
-  - name: Jester
+  - {name: Vizier, image: images/vizier.webp}
+  - {name: Sun, image: images/sun.webp}
+  - {name: Moon, image: images/moon.webp}
+  - {name: Star, image: images/star.webp}
+  - {name: Comet, image: images/comet.webp}
+  - {name: The Fates, image: images/the-fates.webp}
+  - {name: Throne, image: images/throne.webp}
+  - {name: Key, image: images/key.webp}
+  - {name: Knight, image: images/knight.webp}
+  - {name: Gem, image: images/gem.webp}
+  - {name: Talons, image: images/talons.webp}
+  - {name: The Void, image: images/the-void.webp}
+  - {name: Flames, image: images/flames.webp}
+  - {name: Skull, image: images/skull.webp}
+  - {name: Idiot, image: images/idiot.webp}
+  - {name: Donjon, image: images/donjon.webp}
+  - {name: Ruin, image: images/ruin.webp}
+  - {name: Euryale, image: images/euryale.webp}
+  - {name: Rogue, image: images/rogue.webp}
+  - {name: Balance, image: images/balance.webp}
+  - {name: Fool, image: images/fool.webp}
+  - {name: Jester, image: images/jester.webp}
