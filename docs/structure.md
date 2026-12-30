@@ -5,6 +5,7 @@
 | `package.json` | the package: a `system`, its server code `dist/index.js`, its page code `dist/page.js` |
 | `system.yaml` | the sheet: fields, computed numbers, counters, tables, damage, combat |
 | `world/` | the pages of the SRD: `creatures/` (monsters and races), `items/`, `topics/` (classes, spells, spell lists and the rest) |
+| `decks/` | the Deck of Many Things as cards, with their names in the languages of the translations |
 | `rules/` | the chapters of the rules |
 | `versions/` | what another version of the SRD changes |
 | `words/` | the words of the sheet in each language |

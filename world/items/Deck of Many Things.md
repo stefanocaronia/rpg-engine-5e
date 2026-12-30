@@ -1,6 +1,7 @@
 ---
 category: wondrous item
 rarity: legendary
+deck: many-things
 image: "[[card-pick.svg]]"
 ---
 
