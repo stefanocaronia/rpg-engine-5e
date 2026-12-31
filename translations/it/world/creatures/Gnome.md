@@ -9,11 +9,11 @@ Un personaggio gnomo possiede alcune caratteristiche in comune con tutti gli alt
 ### Incremento dei punteggi di caratteristica
 Il punteggio di Intelligenza di uno gnomo aumenta di 2.
 
-### Allineamento
-Gli gnomi sono spesso buoni. Quelli che tendono alla legalità sono sapienti, ingegneri, ricercatori, studiosi, investigatori o inventori. Quelli che tendono al caos sono menestrelli, imbroglioni, viandanti o eccentrici gioiellieri. Gli gnomi sono creature di buon cuore e anche quelli di indole più ingannevole sono generalmente più burloni che malvagi.
-
 ### Età
 Gli gnomi maturano alla stessa velocità degli umani e la maggior parte solitamente adotta la stabilità di una vita adulta attorno ai 40 anni. Uno gnomo può vivere dai 350 ai 500 anni circa.
+
+### Allineamento
+Gli gnomi sono spesso buoni. Quelli che tendono alla legalità sono sapienti, ingegneri, ricercatori, studiosi, investigatori o inventori. Quelli che tendono al caos sono menestrelli, imbroglioni, viandanti o eccentrici gioiellieri. Gli gnomi sono creature di buon cuore e anche quelli di indole più ingannevole sono generalmente più burloni che malvagi.
 
 ### Taglia
 Uno gnomo può essere alto dai 90 ai 120 cm e pesare in media 20 kg. È una creatura di taglia Piccola.

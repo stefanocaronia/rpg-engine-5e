@@ -7,14 +7,14 @@ name: Elfe drow
 ### Ascendance féerique
 Le drow est avantagé aux jets de sauvegarde contre l’état charmé et la magie ne peut pas l’endormir.
 
-### Sensibilité au soleil
-Quand le drow est exposé à la lumière du soleil, il est désavantagé aux jets d’attaque ainsi qu’aux tests de Sagesse (Perception) basés sur la vue.
-
 ### Sorts innés
 La caractéristique d’incantation des sorts innés du drow est le Charisme (DD de sauvegarde 11). Il peut spontanément lancer les sorts suivants sans la moindre composante matérielle :
 
 - À volonté : *lumières dansantes*
 - 1/jour chacun : *lueurs féeriques*, *ténèbres*
+
+### Sensibilité au soleil
+Quand le drow est exposé à la lumière du soleil, il est désavantagé aux jets d’attaque ainsi qu’aux tests de Sagesse (Perception) basés sur la vue.
 
 ## Actions
 

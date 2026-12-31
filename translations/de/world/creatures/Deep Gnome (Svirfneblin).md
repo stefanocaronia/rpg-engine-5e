@@ -4,17 +4,17 @@ name: "Gnom, Tiefengnom (Svirfneblin)"
 
 ## Merkmale
 
+### Steintarnung
+Der Gnom ist bei Geschicklichkeitswürfen (Heimlichkeit), die er ausführt, um sich in steinigem Gelände zu verstecken, im Vorteil.
+
+### Gnomische Gerissenheit
+Der Gnom ist bei Intelligenz-, Weisheits- und Charismarettungswürfen gegen Magie im Vorteil.
+
 ### Angeborenes Zauberwirken
 Das Attribut zum angeborenen Zauberwirken des Gnoms ist Intelligenz (Zauberrettungswurf-SG 11). Der Gnom kann folgende angeborene Zauber wirken, ohne Materialkomponenten zu benötigen:
 
 - Beliebig oft: *Unauffindbarkeit* (nur auf sich selbst)
 - Je 1-mal täglich: *Blindheit/Taubheit*, *Selbstverkleidung*, *Verschwimmen*
-
-### Gnomische Gerissenheit
-Der Gnom ist bei Intelligenz-, Weisheits- und Charismarettungswürfen gegen Magie im Vorteil.
-
-### Steintarnung
-Der Gnom ist bei Geschicklichkeitswürfen (Heimlichkeit), die er ausführt, um sich in steinigem Gelände zu verstecken, im Vorteil.
 
 ## Aktionen
 

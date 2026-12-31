@@ -9,11 +9,11 @@ Tu personaje gnomo posee una serie de atributos en común con el resto de gnomos
 ### Mejora de Característica
 Tu puntuación de Inteligencia aumenta en 2.
 
-### Alineamiento
-Los gnomos suelen ser buenos. Aquellos que tienden hacia la ley se convierten en sabios, ingenieros, investigadores, eruditos, detectives o inventores. Por su parte, los que prefieren alinearse con el caos acaban siendo juglares, embaucadores, vagabundos o joyeros imaginativos. Los gnomos tienen buen corazón e incluso los que se dedican al engaño tienden a ser más juguetones que maliciosos.
-
 ### Edad
 Los gnomos alcanzan la madurez al mismo ritmo que los humanos y se espera que la mayoría de ellos se asiente y se comporte como un adulto en torno a los cuarenta años. Pueden vivir entre trescientos cincuenta y casi quinientos años.
+
+### Alineamiento
+Los gnomos suelen ser buenos. Aquellos que tienden hacia la ley se convierten en sabios, ingenieros, investigadores, eruditos, detectives o inventores. Por su parte, los que prefieren alinearse con el caos acaban siendo juglares, embaucadores, vagabundos o joyeros imaginativos. Los gnomos tienen buen corazón e incluso los que se dedican al engaño tienden a ser más juguetones que maliciosos.
 
 ### Tamaño
 Los gnomos miden entre 90 cm y 1,2 m de altura y pesan unos 20 kg. Eres de tamaño Pequeño.

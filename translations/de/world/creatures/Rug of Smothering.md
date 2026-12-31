@@ -7,11 +7,11 @@ name: Teppich des Erstickens
 ### Antimagische Empfindlichkeit
 Der Teppich ist im Bereich eines *antimagischen Felds* kampfunfähig*.* Wird er Ziel des Zaubers *Magie bannen*, muss der Teppich einen Konstitutionsrettungswurf gegen den Zauberrettungswurf-SG des Zauberwirkers bestehen, oder er ist eine Minute lang bewusstlos.
 
-### Falsches Erscheinungsbild
-Solange der Teppich sich nicht bewegt, ist er nicht von einem gewöhnlichen Teppich zu unterscheiden.
-
 ### Schadensübertragung
 Solange der Teppich eine Kreatur gepackt hält, erleidet er nur die Hälfte des ihm zugefügten Schadens, und die gepackte Kreatur erleidet die andere Hälfte.
+
+### Falsches Erscheinungsbild
+Solange der Teppich sich nicht bewegt, ist er nicht von einem gewöhnlichen Teppich zu unterscheiden.
 
 ## Aktionen
 

@@ -4,15 +4,15 @@ name: Rakshasa
 
 ## Merkmale
 
+### Beschränkte Magieimmunität
+Der Rakshasa kann nicht von Zaubern bis einschließlich des 6. Grades beeinflusst oder erkannt werden, sofern er dies nicht wünscht. Er ist bei Rettungswürfen gegen alle anderen Zauber und magischen Effekte im Vorteil.
+
 ### Angeborenes Zauberwirken
 Das Attribut zum angeborenen Zauberwirken des Rakshasas ist Charisma (Zauberrettungswurf-SG 18, +10 auf Treffer mit Zauberangriffen). Der Rakshasa kann folgende angeborene Zauber wirken, ohne Materialkomponenten zu benötigen:
 
 - Beliebig oft: *Einfache Illusion*, *Gedanken wahrnehmen*, *Magierhand*, *Selbstverkleidung*
 - Je 3-mal täglich: *Einflüsterung*, *Mächtiges Trugbild*, *Magie entdecken*, *Person bezaubern*, *Unsichtbarkeit*
 - Je 1-mal täglich: *Ebenenwechsel*, *Fliegen*, *Person beherrschen*, *Wahrer Blick*
-
-### Beschränkte Magieimmunität
-Der Rakshasa kann nicht von Zaubern bis einschließlich des 6. Grades beeinflusst oder erkannt werden, sofern er dies nicht wünscht. Er ist bei Rettungswürfen gegen alle anderen Zauber und magischen Effekte im Vorteil.
 
 ## Aktionen
 

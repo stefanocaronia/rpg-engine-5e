@@ -4,11 +4,11 @@ name: Rugginofago
 
 ## Tratti
 
-### Arrugginire
-Qualsiasi arma non magica fatta di metallo colpisca il rugginofago si corrode. Dopo avere inflitto danni, l'arma subisce una penalità cumulativa e permanente di -1 ai tiri per i danni. Se la sua penalità scende a -5, l'arma viene distrutta. Le munizioni non magiche fatte di metallo che colpiscono il rugginofago vengono distrutte dopo aver inflitto danni.
-
 ### Fiutare il ferro
 Il rugginofago può individuare, tramite l'olfatto, la precisa ubicazione di qualsiasi metallo ferroso situato entro 9 metri da lui.
+
+### Arrugginire
+Qualsiasi arma non magica fatta di metallo colpisca il rugginofago si corrode. Dopo avere inflitto danni, l'arma subisce una penalità cumulativa e permanente di -1 ai tiri per i danni. Se la sua penalità scende a -5, l'arma viene distrutta. Le munizioni non magiche fatte di metallo che colpiscono il rugginofago vengono distrutte dopo aver inflitto danni.
 
 ## Azioni
 

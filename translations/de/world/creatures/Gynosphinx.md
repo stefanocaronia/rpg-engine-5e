@@ -4,11 +4,11 @@ name: Gynosphinx
 
 ## Merkmale
 
-### Magische Waffen
-Die Waffenangriffe der Sphinx sind magisch.
-
 ### Undurchschaubar
 Die Sphinx ist gegen alle Effekte immun, die ihre Emotionen oder Gedanken lesen würden, sowie gegen alle Erkenntniszauber, die sie zurückweist. Weisheitswürfe (Motiv erkennen) zum Bestimmen der Absichten oder der Aufrichtigkeit der Sphinx sind im Nachteil.
+
+### Magische Waffen
+Die Waffenangriffe der Sphinx sind magisch.
 
 ### Zauberwirken
 Die Sphinx ist ein Zauberwirker der 9. Stufe. Ihr Attribut zum Zauberwirken ist Intelligenz (Zauberrettungswurf-SG 16, +8 auf Treffer mit Zauberangriffen). Sie benötigt keine Materialkomponenten, um ihre Zauber zu wirken. Die Sphinx hat folgende Magierzauber vorbereitet:
@@ -32,11 +32,11 @@ Die Sphinx führt zwei Klauenangriffe aus.
 
 Die Sphinx kann drei legendäre Aktionen entsprechend den unten aufgeführten Optionen ausführen. Sie kann jeweils nur eine legendäre Aktionsmöglichkeit und nur am Ende des Zugs einer anderen Kreatur ausführen. Die Sphinx erhält verbrauchte legendäre Aktionen am Anfang ihres Zugs zurück.
 
+### Klauenangriff
+Die Sphinx führt einen Klauenangriff aus.
+
 ### Teleportieren (kostet 2 Aktionen)
 Die Sphinx teleportiert sich und sämtliche Ausrüstung, die sie trägt oder hält, magisch bis zu 36 Meter weit an eine freie Stelle, die sie sehen kann.
 
 ### Zauber wirken (kostet 3 Aktionen)
 Die Sphinx wirkt einen Zauber von ihrer Liste vorbereiteter Zauber, wobei sie wie gewöhnlich einen Zauberplatz verwendet.
-
-### Klauenangriff
-Die Sphinx führt einen Klauenangriff aus.

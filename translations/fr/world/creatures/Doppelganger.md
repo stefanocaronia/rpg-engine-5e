@@ -4,14 +4,14 @@ name: Doppelganger
 
 ## Traits
 
-### Attaque surprise
-Si le doppelganger surprend une créature et la touche avec une attaque lors du premier round de combat, la cible subit 10 (3d6) dégâts supplémentaires.
+### Métamorphe
+Le doppelganger peut consacrer son action à se transformer en humanoïde de taille M ou P, ou à reprendre sa forme véritable. En dehors de sa taille, son profil reste le même, quelle que soit la forme. Rien de ce qu’il porte n’est transformé. S’il meurt, il reprend sa forme véritable.
 
 ### Embuscade
 Lors du premier round d’un combat, le doppelganger est avantagé aux jets d’attaque contre toute créature qu’il a surprise.
 
-### Métamorphe
-Le doppelganger peut consacrer son action à se transformer en humanoïde de taille M ou P, ou à reprendre sa forme véritable. En dehors de sa taille, son profil reste le même, quelle que soit la forme. Rien de ce qu’il porte n’est transformé. S’il meurt, il reprend sa forme véritable.
+### Attaque surprise
+Si le doppelganger surprend une créature et la touche avec une attaque lors du premier round de combat, la cible subit 10 (3d6) dégâts supplémentaires.
 
 ## Actions
 

@@ -9,11 +9,11 @@ Tu personaje elfo posee una gran variedad de capacidades innatas, que son el fru
 ### Mejora de Característica
 Tu puntuación de Destreza aumenta en 2.
 
-### Alineamiento
-Los elfos aman la libertad, la variedad y la expresión personal, por lo que tienden hacia los aspectos más benéficos del caos. Valoran y protegen la libertad, tanto la suya como la de los demás, y la mayoría suelen ser buenos.
-
 ### Edad
 Aunque los elfos alcanzan la madurez aproximadamente a la misma edad que los humanos, la concepción de la mayoría de edad de los elfos va más allá del crecimiento e incluye la experiencia vital. Los elfos suelen llegar a la edad adulta y recibir su nuevo nombre tras unos cien años y pueden llegar a vivir hasta setecientos cincuenta.
+
+### Alineamiento
+Los elfos aman la libertad, la variedad y la expresión personal, por lo que tienden hacia los aspectos más benéficos del caos. Valoran y protegen la libertad, tanto la suya como la de los demás, y la mayoría suelen ser buenos.
 
 ### Tamaño
 Los elfos miden entre poco menos de 1,5 m y algo más de 1,8 m de altura y son esbeltos. Eres de tamaño Mediano.

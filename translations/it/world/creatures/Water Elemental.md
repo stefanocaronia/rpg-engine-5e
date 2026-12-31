@@ -4,11 +4,11 @@ name: Elementale dell'acqua
 
 ## Tratti
 
-### Congelamento
-Se l'elementale subisce danni da freddo, si congela parzialmente; la sua velocità è ridotta di 6 metri fino alla fine del suo turno successivo.
-
 ### Forma d'acqua
 L'elementale può entrare nello spazio di una creatura ostile e soffermarvisi. Può muoversi attraverso uno spazio stretto fino a 2,5 centimetri senza doversi stringere.
+
+### Congelamento
+Se l'elementale subisce danni da freddo, si congela parzialmente; la sua velocità è ridotta di 6 metri fino alla fine del suo turno successivo.
 
 ## Azioni
 

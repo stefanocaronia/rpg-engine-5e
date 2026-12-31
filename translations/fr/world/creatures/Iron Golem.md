@@ -5,16 +5,16 @@ name: Golem de fer
 ## Traits
 
 ### Absorption du feu
-. Chaque fois que le golem est soumis à des dégâts de feu, il ne subit aucun dégât et récupère en fait autant de points de vie que la moitié des dégâts de feu ainsi évités.
-
-### Armes magiques
-Les attaques d’arme du golem sont magiques.
+Chaque fois que le golem est soumis à des dégâts de feu, il ne subit aucun dégât et récupère en fait autant de points de vie que la moitié des dégâts de feu ainsi évités.
 
 ### Forme immuable
 Le golem est immunisé contre tout sort ou effet visant à en altérer la forme.
 
 ### Résistance à la magie
 Le golem est avantagé aux jets de sauvegarde contre les sorts et autres effets magiques.
+
+### Armes magiques
+Les attaques d’arme du golem sont magiques.
 
 ## Actions
 

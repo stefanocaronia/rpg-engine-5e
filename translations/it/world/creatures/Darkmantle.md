@@ -4,11 +4,11 @@ name: Mantoscuro
 
 ## Tratti
 
-### Falso aspetto
-Finché il mantoscuro rimane immobile, non è distinguibile da una formazione rocciosa come una stalattite o una stalagmite.
-
 ### Senso radar
 Il mantoscuro non può usare vista cieca se è assordato.
+
+### Falso aspetto
+Finché il mantoscuro rimane immobile, non è distinguibile da una formazione rocciosa come una stalattite o una stalagmite.
 
 ## Azioni
 

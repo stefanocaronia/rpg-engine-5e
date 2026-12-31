@@ -100,11 +100,11 @@ In un'area **pesantemente oscurata**, come per esempio una zona di oscurità, di
 
 La presenza o l'assenza di luce in un ambiente può creare tre categorie di illuminazione: luce intensa, luce fioca e oscurità.
 
-La **luce intensa** consente alla maggior parte delle creature di vedere le cose normalmente. Anche le giornate più smorte forniscono luce intensa, così come le torce, le lanterne, i fuochi e le altre fonti di illuminazione entro un raggio specifico.
+**Luce intensa.** La luce intensa consente alla maggior parte delle creature di vedere le cose normalmente. Anche le giornate più smorte forniscono luce intensa, così come le torce, le lanterne, i fuochi e le altre fonti di illuminazione entro un raggio specifico.
 
-La **luce fioca**, equivalente alla condizione di ombra, crea un'area leggermente oscurata. Una zona di luce fioca si trova solitamente a metà tra una fonte di luce intensa, come una torcia, e l'oscurità circostante. Anche la luce tenue del crepuscolo e dell'alba conta come luce fioca. Una luna piena particolarmente splendente potrebbe proiettare luce fioca nell'area.
+**Luce fioca.** La luce fioca, equivalente alla condizione di ombra, crea un'area leggermente oscurata. Una zona di luce fioca si trova solitamente a metà tra una fonte di luce intensa, come una torcia, e l'oscurità circostante. Anche la luce tenue del crepuscolo e dell'alba conta come luce fioca. Una luna piena particolarmente splendente potrebbe proiettare luce fioca nell'area.
 
-L'**oscurità** genera un'area pesantemente oscurata. I personaggi si ritrovano immersi nell'oscurità di notte (anche nella maggior parte delle notti di luna), all'interno di un dungeon o di una cripta sotterranea privi di fonti di luce, o in un'area di oscurità magica.
+**Oscurità.** L'oscurità genera un'area pesantemente oscurata. I personaggi si ritrovano immersi nell'oscurità di notte (anche nella maggior parte delle notti di luna), all'interno di un dungeon o di una cripta sotterranea privi di fonti di luce, o in un'area di oscurità magica.
 
 #### Scurovisione
 

@@ -7,13 +7,13 @@ name: Saga cetrina
 ### Anfibia
 La saga puede respirar tanto dentro como fuera del agua.
 
-### Imitación
-La saga puede imitar sonidos de animales y voces de humanoides. Una criatura que oiga estos sonidos puede darse cuenta de que son imitaciones si supera una prueba de Sabiduría (Perspicacia) con CD 14.
-
 ### Lanzamiento de Conjuros Innato
 La aptitud mágica innata de la saga es el Carisma (CD de salvación de conjuros 12). Puede lanzar de forma innata los siguientes conjuros, sin necesidad de componentes materiales:
 
 - A voluntad: *burla dañina*, *ilusión menor*, *luces danzantes*
+
+### Imitación
+La saga puede imitar sonidos de animales y voces de humanoides. Una criatura que oiga estos sonidos puede darse cuenta de que son imitaciones si supera una prueba de Sabiduría (Perspicacia) con CD 14.
 
 ## Acciones
 

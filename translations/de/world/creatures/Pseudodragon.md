@@ -4,14 +4,14 @@ name: Pseudodrache
 
 ## Merkmale
 
-### Beschränkte Telepathie
-Der Pseudodrache kann magisch einfache Ideen, Emotionen und Bilder telepathisch an jede Kreatur, die eine Sprache versteht, im Abstand von bis zu 30 Metern von ihm übermitteln.
+### Scharfe Sinne
+Der Pseudodrache ist bei Weisheitswürfen (Wahrnehmung), die auf Sicht, Gehör oder Geruchssinn basieren, im Vorteil.
 
 ### Magieresistenz
 Der Pseudodrache ist bei Rettungswürfen gegen Zauber und andere magische Effekte im Vorteil.
 
-### Scharfe Sinne
-Der Pseudodrache ist bei Weisheitswürfen (Wahrnehmung), die auf Sicht, Gehör oder Geruchssinn basieren, im Vorteil.
+### Beschränkte Telepathie
+Der Pseudodrache kann magisch einfache Ideen, Emotionen und Bilder telepathisch an jede Kreatur, die eine Sprache versteht, im Abstand von bis zu 30 Metern von ihm übermitteln.
 
 ## Aktionen
 

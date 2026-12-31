@@ -4,9 +4,6 @@ name: Golem di ferro
 
 ## Tratti
 
-### Armi magiche
-Gli attacchi con arma del golem sono magici.
-
 ### Assorbimento del fuoco
 Ogni volta che il golem riceve danni da fuoco, non subisce danni e anzi recupera invece un numero di punti ferita pari ai danni da fuoco inflitti.
 
@@ -15,6 +12,9 @@ Il golem è immune a qualsiasi incantesimo o effetto che ne altererebbe la forma
 
 ### Resistenza alla magia
 Il golem dispone di vantaggio ai tiri salvezza contro incantesimi e altri effetti magici.
+
+### Armi magiche
+Gli attacchi con arma del golem sono magici.
 
 ## Azioni
 

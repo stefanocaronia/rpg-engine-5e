@@ -9,11 +9,11 @@ Eine **Phasenspinne** hat die magische Fähigkeit, sich in die Ätherebene und w
 ### Ätherische Bewegung
 Als Bonusaktion kann die Spinne sich von der materiellen Ebene aus auf die Ätherebene oder umgekehrt begeben.
 
-### Netzwandler
-Die Spinne ignoriert Bewegungseinschränkungen, die durch Netze verursacht werden.
-
 ### Spinnenklettern
 Die Spinne kann an schwierigen Oberflächen klettern, auch kopfüber an der Decke, ohne Attributswürfe ausführen zu müssen.
+
+### Netzwandler
+Die Spinne ignoriert Bewegungseinschränkungen, die durch Netze verursacht werden.
 
 ## Aktionen
 

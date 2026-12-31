@@ -100,11 +100,11 @@ En una zona **muy oscura** (a oscuras o con niebla espesa o follaje denso), la v
 
 La presencia o ausencia de luz en un entorno establece tres categorías de iluminación: luz brillante, luz tenue y oscuridad.
 
-La **luz brillante** permite a la mayoría de criaturas ver con normalidad. Incluso los días encapotados proporcionan luz brillante, al igual que lo hacen las antorchas, linternas, hogueras y otras fuentes de iluminación dentro de un radio específico.
+**Luz brillante.** La luz brillante permite a la mayoría de criaturas ver con normalidad. Incluso los días encapotados proporcionan luz brillante, al igual que lo hacen las antorchas, linternas, hogueras y otras fuentes de iluminación dentro de un radio específico.
 
-La **luz tenue**, también llamada “sombras”, hace que la zona esté ligeramente oscura. Una zona de este tipo suele hacer de frontera entre una fuente de luz brillante, como una antorcha, y la oscuridad circundante. La luz suave del ocaso o del amanecer se considera luz tenue. Una noche de luna llena especialmente brillante bañará la tierra de luz tenue.
+**Luz tenue.** La luz tenue, también llamada “sombras”, hace que la zona esté ligeramente oscura. Una zona de este tipo suele hacer de frontera entre una fuente de luz brillante, como una antorcha, y la oscuridad circundante. La luz suave del ocaso o del amanecer se considera luz tenue. Una noche de luna llena especialmente brillante bañará la tierra de luz tenue.
 
-La **oscuridad** hace que una zona esté muy oscura. Los personajes se enfrentan a la oscuridad cuando están en exteriores por la noche (incluso en la mayoría de noches con la luna visible), en el interior de una mazmorra sin iluminar o una cripta subterránea, o en una zona de oscuridad mágica.
+**Oscuridad.** La oscuridad hace que una zona esté muy oscura. Los personajes se enfrentan a la oscuridad cuando están en exteriores por la noche (incluso en la mayoría de noches con la luna visible), en el interior de una mazmorra sin iluminar o una cripta subterránea, o en una zona de oscuridad mágica.
 
 #### Visión ciega
 

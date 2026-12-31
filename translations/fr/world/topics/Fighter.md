@@ -68,14 +68,6 @@ Vous choisissez de vous spécialiser dans un style de combat particulier. Choisi
 
 Vous recevez un bonus de +2 aux jets d’attaque effectués avec des armes à distance.
 
-#### Armes à deux mains
-
-Lorsque vous obtenez un 1 ou un 2 sur un dé de dégâts d’une attaque effectuée avec une arme de corps à corps que vous tenez à deux mains, vous pouvez relancer ce dé, auquel cas c’est le nouveau jet qui s’applique, même si vous obtenez 1 ou 2. Pour que vous puissiez recevoir ce bénéfice, l’arme doit afficher la propriété « deux mains » ou « polyvalente ».
-
-#### Combat à deux armes
-
-Lorsque vous combattez avec deux armes, vous pouvez ajouter votre modificateur de caractéristique aux dégâts de la seconde attaque.
-
 #### Défense
 
 Tant que vous portez une armure, vous recevez un bonus de +1 en CA.
@@ -84,9 +76,17 @@ Tant que vous portez une armure, vous recevez un bonus de +1 en CA.
 
 Lorsque vous maniez une arme de corps à corps dans une main et aucune autre arme, vous recevez un bonus de +2 aux jets de dégâts de cette arme.
 
+#### Armes à deux mains
+
+Lorsque vous obtenez un 1 ou un 2 sur un dé de dégâts d’une attaque effectuée avec une arme de corps à corps que vous tenez à deux mains, vous pouvez relancer ce dé, auquel cas c’est le nouveau jet qui s’applique, même si vous obtenez 1 ou 2. Pour que vous puissiez recevoir ce bénéfice, l’arme doit afficher la propriété « deux mains » ou « polyvalente ».
+
 #### Protection
 
 Lorsqu’une créature que vous voyez attaque une cible autre que vous située dans un rayon de 1,50 m de vous, vous pouvez jouer votre réaction pour lui imposer le désavantage au jet d’attaque. Vous devez porter un bouclier.
+
+#### Combat à deux armes
+
+Lorsque vous combattez avec deux armes, vous pouvez ajouter votre modificateur de caractéristique aux dégâts de la seconde attaque.
 
 ### Second souffle
 

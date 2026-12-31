@@ -6,14 +6,14 @@ Los **lobos invernales**, moradores de las zonas árticas, son tan grandes como 
 
 ## Atributos
 
+### Oído y Olfato Agudos
+El lobo tiene ventaja en las pruebas de Sabiduría (Percepción) que dependan del oído o del olfato.
+
 ### Atacar en Manada
 El lobo tiene ventaja en una tirada de ataque contra una criatura si al menos uno de los aliados del lobo se encuentra a 1,5 m o menos de la criatura y no está incapacitado.
 
 ### Camuflarse en la Nieve
 El lobo tiene ventaja en las pruebas de Destreza (Sigilo) para esconderse en terrenos cubiertos de nieve.
-
-### Oído y Olfato Agudos
-El lobo tiene ventaja en las pruebas de Sabiduría (Percepción) que dependan del oído o del olfato.
 
 ## Acciones
 

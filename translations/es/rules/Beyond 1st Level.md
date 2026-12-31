@@ -162,23 +162,23 @@ Casi todas las criaturas del juego tienen un alineamiento, el cual describe a gr
 
 A continuación tienes un breve resumen de ellos, en el que se explica el proceder típico de una criatura de cada alineamiento. Sin embargo, un individuo concreto puede tener un comportamiento que varíe significativamente y son pocos quienes siempre se comportan tal y como dictan los preceptos de su alineamiento.
 
-Las criaturas **legales buenas** (LB) cumplirán con lo que la sociedad considera correcto. Los dragones de oro, los paladines y la mayoría de los enanos son legales buenos.
+**Legal bueno.** Las criaturas legales buenas (LB) cumplirán con lo que la sociedad considera correcto. Los dragones de oro, los paladines y la mayoría de los enanos son legales buenos.
 
-Las personas **neutrales buenas** (NB) harán lo que esté en su mano para ayudar a los demás de acuerdo con sus necesidades. Muchos celestiales, algunos gigantes de las nubes y la mayoría de gnomos son neutrales buenos.
+**Neutral bueno.** Las personas neutrales buenas (NB) harán lo que esté en su mano para ayudar a los demás de acuerdo con sus necesidades. Muchos celestiales, algunos gigantes de las nubes y la mayoría de gnomos son neutrales buenos.
 
-Los seres **caóticos buenos** (CB) actúan siguiendo los dictados de sus conciencias, sin preocuparles lo que otros esperan de ellos. Los dragones de cobre, muchos elfos y los unicornios son caóticos buenos.
+**Caótico bueno.** Los seres caóticos buenos (CB) actúan siguiendo los dictados de sus conciencias, sin preocuparles lo que otros esperan de ellos. Los dragones de cobre, muchos elfos y los unicornios son caóticos buenos.
 
-Los individuos **legales neutrales** (LN) se comportan de acuerdo con la ley, la tradición o sus códigos de conducta personales. Muchos monjes y algunos magos son legales neutrales.
+**Legal neutral.** Los individuos legales neutrales (LN) se comportan de acuerdo con la ley, la tradición o sus códigos de conducta personales. Muchos monjes y algunos magos son legales neutrales.
 
 **Neutral** (N) es el alineamiento de aquellos que prefieren evitar las cuestiones éticas, no toman partido y, por tanto, hacen lo que les parece mejor en cada momento. Los hombres lagarto, la mayoría de druidas y muchos humanos son neutrales.
 
-Las criaturas **caóticas neutrales** (CN) persiguen sus caprichos y valoran su libertad personal por encima de cualquier otra cosa. Muchos bárbaros y pícaros, así como algunos bardos, son caóticos neutrales.
+**Caótico neutral.** Las criaturas caóticas neutrales (CN) persiguen sus caprichos y valoran su libertad personal por encima de cualquier otra cosa. Muchos bárbaros y pícaros, así como algunos bardos, son caóticos neutrales.
 
-Los seres **legales malvados** (LM) toman lo que les viene en gana, pero siempre de forma metódica y dentro de los límites que marcan la tradición, el orden o la lealtad. Los diablos, los dragones azules y los hobgoblins son legales malvados.
+**Legal malvado.** Los seres legales malvados (LM) toman lo que les viene en gana, pero siempre de forma metódica y dentro de los límites que marcan la tradición, el orden o la lealtad. Los diablos, los dragones azules y los hobgoblins son legales malvados.
 
 **Neutral malvado** (NM) es el alineamiento de los que se salen con la suya siempre que se presenta la oportunidad, sin compasión ni remordimiento alguno. Muchos drows, algunos gigantes de las nubes y los goblins son neutrales malvados.
 
-Las criaturas **caóticas malvadas** (CM) recurren a la violencia arbitrariamente, movidas por la codicia, el odio o el ansia de sangre. Los demonios, los dragones rojos y los orcos son caóticos malvados.
+**Caótico malvado.** Las criaturas caóticas malvadas (CM) recurren a la violencia arbitrariamente, movidas por la codicia, el odio o el ansia de sangre. Los demonios, los dragones rojos y los orcos son caóticos malvados.
 
 ### Alineamiento en el multiverso
 

@@ -4,11 +4,11 @@ name: Riesenratte
 
 ## Merkmale
 
-### Rudeltaktik
-Die Ratte ist bei Angriffswürfen gegen eine Kreatur im Vorteil, wenn sich mindestens einer ihrer Verbündeten, der nicht kampfunfähig ist, im Abstand von bis zu 1,5 Metern von der Kreatur befindet.
-
 ### Scharfer Geruchssinn
 Die Ratte ist bei Weisheitswürfen (Wahrnehmung) im Vorteil, die auf Geruchssinn basieren.
+
+### Rudeltaktik
+Die Ratte ist bei Angriffswürfen gegen eine Kreatur im Vorteil, wenn sich mindestens einer ihrer Verbündeten, der nicht kampfunfähig ist, im Abstand von bis zu 1,5 Metern von der Kreatur befindet.
 
 ## Aktionen
 

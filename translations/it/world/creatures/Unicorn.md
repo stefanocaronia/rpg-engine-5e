@@ -4,9 +4,6 @@ name: Unicorno
 
 ## Tratti
 
-### Armi magiche
-Gli attacchi con arma dell'unicorno sono magici.
-
 ### Carica
 Se l'unicorno si muove di almeno 6 metri in linea retta verso un bersaglio e poi lo colpisce con il corno nello stesso turno, la vittima subisce 9 (2d8) danni perforanti extra. Se il bersaglio è una creatura, deve superare un tiro salvezza su Forza con CD 15, altrimenti cade a terra prono.
 
@@ -19,16 +16,19 @@ La caratteristica innata da incantatore dell'unicorno è Carisma (CD del tiro sa
 ### Resistenza alla magia
 L'unicorno dispone di vantaggio ai tiri salvezza contro incantesimi e altri effetti magici.
 
+### Armi magiche
+Gli attacchi con arma dell'unicorno sono magici.
+
 ## Azioni
 
 ### Multiattacco
 L'unicorno effettua due attacchi: uno con gli zoccoli e uno con il corno.
 
-### Corno
-*Attacco con arma da mischia:* +7 al tiro per colpire, portata 1,5 m, un bersaglio. *Colpito:* 8 (1d8 + 4) danni perforanti.
-
 ### Zoccoli
 *Attacco con arma da mischia:* +7 al tiro per colpire, portata 1,5 m, un bersaglio. *Colpito:* 11 (2d6 + 4) danni contundenti.
+
+### Corno
+*Attacco con arma da mischia:* +7 al tiro per colpire, portata 1,5 m, un bersaglio. *Colpito:* 8 (1d8 + 4) danni perforanti.
 
 ### Tocco Guaritore (3/giorno)
 L'unicorno tocca un'altra creatura con il corno. Il bersaglio recupera magicamente 11 (2d8 + 2) punti ferita. Inoltre, il tocco rimuove tutte le malattie e neutralizza tutti i veleni che affliggono il bersaglio.
@@ -40,7 +40,7 @@ L'unicorno teletrasporta magicamente se stesso e fino a tre creature consenzient
 
 L'unicorno può eseguire 3 azioni leggendarie a scelta tra le opzioni seguenti. È possibile utilizzare solo un'opzione di azione leggendaria alla volta e soltanto alla fine del turno di un'altra creatura. All'inizio del proprio turno, l'unicorno recupera le azioni leggendarie effettuate.
 
-### Zoccoli
+### Zoccoli (azione leggendaria)
 L'unicorno effettua un attacco con gli zoccoli.
 
 ### Scudo scintillante (costa 2 azioni)

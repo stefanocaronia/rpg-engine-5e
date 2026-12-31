@@ -33,11 +33,11 @@ Chaque fois que la cible charmée subit des dégâts, elle peut réitérer le je
 
 L’aboleth peut entreprendre 3 actions légendaires, à choisir parmi les options ci-après. Une seule option légendaire peut être utilisée à la fois, et uniquement à la fin du tour d’une autre créature. L’aboleth récupère les actions légendaires dépensées au début de son tour.
 
-### Balayage caudal
-L’aboleth effectue une attaque de Queue.
-
 ### Détection
 L’aboleth effectue un test de Sagesse (Perception).
+
+### Balayage caudal
+L’aboleth effectue une attaque de Queue.
 
 ### Succion psychique (coûte 2 actions)
 Une créature charmée par l’aboleth subit 10 (3d6) dégâts psychiques, et l’aboleth récupère autant de points de vie que la créature subit de dégâts.

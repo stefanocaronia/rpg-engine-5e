@@ -11,6 +11,20 @@ En forma de murciélago, el vampiro no puede hablar, su velocidad caminando es d
 
 En forma de niebla, el vampiro no puede realizar acciones, hablar o manipular objetos. No posee peso alguno, tiene una velocidad volando de 6 m, puede levitar y es capaz de entrar en el espacio de una criatura hostil y detenerse en él. Además, es capaz de atravesar sin apretarse cualquier espacio por el que pueda pasar el aire, aunque no puede pasar a través de agua. Tiene ventaja en las tiradas de salvación de Fuerza, Destreza y Constitución y es inmune a todo el daño no mágico, con la excepción del que recibe de la luz solar.
 
+### Resistencia Legendaria (3/día)
+El vampiro puede elegir tener éxito en una tirada de salvación que haya fallado.
+
+### Escape Brumoso
+Si sus puntos de golpe se reducen a 0 fuera de su lugar de descanso, el vampiro se transformará en una nube de niebla (como con el atributo Cambiaformas) en vez de caer inconsciente, siempre y cuando no se encuentre bajo la luz solar o sumergido en agua corriente. Si no puede transformarse, será destruido.
+
+Mientras esté en forma de niebla y sus puntos de golpe sean 0, no podrá volver a su forma de vampiro y deberá alcanzar su lugar de descanso en 2 horas o será destruido. En cuanto llegue a su lugar de descanso, volverá a asumir su forma de vampiro. A partir de ese momento, estará paralizado hasta que recupere al menos 1 punto de golpe. Si pasa 1 hora en su lugar de descanso con 0 puntos de golpe, recuperará 1.
+
+### Regeneración
+El vampiro recupera 20 puntos de golpe al principio de su turno si tiene al menos 1 punto de golpe y no está expuesto a la luz solar ni sumergido en agua corriente. Si el vampiro recibe daño radiante o proveniente de agua bendita, este atributo no funcionará al principio de su siguiente turno.
+
+### Trepar cual Arácnido
+El vampiro puede trepar por superficies difíciles e incluso recorrer techos boca abajo sin tener que realizar pruebas de característica.
+
 ### Debilidades Vampíricas
 El vampiro tiene los siguientes defectos:
 
@@ -21,20 +35,6 @@ El vampiro tiene los siguientes defectos:
 *Hipersensibilidad a la luz solar.* El vampiro recibirá 20 de daño radiante si empieza su turno bajo la luz solar. Además, tiene desventaja en las tiradas de ataque y en las pruebas de característica hechas bajo la luz del sol.
 
 *Prohibición.* El vampiro no puede entrar en una residencia sin invitación de uno de los habitantes.
-
-### Escape Brumoso
-Si sus puntos de golpe se reducen a 0 fuera de su lugar de descanso, el vampiro se transformará en una nube de niebla (como con el atributo Cambiaformas) en vez de caer inconsciente, siempre y cuando no se encuentre bajo la luz solar o sumergido en agua corriente. Si no puede transformarse, será destruido.
-
-Mientras esté en forma de niebla y sus puntos de golpe sean 0, no podrá volver a su forma de vampiro y deberá alcanzar su lugar de descanso en 2 horas o será destruido. En cuanto llegue a su lugar de descanso, volverá a asumir su forma de vampiro. A partir de ese momento, estará paralizado hasta que recupere al menos 1 punto de golpe. Si pasa 1 hora en su lugar de descanso con 0 puntos de golpe, recuperará 1.
-
-### Regeneración
-El vampiro recupera 20 puntos de golpe al principio de su turno si tiene al menos 1 punto de golpe y no está expuesto a la luz solar ni sumergido en agua corriente. Si el vampiro recibe daño radiante o proveniente de agua bendita, este atributo no funcionará al principio de su siguiente turno.
-
-### Resistencia Legendaria (3/día)
-El vampiro puede elegir tener éxito en una tirada de salvación que haya fallado.
-
-### Trepar cual Arácnido
-El vampiro puede trepar por superficies difíciles e incluso recorrer techos boca abajo sin tener que realizar pruebas de característica.
 
 ## Acciones
 
@@ -59,11 +59,11 @@ El vampiro convoca mágicamente 2d4 enjambres de murciélagos o de ratas. Solo p
 
 El vampiro puede realizar 3 acciones legendarias de entre las opciones presentadas a continuación. Solo puede utilizar una acción legendaria cada vez y solo al final del turno de otra criatura. El vampiro recupera las acciones legendarias gastadas al principio de su turno.
 
-### Ataque sin armas
-El vampiro realiza un ataque sin armas.
-
 ### Moverse
 El vampiro se mueve hasta su velocidad sin provocar ataques de oportunidad.
+
+### Ataque sin armas
+El vampiro realiza un ataque sin armas.
 
 ### Mordisco (cuesta 2 acciones)
 El vampiro realiza un ataque de mordisco.

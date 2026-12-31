@@ -4,21 +4,21 @@ name: Dryade
 
 ## Traits
 
-### Communication avec les bêtes et les plantes
-La dryade peut communiquer avec les bêtes et les plantes comme s’ils parlaient la même langue.
-
-### Passage par les arbres
-Une fois à chacun de ses tours, la dryade peut consacrer 3 m de son déplacement pour entrer magiquement dans un arbre vivant situé à portée d’allonge et émerger d’un autre arbre vivant qu’elle voit dans un rayon de 18 m du premier, pour réapparaître à 1,50 m ou moins du second arbre dans un espace inoccupé. Les deux arbres doivent être de taille G ou supérieure.
-
-### Résistance à la magie
-La dryade est avantagée aux jets de sauvegarde contre les sorts et autres effets magiques.
-
 ### Sorts innés
 La caractéristique d’incantation des sorts innés de la dryade est le Charisme (DD de sauvegarde 14). Elle peut spontanément lancer les sorts suivants sans la moindre composante matérielle :
 
 - À volonté : *druidisme*
 - 3/jour chacun : *baies nourricières*, *enchevêtrement*
 - 1/jour chacun : *crosse des druides*, *passage sans trace*, *peau d’écorce*
+
+### Résistance à la magie
+La dryade est avantagée aux jets de sauvegarde contre les sorts et autres effets magiques.
+
+### Communication avec les bêtes et les plantes
+La dryade peut communiquer avec les bêtes et les plantes comme s’ils parlaient la même langue.
+
+### Passage par les arbres
+Une fois à chacun de ses tours, la dryade peut consacrer 3 m de son déplacement pour entrer magiquement dans un arbre vivant situé à portée d’allonge et émerger d’un autre arbre vivant qu’elle voit dans un rayon de 18 m du premier, pour réapparaître à 1,50 m ou moins du second arbre dans un espace inoccupé. Les deux arbres doivent être de taille G ou supérieure.
 
 ## Actions
 

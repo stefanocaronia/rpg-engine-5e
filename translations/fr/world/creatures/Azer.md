@@ -4,11 +4,11 @@ name: Azer
 
 ## Traits
 
-### Armes surchauffées
-Lorsque l’azer touche sa cible avec une attaque d’arme de corps à corps en métal, il lui inflige 3 (1d6) dégâts de feu supplémentaires (inclus dans l’attaque).
-
 ### Corps surchauffé
 Une créature qui touche l’azer, directement ou avec une attaque de corps à corps alors qu’elle se trouve à 1,50 m ou moins de lui, subit 5 (1d10) dégâts de feu.
+
+### Armes surchauffées
+Lorsque l’azer touche sa cible avec une attaque d’arme de corps à corps en métal, il lui inflige 3 (1d6) dégâts de feu supplémentaires (inclus dans l’attaque).
 
 ### Illumination
 L’azer projette une lumière vive sur un rayon de 3 m, et une lumière faible sur 3 m de plus.

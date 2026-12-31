@@ -4,22 +4,22 @@ name: Diable gelé
 
 ## Traits
 
-### Résistance à la magie
-Le diable est avantagé aux jets de sauvegarde contre les sorts et autres effets magiques.
-
 ### Vision du diable
 Les ténèbres magiques ne gênent en rien la vision dans le noir du diable.
+
+### Résistance à la magie
+Le diable est avantagé aux jets de sauvegarde contre les sorts et autres effets magiques.
 
 ## Actions
 
 ### Attaques multiples
 Le diable effectue trois attaques : une de Morsure, une de Griffes et une de Queue.
 
-### Griffes
-*Attaque d’arme au corps à corps :* +10 pour toucher, allonge 1,50 m, une cible. *Touché :* 10 (2d4 + 5) dégâts tranchants plus 10 (3d6) dégâts de froid.
-
 ### Morsure
 *Attaque d’arme au corps à corps :* +10 pour toucher, allonge 1,50 m, une cible. *Touché :* 12 (2d6 + 5) dégâts perforants plus 10 (3d6) dégâts de froid.
+
+### Griffes
+*Attaque d’arme au corps à corps :* +10 pour toucher, allonge 1,50 m, une cible. *Touché :* 10 (2d4 + 5) dégâts tranchants plus 10 (3d6) dégâts de froid.
 
 ### Queue
 *Attaque d’arme au corps à corps :* +10 pour toucher, allonge 3 m, une cible. *Touché :* 12 (2d6 + 5) dégâts contondants plus 10 (3d6) dégâts de froid.

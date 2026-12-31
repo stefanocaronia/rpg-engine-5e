@@ -87,13 +87,13 @@ Certaines aptitudes ki contraignent votre cible à effectuer un jet de sauvegard
 
 **DD de sauvegarde contre le ki** = 8 + votre bonus de maîtrise + votre modificateur de Sagesse
 
-#### Défense patiente
-
-Vous pouvez dépenser 1 point de ki pour entreprendre l’action Esquiver à votre tour par une action bonus.
-
 #### Déluge de coups
 
 Immédiatement après avoir entrepris l’action Attaquer à votre tour, vous pouvez dépenser 1 point de ki pour effectuer deux frappes à mains nues par une action bonus.
+
+#### Défense patiente
+
+Vous pouvez dépenser 1 point de ki pour entreprendre l’action Esquiver à votre tour par une action bonus.
 
 #### Porté par le vent
 

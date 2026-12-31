@@ -4,11 +4,11 @@ name: Schreckgespenst
 
 ## Merkmale
 
-### Empfindlich gegenüber Sonnenlicht
-Im Sonnenlicht ist das Schreckgespenst bei Angriffswürfen sowie bei Weisheitswürfen (Wahrnehmung), die Sicht erfordern, im Nachteil.
-
 ### Körperlose Bewegung
 Das Schreckgespenst kann sich durch andere Kreaturen und Gegenstände bewegen, als wären sie schwieriges Gelände. Es erleidet 5 (1W10) Energieschaden, wenn es seinen Zug in einem Gegenstand beendet.
+
+### Empfindlich gegenüber Sonnenlicht
+Im Sonnenlicht ist das Schreckgespenst bei Angriffswürfen sowie bei Weisheitswürfen (Wahrnehmung), die Sicht erfordern, im Nachteil.
 
 ## Aktionen
 

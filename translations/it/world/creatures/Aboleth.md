@@ -18,11 +18,11 @@ Se una creatura comunica telepaticamente con l'aboleth, quest'ultimo apprende i 
 ### Multiattacco
 L'aboleth effettua tre attacchi con i tentacoli.
 
-### Coda
-*Attacco con arma da mischia*: +9 al tiro per colpire, portata 3 m, un bersaglio. *Colpito:* 15 (3d6 + 5) danni contundenti.
-
 ### Tentacolo
 *Attacco con arma da mischia:* +9 al tiro per colpire, portata 3 m, un bersaglio. *Colpito:* 12 (2d6 + 5) danni contundenti. Se il bersaglio è una creatura, deve superare un tiro salvezza su Costituzione con CD 14, altrimenti si ammala. La malattia non ha effetto per 1 minuto e può essere rimossa da qualsiasi magia in grado di curare malattie. Dopo 1 minuto, la pelle della creatura malata diventa traslucida e viscida, la creatura non può recuperare punti ferita a meno che non si trovi sott'acqua e la malattia può essere rimossa soltanto da *guarigione* o da un altro incantesimo in grado di curare malattie di 6° livello o superiore. Quando la creatura si trova al di fuori di uno specchio d'acqua, subisce 6 (1d12) danni da acido ogni 10 minuti, a meno che la sua pelle non venga inumidita prima che i 10 minuti siano trascorsi.
+
+### Coda
+*Attacco con arma da mischia*: +9 al tiro per colpire, portata 3 m, un bersaglio. *Colpito:* 15 (3d6 + 5) danni contundenti.
 
 ### Schiavizzare (3/giorno)
 L'aboleth prende di mira una creatura nel suo campo visivo in un raggio di 9 metri. Il bersaglio deve superare un tiro salvezza su Saggezza con CD 14, altrimenti è affascinato magicamente dall'aboleth finché quest'ultimo non muore o non si trova su un piano di esistenza diverso da quello del bersaglio. Il bersaglio affascinato è sotto il controllo dell'aboleth e non può avere reazioni. Inoltre, l'aboleth e il bersaglio possono comunicare telepaticamente l'uno con l'altro a qualsiasi distanza.

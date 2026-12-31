@@ -4,11 +4,11 @@ name: Momie auguste
 
 ## Traits
 
-### Reconstitution
-Une momie auguste détruite acquiert un nouveau corps en 24 heures si son cœur est resté intact, ce qui lui permet de récupérer tous ses points de vie et de reprendre ses activités. Le nouveau corps se présente dans un rayon de 1,50 m du cœur de la momie auguste.
-
 ### Résistance à la magie
 La momie auguste est avantagée aux jets de sauvegarde contre les sorts et autres effets magiques.
+
+### Reconstitution
+Une momie auguste détruite acquiert un nouveau corps en 24 heures si son cœur est resté intact, ce qui lui permet de récupérer tous ses points de vie et de reprendre ses activités. Le nouveau corps se présente dans un rayon de 1,50 m du cœur de la momie auguste.
 
 ### Sorts
 La momie auguste est une incantatrice de niveau 10. Sa caractéristique d’incantation est la Sagesse (DD de sauvegarde des sorts 17, +9 pour toucher avec ses attaques de sort). Elle a préparé les sorts de clerc suivants :
@@ -42,11 +42,11 @@ La momie auguste effectue une attaque de Poing putréfié ou recourt à son Rega
 ### Poussière aveuglante
 Un tourbillon aveuglant de grains de sable et de poussière enveloppe magiquement la momie auguste. Chaque créature située dans un rayon de 1,50 m de la momie auguste doit réussir un jet de sauvegarde de Constitution DD 16 sous peine d’être aveuglée jusqu’à la fin du tour suivant du mort-vivant.
 
-### Conduit d’énergie négative (coûte 2 actions)
-La momie auguste libère magiquement des énergies négatives. Les créatures situées dans un rayon de 18 m de la momie auguste, y compris celles situées derrière des obstacles et par-delà des angles, ne peuvent pas récupérer de points de vie jusqu’à la fin du tour suivant de la momie auguste.
-
 ### Parole blasphématoire (coûte 2 actions)
 La momie auguste prononce une parole blasphématoire. Toute créature autre qu’un mort-vivant dans un rayon de 3 m de la momie auguste, si elle entend cette parole magique, doit réussir un jet de sauvegarde de Constitution DD 16 sous peine d’être étourdie jusqu’à la fin du tour suivant de la momie auguste.
+
+### Conduit d’énergie négative (coûte 2 actions)
+La momie auguste libère magiquement des énergies négatives. Les créatures situées dans un rayon de 18 m de la momie auguste, y compris celles situées derrière des obstacles et par-delà des angles, ne peuvent pas récupérer de points de vie jusqu’à la fin du tour suivant de la momie auguste.
 
 ### Tourbillon de sable (coûte 2 actions)
 La momie auguste se transforme magiquement en tourbillon de sable, se déplace de 18 m et reprend sa forme normale. Tant qu’elle est sous forme de tourbillon, la momie auguste est immunisée contre tous les dégâts et ne peut pas être agrippée, entravée, étourdie, pétrifiée ou jetée à terre. L’équipement porté par la momie auguste reste en sa possession tout du long.

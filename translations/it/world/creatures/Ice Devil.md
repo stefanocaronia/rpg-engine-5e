@@ -4,25 +4,25 @@ name: Diavolo del ghiaccio
 
 ## Tratti
 
-### Resistenza alla magia
-Il diavolo dispone di vantaggio ai tiri salvezza contro incantesimi e altri effetti magici.
-
 ### Vista del diavolo
 L'oscurità magica non ostacola la scurovisione del diavolo.
+
+### Resistenza alla magia
+Il diavolo dispone di vantaggio ai tiri salvezza contro incantesimi e altri effetti magici.
 
 ## Azioni
 
 ### Multiattacco
 Il diavolo effettua tre attacchi: uno con il morso, uno con gli artigli e uno con la coda.
 
+### Morso
+*Attacco con arma da mischia:* +10 al tiro per colpire, portata 1,5 m, un bersaglio. *Colpito:* 12 (2d6 + 5) danni perforanti più 10 (3d6) danni da freddo.
+
 ### Artigli
 *Attacco con arma da mischia:* +10 al tiro per colpire, portata 1,5 m, un bersaglio. *Colpito:* 10 (2d4 + 5) danni taglienti più 10 (3d6) danni da freddo.
 
 ### Coda
 *Attacco con arma da mischia:* +10 al tiro per colpire, portata 3 m, un bersaglio. *Colpito:* 12 (2d6 + 5) danni perforanti più 10 (3d6) danni da freddo.
-
-### Morso
-*Attacco con arma da mischia:* +10 al tiro per colpire, portata 1,5 m, un bersaglio. *Colpito:* 12 (2d6 + 5) danni perforanti più 10 (3d6) danni da freddo.
 
 ### Muro di ghiaccio (ricarica 6)
 Il diavolo genera magicamente un muro di ghiaccio opaco su una superficie visibile entro 18 metri. Il muro è spesso 30 centimetri, lungo al massimo 9 metri e alto 3 metri, oppure è una cupola semisferica del diametro massimo di 6 metri.

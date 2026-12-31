@@ -4,14 +4,14 @@ name: Eis-Mephit
 
 ## Merkmale
 
-### Angeborenes Zauberwirken (1-mal täglich)
-Der Mephit kann den angeborenen Zauber *Nebelwolke* wirken, ohne Materialkomponenten zu benötigen. Sein Attribut zum angeborenen Zauberwirken ist Charisma.
+### Todesexplosion
+Wenn der Mephit stirbt, vergeht er in einer Explosion scharfer Eissplitter. Jede Kreatur im Abstand von bis zu 1,5 Metern von ihm muss einen SG-10-Geschicklichkeitsrettungswurf ausführen. Scheitert der Wurf, erleidet sie 4 (1W8) Hiebschaden, anderenfalls die Hälfte.
 
 ### Falsches Erscheinungsbild
 Solange der Mephit sich nicht bewegt, ist er nicht von einem gewöhnlichen Eissplitter zu unterscheiden.
 
-### Todesexplosion
-Wenn der Mephit stirbt, vergeht er in einer Explosion scharfer Eissplitter. Jede Kreatur im Abstand von bis zu 1,5 Metern von ihm muss einen SG-10-Geschicklichkeitsrettungswurf ausführen. Scheitert der Wurf, erleidet sie 4 (1W8) Hiebschaden, anderenfalls die Hälfte.
+### Angeborenes Zauberwirken (1-mal täglich)
+Der Mephit kann den angeborenen Zauber *Nebelwolke* wirken, ohne Materialkomponenten zu benötigen. Sein Attribut zum angeborenen Zauberwirken ist Charisma.
 
 ## Aktionen
 

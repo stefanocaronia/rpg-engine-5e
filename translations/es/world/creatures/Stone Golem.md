@@ -4,14 +4,14 @@ name: Gólem de piedra
 
 ## Atributos
 
-### Armas Mágicas
-Los ataques con arma del gólem son mágicos.
-
 ### Forma Inmutable
 El gólem es inmune a cualquier conjuro o efecto que fuera a alterar su forma.
 
 ### Resistencia Mágica
 El gólem tiene ventaja en las tiradas de salvación contra conjuros y otros efectos mágicos.
+
+### Armas Mágicas
+Los ataques con arma del gólem son mágicos.
 
 ## Acciones
 

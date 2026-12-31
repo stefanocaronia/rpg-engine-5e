@@ -4,14 +4,14 @@ name: Atterkopp
 
 ## Merkmale
 
+### Spinnenklettern
+Der Atterkopp kann ohne Attributswürfe schwierige Oberflächen erklimmen und sich kopfüber an Decken entlang bewegen.
+
 ### Netzsinn
 Bei Kontakt mit einem Netz weiß der Atterkopp den genauen Standort jeder anderen Kreatur im Kontakt mit demselben Netz.
 
 ### Netzwandler
 Der Atterkopp ignoriert Bewegungseinschränkungen, die durch Netze verursacht werden.
-
-### Spinnenklettern
-Der Atterkopp kann ohne Attributswürfe schwierige Oberflächen erklimmen und sich kopfüber an Decken entlang bewegen.
 
 ## Aktionen
 

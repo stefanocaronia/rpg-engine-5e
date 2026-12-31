@@ -7,11 +7,11 @@ name: Diavolo uncinato
 ### Pelle uncinata
 All'inizio di ogni suo turno, il diavolo uncinato infligge 5 (1d10) danni perforanti a ogni creatura con cui lotta.
 
-### Resistenza alla magia
-Il diavolo dispone di vantaggio ai tiri salvezza contro incantesimi e altri effetti magici.
-
 ### Vista del diavolo
 L'oscurità magica non ostacola la scurovisione del diavolo.
+
+### Resistenza alla magia
+Il diavolo dispone di vantaggio ai tiri salvezza contro incantesimi e altri effetti magici.
 
 ## Azioni
 

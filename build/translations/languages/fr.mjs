@@ -19,7 +19,73 @@ export default {
     // The sections of a rules chapter the SRD lacks: none, its Annexe MdJ-A has every condition.
     ourSections: {},
     // The errors of the SRD that change a rule, against the English SRD: in a file written, its wrong text, every time, and the right one.
-    errata: [],
+    errata: [
+        {
+            file: "world/creatures/Unicorn.md",
+            wrong: "### Sabots\nLa licorne",
+            right: "### Sabots (action légendaire)\nLa licorne",
+            why: "the legendary action has the title of the action above, where the English page tells them apart",
+        },
+        {
+            file: "rules/Combat.md",
+            wrong: "**3.Résolvez l’attaque.**",
+            right: "3. **Résolvez l’attaque.**",
+            why: "the third step of an attack, which the PDF writes without the space and all in bold: no title",
+        },
+        {
+            file: "world/creatures/Cloaker.md",
+            wrong: " ***Fantasmagories (recharge après un repos court***\n\n### ou long)",
+            right: "\n\n### Fantasmagories (recharge après un repos court ou long)",
+            why: "a title over two lines, the second of which the PDF sets as a title of its own",
+        },
+        {
+            file: "world/creatures/Vampire.md",
+            wrong: " ***Morsure (forme de chauve-souris ou de vampire***\n\n### uniquement)",
+            right: "\n\n### Morsure (forme de chauve-souris ou de vampire uniquement)",
+            why: "a title over two lines, the second of which the PDF sets as a title of its own",
+        },
+        {
+            file: "world/creatures/Elf.md",
+            wrong: "Vision ans le noir",
+            right: "Vision dans le noir",
+            why: "a slip in the title of darkvision, which every other race has as Vision dans le noir",
+        },
+    ],
+    // The terms the English chapter opens a paragraph with, which this SRD writes after its first words, with the title we open the paragraph with: a paragraph's
+    // bold opening is the title rules finds it by.
+    openings: {
+        "Adventuring.md": {
+            "lumière vive": "Lumière vive",
+            "lumière faible": "Lumière faible",
+            ténèbres: "Ténèbres",
+        },
+        "Spellcasting.md": {
+            abjuration: "Abjuration",
+            divination: "Divination",
+            enchantement: "Enchantement",
+            évocation: "Évocation",
+            illusion: "Illusion",
+            invocation: "Invocation",
+            nécromancie: "Nécromancie",
+            transmutation: "Transmutation",
+        },
+        "Monsters.md": {
+            aberrations: "Aberrations",
+            artificiels: "Artificiels",
+            bêtes: "Bêtes",
+            célestes: "Célestes",
+            dragons: "Dragons",
+            élémentaires: "Élémentaires",
+            fées: "Fées",
+            fiélons: "Fiélons",
+            géants: "Géants",
+            humanoïdes: "Humanoïdes",
+            monstruosités: "Monstruosités",
+            "morts-vivants": "Morts-vivants",
+            plantes: "Plantes",
+            vases: "Vases",
+        },
+    },
     // Where each rules chapter is in the PDF: from the heading that opens it, on its page, to the one that opens what follows, and the sections it takes
     // from elsewhere; a chapter title the SRD lacks is ours, from the chapters of the French Player's Handbook.
     chapters: {
@@ -41,10 +107,19 @@ export default {
             to: ["Monstres (A)", 290],
             with: [{ from: ["Demi-dragon (archétype)", 299], to: ["Vétéran demi-dragon rouge", 299] }],
             // The sidebar the SRD sets among the senses is a section after them in English, as its headings' levels follow.
-            move: { from: ["Maîtrises d’armure, d’arme et d’outils", 285], before: ["Langues", 285] },
+            move: [{ from: ["Maîtrises d’armure, d’arme et d’outils", 285], before: ["Langues", 285] }],
         },
         "Conditions.md": { from: ["Annexe MdJ-A : États", 397], to: ["Annexe MdJ-B : Panthéons historiques et mythologiques", 399] },
-        "Fantasy-Historical Pantheons.md": { from: ["Annexe MdJ-B : Panthéons historiques et mythologiques", 399], to: ["Annexe MdJ-C : Les plans d’existence", 402] },
+        "Fantasy-Historical Pantheons.md": {
+            from: ["Annexe MdJ-B : Panthéons historiques et mythologiques", 399],
+            to: ["Annexe MdJ-C : Les plans d’existence", 402],
+            // The tables of the deities, which the SRD sets together at the end, each under its pantheon, as in English.
+            move: [
+                { from: ["Divinités celtes", 400], before: ["Le panthéon grec", 399] },
+                { from: ["Divinités grecques", 400], before: ["Le panthéon égyptien", 399] },
+                { from: ["Divinités égyptiennes", 401], before: ["Le panthéon nordique", 399] },
+            ],
+        },
         "The Planes of Existence.md": { from: ["Annexe MdJ-C : Les plans d’existence", 402], to: ["Annexe MdM-A : Créatures diverses", 405] },
         "Nonplayer Characters.md": { from: ["Annexe MdM-B : Personnages non-joueurs", 437], to: ["Acolyte", 437] },
     },

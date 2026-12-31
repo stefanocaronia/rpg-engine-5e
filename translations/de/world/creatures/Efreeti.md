@@ -4,15 +4,15 @@ name: Ifriti
 
 ## Merkmale
 
+### Elementarer Untergang
+Wenn der Ifriti stirbt, löst sein Körper sich in einen Feuerblitz und eine Rauchwolke auf, und es bleibt nur die Ausrüstung zurück, die der Ifriti getragen oder gehalten hat.
+
 ### Angeborenes Zauberwirken
 Der Attribut zum angeborenen Zauberwirken des Ifriti ist Charisma (Zauberrettungswurf-SG 15, +7 auf Treffer mit Zauberangriffen). Der Ifriti kann folgende angeborene Zauber wirken, ohne Materialkomponenten zu benötigen:
 
 - Beliebig oft: *Magie entdecken*
 - 3-mal täglich: *Vergrößern/Verkleinern*, *Zungen*
 - Je 1-mal täglich: *Ebenenwechsel*, *Elementar beschwören* (nur Feuerelementar), *Feuerwand*, *Gasförmige Gestalt*, *Mächtiges Trugbild*, *Unsichtbarkeit*
-
-### Elementarer Untergang
-Wenn der Ifriti stirbt, löst sein Körper sich in einen Feuerblitz und eine Rauchwolke auf, und es bleibt nur die Ausrüstung zurück, die der Ifriti getragen oder gehalten hat.
 
 ## Aktionen
 

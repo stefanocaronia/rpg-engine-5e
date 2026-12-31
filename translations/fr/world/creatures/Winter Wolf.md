@@ -6,14 +6,14 @@ Le **loup arctique**, bête des régions froides, est aussi massif qu’un loup 
 
 ## Traits
 
-### Camouflage dans la neige
-Le loup est avantagé aux tests de Dextérité (Discrétion) visant à se cacher en terrain neigeux.
-
 ### Odorat et ouïe aiguisés
 Le loup est avantagé aux tests de Sagesse (Perception) qui font intervenir l’ouïe ou l’odorat.
 
 ### Tactique de meute
 Quand au moins un de ses alliés non neutralisés se situe dans un rayon de 1,50 m de la créature qu’il cible, le loup est avantagé au jet d’attaque correspondant.
+
+### Camouflage dans la neige
+Le loup est avantagé aux tests de Dextérité (Discrétion) visant à se cacher en terrain neigeux.
 
 ## Actions
 

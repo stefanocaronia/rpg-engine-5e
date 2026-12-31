@@ -4,6 +4,12 @@ name: Progenie vampirica
 
 ## Tratti
 
+### Rigenerazione
+Il vampiro recupera 10 punti ferita all'inizio del suo turno se possiede almeno 1 punto ferita e non è esposto alla luce del sole o all'acqua corrente. Se subisce danni radiosi o danni dall'acqua santa, questo tratto non funziona all'inizio del suo turno successivo.
+
+### Movimenti del ragno
+Il vampiro può arrampicarsi su superfici difficili, compresi i soffitti (lungo i quali si muove a testa in giù), senza effettuare una prova di caratteristica.
+
 ### Debolezze dei vampiri
 Il vampiro ha i seguenti difetti:
 
@@ -14,12 +20,6 @@ Il vampiro ha i seguenti difetti:
 *Paletto nel cuore.* Se un'arma perforante fatta di legno viene piantata nel cuore della progenie mentre è incapacitata nel suo luogo di riposo, la progenie viene distrutta.
 
 *Proibizione.* Il vampiro non può entrare in casa di qualcuno se non viene invitato da chi vi risiede.
-
-### Movimenti del ragno
-Il vampiro può arrampicarsi su superfici difficili, compresi i soffitti (lungo i quali si muove a testa in giù), senza effettuare una prova di caratteristica.
-
-### Rigenerazione
-Il vampiro recupera 10 punti ferita all'inizio del suo turno se possiede almeno 1 punto ferita e non è esposto alla luce del sole o all'acqua corrente. Se subisce danni radiosi o danni dall'acqua santa, questo tratto non funziona all'inizio del suo turno successivo.
 
 ## Azioni
 

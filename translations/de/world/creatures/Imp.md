@@ -7,11 +7,11 @@ name: Teufelchen
 ### Gestaltwandler
 Das Teufelchen kann seine Aktion verwenden, um sich in eine Tiergestalt wie einen Raben (6 m, Fliegen 18 m), eine Ratte (Bewegungsrate 6 m), eine Spinne (6 m, Klettern 6 m) oder zurück in seine wahre Gestalt zu verwandeln. Seine Spielwerte sind in allen Gestalten bis auf die angegebenen Bewegungsraten gleich. Ausrüstung, die er trägt oder hält, wird nicht verwandelt. Wenn er stirbt, nimmt er seine wahre Gestalt an.
 
-### Magieresistenz
-Das Teufelchen ist bei Rettungswürfen gegen Zauber und andere magische Effekte im Vorteil.
-
 ### Teufelssicht
 Die Dunkelsicht des Teufelchens wird nicht durch magische Dunkelheit beeinträchtigt.
+
+### Magieresistenz
+Das Teufelchen ist bei Rettungswürfen gegen Zauber und andere magische Effekte im Vorteil.
 
 ## Aktionen
 

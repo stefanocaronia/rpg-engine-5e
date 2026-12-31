@@ -4,15 +4,15 @@ name: Wolkenriese
 
 ## Merkmale
 
+### Scharfer Geruchssinn
+Der Riese ist bei Weisheitswürfen (Wahrnehmung), die auf Geruchssinn basieren, im Vorteil.
+
 ### Angeborenes Zauberwirken
 Das Attribut zum angeborenen Zauberwirken des Riesen ist Charisma. Der Riese kann folgende angeborene Zauber wirken, ohne Materialkomponenten zu benötigen:
 
 - Beliebig oft: *Licht*, *Magie entdecken*, *Nebelwolke*
 - Je 3-mal täglich: *Federfall*, *Fliegen*, *Nebelschritt*, *Telekinese*
 - Je 1-mal täglich: *Gasförmige Gestalt*, *Wetterkontrolle*
-
-### Scharfer Geruchssinn
-Der Riese ist bei Weisheitswürfen (Wahrnehmung), die auf Geruchssinn basieren, im Vorteil.
 
 ## Aktionen
 

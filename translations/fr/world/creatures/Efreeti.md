@@ -4,15 +4,15 @@ name: Éfrit
 
 ## Traits
 
+### Trépas élémentaire
+Si l’éfrit meurt, son corps se désintègre dans un bref flamboiement accompagné de fumée, pour ne laisser dans son sillage que l’équipement qu’il portait.
+
 ### Sorts innés
 La caractéristique d’incantation des sorts innés de l’éfrit est le Charisme (DD de sauvegarde des sorts 15, +7 pour toucher avec ses attaques de sort). Il peut spontanément lancer les sorts suivants sans la moindre composante matérielle :
 
 - À volonté : *détection de la magie*
 - 3/jour chacun : *agrandissement/rapetissement*, *don des langues*
 - 1/jour chacun : *changement de plan*, *forme gazeuse*, *image majeure*, *invisibilité*, *invocation d’élémentaire* (élémentaire du feu uniquement), *mur de feu*
-
-### Trépas élémentaire
-Si l’éfrit meurt, son corps se désintègre dans un bref flamboiement accompagné de fumée, pour ne laisser dans son sillage que l’équipement qu’il portait.
 
 ## Actions
 

@@ -4,11 +4,11 @@ name: Diablo de las cadenas
 
 ## Atributos
 
-### Resistencia Mágica
-El diablo tiene ventaja en las tiradas de salvación contra conjuros y otros efectos mágicos.
-
 ### Vista del Diablo
 La oscuridad mágica no dificulta la visión en la oscuridad del diablo.
+
+### Resistencia Mágica
+El diablo tiene ventaja en las tiradas de salvación contra conjuros y otros efectos mágicos.
 
 ## Acciones
 

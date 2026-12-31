@@ -4,9 +4,6 @@ name: Dríade
 
 ## Atributos
 
-### Hablar con las Bestias y las Plantas
-La dríade puede comunicarse con bestias y plantas como si tuvieran un idioma en común.
-
 ### Lanzamiento de Conjuros Innato
 La aptitud mágica innata de la dríade es el Carisma (CD de salvación de conjuros 14). Puede lanzar de forma innata los siguientes conjuros, sin necesidad de componentes materiales:
 
@@ -14,11 +11,14 @@ La aptitud mágica innata de la dríade es el Carisma (CD de salvación de conju
 - 3/día cada uno: *buenas bayas, enmarañar*
 - 1/día cada uno: *pasar sin rastro, piel robliza, shillelagh*
 
-### Paso Arbóreo
-Una vez en su turno, la dríade puede usar 3 m de su movimiento para introducirse mágicamente en un árbol vivo a su alcance y salir de un segundo árbol vivo a 18 m o menos del primer árbol, y aparecerá en un espacio sin ocupar a 1,5 m del segundo árbol. Ambos árboles deben ser Grandes o de mayor tamaño.
-
 ### Resistencia Mágica
 La dríade tiene ventaja en las tiradas de salvación contra conjuros y otros efectos mágicos.
+
+### Hablar con las Bestias y las Plantas
+La dríade puede comunicarse con bestias y plantas como si tuvieran un idioma en común.
+
+### Paso Arbóreo
+Una vez en su turno, la dríade puede usar 3 m de su movimiento para introducirse mágicamente en un árbol vivo a su alcance y salir de un segundo árbol vivo a 18 m o menos del primer árbol, y aparecerá en un espacio sin ocupar a 1,5 m del segundo árbol. Ambos árboles deben ser Grandes o de mayor tamaño.
 
 ## Acciones
 

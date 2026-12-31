@@ -7,11 +7,11 @@ name: Drago d'argento giovane
 ### Multiattacco
 Il drago effettua tre attacchi: uno con il morso e due con gli artigli.
 
-### Artiglio
-*Attacco con arma da mischia:* +10 al tiro per colpire, portata 1,5 m, un bersaglio. *Colpito:* 13 (2d6 + 6) danni taglienti.
-
 ### Morso
 *Attacco con arma da mischia:* +10 al tiro per colpire, portata 3 m, un bersaglio. *Colpito:* 17 (2d10 + 6) danni perforanti.
+
+### Artiglio
+*Attacco con arma da mischia:* +10 al tiro per colpire, portata 1,5 m, un bersaglio. *Colpito:* 13 (2d6 + 6) danni taglienti.
 
 ### Soffi (ricarica 5–6)
 Il drago usa uno dei seguenti soffi.

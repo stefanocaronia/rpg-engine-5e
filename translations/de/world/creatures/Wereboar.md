@@ -18,8 +18,8 @@ Wenn der Wereber maximal 14 Schaden erleidet und seine Trefferpunkte dadurch auf
 ### Mehrfachangriff (nur humanoide oder hybride Gestalt)
 Der Wereber führt zwei Angriffe aus, von denen nur einer mit den Hauern erfolgen kann.
 
-### Hauer (nur Eber- oder hybride Gestalt)
-*Nahkampfwaffenangriff:* +5 auf Treffer, Reichweite 1,5 m, ein Ziel. *Treffer:* 10 (2W6+3) Hiebschaden. Wenn das Ziel ein Humanoide ist, muss es einen SG-12-Konstitutionsrettungswurf bestehen, um nicht mit Wereber-Lykanthropie verflucht zu werden.
-
 ### Zerfleischen (nur humanoide oder hybride Gestalt)
 *Nahkampfwaffenangriff:* +5 auf Treffer, Reichweite 1,5 m, ein Ziel. *Treffer:* 10 (2W6+3) Wuchtschaden.
+
+### Hauer (nur Eber- oder hybride Gestalt)
+*Nahkampfwaffenangriff:* +5 auf Treffer, Reichweite 1,5 m, ein Ziel. *Treffer:* 10 (2W6+3) Hiebschaden. Wenn das Ziel ein Humanoide ist, muss es einen SG-12-Konstitutionsrettungswurf bestehen, um nicht mit Wereber-Lykanthropie verflucht zu werden.

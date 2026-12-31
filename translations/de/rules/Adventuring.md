@@ -100,7 +100,7 @@ In einem **komplett verschleierten** Bereich, etwa bei Dunkelheit, undurchsichti
 
 Die möglichen Lichtverhältnisse einer Umgebung werden in drei Beleuchtungsstufen unterschieden: helles Licht, dämmriges Licht und Dunkelheit.
 
-In **hellem Licht** können die meisten Kreaturen normal sehen. Auch an düsteren Tagen sind die Lichtverhältnisse gut genug für helles Licht, ebenso in einem bestimmten Umkreis von Fackeln, Laternen, Feuern und ähnlichen Lichtquellen.
+**Helles Licht.** In hellem Licht können die meisten Kreaturen normal sehen. Auch an düsteren Tagen sind die Lichtverhältnisse gut genug für helles Licht, ebenso in einem bestimmten Umkreis von Fackeln, Laternen, Feuern und ähnlichen Lichtquellen.
 
 **Dämmriges Licht**, das auch als Schatten bezeichnet wird, führt zu einem leicht verschleierten Bereich. Ein Bereich mit dämmrigem Licht entsteht meist am Übergang zwischen einer Quelle von hellem Licht wie einer Fackel und der sie umgebenden Dunkelheit. Auch das sanfte Licht bei der Morgen- oder Abenddämmerung zählt zu dämmrigem Licht. Eine besonders helle Vollmondnacht kann die Welt ebenfalls in dämmriges Licht tauchen.
 

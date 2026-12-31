@@ -7,11 +7,11 @@ name: Harpie
 ### Attaques multiples
 La harpie effectue deux attaques : une de Griffes et une de Gourdin.
 
-### Gourdin
-*Attaque d’arme au corps à corps :* +3 pour toucher, allonge 1,50 m, une cible. *Touché :* 3 (1d4 + 1) dégâts contondants.
-
 ### Griffes
 *Attaque d’arme au corps à corps :* +3 pour toucher, allonge 1,50 m, une cible. *Touché :* 6 (2d4 + 1) dégâts tranchants.
+
+### Gourdin
+*Attaque d’arme au corps à corps :* +3 pour toucher, allonge 1,50 m, une cible. *Touché :* 3 (1d4 + 1) dégâts contondants.
 
 ### Chant captivant
 La harpie entonne une mélodie magique. Chaque humanoïde et géant dans un rayon de 90 m de la harpie, s’il entend le chant, doit réussir un jet de sauvegarde de Sagesse DD 11 sous peine d’être charmé jusqu’à la fin du chant. La harpie doit à chacun de ses tours suivants consacrer une action bonus à prolonger la mélodie. Elle peut cesser de chanter à tout moment. Le chant prend fin si la harpie est neutralisée.

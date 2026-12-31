@@ -138,19 +138,11 @@ Du kannst nur eine Metamagie-Option auf einen gewirkten Zauber anwenden, sofern 
 
 Wenn du einen Zauber wirkst, der andere Kreaturen zu einem Rettungswurf zwingt, kannst du einige dieser Kreaturen vor der vollen Stärke des Zaubers schützen. Verbrauche einen Zaubereipunkt und wähle maximal so viele betroffene Kreaturen, wie es deinem Charismamodifikator entspricht (mindestens eine Kreatur). Eine ausgewählte Kreatur besteht den Rettungswurf gegen diesen Zauber automatisch.
 
-#### Beschleunigter Zauber
+#### Weitreichender Zauber
 
-Wirkst du einen Zauber mit einem Zeitaufwand von einer Aktion, kannst du zwei Zaubereipunkte verbrauchen, um den Zeitaufwand auf eine Bonusaktion zu verändern.
+Wenn du einen Zauber mit einer Reichweite von mindestens 1,5 Metern wirkst, kannst du einen Zaubereipunkt verbrauchen, um die Reichweite des Zaubers zu verdoppeln.
 
-#### Gespiegelter Zauber
-
-Wenn du einen Zauber wirkst, der nur eine Kreatur und nicht die Reichweite „Selbst“ zum Ziel hat, kannst du eine Anzahl von Zaubereipunkten in Höhe des Zaubergrades verbrauchen, um eine zweite Kreatur in Reichweite mit demselben Zauber anzugreifen (einen Zaubereipunkt, wenn es sich um einen Zaubertrick handelt).
-
-Um den Zauber mit dieser Option wirken zu können, darf er auf dem aktuellen Grad nicht mehr als eine Kreatur zum Ziel haben. *Magisches Geschoss* und *Sengender Strahl* sind zum Beispiel nicht geeignet, *Kältestrahl* jedoch schon.
-
-#### Konzentrierter Zauber
-
-Wenn du einen Zauber wirkst, der eine Kreatur zu einem Rettungswurf zwingt, um seinen Effekten zu widerstehen, kannst du drei Zaubereipunkte verbrauchen, damit ein Ziel beim ersten Rettungswurf gegen den Zauber im Nachteil ist.
+Wirkst du einen Zauber mit Berührungsreichweite, kannst du einen Zaubereipunkt verbrauchen, um die Reichweite auf neun Meter zu erhöhen.
 
 #### Mächtiger Zauber
 
@@ -158,19 +150,27 @@ Wenn du den Schaden eines Zaubers auswürfelst, kannst du einen Zaubereipunkt ve
 
 Du kannst den mächtigen Zauber sogar dann einsetzen, wenn du beim Wirken des Zaubers eine andere Metamagie-Option verwendet hast.
 
-#### Subtiler Zauber
-
-Beim Wirken eines Zaubers kannst du einen Zaubereipunkt verbrauchen, um ihn ohne Gesten- oder verbale Komponenten zu wirken.
-
 #### Verlängerter Zauber
 
 Wenn du einen Zauber mit einer Wirkungsdauer von mindestens einer Minute wirkst, kannst du einen Zaubereipunkt verbrauchen, um die Dauer des Zaubers bis zu einem Maximum von 24 Stunden zu verdoppeln.
 
-#### Weitreichender Zauber
+#### Konzentrierter Zauber
 
-Wenn du einen Zauber mit einer Reichweite von mindestens 1,5 Metern wirkst, kannst du einen Zaubereipunkt verbrauchen, um die Reichweite des Zaubers zu verdoppeln.
+Wenn du einen Zauber wirkst, der eine Kreatur zu einem Rettungswurf zwingt, um seinen Effekten zu widerstehen, kannst du drei Zaubereipunkte verbrauchen, damit ein Ziel beim ersten Rettungswurf gegen den Zauber im Nachteil ist.
 
-Wirkst du einen Zauber mit Berührungsreichweite, kannst du einen Zaubereipunkt verbrauchen, um die Reichweite auf neun Meter zu erhöhen.
+#### Beschleunigter Zauber
+
+Wirkst du einen Zauber mit einem Zeitaufwand von einer Aktion, kannst du zwei Zaubereipunkte verbrauchen, um den Zeitaufwand auf eine Bonusaktion zu verändern.
+
+#### Subtiler Zauber
+
+Beim Wirken eines Zaubers kannst du einen Zaubereipunkt verbrauchen, um ihn ohne Gesten- oder verbale Komponenten zu wirken.
+
+#### Gespiegelter Zauber
+
+Wenn du einen Zauber wirkst, der nur eine Kreatur und nicht die Reichweite „Selbst“ zum Ziel hat, kannst du eine Anzahl von Zaubereipunkten in Höhe des Zaubergrades verbrauchen, um eine zweite Kreatur in Reichweite mit demselben Zauber anzugreifen (einen Zaubereipunkt, wenn es sich um einen Zaubertrick handelt).
+
+Um den Zauber mit dieser Option wirken zu können, darf er auf dem aktuellen Grad nicht mehr als eine Kreatur zum Ziel haben. *Magisches Geschoss* und *Sengender Strahl* sind zum Beispiel nicht geeignet, *Kältestrahl* jedoch schon.
 
 ### Attributswerterhöhung
 
@@ -180,6 +180,6 @@ Auf der 4., 8., 12., 16. und 19. Stufe kannst du einen Attributswert deiner Wahl
 
 Auf der 20. Stufe erhältst du nach jeder kurzen Rast 4 verbrauchte Zaubereipunkte zurück.
 
-## Ursprung der Zauberei
+## Ursprünge der Zauberei
 
 Verschiedene Zauberer begründen ihre Magie auf unterschiedliche Ursprünge, etwa die drakonische Blutlinie.

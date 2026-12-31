@@ -4,11 +4,11 @@ name: Diavolo cornuto
 
 ## Tratti
 
-### Resistenza alla magia
-Il diavolo dispone di vantaggio ai tiri salvezza contro incantesimi e altri effetti magici.
-
 ### Vista del diavolo
 L'oscurità magica non ostacola la scurovisione del diavolo.
+
+### Resistenza alla magia
+Il diavolo dispone di vantaggio ai tiri salvezza contro incantesimi e altri effetti magici.
 
 ## Azioni
 

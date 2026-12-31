@@ -9,11 +9,11 @@ I tiefling condividono alcuni tratti razziali frutto della loro discendenza infe
 ### Incremento dei punteggi di caratteristica
 Il punteggio di Intelligenza di un tiefling aumenta di 1 e quello di Carisma aumenta di 2.
 
-### Allineamento
-I tiefling non tendono al male per natura, ma molti ne subiscono comunque il richiamo. Malvagi o meno che siano, molti tiefling aderiscono a un allineamento caotico a causa della loro indole indipendente.
-
 ### Età
 I tiefling raggiungono la maturità con la stessa velocità degli umani, ma vivono qualche anno in più.
+
+### Allineamento
+I tiefling non tendono al male per natura, ma molti ne subiscono comunque il richiamo. Malvagi o meno che siano, molti tiefling aderiscono a un allineamento caotico a causa della loro indole indipendente.
 
 ### Taglia
 I tiefling hanno all'incirca le stesse dimensioni e corporatura degli umani. Un tiefling è una creatura di taglia Media.

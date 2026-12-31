@@ -87,6 +87,10 @@ Algunos de tus rasgos de ki exigen a tu objetivo realizar una tirada de salvaci�
 
 **CD de salvación de ki** = 8 + tu bonificador por competencia + tu modificador por Sabiduría
 
+#### Ráfaga de Golpes
+
+Inmediatamente después de llevar a cabo la acción de atacar durante tu turno, puedes gastar 1 punto de ki para realizar dos ataques sin armas como acción adicional.
+
 #### Defensa Paciente
 
 Puedes gastar 1 punto de ki para realizar la acción de esquivar como acción adicional durante tu turno.
@@ -94,10 +98,6 @@ Puedes gastar 1 punto de ki para realizar la acción de esquivar como acción ad
 #### Paso del Viento
 
 Puedes gastar 1 punto de ki para llevar a cabo las acciones de correr o destrabarse como acción adicional durante tu turno. Además, tu distancia de salto se duplica durante este turno.
-
-#### Ráfaga de Golpes
-
-Inmediatamente después de llevar a cabo la acción de atacar durante tu turno, puedes gastar 1 punto de ki para realizar dos ataques sin armas como acción adicional.
 
 ### Movimiento sin Armadura
 

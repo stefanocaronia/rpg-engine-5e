@@ -95,10 +95,6 @@ Au niveau 2, vous décidez de vous spécialiser dans un style de combat particul
 
 Vous recevez un bonus de +2 aux jets d’attaque effectués avec des armes à distance.
 
-#### Combat à deux armes
-
-Lorsque vous combattez avec deux armes, vous pouvez ajouter votre modificateur de caractéristique aux dégâts de la seconde attaque.
-
 #### Défense
 
 Tant que vous portez une armure, vous recevez un bonus de +1 en CA.
@@ -106,6 +102,10 @@ Tant que vous portez une armure, vous recevez un bonus de +1 en CA.
 #### Duel
 
 Lorsque vous maniez une arme de corps à corps dans une main et aucune autre arme, vous recevez un bonus de +2 aux jets de dégâts de cette arme.
+
+#### Combat à deux armes
+
+Lorsque vous combattez avec deux armes, vous pouvez ajouter votre modificateur de caractéristique aux dégâts de la seconde attaque.
 
 ### Sorts
 

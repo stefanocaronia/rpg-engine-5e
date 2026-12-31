@@ -5,7 +5,7 @@ name: Tertre errant
 ## Traits
 
 ### Absorption de la foudre
-. Chaque fois que le tertre errant est soumis à des dégâts de foudre, il ne subit aucun dégât et récupère en fait autant de points de vie que la moitié des dégâts de foudre ainsi évités.
+Chaque fois que le tertre errant est soumis à des dégâts de foudre, il ne subit aucun dégât et récupère en fait autant de points de vie que la moitié des dégâts de foudre ainsi évités.
 
 ## Actions
 

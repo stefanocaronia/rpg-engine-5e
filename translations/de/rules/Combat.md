@@ -102,7 +102,7 @@ Niedrige Möbel, Geröll, Unterholz, steile Treppen, Schnee und seichter Sumpf s
 
 Kämpfer finden sich oft auf dem Boden wieder − entweder weil sie niedergeschlagen wurden oder weil sie sich zu Boden geworfen haben. Im Spiel gelten sie als umgestoßen oder liegend: ein Zustand, der in Anhang PH-A beschrieben wird.
 
-**Zu Boden fallen** verbraucht keine Bewegungsrate. **Aufstehen** ist jedoch mühsamer: Dafür musst du die Hälfte deiner Bewegungsrate verwenden. Beträgt deine Bewegungsrate beispielsweise neun Meter, musst du 4,5 Meter deiner Bewegungsrate verwenden, um aufzustehen. Du kannst nicht aufstehen, wenn du nicht genügend Bewegungsrate übrig hast oder wenn deine Bewegungsrate 0 beträgt.
+Zu Boden fallen verbraucht keine Bewegungsrate. **Aufstehen** ist jedoch mühsamer: Dafür musst du die Hälfte deiner Bewegungsrate verwenden. Beträgt deine Bewegungsrate beispielsweise neun Meter, musst du 4,5 Meter deiner Bewegungsrate verwenden, um aufzustehen. Du kannst nicht aufstehen, wenn du nicht genügend Bewegungsrate übrig hast oder wenn deine Bewegungsrate 0 beträgt.
 
 Wenn du dich liegend bewegen willst, musst du **kriechen** oder Magie wie Teleportation verwenden. Beim Kriechen kostet jeder Meter zusätzlich einen Meter an Bewegungsrate. Einen Meter in schwierigem Gelände zu kriechen kostet somit drei Meter deiner Bewegungsrate.
 

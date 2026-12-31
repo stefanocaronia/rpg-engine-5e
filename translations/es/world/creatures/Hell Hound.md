@@ -4,11 +4,11 @@ name: Sabueso infernal
 
 ## Atributos
 
-### Atacar en Manada
-El sabueso tiene ventaja en una tirada de ataque contra una criatura si al menos uno de los aliados del sabueso se encuentra a 1,5 m o menos de la criatura y no está incapacitado.
-
 ### Oído y Olfato Agudos
 El sabueso tiene ventaja en las pruebas de Sabiduría (Percepción) que dependan del oído o del olfato.
+
+### Atacar en Manada
+El sabueso tiene ventaja en una tirada de ataque contra una criatura si al menos uno de los aliados del sabueso se encuentra a 1,5 m o menos de la criatura y no está incapacitado.
 
 ## Acciones
 

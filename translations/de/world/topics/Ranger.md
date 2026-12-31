@@ -95,13 +95,13 @@ Auf der 2. Stufe wählst du einen bestimmten Kampfstil als Spezialisierung. Ents
 
 Du erhältst einen Bonus von +2 auf alle Angriffswürfe mit Fernkampfwaffen.
 
-#### Duellieren
-
-Kämpfst du mit einer einhändig geführten Nahkampfwaffe und keiner weiteren Waffe in deiner Zweithand, erhältst du einen Bonus von +2 auf die Schadenswürfe mit dieser Waffe.
-
 #### Verteidigung
 
 Solange du eine Rüstung trägst, erhältst du einen Bonus von +1 auf deine RK.
+
+#### Duellieren
+
+Kämpfst du mit einer einhändig geführten Nahkampfwaffe und keiner weiteren Waffe in deiner Zweithand, erhältst du einen Bonus von +2 auf die Schadenswürfe mit dieser Waffe.
 
 #### Zwei-Waffen-Kampf
 

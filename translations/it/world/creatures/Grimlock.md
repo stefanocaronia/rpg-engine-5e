@@ -4,14 +4,14 @@ name: Grimlock
 
 ## Tratti
 
-### Mimetizzazione rocciosa
-Il grimlock dispone di vantaggio alle prove di Destrezza (Furtività) effettuate per nascondersi nei terreni rocciosi.
-
 ### Percezione cieca
 Il grimlock non può usare la sua vista cieca finché è assordato e non ha olfatto.
 
 ### Udito e olfatto acuti
 Il grimlock dispone di vantaggio alle prove di Saggezza (Percezione) basate sull'olfatto o sull'udito.
+
+### Mimetizzazione rocciosa
+Il grimlock dispone di vantaggio alle prove di Destrezza (Furtività) effettuate per nascondersi nei terreni rocciosi.
 
 ## Azioni
 

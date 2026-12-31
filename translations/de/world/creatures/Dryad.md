@@ -11,14 +11,14 @@ Das Attribut zum angeborenen Zauberwirken der Dryade ist Charisma (Zauberrettung
 - Je 3-mal täglich: *Gute Beeren*, *Verstricken*
 - Je 1-mal täglich: *Rindenhaut*, *Shillelagh*, *Spurloses Gehen*
 
-### Baumwandeln
-Einmal in jedem ihrer Züge kann die Dryade drei Meter ihrer Bewegungsrate verwenden, um magisch in einen lebendigen Baum innerhalb ihrer Reichweite hinein- und aus einem anderen lebendigen Baum im Abstand von bis zu 18 Metern vom ersten Baum herauszutreten. Sie erscheint dann an einer freien Stelle im Abstand von bis zu 1,5 Metern vom zweiten Baum. Beide Bäume müssen mindestens groß sein.
-
 ### Magieresistenz
 Die Dryade ist bei Rettungswürfen gegen Zauber und andere magische Effekte im Vorteil.
 
 ### Mit Tieren und Pflanzen sprechen
 Die Dryade kann sich mit Tieren und Pflanzen verständigen, als spräche sie ihre Sprache.
+
+### Baumwandeln
+Einmal in jedem ihrer Züge kann die Dryade drei Meter ihrer Bewegungsrate verwenden, um magisch in einen lebendigen Baum innerhalb ihrer Reichweite hinein- und aus einem anderen lebendigen Baum im Abstand von bis zu 18 Metern vom ersten Baum herauszutreten. Sie erscheint dann an einer freien Stelle im Abstand von bis zu 1,5 Metern vom zweiten Baum. Beide Bäume müssen mindestens groß sein.
 
 ## Aktionen
 

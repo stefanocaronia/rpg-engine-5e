@@ -15,8 +15,8 @@ Al principio de su turno, el minotauro puede obtener ventaja en todas las tirada
 
 ## Acciones
 
-### Cornada
-*Ataque con arma cuerpo a cuerpo:* +6 a impactar, alcance 1,5 m, un objetivo. *Impacto:* 13 (2d8 + 4) de daño perforante.
-
 ### Hacha a dos manos
 *Ataque con arma cuerpo a cuerpo:* +6 a impactar, alcance 1,5 m, un objetivo. *Impacto:* 17 (2d12 + 4) de daño cortante.
+
+### Cornada
+*Ataque con arma cuerpo a cuerpo:* +6 a impactar, alcance 1,5 m, un objetivo. *Impacto:* 13 (2d8 + 4) de daño perforante.

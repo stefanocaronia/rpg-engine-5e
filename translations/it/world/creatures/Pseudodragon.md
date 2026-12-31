@@ -4,11 +4,11 @@ name: Pseudodrago
 
 ## Tratti
 
-### Resistenza alla magia
-Lo pseudodrago dispone di vantaggio ai tiri salvezza contro incantesimi e altri effetti magici.
-
 ### Sensi acuti
 Lo pseudodrago dispone di vantaggio alle prove di Saggezza (Percezione) basate sulla vista, sull'udito o sull'olfatto.
+
+### Resistenza alla magia
+Lo pseudodrago dispone di vantaggio ai tiri salvezza contro incantesimi e altri effetti magici.
 
 ### Telepatia limitata
 Lo pseudodrago può trasmettere magicamente idee, emozioni e immagini semplici a qualsiasi creatura situata entro 30 metri da lui e che sia in grado di comprendere un linguaggio.

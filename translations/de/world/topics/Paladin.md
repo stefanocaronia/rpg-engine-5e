@@ -80,6 +80,10 @@ Dieses Merkmal wirkt nicht bei Untoten und Konstrukten.
 
 Auf der 2. Stufe wählst du einen bestimmten Kampfstil als Spezialisierung. Entscheide dich für eine der folgenden Optionen. Du kannst keinen der Kampfstile mehr als einmal wählen, selbst wenn du dir später erneut einen aussuchen darfst.
 
+#### Verteidigung
+
+Solange du eine Rüstung trägst, erhältst du einen Bonus von +1 auf deine RK.
+
 #### Duellieren
 
 Kämpfst du mit einer einhändig geführten Nahkampfwaffe und keiner weiteren Waffe in deiner Zweithand, erhältst du einen Bonus von +2 auf die Schadenswürfe mit dieser Waffe.
@@ -91,10 +95,6 @@ Würfelst du beim Angriff mit einer zweihändigen Nahkampfwaffe beim Schadenswur
 #### Leibwache
 
 Führt eine Kreatur einen Angriff auf ein Ziel im Umkreis von bis zu 1,5 Metern von dir aus, das nicht du selbst bist, kannst du deine Reaktion dazu verwenden, dem Angreifer bei seinem Angriffswurf einen Nachteil zu verleihen. Du musst dafür einen Schild tragen.
-
-#### Verteidigung
-
-Solange du eine Rüstung trägst, erhältst du einen Bonus von +1 auf deine RK.
 
 ### Zauberwirken
 

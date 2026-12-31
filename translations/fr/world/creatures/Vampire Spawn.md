@@ -4,6 +4,12 @@ name: Vampirien
 
 ## Traits
 
+### Régénération
+Le vampire récupère 10 points de vie au début de chacun de ses tours s’il lui reste au moins 1 point de vie et à condition de n’être ni exposé aux rayons du soleil ni dans l’eau vive. S’il subit des dégâts radiants ou des dégâts infligés par de l’eau bénite, ce trait ne fonctionne pas au début de son tour suivant.
+
+### Pattes d’araignée
+Le vampire peut parcourir les parois les plus difficiles à escalader, y compris les plafonds, sans passer par un test de caractéristique.
+
 ### Faiblesses des vampires
 Le vampire présente les points faibles suivants :
 
@@ -14,12 +20,6 @@ Le vampire présente les points faibles suivants :
 *Hypersensibilité au soleil.* Le vampire subit 20 dégâts radiants lorsqu’il commence son tour exposé au soleil. Exposé à la lumière du soleil, il est désavantagé aux jets d’attaque ainsi qu’aux tests de caractéristique.
 
 *Pieu dans le cœur.* Si on plante une arme perforante en bois dans le cœur du vampire alors qu’il est neutralisé dans son refuge, il est aussitôt détruit.
-
-### Pattes d’araignée
-Le vampire peut parcourir les parois les plus difficiles à escalader, y compris les plafonds, sans passer par un test de caractéristique.
-
-### Régénération
-Le vampire récupère 10 points de vie au début de chacun de ses tours s’il lui reste au moins 1 point de vie et à condition de n’être ni exposé aux rayons du soleil ni dans l’eau vive. S’il subit des dégâts radiants ou des dégâts infligés par de l’eau bénite, ce trait ne fonctionne pas au début de son tour suivant.
 
 ## Actions
 

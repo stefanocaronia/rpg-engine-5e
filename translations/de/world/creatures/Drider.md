@@ -4,23 +4,23 @@ name: Drinne
 
 ## Merkmale
 
+### Feenblut
+Der Drinne ist bei Rettungswürfen gegen Bezauberung im Vorteil und kann nicht magisch zum Einschlafen gebracht werden.
+
 ### Angeborenes Zauberwirken
 Das Attribut zum angeborenen Zauberwirken der Drinne ist Weisheit (Zauberrettungswurf-SG 13): Der Drinne kann folgende angeborene Zauber wirken, ohne Materialkomponenten zu benötigen:
 
 - Beliebig oft: *Tanzende Lichter*
 - Je 1-mal täglich: *Dunkelheit*, *Feenfeuer*
 
+### Spinnenklettern
+Der Drinne kann ohne Attributswürfe schwierige Oberflächen erklimmen und sich kopfüber an Decken entlang bewegen.
+
 ### Empfindlich gegenüber Sonnenlicht
 Im Sonnenlicht ist der Drinne bei Angriffswürfen sowie bei Weisheitswürfen (Wahrnehmung), die Sicht erfordern, im Nachteil.
 
-### Feenblut
-Der Drinne ist bei Rettungswürfen gegen Bezauberung im Vorteil und kann nicht magisch zum Einschlafen gebracht werden.
-
 ### Netzwandler
 Der Drinne ignoriert Bewegungseinschränkungen, die durch Netze verursacht werden.
-
-### Spinnenklettern
-Der Drinne kann ohne Attributswürfe schwierige Oberflächen erklimmen und sich kopfüber an Decken entlang bewegen.
 
 ## Aktionen
 

@@ -4,11 +4,11 @@ name: Pesadilla
 
 ## Atributos
 
-### Iluminar
-La pesadilla emite luz brillante en un radio de 3 m y luz tenue 3 m más allá.
-
 ### Otorgar Resistencia al Fuego
 La pesadilla puede conferir resistencia al daño de fuego a cualquiera que la monte.
+
+### Iluminar
+La pesadilla emite luz brillante en un radio de 3 m y luz tenue 3 m más allá.
 
 ## Acciones
 

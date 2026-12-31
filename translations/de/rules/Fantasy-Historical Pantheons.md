@@ -8,22 +8,6 @@ Diese Götter sind eine junge Dynastie einer alten göttlichen Familie, die Erbe
 
 Das ägyptische Pantheon ist ungewöhnlich, weil darin drei Götter mit dem Tod verbunden sind, die jeweils andere Gesinnungen aufweisen. Anubis ist der rechtschaffen neutrale Gott des Jenseits, der über die Seelen der Toten richtet. Set ist ein chaotisch böser Gott des Mordes, der vielleicht am besten dafür bekannt ist, seinen Bruder Osiris getötet zu haben. Nephthys ist eine chaotisch gute Göttin der Trauer.
 
-## Das griechische Pantheon
-
-Die Götter des Olymps machen sich mit dem sanften Rauschen der Wellen am Ufer und dem Grollen des Donners zwischen wolkenverhangenen Gipfeln bemerkbar. Die dichten, von Wildschweinen bevölkerten Wälder und die trockenen, mit Olivenbäumen bedeckten Hänge zeugen von ihrer Anwesenheit. Jeder Aspekt der Natur spiegelt ihre Präsenz wider, und sie haben sich einen Platz in den Herzen der Menschen erobert.
-
-## Das keltische Pantheon
-
-Es heißt, etwas Wildes würde in jeder Seele lauern, ein Raum, der beim nächtlichen Ruf der Gänse frohlockt, beim Flüstern des Windes in den Kiefern, beim unerwarteten Rot der Mistel an einer Eiche − und dass in diesem Raum die keltischen Götter leben. Sie entsprangen dem Bach und Strom und stärkten ihre Macht mit der Kraft der Eiche und der Schönheit der Wälder und offenen Moore. Als der erste Förster es wagte, dem Gesicht in einem Baumstamm oder der Stimme im Plätschern eines Bachs einen Namen zu geben, drängten sich diese Götter ins Dasein.
-
-Die keltischen Götter werden ebenso oft von Druiden wie von Klerikern angebetet, da sie eng mit den Kräften der Natur verbunden sind, zu denen die Druiden eine starke Verbindung haben.
-
-## Das nordische Pantheon
-
-Wo das Land von den schneebedeckten Hügeln in eisige, steile Fjorde übergeht, wo die Langboote am Strand anlegen, wo die Gletscher vorwärts fließen und sich jeden Herbst und Frühling zurückziehen − das ist das Land der Wikinger, die Heimat des nordischen Pantheons. Dieses raue Klima erfordert ein brutales Leben. Die Krieger des Landes mussten sich an die rauen Bedingungen anpassen, um zu überleben, aber sie wurden nicht allzu sehr von den Bedürfnissen ihrer Umgebung verändert. Wenn man bedenkt, dass sie Wohlstand und Nahrung durch Überfälle erlangen, überrascht es nicht, dass sich die Sterblichen so entwickelt haben. Ihre Kraft spiegelt das Bedürfnis dieser Krieger nach starker Führung und entschlossenem Handeln wider. Aus diesem Grund sehen sie ihre Götter in jeder Flussbiegung, hören sie im Grollen des Donners und dem Dröhnen der Gletscher und riechen sie im Rauch eines brennenden Langhauses.
-
-Das nordische Pantheon umfasst zwei Hauptfamilien, die Asen (Gottheiten des Krieges und des Schicksals) und Wanen (Götter der Fruchtbarkeit und des Wohlstands). Einst waren sie verfeindet, aber nun sind sie im Kampf gegen ihre gemeinsamen Feinde, die Riesen, eng verbündet (zu denen auch die Götter Surtur und Thrym gehören).
-
 **Ägyptische Götter**
 
 | Gottheit | Gesinnung | Empfohlene Domänen | Symbol |
@@ -42,6 +26,10 @@ Das nordische Pantheon umfasst zwei Hauptfamilien, die Asen (Gottheiten des Krie
 | Set, Gott der Dunkelheit und der Wüstenstürme | CB | Tod, Sturm, List | Eingerollte Kobra |
 | Sobek, Gott des Wassers und der Krokodile | RB | Natur, Sturm | Krokodilkopf mit Hörnern und Federn |
 | Thoth, Gott des Wissens und der Weisheit | N | Wissen | Ibis |
+
+## Das griechische Pantheon
+
+Die Götter des Olymps machen sich mit dem sanften Rauschen der Wellen am Ufer und dem Grollen des Donners zwischen wolkenverhangenen Gipfeln bemerkbar. Die dichten, von Wildschweinen bevölkerten Wälder und die trockenen, mit Olivenbäumen bedeckten Hänge zeugen von ihrer Anwesenheit. Jeder Aspekt der Natur spiegelt ihre Präsenz wider, und sie haben sich einen Platz in den Herzen der Menschen erobert.
 
 **Griechische Gottheiten**
 
@@ -67,6 +55,12 @@ Das nordische Pantheon umfasst zwei Hauptfamilien, die Asen (Gottheiten des Krie
 | Poseidon, Gott des Meeres und der Erdbeben | CN | Sturm | Dreizack |
 | Tyche, Göttin des Glücks | N | List | Rotes Pentagramm |
 
+## Das keltische Pantheon
+
+Es heißt, etwas Wildes würde in jeder Seele lauern, ein Raum, der beim nächtlichen Ruf der Gänse frohlockt, beim Flüstern des Windes in den Kiefern, beim unerwarteten Rot der Mistel an einer Eiche − und dass in diesem Raum die keltischen Götter leben. Sie entsprangen dem Bach und Strom und stärkten ihre Macht mit der Kraft der Eiche und der Schönheit der Wälder und offenen Moore. Als der erste Förster es wagte, dem Gesicht in einem Baumstamm oder der Stimme im Plätschern eines Bachs einen Namen zu geben, drängten sich diese Götter ins Dasein.
+
+Die keltischen Götter werden ebenso oft von Druiden wie von Klerikern angebetet, da sie eng mit den Kräften der Natur verbunden sind, zu denen die Druiden eine starke Verbindung haben.
+
 **Keltische Götter**
 
 | Gottheit | Gesinnung | Empfohlene Domänen | Symbol |
@@ -85,6 +79,12 @@ Das nordische Pantheon umfasst zwei Hauptfamilien, die Asen (Gottheiten des Krie
 | Nuada, Gott des Krieges und der Krieger | N | Krieg | Silberne Hand auf schwarzem Hintergrund |
 | Oghma, Gott der Sprache und Schrift | NG | Wissen | Geöffnete Schriftrolle |
 | Silvanus, Gott der Natur und der Wälder | N | Natur | Sommerlicher Eichenbaum |
+
+## Das nordische Pantheon
+
+Wo das Land von den schneebedeckten Hügeln in eisige, steile Fjorde übergeht, wo die Langboote am Strand anlegen, wo die Gletscher vorwärts fließen und sich jeden Herbst und Frühling zurückziehen − das ist das Land der Wikinger, die Heimat des nordischen Pantheons. Dieses raue Klima erfordert ein brutales Leben. Die Krieger des Landes mussten sich an die rauen Bedingungen anpassen, um zu überleben, aber sie wurden nicht allzu sehr von den Bedürfnissen ihrer Umgebung verändert. Wenn man bedenkt, dass sie Wohlstand und Nahrung durch Überfälle erlangen, überrascht es nicht, dass sich die Sterblichen so entwickelt haben. Ihre Kraft spiegelt das Bedürfnis dieser Krieger nach starker Führung und entschlossenem Handeln wider. Aus diesem Grund sehen sie ihre Götter in jeder Flussbiegung, hören sie im Grollen des Donners und dem Dröhnen der Gletscher und riechen sie im Rauch eines brennenden Langhauses.
+
+Das nordische Pantheon umfasst zwei Hauptfamilien, die Asen (Gottheiten des Krieges und des Schicksals) und Wanen (Götter der Fruchtbarkeit und des Wohlstands). Einst waren sie verfeindet, aber nun sind sie im Kampf gegen ihre gemeinsamen Feinde, die Riesen, eng verbündet (zu denen auch die Götter Surtur und Thrym gehören).
 
 **Nordische Gottheiten**
 

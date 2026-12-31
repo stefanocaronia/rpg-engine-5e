@@ -16,11 +16,11 @@ Wenn die Medusa sich in einem Bereich mit hellem Licht auf einer polierten Oberf
 ### Mehrfachangriff
 Die Medusa führt entweder drei Nahkampfangriffe − einen mit ihrem Schlangenhaar und zwei mit ihrem Kurzschwert − oder zwei Fernkampfangriffe mit ihrem Langbogen aus.
 
-### Kurzschwert
-*Nahkampfwaffenangriff:* +5 auf Treffer, Reichweite 1,5 m, ein Ziel. *Treffer:* 5 (1W6+2) Stichschaden.
-
 ### Schlangenhaar
 *Nahkampfwaffenangriff:* +5 auf Treffer, Reichweite 1,5 m, eine Kreatur. *Treffer:* 4 (1W4+2) Stichschaden plus 14 (4W6) Giftschaden.
+
+### Kurzschwert
+*Nahkampfwaffenangriff:* +5 auf Treffer, Reichweite 1,5 m, ein Ziel. *Treffer:* 5 (1W6+2) Stichschaden.
 
 ### Langbogen
 *Fernkampfwaffenangriff:* +5 auf Treffer, Reichweite 45/180 m, ein Ziel. *Treffer:* 6 (1W8+2) Stichschaden plus 7 (2W6) Giftschaden.

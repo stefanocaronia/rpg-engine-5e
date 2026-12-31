@@ -9,11 +9,11 @@ Todos los tieflings comparten ciertos atributos raciales, fruto de su ascendenci
 ### Mejora de Característica
 Tu puntuación de Inteligencia aumenta en 1 y tu puntuación de Carisma aumenta en 2.
 
-### Alineamiento
-Los tieflings no poseen una tendencia innata hacia el mal, aunque muchos acaban abrazándolo. Malvados o no, su naturaleza independiente les hace ser proclives a los alineamientos caóticos.
-
 ### Edad
 Los tieflings alcanzan la madurez al mismo ritmo que los humanos, pero viven unos cuantos años más.
+
+### Alineamiento
+Los tieflings no poseen una tendencia innata hacia el mal, aunque muchos acaban abrazándolo. Malvados o no, su naturaleza independiente les hace ser proclives a los alineamientos caóticos.
 
 ### Tamaño
 Los tieflings son de aproximadamente la misma altura y constitución que los humanos. Eres de tamaño Mediano.

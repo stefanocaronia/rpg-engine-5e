@@ -4,11 +4,11 @@ name: Ombre
 
 ## Traits
 
-### Discrétion dans les ombres
-Tant qu’elle se trouve dans une zone de lumière faible ou de ténèbres, l’ombre peut entreprendre l’action Se cacher par une action bonus.
-
 ### Informe
 L’ombre peut se déplacer dans un espace étroit d’une largeur minimale de 2,5 cm sans même devoir se faufiler.
+
+### Discrétion dans les ombres
+Tant qu’elle se trouve dans une zone de lumière faible ou de ténèbres, l’ombre peut entreprendre l’action Se cacher par une action bonus.
 
 ### Morsure du soleil
 Exposée à la lumière vive du soleil, l’ombre est désavantagée aux jets d’attaque, tests de caractéristique et jets de sauvegarde.

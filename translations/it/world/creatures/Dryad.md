@@ -11,14 +11,14 @@ La caratteristica innata da incantatore della driade è Carisma (CD del tiro sal
 - 3/giorno ciascuno: *bacche benefiche, intralciare*
 - 1/giorno ciascuno: *passare senza tracce, pelle coriacea, randello incantato*
 
+### Resistenza alla magia
+La driade dispone di vantaggio ai tiri salvezza contro incantesimi e altri effetti magici.
+
 ### Parlare con bestie e vegetali
 La driade può comunicare con le bestie e i vegetali come se condividesse con loro un linguaggio.
 
 ### Passo arboreo
 Per una volta nel suo turno, la driade può usare 3 metri del suo movimento per entrare magicamente in un albero vivente entro la sua portata e uscire da un secondo albero vivente situato entro 18 metri dal primo, comparendo in uno spazio libero entro 1,5 metri dal secondo. Entrambi gli alberi devono essere di taglia Grande o superiore.
-
-### Resistenza alla magia
-La driade dispone di vantaggio ai tiri salvezza contro incantesimi e altri effetti magici.
 
 ## Azioni
 

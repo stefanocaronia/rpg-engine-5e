@@ -4,11 +4,11 @@ name: Androsphinx
 
 ## Traits
 
-### Armes magiques
-Les attaques d’arme du sphinx sont magiques.
-
 ### Insondable
 Le sphinx est immunisé contre tout effet censé percevoir ses émotions ou lire ses pensées, ainsi que contre les sorts de divination dont il veut se prémunir. Les tests de Sagesse (Intuition) visant à percer ses intentions ou évaluer sa sincérité sont désavantagés.
+
+### Armes magiques
+Les attaques d’arme du sphinx sont magiques.
 
 ### Sorts
 Le sphinx est un incantateur de niveau 12. Sa caractéristique d’incantation est la Sagesse (DD de sauvegarde des sorts 18, +10 pour toucher avec ses attaques de sort). Il se passe de composantes matérielles pour lancer ses sorts. Le sphinx a préparé les sorts de clerc suivants :

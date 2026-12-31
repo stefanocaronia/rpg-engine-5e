@@ -4,9 +4,6 @@ name: Golem di argilla
 
 ## Tratti
 
-### Armi magiche
-Gli attacchi con arma del golem sono magici.
-
 ### Assorbimento dell'acido
 Ogni volta che il golem riceve danni da acido, non subisce danni e anzi recupera un numero di punti ferita pari ai danni da acido inflitti.
 
@@ -18,6 +15,9 @@ Il golem è immune a qualsiasi incantesimo o effetto che ne altererebbe la forma
 
 ### Resistenza alla magia
 Il golem dispone di vantaggio ai tiri salvezza contro incantesimi e altri effetti magici.
+
+### Armi magiche
+Gli attacchi con arma del golem sono magici.
 
 ## Azioni
 

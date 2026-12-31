@@ -7,11 +7,11 @@ name: Klingenteufel
 ### Klingenhaut
 Der Klingenteufel fügt zu Beginn jedes seiner Züge jeder Kreatur, die er gepackt hält, 5 (1W10) Stichschaden zu.
 
-### Magieresistenz
-Der Teufel ist bei Rettungswürfen gegen Zauber und andere magische Effekte im Vorteil.
-
 ### Teufelssicht
 Die Dunkelsicht des Teufels wird nicht durch magische Dunkelheit beeinträchtigt.
+
+### Magieresistenz
+Der Teufel ist bei Rettungswürfen gegen Zauber und andere magische Effekte im Vorteil.
 
 ## Aktionen
 

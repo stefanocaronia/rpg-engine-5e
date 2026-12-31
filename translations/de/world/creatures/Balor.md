@@ -4,6 +4,9 @@ name: Balor
 
 ## Merkmale
 
+### Todeszuckungen
+Wenn der Balor stirbt, explodiert er, und jede Kreatur im Abstand von bis zu neun Metern von ihm muss einen SG-20-Geschicklichkeitsrettungswurf ausführen. Scheitert der Wurf, erleidet sie 70 (20W6) Feuerschaden, anderenfalls die Hälfte. Die Explosion setzt brennbare Objekte im Bereich in Brand, die nicht getragen oder gehalten werden, und sie zerstört die Waffen des Balors.
+
 ### Feueraura
 Zu Beginn jedes Zugs des Balors erleidet jede Kreatur im Abstand von bis zu 1,5 Metern von ihm 10 (3W6) Feuerschaden, und brennbare Objekte in der Aura, die nicht getragen oder gehalten werden, gehen in Flammen auf. Eine Kreatur, die den Balor berührt oder mit einem Nahkampfangriff trifft, während sie sich im Abstand von bis zu 1,5 Metern von ihm befindet, erleidet 10 (3W6) Feuerschaden.
 
@@ -12,9 +15,6 @@ Der Balor ist bei Rettungswürfen gegen Zauber und andere magische Effekte im Vo
 
 ### Magische Waffen
 Die Waffenangriffe des Balors sind magisch.
-
-### Todeszuckungen
-Wenn der Balor stirbt, explodiert er, und jede Kreatur im Abstand von bis zu neun Metern von ihm muss einen SG-20-Geschicklichkeitsrettungswurf ausführen. Scheitert der Wurf, erleidet sie 70 (20W6) Feuerschaden, anderenfalls die Hälfte. Die Explosion setzt brennbare Objekte im Bereich in Brand, die nicht getragen oder gehalten werden, und sie zerstört die Waffen des Balors.
 
 ## Aktionen
 

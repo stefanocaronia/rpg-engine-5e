@@ -4,11 +4,11 @@ name: Salamandre
 
 ## Traits
 
-### Armes surchauffées
-Lorsque la salamandre touche sa cible avec une attaque d’arme de corps à corps en métal, elle lui inflige 3 (1d6) dégâts de feu supplémentaires (inclus dans l’attaque).
-
 ### Corps surchauffé
 Une créature qui touche la salamandre, directement ou avec une attaque de corps à corps alors qu’elle se trouve à 1,50 m ou moins d’elle, subit 7 (2d6) dégâts de feu.
+
+### Armes surchauffées
+Lorsque la salamandre touche sa cible avec une attaque d’arme de corps à corps en métal, elle lui inflige 3 (1d6) dégâts de feu supplémentaires (inclus dans l’attaque).
 
 ## Actions
 

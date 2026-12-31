@@ -17,10 +17,10 @@ Sofern das Ziel nicht überrascht wird oder die Enthüllung der wahren Gestalt d
 ### Klauen
 *Nahkampfwaffenangriff:* +5 auf Treffer, Reichweite 1,5 m, ein Ziel. *Treffer:* 10 (2W6+3) Hiebschaden.
 
+### Todesstarren
+Die Vettel zielt auf eine verängstigte Kreatur im Abstand von bis zu neun Metern von ihr, die sie sehen kann. Wenn das Ziel die Vettel sehen kann, muss es einen SG-11-Weisheitsrettungswurf gegen diese Magie bestehen, oder seine Trefferpunkte sinken auf 0.
+
 ### Illusionäres Erscheinungsbild
 Die Vettel hüllt sich und alles, was sie trägt oder hält, in eine magische Illusion, die sie wie eine hässliche Kreatur von ihrer ungefähren Größe sowie von humanoider Gestalt erscheinen lässt. Der Effekt endet, wenn die Vettel ihn mit einer Bonusaktion beendet oder ihre Trefferpunkte auf 0 sinken.
 
 Die Veränderungen durch diese Illusion halten einer genauen körperlichen Untersuchung nicht stand. Beispiel: Die Vettel könnte erscheinen, als hätte sie keine Klauen, doch jemand, der ihre Hand berührt, würde ihre Klauen spüren. Anderenfalls muss eine Kreatur eine Aktion ausführen, um die Illusion visuell zu untersuchen und einen SG-16-Intelligenzwurf (Nachforschungen) auszuführen. Bei einem Erfolg bemerkt die Kreatur die Tarnung der Vettel.
-
-### Todesstarren
-Die Vettel zielt auf eine verängstigte Kreatur im Abstand von bis zu neun Metern von ihr, die sie sehen kann. Wenn das Ziel die Vettel sehen kann, muss es einen SG-11-Weisheitsrettungswurf gegen diese Magie bestehen, oder seine Trefferpunkte sinken auf 0.

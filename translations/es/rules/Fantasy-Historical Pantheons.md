@@ -8,22 +8,6 @@ Se dice que en el corazón de cada alma acecha algo salvaje, un recoveco que se 
 
 Los dioses celtas son objeto de veneración tanto de druidas como de clérigos, ya que están en sintonía con las fuerzas de la naturaleza que los druidas reverencian.
 
-## El panteón griego
-
-Los dioses del Olimpo hacen notar su presencia con el gentil golpeteo de las olas contra la orilla o con el retumbar del trueno entre los picos velados por las nubes. Las pruebas de su paso pueden verse tanto en los espesos bosques infestados de osos como en las adustas colinas recubiertas de olivos. Cada aspecto de la naturaleza reverbera con su presencia y también se han hecho un hueco en el corazón de los humanos.
-
-## El panteón egipcio
-
-Estos dioses, una joven dinastía de una familia de deidades ancestrales, son los herederos del gobierno del cosmos y del deber de mantener el divino principio de maat: el orden fundamental de la verdad, la justicia, la ley y la armonía que pone a los dioses, a los faraones mortales y a la gente ordinaria en su lugar lógico y apropiado del universo.
-
-El panteón egipcio difiere de los demás porque son tres dioses los responsables de la muerte, cada uno con su propio alineamiento. Anubis es el dios legal neutral de la vida tras la muerte, quien juzga las almas de los difuntos. Set es el dios caótico malvado del asesinato, conocido sobre todo por haber acabado con la vida de su hermano Osiris. Y Neftis es la diosa caótica buena del luto.
-
-## El panteón nórdico
-
-Allí donde la tierra cae en picado desde las colinas nevadas hasta los helados fiordos, donde alargados barcos se aproximan a la playa, donde cada otoño y cada primavera los glaciares avanzan y retroceden... Allí tiene su hogar el panteón nórdico, en la tierra de los vikingos. Con un clima tan brutal, la forma de vida de sus habitantes también ha de serlo. Los guerreros de estas tierras han tenido que adaptarse a las severas condiciones para sobrevivir, pero las exigencias del entorno no los han corrompido demasiado. Pese a la necesidad de saquear para obtener comida y riquezas, sorprende que los mortales no hayan acabado peor. Los poderes de estos dioses son un reflejo de la obligación que los habitantes de estas tierras tenían de contar con líderes fuertes y llevar a cabo acciones enérgicas. Por ello ven a sus deidades en cada meandro de un río, los escuchan en el estallido del trueno y en el retumbar de los glaciares, y los huelen en el humo de una casa comunal en llamas.
-
-El panteón nórdico está formado por dos familias principales, los Aesir (deidades de la guerra y el destino) y los Vanir (dioses de la fertilidad y la prosperidad). Antaño enemigas, ahora estas dos familias han formado una estrecha alianza para hacer frente a sus enemigos comunes, los gigantes (incluidos los dioses Surt y Thrym).
-
 **Deidades celtas**
 
 | Deidad | Alineamiento | Dominios recomendados | Símbolo |
@@ -43,24 +27,9 @@ El panteón nórdico está formado por dos familias principales, los Aesir (deid
 | Ogma, dios del habla y la escritura | NB | Conocimiento | Pergamino desenrollado |
 | Sucellus, dios de la naturaleza y los bosques | N | Naturaleza | Roble en verano |
 
-**Deidades egipcias**
+## El panteón griego
 
-| Deidad | Alineamiento | Dominios recomendados | Símbolo |
-|---|---|---|---|
-| Ra, dios del sol y soberano de los dioses | LB | Luz, Vida | Disco solar rodeado por una serpiente |
-| Anubis, dios del juicio y la muerte | LN | Muerte | Chacal negro |
-| Apofis, dios del mal, el fuego y las serpientes | NM | Engaño | Serpiente llameante |
-| Bastet, diosa de los gatos y la venganza | CB | Guerra | Gato |
-| Bes, dios de la suerte y la música | CN | Engaño | Imagen de la deidad deforme |
-| Hathor, diosa del amor, la música y la maternidad | NB | Luz, Vida | Cabeza de una vaca con cuernos y disco lunar |
-| Imhotep, dios de las artesanías y la medicina | NB | Conocimiento | Pirámide escalonada |
-| Isis, diosa de la fertilidad y la magia | NB | Conocimiento, Vida | Anj y estrella |
-| Neftis, diosa de la muerte y el luto | CB | Muerte | Cuernos alrededor de un disco lunar |
-| Osiris, dios de la naturaleza y el inframundo | LB | Naturaleza, Vida | Cayado y mangual |
-| Ptah, dios de las artesanías, el conocimiento y los secretos | LN | Conocimiento | Toro |
-| Set, dios de la oscuridad y las tormentas del desierto | CM | Engaño, Muerte, Tempestad | Cobra enroscada |
-| Sobek, dios del agua y los cocodrilos | LM | Naturaleza, Tempestad | Cabeza de cocodrilo con cuernos y plumas |
-| Tot, dios del conocimiento y la sabiduría | N | Conocimiento | Ibis |
+Los dioses del Olimpo hacen notar su presencia con el gentil golpeteo de las olas contra la orilla o con el retumbar del trueno entre los picos velados por las nubes. Las pruebas de su paso pueden verse tanto en los espesos bosques infestados de osos como en las adustas colinas recubiertas de olivos. Cada aspecto de la naturaleza reverbera con su presencia y también se han hecho un hueco en el corazón de los humanos.
 
 **Deidades griegas**
 
@@ -85,6 +54,37 @@ El panteón nórdico está formado por dos familias principales, los Aesir (deid
 | Pan, dios de la naturaleza | CN | Naturaleza | Siringa (flauta de Pan) |
 | Poseidón, dios del mar y los terremotos | CN | Tempestad | Tridente |
 | Tique, diosa de la buena fortuna | N | Engaño | Pentagrama rojo |
+
+## El panteón egipcio
+
+Estos dioses, una joven dinastía de una familia de deidades ancestrales, son los herederos del gobierno del cosmos y del deber de mantener el divino principio de maat: el orden fundamental de la verdad, la justicia, la ley y la armonía que pone a los dioses, a los faraones mortales y a la gente ordinaria en su lugar lógico y apropiado del universo.
+
+El panteón egipcio difiere de los demás porque son tres dioses los responsables de la muerte, cada uno con su propio alineamiento. Anubis es el dios legal neutral de la vida tras la muerte, quien juzga las almas de los difuntos. Set es el dios caótico malvado del asesinato, conocido sobre todo por haber acabado con la vida de su hermano Osiris. Y Neftis es la diosa caótica buena del luto.
+
+**Deidades egipcias**
+
+| Deidad | Alineamiento | Dominios recomendados | Símbolo |
+|---|---|---|---|
+| Ra, dios del sol y soberano de los dioses | LB | Luz, Vida | Disco solar rodeado por una serpiente |
+| Anubis, dios del juicio y la muerte | LN | Muerte | Chacal negro |
+| Apofis, dios del mal, el fuego y las serpientes | NM | Engaño | Serpiente llameante |
+| Bastet, diosa de los gatos y la venganza | CB | Guerra | Gato |
+| Bes, dios de la suerte y la música | CN | Engaño | Imagen de la deidad deforme |
+| Hathor, diosa del amor, la música y la maternidad | NB | Luz, Vida | Cabeza de una vaca con cuernos y disco lunar |
+| Imhotep, dios de las artesanías y la medicina | NB | Conocimiento | Pirámide escalonada |
+| Isis, diosa de la fertilidad y la magia | NB | Conocimiento, Vida | Anj y estrella |
+| Neftis, diosa de la muerte y el luto | CB | Muerte | Cuernos alrededor de un disco lunar |
+| Osiris, dios de la naturaleza y el inframundo | LB | Naturaleza, Vida | Cayado y mangual |
+| Ptah, dios de las artesanías, el conocimiento y los secretos | LN | Conocimiento | Toro |
+| Set, dios de la oscuridad y las tormentas del desierto | CM | Engaño, Muerte, Tempestad | Cobra enroscada |
+| Sobek, dios del agua y los cocodrilos | LM | Naturaleza, Tempestad | Cabeza de cocodrilo con cuernos y plumas |
+| Tot, dios del conocimiento y la sabiduría | N | Conocimiento | Ibis |
+
+## El panteón nórdico
+
+Allí donde la tierra cae en picado desde las colinas nevadas hasta los helados fiordos, donde alargados barcos se aproximan a la playa, donde cada otoño y cada primavera los glaciares avanzan y retroceden... Allí tiene su hogar el panteón nórdico, en la tierra de los vikingos. Con un clima tan brutal, la forma de vida de sus habitantes también ha de serlo. Los guerreros de estas tierras han tenido que adaptarse a las severas condiciones para sobrevivir, pero las exigencias del entorno no los han corrompido demasiado. Pese a la necesidad de saquear para obtener comida y riquezas, sorprende que los mortales no hayan acabado peor. Los poderes de estos dioses son un reflejo de la obligación que los habitantes de estas tierras tenían de contar con líderes fuertes y llevar a cabo acciones enérgicas. Por ello ven a sus deidades en cada meandro de un río, los escuchan en el estallido del trueno y en el retumbar de los glaciares, y los huelen en el humo de una casa comunal en llamas.
+
+El panteón nórdico está formado por dos familias principales, los Aesir (deidades de la guerra y el destino) y los Vanir (dioses de la fertilidad y la prosperidad). Antaño enemigas, ahora estas dos familias han formado una estrecha alianza para hacer frente a sus enemigos comunes, los gigantes (incluidos los dioses Surt y Thrym).
 
 **Deidades nórdicas**
 

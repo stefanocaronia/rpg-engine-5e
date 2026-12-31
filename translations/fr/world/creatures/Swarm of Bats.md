@@ -7,11 +7,11 @@ name: Nuée de chauves-souris
 ### Écholocalisation
 La nuée ne peut pas recourir à sa vision aveugle quand elle est assourdie.
 
-### Nuée
-La nuée peut occuper l’espace d’une autre créature et réciproquement, et elle peut se déplacer par toute ouverture assez large pour une chauve-souris de taille TP. La nuée ne peut ni récupérer de points de vie ni recevoir de points de vie temporaires.
-
 ### Ouïe aiguisée
 La nuée est avantagée aux tests de Sagesse (Perception) qui font intervenir l’ouïe.
+
+### Nuée
+La nuée peut occuper l’espace d’une autre créature et réciproquement, et elle peut se déplacer par toute ouverture assez large pour une chauve-souris de taille TP. La nuée ne peut ni récupérer de points de vie ni recevoir de points de vie temporaires.
 
 ## Actions
 

@@ -6,11 +6,11 @@ Gli **squali tropicali**, più piccoli di quelli giganti e degli squali cacciato
 
 ## Tratti
 
-### Respirare sott'acqua
-Lo squalo può respirare soltanto sott'acqua.
-
 ### Tattiche del branco
 Lo squalo dispone di vantaggio a un tiro per colpire contro una creatura se almeno uno degli alleati dello squalo si trova entro 1,5 metri dalla creatura e non è incapacitato.
+
+### Respirare sott'acqua
+Lo squalo può respirare soltanto sott'acqua.
 
 ## Azioni
 

@@ -12,14 +12,14 @@ Dein Geschicklichkeitswert steigt um 2.
 ### Alter
 Obwohl Elfen die körperliche Reife etwa im gleichen Alter wie Menschen erlangen, übersteigt das elfische Verständnis von Erwachsensein rein physische Aspekte und schließt Lebenserfahrung mit ein. Ein Elf erklärt sich typischerweise mit etwa 100 Jahren als erwachsen, wählt einen Erwachsenennamen und kann bis zu 750 Jahre alt werden.
 
-### Bewegungsrate
-Deine Grundbewegungsrate beträgt neun Meter.
-
 ### Gesinnung
 Da Elfen freiheitsliebend sind und großen Wert auf Vielfalt und Selbstverwirklichung legen, tendieren sie zu den sanfteren Aspekten des Chaos. Sie wertschätzen und verteidigen die Freiheit anderer wie ihre eigene und sind in den meisten Fällen von guter Gesinnung.
 
 ### Größe
 Elfen sind zwischen 1,5 und 1,8 Meter groß und eher schlank gebaut. Deine Größenkategorie ist mittelgroß.
+
+### Bewegungsrate
+Deine Grundbewegungsrate beträgt neun Meter.
 
 ### Dunkelsicht
 Da du an zwielichtige Wälder und den Nachthimmel gewöhnt bist, besitzt du sowohl in Dunkelheit als auch in dämmrigem Licht überlegene Sicht. Im Radius von 18 Metern kannst du in dämmrigem Licht wie in hellem Licht sehen, bei Dunkelheit wie in dämmrigem Licht. Allerdings kannst du im Dunkeln keine Farben, sondern nur Graustufen erkennen.

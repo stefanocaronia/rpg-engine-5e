@@ -80,10 +80,6 @@ Este rasgo no afecta ni a autómatas ni a muertos vivientes.
 
 A nivel 2, adoptas un estilo de combate concreto como tu especialidad. Elige una de las siguientes opciones. No puedes escoger el mismo Estilo de Combate más de una vez, incluso aunque luego puedas elegir de nuevo un Estilo de Combate.
 
-#### Combate con Armas a Dos Manos
-
-Si sacas un 1 o un 2 en alguno de los dados de daño de un ataque hecho con un arma cuerpo a cuerpo que empuñes con las dos manos, puedes volver a tirar el dado, pero tendrás que utilizar el resultado nuevo. Para obtener este beneficio, el arma debe poseer la propiedad “versátil” o “a dos manos”.
-
 #### Defensa
 
 Recibes un bonificador de +1 a la CA cuando lleves puesta cualquier armadura.
@@ -91,6 +87,10 @@ Recibes un bonificador de +1 a la CA cuando lleves puesta cualquier armadura.
 #### Duelo
 
 Cuando empuñes una única arma cuerpo a cuerpo con una mano, recibes un bonificador de +2 a tus tiradas de daño con esa arma.
+
+#### Combate con Armas a Dos Manos
+
+Si sacas un 1 o un 2 en alguno de los dados de daño de un ataque hecho con un arma cuerpo a cuerpo que empuñes con las dos manos, puedes volver a tirar el dado, pero tendrás que utilizar el resultado nuevo. Para obtener este beneficio, el arma debe poseer la propiedad “versátil” o “a dos manos”.
 
 #### Protección
 

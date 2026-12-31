@@ -200,23 +200,23 @@ Las academias de magia clasifican los conjuros en ocho categorías llamadas “e
 
 Las escuelas de magia ayudan a describir los conjuros y no tienen ninguna regla asociada. No obstante, otras reglas hacen referencia a estas escuelas.
 
-Los conjuros de **abjuración** son de naturaleza protectora, aunque algunos de ellos se pueden usar para agredir. Crean barreras mágicas, niegan efectos dañinos, hieren a los intrusos o destierran criaturas a otros planos de existencia.
+**Abjuración.** Los conjuros de abjuración son de naturaleza protectora, aunque algunos de ellos se pueden usar para agredir. Crean barreras mágicas, niegan efectos dañinos, hieren a los intrusos o destierran criaturas a otros planos de existencia.
 
-Los conjuros de **adivinación** revelan información, que puede ser secretos largo tiempo olvidados, atisbos del futuro, la ubicación de objetos escondidos, la verdad tras alguna ilusión o visiones de pueblos y lugares remotos.
+**Adivinación.** Los conjuros de adivinación revelan información, que puede ser secretos largo tiempo olvidados, atisbos del futuro, la ubicación de objetos escondidos, la verdad tras alguna ilusión o visiones de pueblos y lugares remotos.
 
-Los conjuros de **conjuración** implican el transporte de objetos o criaturas de un lugar a otro. Algunos de ellos invocan criaturas u objetos que acuden al lanzador, mientras que otros permiten que este se teletransporte a otro lugar. Algunos conjuros de conjuración crean objetos o efectos de la nada.
+**Conjuración.** Los conjuros de conjuración implican el transporte de objetos o criaturas de un lugar a otro. Algunos de ellos invocan criaturas u objetos que acuden al lanzador, mientras que otros permiten que este se teletransporte a otro lugar. Algunos conjuros de conjuración crean objetos o efectos de la nada.
 
-Los conjuros de **encantamiento** afectan a las mentes de los demás para controlar o influir en su comportamiento. Estos conjuros pueden hacer que los enemigos vean a quien los lanza como un amigo, obligar a alguien a realizar una acción o incluso controlar a otra criatura como si fuera una marioneta.
+**Encantamiento.** Los conjuros de encantamiento afectan a las mentes de los demás para controlar o influir en su comportamiento. Estos conjuros pueden hacer que los enemigos vean a quien los lanza como un amigo, obligar a alguien a realizar una acción o incluso controlar a otra criatura como si fuera una marioneta.
 
-Los conjuros de **evocación** manipulan la energía mágica para producir el efecto deseado. Algunos provocan ráfagas de fuego o relámpagos, mientras que otros canalizan la energía positiva para curar heridas.
+**Evocación.** Los conjuros de evocación manipulan la energía mágica para producir el efecto deseado. Algunos provocan ráfagas de fuego o relámpagos, mientras que otros canalizan la energía positiva para curar heridas.
 
-Los conjuros de **ilusionismo** engañan a los sentidos o a la mente de los demás. Hacen que la gente vea cosas que no están ahí, que no perciban otras que sí lo están, que escuchen ruidos fantasmales o que recuerden cosas que nunca sucedieron. Algunas ilusiones crean imágenes fantasmales que todo el mundo puede ver, pero las más traicioneras plantan una imagen directamente en la imagen de una criatura.
+**Ilusionismo.** Los conjuros de ilusionismo engañan a los sentidos o a la mente de los demás. Hacen que la gente vea cosas que no están ahí, que no perciban otras que sí lo están, que escuchen ruidos fantasmales o que recuerden cosas que nunca sucedieron. Algunas ilusiones crean imágenes fantasmales que todo el mundo puede ver, pero las más traicioneras plantan una imagen directamente en la imagen de una criatura.
 
-Los conjuros de **nigromancia** manipulan las energías de la vida y la muerte. Estos conjuros pueden conceder una reserva extra de fuerza vital, extraer la energía de otra criatura, crear muertos vivientes o incluso resucitar a los muertos.
+**Nigromancia.** Los conjuros de nigromancia manipulan las energías de la vida y la muerte. Estos conjuros pueden conceder una reserva extra de fuerza vital, extraer la energía de otra criatura, crear muertos vivientes o incluso resucitar a los muertos.
 
 Crear muertos vivientes mediante el uso de conjuros de nigromancia como *animar a los muertos* no es un acto bondadoso y solo los lanzadores de conjuros malvados los usan con frecuencia.
 
-Los conjuros de **transmutación** cambian las propiedades de una criatura, un objeto o un entorno. Podrían convertir a un enemigo en una criatura inofensiva, aumentar la fuerza de un aliado, hacer que un objeto se mueva cuando el lanzador lo ordene o mejorar las capacidades de curación innatas de alguien para ayudar a que se recupere rápidamente de una lesión.
+**Transmutación.** Los conjuros de transmutación cambian las propiedades de una criatura, un objeto o un entorno. Podrían convertir a un enemigo en una criatura inofensiva, aumentar la fuerza de un aliado, hacer que un objeto se mueva cuando el lanzador lo ordene o mejorar las capacidades de curación innatas de alguien para ayudar a que se recupere rápidamente de una lesión.
 
 ### Acumular efectos mágicos
 

@@ -9,8 +9,8 @@ Wenn das Skelett sich mindestens drei Meter weit direkt auf ein Ziel zubewegt un
 
 ## Aktionen
 
-### Zerfleischen
-*Nahkampfwaffenangriff:* +6 auf Treffer, Reichweite 1,5 m, ein Ziel. *Treffer:* 13 (2W8+4) Stichschaden.
-
 ### Zweihandaxt
 *Nahkampfwaffenangriff:* +6 auf Treffer, Reichweite 1,5 m, ein Ziel. *Treffer:* 17 (2W12+4) Hiebschaden.
+
+### Zerfleischen
+*Nahkampfwaffenangriff:* +6 auf Treffer, Reichweite 1,5 m, ein Ziel. *Treffer:* 13 (2W8+4) Stichschaden.

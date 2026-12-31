@@ -4,11 +4,11 @@ name: Höllenhund
 
 ## Merkmale
 
-### Rudeltaktik
-Der Hund ist bei Angriffswürfen gegen eine Kreatur im Vorteil, wenn sich mindestens einer seiner Verbündeten, der nicht kampfunfähig ist, im Abstand von bis zu 1,5 Metern von der Kreatur befindet.
-
 ### Scharfes Gehör und scharfer Geruchssinn
 Der Hund ist bei Weisheitswürfen (Wahrnehmung), die auf Gehör oder Geruchssinn basieren, im Vorteil.
+
+### Rudeltaktik
+Der Hund ist bei Angriffswürfen gegen eine Kreatur im Vorteil, wenn sich mindestens einer seiner Verbündeten, der nicht kampfunfähig ist, im Abstand von bis zu 1,5 Metern von der Kreatur befindet.
 
 ## Aktionen
 

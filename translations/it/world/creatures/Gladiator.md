@@ -6,11 +6,11 @@ I **gladiatori** combattono per intrattenere ampie folle in tumulto. Alcuni glad
 
 ## Tratti
 
-### Bruto
-Quando il gladiatore colpisce con un'arma da mischia, l'attacco infligge un dado extra del tipo di danno dell'arma (già incluso nell'attacco).
-
 ### Impavido
 Il gladiatore dispone di vantaggio ai tiri salvezza contro la condizione spaventato.
+
+### Bruto
+Quando il gladiatore colpisce con un'arma da mischia, l'attacco infligge un dado extra del tipo di danno dell'arma (già incluso nell'attacco).
 
 ## Azioni
 

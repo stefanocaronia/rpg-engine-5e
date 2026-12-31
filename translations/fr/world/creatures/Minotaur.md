@@ -15,8 +15,8 @@ Au début de son tour, le minotaure peut s’octroyer l’avantage à tous ses j
 
 ## Actions
 
-### Coup de corne
-*Attaque d’arme au corps à corps :* +6 pour toucher, allonge 1,50 m, une cible. *Touché :* 13 (2d8 + 4) dégâts perforants.
-
 ### Hache à deux mains
 *Attaque d’arme au corps à corps :* +6 pour toucher, allonge 1,50 m, une cible. *Touché :* 17 (2d12 + 4) dégâts tranchants.
+
+### Coup de corne
+*Attaque d’arme au corps à corps :* +6 pour toucher, allonge 1,50 m, une cible. *Touché :* 13 (2d8 + 4) dégâts perforants.

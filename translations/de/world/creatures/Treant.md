@@ -4,11 +4,11 @@ name: Baumhirte
 
 ## Merkmale
 
-### Belagerungsmonster
-Der Baumhirte fügt Gegenständen und Gebäuden doppelten Schaden zu.
-
 ### Falsches Erscheinungsbild
 Solange der Baumhirte sich nicht bewegt, ist er nicht von einem gewöhnlichen Baum zu unterscheiden.
+
+### Belagerungsmonster
+Der Baumhirte fügt Gegenständen und Gebäuden doppelten Schaden zu.
 
 ## Aktionen
 

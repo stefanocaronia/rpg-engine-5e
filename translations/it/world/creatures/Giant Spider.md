@@ -6,14 +6,14 @@ Per catturare la sua preda, un **ragno gigante** tesse elaborate ragnatele o lan
 
 ## Tratti
 
-### Arrampicatele
-Il ragno ignora le restrizioni di movimento causate dalle ragnatele.
-
 ### Movimenti del ragno
 Il ragno può scalare le superfici difficili, compresi i soffitti (lungo i quali si muove a testa in giù), senza effettuare una prova di caratteristica.
 
 ### Percezione della Ragnatela
 Finché è in contatto con una ragnatela, il ragno conosce l'ubicazione esatta di ogni altra creatura a contatto con la stessa ragnatela.
+
+### Arrampicatele
+Il ragno ignora le restrizioni di movimento causate dalle ragnatele.
 
 ## Azioni
 

@@ -7,11 +7,11 @@ name: Sciame di quipper
 ### Frenesia di sangue
 Lo sciame dispone di vantaggio ai tiri per colpire in mischia contro ogni creatura che non possieda tutti i propri punti ferita.
 
-### Respirare sott'acqua
-Lo sciame può respirare soltanto sott'acqua.
-
 ### Sciame
 Lo sciame può occupare lo spazio di un'altra creatura e viceversa, e può muoversi attraverso qualsiasi apertura sufficientemente larga da far passare un quipper Minuscolo. Lo sciame non può recuperare punti ferita, né ottenere punti ferita temporanei.
+
+### Respirare sott'acqua
+Lo sciame può respirare soltanto sott'acqua.
 
 ## Azioni
 

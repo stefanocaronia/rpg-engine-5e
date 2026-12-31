@@ -4,6 +4,9 @@ name: Naga guardiana
 
 ## Tratti
 
+### Rigenerazione
+Se la naga muore, torna in vita 1d6 giorni dopo e recupera tutti i suoi punti ferita. Solo un incantesimo *desiderio* può impedire a questo tratto di funzionare.
+
 ### Incantesimi
 La naga è un incantatore di 11° livello: la sua caratteristica da incantatore è Saggezza (CD del tiro salvezza sull'incantesimo 16, +8 al tiro per colpire con attacco con incantesimo) e necessita solo di componenti verbali per lanciare i suoi incantesimi. Ha a disposizione i seguenti incantesimi da chierico:
 
@@ -14,9 +17,6 @@ La naga è un incantatore di 11° livello: la sua caratteristica da incantatore 
 - 4° livello (3 slot): *esilio, libertà di movimento*
 - 5° livello (2 slot): *colpo infuocato, costrizione*
 - 6° livello (1 slot): *visione del vero*
-
-### Rigenerazione
-Se la naga muore, torna in vita 1d6 giorni dopo e recupera tutti i suoi punti ferita. Solo un incantesimo *desiderio* può impedire a questo tratto di funzionare.
 
 ## Azioni
 

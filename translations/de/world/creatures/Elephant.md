@@ -9,8 +9,8 @@ Wenn der Elefant sich mindestens sechs Meter weit direkt auf eine Kreatur zubewe
 
 ## Aktionen
 
-### Stampfen
-*Nahkampfwaffenangriff:* +8 auf Treffer, Reichweite 1,5 m, eine liegende Kreatur. *Treffer:* 22 (3W10+6) Wuchtschaden.
-
 ### Zerfleischen
 *Nahkampfwaffenangriff:* +8 auf Treffer, Reichweite 1,5 m, ein Ziel. *Treffer:* 19 (3W8+6) Stichschaden.
+
+### Stampfen
+*Nahkampfwaffenangriff:* +8 auf Treffer, Reichweite 1,5 m, eine liegende Kreatur. *Treffer:* 22 (3W10+6) Wuchtschaden.

@@ -4,11 +4,11 @@ name: Säbelzahntiger
 
 ## Merkmale
 
-### Anspringen
-Wenn der Tiger sich mindestens sechs Meter weit direkt auf eine Kreatur zubewegt und sie dann im selben Zug mit einem Klauenangriff trifft, muss das Ziel einen SG-14-Stärkerettungswurf bestehen, oder es wird umgestoßen. Wenn das Ziel liegt, kann der Tiger als Bonusaktion einen Bissangriff gegen es ausführen.
-
 ### Scharfer Geruchssinn
 Die Tiger ist bei Weisheitswürfen (Wahrnehmung), die auf Geruchssinn basieren, im Vorteil.
+
+### Anspringen
+Wenn der Tiger sich mindestens sechs Meter weit direkt auf eine Kreatur zubewegt und sie dann im selben Zug mit einem Klauenangriff trifft, muss das Ziel einen SG-14-Stärkerettungswurf bestehen, oder es wird umgestoßen. Wenn das Ziel liegt, kann der Tiger als Bonusaktion einen Bissangriff gegen es ausführen.
 
 ## Aktionen
 

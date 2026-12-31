@@ -9,11 +9,11 @@ Tu personaje semiorco posee ciertos atributos derivados de su linaje orco.
 ### Mejora de Característica
 Tu puntuación de Fuerza aumenta en 2 y tu puntuación de Constitución aumenta en 1.
 
-### Alineamiento
-Los semiorcos han heredado la tendencia hacia el caos de su progenitor orco y no sienten una inclinación especial hacia el bien. Los que se crían entre orcos y aspiran a vivir junto a ellos suelen ser malvados.
-
 ### Edad
 Los semiorcos maduran un poco más rápido que los humanos y llegan a la edad adulta en torno a los catorce años. También envejecen visiblemente más deprisa y rara vez viven más de setenta y cinco años.
+
+### Alineamiento
+Los semiorcos han heredado la tendencia hacia el caos de su progenitor orco y no sienten una inclinación especial hacia el bien. Los que se crían entre orcos y aspiran a vivir junto a ellos suelen ser malvados.
 
 ### Tamaño
 Los semiorcos son ligeramente más altos y corpulentos que los humanos. Miden entre 1,5 m y bastante por encima de 1,8 m de altura. Eres de tamaño Mediano.

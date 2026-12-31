@@ -4,14 +4,14 @@ name: Oni
 
 ## Atributos
 
-### Armas Mágicas
-Los ataques con arma del oni son mágicos.
-
 ### Lanzamiento de Conjuros Innato
 La aptitud mágica innata del oni es el Carisma (CD de salvación de conjuros 13). Puede lanzar de forma innata los siguientes conjuros, sin necesidad de componentes materiales:
 
 - A voluntad: *invisibilidad*, *oscuridad*
 - 1/día cada uno: *cono de frío*, *dormir*, *forma gaseosa*, *hechizar persona*
+
+### Armas Mágicas
+Los ataques con arma del oni son mágicos.
 
 ### Regeneración
 El oni recupera 10 puntos de golpe al principio de su turno si tiene al menos 1.
@@ -22,7 +22,7 @@ El oni recupera 10 puntos de golpe al principio de su turno si tiene al menos 1.
 El oni realiza dos ataques, ya sea con sus garras o su guja.
 
 ### Garra (solo en forma de oni)
-. *Ataque con arma cuerpo a cuerpo:* +7 a impactar, alcance 1,5 m, un objetivo. *Impacto:* 8 (1d8 + 4) de daño cortante.
+*Ataque con arma cuerpo a cuerpo:* +7 a impactar, alcance 1,5 m, un objetivo. *Impacto:* 8 (1d8 + 4) de daño cortante.
 
 ### Guja
 *Ataque con arma cuerpo a cuerpo:* +7 a impactar, alcance 3 m, un objetivo. *Impacto:* 15 (2d10 + 4) de daño cortante o 9 (1d10 + 4) de daño cortante si está en una forma Mediana o Pequeña.

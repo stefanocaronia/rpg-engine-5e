@@ -15,8 +15,8 @@ Il troll recupera 10 punti ferita all'inizio del suo turno. Se il troll subisce 
 ### Multiattacco
 Il troll effettua tre attacchi: uno con il morso e due con gli artigli.
 
-### Artiglio
-*Attacco con arma da mischia:* +7 al tiro per colpire, portata 1,5 m, un bersaglio. *Colpito:* 11 (2d6 + 4) danni taglienti.
-
 ### Morso
 *Attacco con arma da mischia:* +7 al tiro per colpire, portata 1,5 m, un bersaglio. *Colpito:* 7 (1d6 + 4) danni perforanti.
+
+### Artiglio
+*Attacco con arma da mischia:* +7 al tiro per colpire, portata 1,5 m, un bersaglio. *Colpito:* 11 (2d6 + 4) danni taglienti.

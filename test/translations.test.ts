@@ -14,6 +14,26 @@ const exceptions: Record<string, string> = {
 const folders = ["world/creatures", "world/items", "world/topics", "rules"];
 const languages = readdirSync(join(repository, "translations")).filter((code) => /^[a-z]{2}$/.test(code)).sort();
 
+/** A section of a page and those under it, as build/translations/order.mjs reads them. */
+interface Section
+{
+    children: Section[];
+}
+
+interface OrderedPage
+{
+    path: string;
+    name: string;
+    english: string;
+    translated: string;
+}
+
+// By its URL, as the build's scripts have no types.
+const { inEnglishOrder, tree } = await import(new URL("../build/translations/order.mjs", import.meta.url).href) as {
+    inEnglishOrder: (pages: OrderedPage[], words: Record<string, string>) => OrderedPage[];
+    tree: (text: string) => Section;
+};
+
 describe("the translations of the 5e (D-542)", () => {
     it("are in Italian, French, German and Spanish", () => {
         expect(languages).toEqual(["de", "es", "fr", "it"]);
@@ -45,6 +65,29 @@ describe.each(languages)("the text of the 5e in %s (D-542)", (code) => {
             })
         );
         expect(wrong).toEqual([]);
+    });
+
+    it("gives each page the English page's sections, as many under each, and in its order, by which the engine tells which is which (T-645)", () => {
+        const pages = folders.filter((folder) => folder !== "rules").flatMap((folder) =>
+            files(folder, translations).map((file) => {
+                const { fields, body } = pageOf(join(translations, folder, file));
+                return { path: `${folder}/${file}`, name: String(fields.name), english: pageOf(join(repository, folder, file)).body, translated: body };
+            })
+        );
+        const { words } = yamlOf<{ words: Record<string, string>; }>(`words/${code}.yaml`);
+        const ordered = inEnglishOrder(pages, words);
+        expect(pages.filter((page) => shapeOf(tree(page.english)) !== shapeOf(tree(page.translated))).map((page) => page.path)).toEqual([]);
+        expect(pages.filter((page, index) => withoutBlankLines(page.translated) !== withoutBlankLines(ordered[index].translated)).map((page) => page.path)).toEqual([]);
+    });
+
+    it("gives no two sections of a page the same title, by which the engine would find only the first", () => {
+        const twins = folders.filter((folder) => folder !== "rules").flatMap((folder) =>
+            files(folder, translations).flatMap((file) => {
+                const titles = [...pageOf(join(translations, folder, file)).body.matchAll(/^#+ (.+?)\s*$/gm)].map((match) => match[1].toLowerCase());
+                return titles.filter((title, index) => titles.indexOf(title) !== index).map((title) => `${folder}/${file}: ${title}`);
+            })
+        );
+        expect(twins).toEqual([]);
     });
 
     it("gives each rules chapter a text that opens with its title", () => {
@@ -114,6 +157,17 @@ function pageOf(path: string): { fields: Record<string, unknown>; body: string; 
     const text = readFileSync(path, "utf8").replaceAll("\r\n", "\n");
     const match = /^---\n([\s\S]*?)\n---\n?([\s\S]*)$/.exec(text);
     return { fields: (parse(match?.[1] ?? "") ?? {}) as Record<string, unknown>, body: (match?.[2] ?? text).trim() };
+}
+
+/** How many sections a section has under it, and each of those in turn. */
+function shapeOf(section: Section): string
+{
+    return `(${section.children.map(shapeOf).join("")})`;
+}
+
+function withoutBlankLines(text: string): string
+{
+    return text.replace(/\n{2,}/g, "\n");
 }
 
 /** The pages a text links, sorted. */

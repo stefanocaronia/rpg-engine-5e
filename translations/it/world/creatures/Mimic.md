@@ -18,8 +18,8 @@ Il mimic dispone di vantaggio ai tiri per colpire contro qualsiasi creatura affe
 
 ## Azioni
 
-### Morso
-*Attacco con arma da mischia:* +5 al tiro per colpire, portata 1,5 m, un bersaglio. *Colpito:* 7 (1d8 + 3) danni perforanti più 4 (1d8) danni da acido.
-
 ### Pseudopode
 *Attacco con arma da mischia:* +5 al tiro per colpire, portata 1,5 m, un bersaglio. *Colpito:* 7 (1d8 + 3) danni contundenti. Se il mimic è in forma di oggetto, il bersaglio è soggetto al suo tratto Adesivo.
+
+### Morso
+*Attacco con arma da mischia:* +5 al tiro per colpire, portata 1,5 m, un bersaglio. *Colpito:* 7 (1d8 + 3) danni perforanti più 4 (1d8) danni da acido.

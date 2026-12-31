@@ -9,11 +9,11 @@ Tu personaje semielfo tiene una serie de aptitudes en común con los elfos, adem
 ### Mejora de Característica
 Tu puntuación de Carisma aumenta en 2 y otras dos puntuaciones de característica de tu elección aumentan en 1.
 
-### Alineamiento
-Los semielfos tienen la propensión al caos propia de su linaje élfico. Valoran tanto la libertad individual como la creatividad y no demuestran aprecio por los líderes ni desean seguidores. Les irritan las normas, se molestan con las órdenes de otros y, a veces, pueden no ser fiables o, como mínimo, resultar impredecibles.
-
 ### Edad
 Los semielfos maduran al mismo ritmo que los humanos y alcanzan la edad adulta en torno a los veinte años. No obstante, viven mucho más que los humanos: a menudo, superan los ciento ochenta años.
+
+### Alineamiento
+Los semielfos tienen la propensión al caos propia de su linaje élfico. Valoran tanto la libertad individual como la creatividad y no demuestran aprecio por los líderes ni desean seguidores. Les irritan las normas, se molestan con las órdenes de otros y, a veces, pueden no ser fiables o, como mínimo, resultar impredecibles.
 
 ### Tamaño
 Los semielfos miden más o menos lo mismo que los humanos, entre 1,5 y 1,8 m de alto. Eres de tamaño Mediano.

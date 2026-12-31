@@ -64,13 +64,9 @@ Inizia con l'equipaggiamento seguente, in aggiunta all'equipaggiamento conferito
 
 Un guerriero adotta uno stile di combattimento in cui specializzarsi scegliendo una tra le opzioni seguenti. Non è consentito scegliere uno stile di combattimento più di una volta, anche se in seguito il guerriero ha diritto a scegliere di nuovo.
 
-#### Combattere con Armi Possenti
+#### Tiro
 
-Quando il guerriero ottiene un 1 o un 2 a un tiro per i danni di un attacco che ha effettuato con un'arma da mischia impugnata a due mani, può ripetere il tiro e deve usare il nuovo risultato, anche se ottiene ancora un 1 o un 2. L'arma deve possedere la proprietà a due mani o versatile affinché il guerriero ottenga questo beneficio.
-
-#### Combattere con Due Armi
-
-Quando il guerriero combatte con due armi, può aggiungere il suo modificatore di caratteristica ai danni del secondo attacco.
+Il guerriero ottiene un bonus di +2 ai tiri per colpire che effettua con le armi a distanza.
 
 #### Difesa
 
@@ -80,13 +76,17 @@ Finché indossa un'armatura, il guerriero ottiene un bonus di +1 alla CA.
 
 Quando il guerriero impugna un'arma da mischia in una mano e non impugna altre armi, ottiene un bonus di +2 ai tiri per i danni di quell'arma.
 
+#### Combattere con Armi Possenti
+
+Quando il guerriero ottiene un 1 o un 2 a un tiro per i danni di un attacco che ha effettuato con un'arma da mischia impugnata a due mani, può ripetere il tiro e deve usare il nuovo risultato, anche se ottiene ancora un 1 o un 2. L'arma deve possedere la proprietà a due mani o versatile affinché il guerriero ottenga questo beneficio.
+
 #### Protezione
 
 Quando una creatura che il guerriero sia in grado di vedere attacca un bersaglio diverso dal guerriero e situato entro 1,5 metri da lui, il guerriero può usare la sua reazione per infliggere svantaggio al tiro per colpire della creatura. Il guerriero deve impugnare uno scudo.
 
-#### Tiro
+#### Combattere con Due Armi
 
-Il guerriero ottiene un bonus di +2 ai tiri per colpire che effettua con le armi a distanza.
+Quando il guerriero combatte con due armi, può aggiungere il suo modificatore di caratteristica ai danni del secondo attacco.
 
 ### Recuperare Energie
 

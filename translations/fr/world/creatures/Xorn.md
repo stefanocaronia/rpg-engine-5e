@@ -4,11 +4,11 @@ name: Xorn
 
 ## Traits
 
-### Camouflage dans la rocaille
-Le xorn est avantagé aux tests de Dextérité (Discrétion) visant à se cacher en terrain rocheux.
-
 ### Déplacement tellurique
 Le xorn peut fouisser dans la pierre et la terre brutes et non magiques. Ce faisant, il laisse intacte la structure de ce qu’il traverse.
+
+### Camouflage dans la rocaille
+Le xorn est avantagé aux tests de Dextérité (Discrétion) visant à se cacher en terrain rocheux.
 
 ### Perception des trésors
 Le xorn perçoit précisément à l’odeur la position des pierres et métaux précieux, comme les pièces d’or et les gemmes, dans un rayon de 18 m.

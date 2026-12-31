@@ -12,14 +12,14 @@ Dein Geschicklichkeitswert steigt um 2.
 ### Alter
 Ein Halbling erreicht mit 20 Jahren das Erwachsenenalter und lebt bis etwa zur Hälfte seines oder ihres zweiten Lebensjahrhunderts.
 
-### Bewegungsrate
-Deine Grundbewegungsrate beträgt 7,5 Meter.
-
 ### Gesinnung
 Die meisten Halblinge sind rechtschaffen gut. Generell sind sie mitfühlend, warmherzig und freundlich und tolerieren keine Form der Unterdrückung. Sie mögen geordnete Verhältnisse und sind traditionell veranlagt. Dabei vertrauen sie auf den Halt ihrer Gemeinschaft und den Komfort des Althergebrachten.
 
 ### Größe
 Halblinge sind im Schnitt etwa 90 Zentimeter groß und wiegen dabei um die 20 Kilogramm. Deine Größenkategorie ist klein.
+
+### Bewegungsrate
+Deine Grundbewegungsrate beträgt 7,5 Meter.
 
 ### Halblingsglück
 Würfelst du mit einem W20 bei einem Angriffs-, Attributs- oder Rettungswurf eine 1, darfst du den Wurf wiederholen, musst das zweite Ergebnis aber verwenden.

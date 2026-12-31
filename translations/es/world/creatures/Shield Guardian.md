@@ -4,14 +4,14 @@ name: Guardián escudo
 
 ## Atributos
 
-### Almacenar Conjuros
-El lanzador de conjuros que porte el amuleto podrá hacer que el guardián escudo almacene un conjuro de nivel 4 o menos. Para ello, el portador deberá lanzar el conjuro sobre el guardián. Este conjuro, en vez de tener efecto, se almacenará en él. Cuando el portador se lo ordene o se produzca una situación que este haya indicado de antemano, el guardián lanzará el conjuro almacenado. Utilizará los parámetros definidos por el lanzador original y no requerirá componentes. Si se lanza el conjuro o se almacena uno nuevo, el conjuro original se perderá.
+### Vínculo
+El guardián escudo está vinculado mágicamente a un amuleto. Mientras ambos se encuentren en el mismo plano de existencia, el portador del amuleto podrá llamar telepáticamente al guardián para que acuda a su lado, y el guardián conocerá la distancia que le separa del amuleto y en qué dirección se halla. Si el guardián está situado a 18 m o menos del portador del amuleto, la mitad del daño que reciba este (redondeado hacia arriba) será transferido al guardián.
 
 ### Regeneración
 El guardián escudo recupera 10 puntos de golpe al principio de su turno si tiene al menos 1.
 
-### Vínculo
-El guardián escudo está vinculado mágicamente a un amuleto. Mientras ambos se encuentren en el mismo plano de existencia, el portador del amuleto podrá llamar telepáticamente al guardián para que acuda a su lado, y el guardián conocerá la distancia que le separa del amuleto y en qué dirección se halla. Si el guardián está situado a 18 m o menos del portador del amuleto, la mitad del daño que reciba este (redondeado hacia arriba) será transferido al guardián.
+### Almacenar Conjuros
+El lanzador de conjuros que porte el amuleto podrá hacer que el guardián escudo almacene un conjuro de nivel 4 o menos. Para ello, el portador deberá lanzar el conjuro sobre el guardián. Este conjuro, en vez de tener efecto, se almacenará en él. Cuando el portador se lo ordene o se produzca una situación que este haya indicado de antemano, el guardián lanzará el conjuro almacenado. Utilizará los parámetros definidos por el lanzador original y no requerirá componentes. Si se lanza el conjuro o se almacena uno nuevo, el conjuro original se perderá.
 
 ## Acciones
 

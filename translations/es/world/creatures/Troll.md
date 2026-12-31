@@ -15,8 +15,8 @@ El troll recupera 10 puntos de golpe al principio de su turno. Si recibe daño d
 ### Ataque múltiple
 El troll realiza tres ataques: uno con su mordisco y dos con sus garras.
 
-### Garra
-*Ataque con arma cuerpo a cuerpo:* +7 a impactar, alcance 1,5 m, un objetivo. *Impacto:* 11 (2d6 + 4) de daño cortante.
-
 ### Mordisco
 *Ataque con arma cuerpo a cuerpo:* +7 a impactar, alcance 1,5 m, un objetivo. *Impacto:* 7 (1d6 + 4) de daño perforante.
+
+### Garra
+*Ataque con arma cuerpo a cuerpo:* +7 a impactar, alcance 1,5 m, un objetivo. *Impacto:* 11 (2d6 + 4) de daño cortante.

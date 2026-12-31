@@ -4,11 +4,11 @@ name: Gynosphinx (sphinge)
 
 ## Traits
 
-### Armes magiques
-Les attaques d’arme de la sphinge sont magiques.
-
 ### Insondable
 La sphinge est immunisée contre tout effet censé percevoir ses émotions ou lire ses pensées, ainsi que contre les sorts de divination dont elle veut se prémunir. Les tests de Sagesse (Intuition) visant à percer ses intentions ou évaluer sa sincérité sont désavantagés.
+
+### Armes magiques
+Les attaques d’arme de la sphinge sont magiques.
 
 ### Sorts
 La sphinge est une incantatrice de niveau 9. Sa caractéristique d’incantation est l’Intelligence (DD de sauvegarde 16, +8 pour toucher avec ses attaques de sort). Elle se passe de composantes matérielles pour lancer ses sorts. La sphinge a préparé les sorts de magicien suivants :

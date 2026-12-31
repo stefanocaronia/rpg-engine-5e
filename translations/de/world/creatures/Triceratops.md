@@ -9,8 +9,8 @@ Wenn der Triceratops sich mindestens sechs Meter weit direkt auf eine Kreatur zu
 
 ## Aktionen
 
-### Stampfen
-*Nahkampfwaffenangriff:* +9 auf Treffer, Reichweite 1,5 m, eine liegende Kreatur. *Treffer:* 22 (3W10+6) Wuchtschaden.
-
 ### Zerfleischen
 *Nahkampfwaffenangriff:* +9 auf Treffer, Reichweite 1,5 m, ein Ziel. *Treffer:* 24 (4W8+6) Stichschaden.
+
+### Stampfen
+*Nahkampfwaffenangriff:* +9 auf Treffer, Reichweite 1,5 m, eine liegende Kreatur. *Treffer:* 22 (3W10+6) Wuchtschaden.

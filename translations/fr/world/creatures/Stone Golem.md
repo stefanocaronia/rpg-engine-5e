@@ -4,14 +4,14 @@ name: Golem de pierre
 
 ## Traits
 
-### Armes magiques
-Les attaques d’arme du golem sont magiques.
-
 ### Forme immuable
 Le golem est immunisé contre tout sort ou effet visant à en altérer la forme.
 
 ### Résistance à la magie
 Le golem est avantagé aux jets de sauvegarde contre les sorts et autres effets magiques.
+
+### Armes magiques
+Les attaques d’arme du golem sont magiques.
 
 ## Actions
 

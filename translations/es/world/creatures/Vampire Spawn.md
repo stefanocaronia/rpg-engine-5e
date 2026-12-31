@@ -4,6 +4,12 @@ name: Engendro vampírico
 
 ## Atributos
 
+### Regeneración
+El vampiro recupera 10 puntos de golpe al principio de su turno si tiene al menos 1 punto de golpe y no está expuesto a la luz solar ni sumergido en agua corriente. Si el vampiro recibe daño radiante o proveniente de agua bendita, este atributo no funcionará al principio de su siguiente turno.
+
+### Trepar cual Arácnido
+El vampiro puede trepar por superficies difíciles e incluso recorrer techos boca abajo sin tener que realizar pruebas de característica.
+
 ### Debilidades Vampíricas
 El vampiro tiene los siguientes defectos:
 
@@ -14,12 +20,6 @@ El vampiro tiene los siguientes defectos:
 *Hipersensibilidad a la luz solar.* El vampiro recibirá 20 de daño radiante si empieza su turno bajo la luz solar. Además, tiene desventaja en las tiradas de ataque y en las pruebas de característica hechas bajo la luz del sol.
 
 *Prohibición.* El vampiro no puede entrar en una residencia sin invitación de uno de los habitantes.
-
-### Regeneración
-El vampiro recupera 10 puntos de golpe al principio de su turno si tiene al menos 1 punto de golpe y no está expuesto a la luz solar ni sumergido en agua corriente. Si el vampiro recibe daño radiante o proveniente de agua bendita, este atributo no funcionará al principio de su siguiente turno.
-
-### Trepar cual Arácnido
-El vampiro puede trepar por superficies difíciles e incluso recorrer techos boca abajo sin tener que realizar pruebas de característica.
 
 ## Acciones
 

@@ -11,6 +11,20 @@ Quando assume la forma di pipistrello, il vampiro non può parlare, la sua veloc
 
 Finché è in forma di nebbia, il vampiro non può effettuare alcuna azione, né parlare o manipolare oggetti. Non ha peso, ha una velocità di volare pari a 6 metri, può fluttuare, entrare nello spazio di una creatura ostile e soffermarvisi. Inoltre, se l'aria può passare attraverso uno spazio, la nebbia può farlo senza comprimersi, ma non può attraversare l'acqua. Dispone di vantaggio ai tiri salvezza su Forza, Destrezza e Costituzione ed è immune a tutti i danni non magici, a eccezione di quelli che subisce dalla luce del sole.
 
+### Resistenza leggendaria (3/giorno)
+Se il vampiro fallisce un tiro salvezza, può scegliere di superarlo comunque.
+
+### Fuga nebbiosa
+Quando il vampiro scende a 0 punti ferita e si trova al di fuori del luogo in cui riposa, si trasforma in una nube di nebbia (come descritto nel tratto Mutaforma) invece di perdere i sensi, purché non sia esposto alla luce del sole o all'acqua corrente. Se non può trasformarsi, viene distrutto.
+
+Finché ha 0 punti ferita in forma nebbiosa, non può tornare alla forma di vampiro e deve raggiungere il suo luogo di riposo entro 2 ore, altrimenti verrà distrutto. Una volta giunto lì, torna alla sua forma di vampiro ed è paralizzato finché non recupera almeno 1 punto ferita. Dopo avere trascorso 1 ora nel luogo dove riposa con 0 punti ferita, recupera 1 punto ferita.
+
+### Rigenerazione
+Il vampiro recupera 20 punti ferita all'inizio del suo turno se possiede almeno 1 punto ferita e non è esposto alla luce del sole o all'acqua corrente. Se subisce danni radiosi o danni dall'acqua santa, questo tratto non funziona all'inizio del suo turno successivo.
+
+### Movimenti del ragno
+Il vampiro può arrampicarsi su superfici difficili, compresi i soffitti (lungo i quali si muove a testa in giù), senza effettuare una prova di caratteristica.
+
 ### Debolezze dei vampiri
 Il vampiro ha i seguenti difetti:
 
@@ -21,20 +35,6 @@ Il vampiro ha i seguenti difetti:
 *Paletto nel cuore.* Se un'arma perforante fatta di legno viene piantata nel cuore del vampiro mentre esso è incapacitato nel suo luogo di riposo, il vampiro rimane paralizzato finché quell'oggetto non viene rimosso.
 
 *Proibizione.* Il vampiro non può entrare in casa di qualcuno se non viene invitato da chi vi risiede.
-
-### Fuga nebbiosa
-Quando il vampiro scende a 0 punti ferita e si trova al di fuori del luogo in cui riposa, si trasforma in una nube di nebbia (come descritto nel tratto Mutaforma) invece di perdere i sensi, purché non sia esposto alla luce del sole o all'acqua corrente. Se non può trasformarsi, viene distrutto.
-
-Finché ha 0 punti ferita in forma nebbiosa, non può tornare alla forma di vampiro e deve raggiungere il suo luogo di riposo entro 2 ore, altrimenti verrà distrutto. Una volta giunto lì, torna alla sua forma di vampiro ed è paralizzato finché non recupera almeno 1 punto ferita. Dopo avere trascorso 1 ora nel luogo dove riposa con 0 punti ferita, recupera 1 punto ferita.
-
-### Movimenti del ragno
-Il vampiro può arrampicarsi su superfici difficili, compresi i soffitti (lungo i quali si muove a testa in giù), senza effettuare una prova di caratteristica.
-
-### Resistenza leggendaria (3/giorno)
-Se il vampiro fallisce un tiro salvezza, può scegliere di superarlo comunque.
-
-### Rigenerazione
-Il vampiro recupera 20 punti ferita all'inizio del suo turno se possiede almeno 1 punto ferita e non è esposto alla luce del sole o all'acqua corrente. Se subisce danni radiosi o danni dall'acqua santa, questo tratto non funziona all'inizio del suo turno successivo.
 
 ## Azioni
 
@@ -59,11 +59,11 @@ Il vampiro chiama a sé magicamente 2d4 sciami di pipistrelli o di topi, purché
 
 Il vampiro può eseguire 3 azioni leggendarie a scelta tra le opzioni seguenti. È possibile utilizzare solo un'opzione di azione leggendaria alla volta e soltanto alla fine del turno di un'altra creatura. All'inizio del proprio turno, il vampiro recupera le azioni leggendarie effettuate.
 
-### Colpo senz'armi
-Il vampiro effettua un colpo senz'armi.
-
 ### Movimento
 Il vampiro si muove fino alla sua velocità massima senza provocare attacchi di opportunità.
+
+### Colpo senz'armi
+Il vampiro effettua un colpo senz'armi.
 
 ### Morso (costa 2 azioni)
 Il vampiro effettua un attacco con il morso.

@@ -7,11 +7,11 @@ name: Doppelganger
 ### Mutaforma
 Il doppelganger può usare la sua azione per trasformarsi in un umanoide Piccolo o Medio che abbia visto in precedenza, o per tornare alla sua forma naturale. Le sue statistiche, a eccezione della taglia, restano le stesse in ogni forma. Ogni oggetto che indossa o trasporta non viene trasformato. Se muore, torna alla sua forma naturale.
 
-### Attacco a sorpresa
-Se il doppelganger sorprende una creatura e la colpisce con un attacco durante il primo round di combattimento, il bersaglio subisce 10 (3d6) danni extra dall'attacco.
-
 ### Imboscata
 Nel primo round di un combattimento, il doppelganger dispone di vantaggio ai tiri per colpire contro qualsiasi creatura che riesca a cogliere di sorpresa.
+
+### Attacco a sorpresa
+Se il doppelganger sorprende una creatura e la colpisce con un attacco durante il primo round di combattimento, il bersaglio subisce 10 (3d6) danni extra dall'attacco.
 
 ## Azioni
 

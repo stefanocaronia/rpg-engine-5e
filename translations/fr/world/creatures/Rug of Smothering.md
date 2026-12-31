@@ -4,14 +4,14 @@ name: Tapis étrangleur
 
 ## Traits
 
-### Faux-semblant
-Tant que le tapis reste immobile, on ne peut le distinguer d’un tapis ordinaire.
+### Vulnérabilité à l’antimagie
+Le tapis est neutralisé tant qu’il se trouve dans un *champ antimagie*. S’il est ciblé par *dissipation de la magie*, le tapis doit réussir un jet de sauvegarde de Constitution contre le DD de sauvegarde des sorts de l’incantateur sous peine de tomber inconscient pendant 1 minute.
 
 ### Transfert de dégâts
 Tant qu’il agrippe une créature, le tapis ne subit que la moitié des dégâts qu’on lui inflige et la créature agrippée subit l’autre moitié.
 
-### Vulnérabilité à l’antimagie
-Le tapis est neutralisé tant qu’il se trouve dans un *champ antimagie*. S’il est ciblé par *dissipation de la magie*, le tapis doit réussir un jet de sauvegarde de Constitution contre le DD de sauvegarde des sorts de l’incantateur sous peine de tomber inconscient pendant 1 minute.
+### Faux-semblant
+Tant que le tapis reste immobile, on ne peut le distinguer d’un tapis ordinaire.
 
 ## Actions
 

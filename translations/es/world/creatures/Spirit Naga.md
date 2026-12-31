@@ -4,6 +4,9 @@ name: Naga espiritual
 
 ## Atributos
 
+### Rejuvenecimiento
+Si muere, la naga volverá a la vida tras 1d6 días y recuperará todos sus puntos de golpe. Solo un conjuro *deseo* puede evitar que este atributo tenga efecto.
+
 ### Lanzamiento de Conjuros
 La naga es una lanzadora de conjuros de nivel 10. Su aptitud mágica es la Inteligencia (CD de salvación de conjuros 14, +6 a impactar con ataques de conjuro) y solo necesita componentes verbales para lanzar sus conjuros. Tiene los siguientes conjuros de mago preparados:
 
@@ -13,9 +16,6 @@ La naga es una lanzadora de conjuros de nivel 10. Su aptitud mágica es la Intel
 - Nivel 3 (3 espacios): *relámpago*, *respirar bajo el agua*
 - Nivel 4 (3 espacios): *marchitar*, *puerta dimensional*
 - Nivel 5 (2 espacios): *dominar persona*
-
-### Rejuvenecimiento
-Si muere, la naga volverá a la vida tras 1d6 días y recuperará todos sus puntos de golpe. Solo un conjuro *deseo* puede evitar que este atributo tenga efecto.
 
 ## Acciones
 

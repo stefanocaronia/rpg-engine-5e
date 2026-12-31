@@ -4,11 +4,11 @@ name: Elemental de agua
 
 ## Atributos
 
-### Congelarse
-Si el elemental recibe daño de frío, quedará parcialmente congelado y su velocidad se reducirá en 6 m hasta el final de su siguiente turno.
-
 ### Forma de Agua
 El elemental puede entrar en el espacio de una criatura hostil y detenerse allí. Puede moverse a través de un espacio de solo 2,5 cm de ancho sin tener que apretarse.
+
+### Congelarse
+Si el elemental recibe daño de frío, quedará parcialmente congelado y su velocidad se reducirá en 6 m hasta el final de su siguiente turno.
 
 ## Acciones
 

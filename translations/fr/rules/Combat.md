@@ -239,7 +239,7 @@ Que vous frappiez avec une arme de corps à corps, attaquiez l’ennemi avec une
 
 2. **Déterminez les modificateurs.** Le MJ détermine si la cible dispose d’un abri et si vous êtes avantagé ou désavantagé contre elle. Par ailleurs, des sorts, capacités spéciales et autres effets peuvent entraîner des malus ou bonus à votre jet d’attaque.
 
-**3.Résolvez l’attaque.** Vous effectuez le jet d’attaque. S’il touche, vous déterminez les dégâts, sauf si l’attaque concernée est assortie de règles qui spécifient autre chose. Certaines attaques entraînent des effets spéciaux en plus des dégâts ou à leur place.
+3. **Résolvez l’attaque.** Vous effectuez le jet d’attaque. S’il touche, vous déterminez les dégâts, sauf si l’attaque concernée est assortie de règles qui spécifient autre chose. Certaines attaques entraînent des effets spéciaux en plus des dégâts ou à leur place.
 
 Quand la question se pose de savoir si ce que vous faites compte pour une attaque, la règle est simple : si vous effectuez un jet d’attaque, c’en est une.
 

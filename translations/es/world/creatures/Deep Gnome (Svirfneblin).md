@@ -4,11 +4,11 @@ name: Gnomo de las profundidades (svirfneblin)
 
 ## Atributos
 
-### Astucia Gnoma
-El gnomo tiene ventaja en las tiradas de salvación de Inteligencia, Sabiduría y Carisma contra magia.
-
 ### Camuflarse en la Piedra
 El gnomo tiene ventaja en las pruebas de Destreza (Sigilo) realizadas para esconderse en terrenos rocosos.
+
+### Astucia Gnoma
+El gnomo tiene ventaja en las tiradas de salvación de Inteligencia, Sabiduría y Carisma contra magia.
 
 ### Lanzamiento de Conjuros Innato
 La aptitud mágica innata del gnomo es la Inteligencia (CD de salvación de conjuros 11). Puede lanzar de forma innata los siguientes conjuros, sin necesidad de componentes materiales:

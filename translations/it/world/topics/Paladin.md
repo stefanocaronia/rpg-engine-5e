@@ -80,10 +80,6 @@ Questo privilegio non ha effetto sui costrutti e sui non morti.
 
 Al 2° livello, un paladino adotta uno stile di combattimento in cui specializzarsi scegliendo una tra le opzioni seguenti. Non è consentito scegliere uno stile di combattimento più di una volta, anche se in seguito il paladino ha diritto a scegliere di nuovo.
 
-#### Combattere con Armi Possenti
-
-Quando il paladino ottiene un 1 o un 2 a un tiro per i danni di un attacco che ha effettuato con un'arma da mischia impugnata a due mani, può ripetere il tiro e deve usare il nuovo risultato. L'arma deve possedere la proprietà a due mani o versatile affinché il paladino ottenga questo beneficio.
-
 #### Difesa
 
 Finché indossa un'armatura, il paladino ottiene un bonus di +1 alla CA.
@@ -91,6 +87,10 @@ Finché indossa un'armatura, il paladino ottiene un bonus di +1 alla CA.
 #### Duellare
 
 Quando il paladino impugna un'arma da mischia in una mano e non impugna altre armi, ottiene un bonus di +2 ai tiri per i danni di quell'arma.
+
+#### Combattere con Armi Possenti
+
+Quando il paladino ottiene un 1 o un 2 a un tiro per i danni di un attacco che ha effettuato con un'arma da mischia impugnata a due mani, può ripetere il tiro e deve usare il nuovo risultato. L'arma deve possedere la proprietà a due mani o versatile affinché il paladino ottenga questo beneficio.
 
 #### Protezione
 

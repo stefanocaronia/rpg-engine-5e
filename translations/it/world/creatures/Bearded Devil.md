@@ -4,14 +4,14 @@ name: Diavolo barbuto
 
 ## Tratti
 
-### Nervi saldi
-Il diavolo non può essere spaventato finché vede una creatura alleata entro 9 metri da sé.
+### Vista del diavolo
+L'oscurità magica non ostacola la scurovisione del diavolo.
 
 ### Resistenza alla magia
 Il diavolo dispone di vantaggio ai tiri salvezza contro incantesimi e altri effetti magici.
 
-### Vista del diavolo
-L'oscurità magica non ostacola la scurovisione del diavolo.
+### Nervi saldi
+Il diavolo non può essere spaventato finché vede una creatura alleata entro 9 metri da sé.
 
 ## Azioni
 

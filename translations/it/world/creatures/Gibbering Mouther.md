@@ -4,11 +4,11 @@ name: Fauce gorgogliante
 
 ## Tratti
 
-### Gorgogliare
-La fauce gorgoglia in modo incoerente finché vede una qualsiasi creatura e non è incapacitata. Ogni creatura che inizia il proprio turno entro 6 metri dalla fauce e può sentirla gorgogliare deve superare un tiro salvezza su Saggezza con CD 10. Se lo fallisce, la creatura non può effettuare reazioni fino all'inizio del proprio turno successivo e tira un d8 per determinare cosa fa durante il proprio turno. Con un risultato da 1 a 4, la creatura non fa nulla. Con un risultato di 5 o 6, la creatura non effettua alcuna azione, né azione bonus, e usa tutto il suo movimento per muoversi in una data direzione a caso. Con un 7 o un 8, la creatura effettua un attacco in mischia contro una creatura determinata casualmente entro portata oppure non fa nulla se non riesce a eseguire un attacco simile.
-
 ### Terreno aberrante
 Il terreno in un raggio di 3 metri dalla fauce gorgogliante diventa molle ed è considerato terreno difficile. Ogni creatura che inizia il proprio turno in quell'area deve superare un tiro salvezza su Forza con CD 10, altrimenti la sua velocità si riduce a 0 fino all'inizio del suo turno successivo.
+
+### Gorgogliare
+La fauce gorgoglia in modo incoerente finché vede una qualsiasi creatura e non è incapacitata. Ogni creatura che inizia il proprio turno entro 6 metri dalla fauce e può sentirla gorgogliare deve superare un tiro salvezza su Saggezza con CD 10. Se lo fallisce, la creatura non può effettuare reazioni fino all'inizio del proprio turno successivo e tira un d8 per determinare cosa fa durante il proprio turno. Con un risultato da 1 a 4, la creatura non fa nulla. Con un risultato di 5 o 6, la creatura non effettua alcuna azione, né azione bonus, e usa tutto il suo movimento per muoversi in una data direzione a caso. Con un 7 o un 8, la creatura effettua un attacco in mischia contro una creatura determinata casualmente entro portata oppure non fa nulla se non riesce a eseguire un attacco simile.
 
 ## Azioni
 

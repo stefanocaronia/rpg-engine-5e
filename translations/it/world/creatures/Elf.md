@@ -9,11 +9,11 @@ Un personaggio elfo è dotato di una vasta gamma di capacità naturali, affinate
 ### Incremento dei punteggi di caratteristica
 Il punteggio di Destrezza di un elfo aumenta di 2.
 
-### Allineamento
-Gli elfi amano la libertà, la varietà e l'espressione individuale, cosa che li avvicina agli aspetti più positivi del caos. Apprezzano e proteggono la libertà degli altri quanto la propria e per buona parte tendono al bene piuttosto che al male.
-
 ### Età
 Anche se gli elfi raggiungono la maturità fisica più o meno alla stessa età degli umani, la visione elfica della maturità trascende l'aspetto puramente biologico e comprende un'esperienza più ampia del mondo. Gli elfi generalmente si dichiarano adulti e assumono il loro nome da adulto intorno all'età di 100 anni e possono vivere fino a 750 anni.
+
+### Allineamento
+Gli elfi amano la libertà, la varietà e l'espressione individuale, cosa che li avvicina agli aspetti più positivi del caos. Apprezzano e proteggono la libertà degli altri quanto la propria e per buona parte tendono al bene piuttosto che al male.
 
 ### Taglia
 Un elfo ha un'altezza che va da poco meno di 1,5 a poco più 1,8 metri e una corporatura snella. È di taglia Media.

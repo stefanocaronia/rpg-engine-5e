@@ -4,11 +4,11 @@ name: Ginosfinge
 
 ## Tratti
 
-### Armi magiche
-Gli attacchi con arma della sfinge sono magici.
-
 ### Imperscrutabile
 La sfinge è immune a qualsiasi effetto che tenti di percepire le emozioni o leggere nel pensiero, nonché a qualsiasi incantesimo di divinazione a cui rifiuti di sottoporsi. Le prove di Saggezza (Intuizione) effettuate per discernere le intenzioni o la sincerità della sfinge subiscono svantaggio.
+
+### Armi magiche
+Gli attacchi con arma della sfinge sono magici.
 
 ### Incantesimi
 La sfinge è un'incantatrice di 9° livello: la sua caratteristica da incantatore è Intelligenza (CD del tiro salvezza sull'incantesimo 16, +8 al tiro per colpire con attacco con incantesimo). Non ha bisogno di componenti materiali per lanciare i suoi incantesimi. La sfinge ha a disposizione i seguenti incantesimi da mago:

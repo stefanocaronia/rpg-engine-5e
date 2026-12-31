@@ -4,9 +4,6 @@ name: Tarraske
 
 ## Merkmale
 
-### Belagerungsmonster
-Die Tarraske fügt Gegenständen und Gebäuden doppelten Schaden zu.
-
 ### Legendäre Resistenz (3-mal täglich)
 Wenn ihr Rettungswurf scheitert, kann die Tarraske den Wurf in einen Erfolg verwandeln.
 
@@ -16,6 +13,9 @@ Die Tarraske ist bei Rettungswürfen gegen Zauber und andere magische Effekte im
 ### Reflektierender Panzer
 Wann immer die Tarraske Ziel des Zaubers *Magisches Geschoss*, eines Linienzaubers oder eines Zaubers wird, für den ein Fernkampfangriffswurf erforderlich ist, würfle mit einem W6. Bei 1 bis 5 ist die Tarraske nicht betroffen. Bei einer 6 ist die Tarraske nicht betroffen, und der Effekt wird auf den Zauberwirker zurückgeworfen, als ginge er von der Tarraske aus, sodass der Zauberwirker zum Ziel wird.
 
+### Belagerungsmonster
+Die Tarraske fügt Gegenständen und Gebäuden doppelten Schaden zu.
+
 ## Aktionen
 
 ### Mehrfachangriff
@@ -24,11 +24,11 @@ Die Tarraske kann ihre Furchterregende Präsenz einsetzen. Sie führt dann fünf
 ### Biss
 *Nahkampfwaffenangriff:* +19 auf Treffer, Reichweite 3 m, ein Ziel. *Treffer:* 36 (4W12+10) Stichschaden. Wenn das Ziel eine Kreatur ist, wird es gepackt (Rettungswurf-SG 20). Ein gepacktes Ziel ist festgesetzt. Die Tarraske kann solange kein weiteres Ziel beißen.
 
-### Hörner
-*Nahkampfwaffenangriff:* +19 auf Treffer, Reichweite 3 m, ein Ziel. *Treffer:* 32 (4W10+10) Stichschaden.
-
 ### Klauen
 *Nahkampfwaffenangriff:* +19 auf Treffer, Reichweite 4,5 m, ein Ziel. *Treffer:* 28 (4W8+10) Hiebschaden.
+
+### Hörner
+*Nahkampfwaffenangriff:* +19 auf Treffer, Reichweite 3 m, ein Ziel. *Treffer:* 32 (4W10+10) Stichschaden.
 
 ### Schwanz
 *Nahkampfwaffenangriff:* +19 auf Treffer, Reichweite 6 m, ein Ziel. *Treffer:* 24 (4W6+10) Wuchtschaden. Wenn das Ziel eine Kreatur ist, muss es einen SG-20-Stärkerettungswurf bestehen, oder es wird umgestoßen.
@@ -45,11 +45,11 @@ Erleidet die Tarraske durch eine verschluckte Kreatur in einem einzigen Zug mind
 
 Die Tarraske kann drei legendäre Aktionen entsprechend den unten aufgeführten Optionen ausführen. Sie kann jeweils nur eine legendäre Aktionsmöglichkeit und nur am Ende des Zugs einer anderen Kreatur ausführen. Die Tarraske erhält verbrauchte legendäre Aktionen am Anfang ihres Zugs zurück.
 
-### Mampfen (kostet 2 Aktionen)
-Die Tarraske führt einen Bissangriff aus oder setzt Verschlucken ein.
-
 ### Angriff
 Die Tarraske führt einen Klauen- oder einen Schwanzangriff aus.
 
 ### Bewegung
 Die Tarraske nutzt bis zur Hälfte ihrer Bewegungsrate.
+
+### Mampfen (kostet 2 Aktionen)
+Die Tarraske führt einen Bissangriff aus oder setzt Verschlucken ein.

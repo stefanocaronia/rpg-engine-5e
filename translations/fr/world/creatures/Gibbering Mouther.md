@@ -4,11 +4,11 @@ name: Babélien
 
 ## Traits
 
-### Charabia
-Le babélien bredouille de façon incohérente tant qu’il voit une créature et qu’il n’est pas neutralisé. Toute créature qui commence son tour dans un rayon de 6 m du monstre et entend son charabia effectue un jet de sauvegarde de Sagesse DD 10. En cas d’échec, la créature ne peut pas jouer de réaction jusqu’au début de son tour suivant et elle lance un d8 pour déterminer ce qu’elle fait pour le tour. Sur un résultat de 1 à 4, elle ne fait rien. De 5 à 6, la créature n’entreprend pas d’action ni d’action bonus et consacre tout son déplacement dans une direction aléatoire. De 7 à 8, la créature effectue une attaque de corps à corps contre une créature déterminée aléatoirement à portée d’allonge (elle ne fait rien si une telle attaque n’est pas possible).
-
 ### Sol aberrant
 Le sol dans un rayon de 3 m du babélien se présente comme une pâte qui constitue un terrain difficile. Toute créature qui commence son tour dans cette zone doit réussir un jet de sauvegarde de Force DD 10 sous peine de voir sa vitesse réduite à 0 jusqu’au début de son tour suivant.
+
+### Charabia
+Le babélien bredouille de façon incohérente tant qu’il voit une créature et qu’il n’est pas neutralisé. Toute créature qui commence son tour dans un rayon de 6 m du monstre et entend son charabia effectue un jet de sauvegarde de Sagesse DD 10. En cas d’échec, la créature ne peut pas jouer de réaction jusqu’au début de son tour suivant et elle lance un d8 pour déterminer ce qu’elle fait pour le tour. Sur un résultat de 1 à 4, elle ne fait rien. De 5 à 6, la créature n’entreprend pas d’action ni d’action bonus et consacre tout son déplacement dans une direction aléatoire. De 7 à 8, la créature effectue une attaque de corps à corps contre une créature déterminée aléatoirement à portée d’allonge (elle ne fait rien si une telle attaque n’est pas possible).
 
 ## Actions
 

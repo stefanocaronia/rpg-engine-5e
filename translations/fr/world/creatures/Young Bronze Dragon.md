@@ -12,11 +12,11 @@ Le dragon peut respirer sous l’eau comme à l’air libre.
 ### Attaques multiples
 Le dragon effectue trois attaques : une de Morsure et deux de Griffe.
 
-### Griffe
-*Attaque d’arme au corps à corps :* +8 pour toucher, allonge 1,50 m, une cible. *Touché :* 12 (2d6 + 5) dégâts tranchants.
-
 ### Morsure
 *Attaque d’arme au corps à corps :* +8 pour toucher, allonge 3 m, une cible. *Touché :* 16 (2d10 + 5) dégâts perforants.
+
+### Griffe
+*Attaque d’arme au corps à corps :* +8 pour toucher, allonge 1,50 m, une cible. *Touché :* 12 (2d6 + 5) dégâts tranchants.
 
 ### Souffles (recharge 5–6)
 Le dragon recourt à l’un des souffles suivants :

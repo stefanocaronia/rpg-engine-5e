@@ -4,11 +4,11 @@ name: Lupo
 
 ## Tratti
 
-### Tattiche del branco
-Il lupo dispone di vantaggio ai tiri per colpire contro una creatura se almeno uno degli alleati del lupo si trova entro 1,5 metri dalla creatura e non è incapacitato.
-
 ### Udito e olfatto acuti
 Il lupo dispone di vantaggio alle prove di Saggezza (Percezione) basate sull'olfatto o sull'udito.
+
+### Tattiche del branco
+Il lupo dispone di vantaggio ai tiri per colpire contro una creatura se almeno uno degli alleati del lupo si trova entro 1,5 metri dalla creatura e non è incapacitato.
 
 ## Azioni
 

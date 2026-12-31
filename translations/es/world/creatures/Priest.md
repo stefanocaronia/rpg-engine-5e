@@ -8,6 +8,9 @@ Cada sacerdote suele tener al menos un acólito, cuyo fin es ayudarle en las cer
 
 ## Atributos
 
+### Prerrogativa Divina
+Como acción adicional, el sacerdote puede gastar un espacio de conjuro para hacer que sus ataques con arma cuerpo a cuerpo causen mágicamente 10 (3d6) de daño radiante adicional si impactan. Este beneficio dura hasta el final del turno. Si el sacerdote gasta un espacio de conjuro de nivel 2 o más, el daño adicional aumenta en 1d6 por cada nivel por encima de 1 que tenga el espacio que haya empleado.
+
 ### Lanzamiento de Conjuros
 El sacerdote es un lanzador de conjuros de nivel 5. Su aptitud mágica es la Sabiduría (CD de salvación de conjuros 13, +5 a impactar con ataques de conjuro). Tiene los siguientes conjuros de clérigo preparados:
 
@@ -15,9 +18,6 @@ El sacerdote es un lanzador de conjuros de nivel 5. Su aptitud mágica es la Sab
 - Nivel 1 (4 espacios): *curar heridas*, *saeta guía*, *santuario*
 - Nivel 2 (3 espacios): *arma espiritual*, *restablecimiento menor*
 - Nivel 3 (2 espacios): *disipar magia*, *espíritus guardianes*
-
-### Prerrogativa Divina
-Como acción adicional, el sacerdote puede gastar un espacio de conjuro para hacer que sus ataques con arma cuerpo a cuerpo causen mágicamente 10 (3d6) de daño radiante adicional si impactan. Este beneficio dura hasta el final del turno. Si el sacerdote gasta un espacio de conjuro de nivel 2 o más, el daño adicional aumenta en 1d6 por cada nivel por encima de 1 que tenga el espacio que haya empleado.
 
 ## Acciones
 

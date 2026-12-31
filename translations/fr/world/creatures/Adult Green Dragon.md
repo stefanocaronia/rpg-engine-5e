@@ -15,11 +15,11 @@ Si le dragon rate un jet de sauvegarde, il peut décider de le réussir tout de 
 ### Attaques multiples
 Le dragon peut recourir à sa Présence terrifiante. Il effectue ensuite trois attaques : une de Morsure et deux de Griffe.
 
-### Griffe
-*Attaque d’arme au corps à corps :* +11 pour toucher, allonge 1,50 m, une cible. *Touché :* 13 (2d6 + 6) dégâts tranchants.
-
 ### Morsure
 *Attaque d’arme au corps à corps :* +11 pour toucher, allonge 3 m, une cible. *Touché :* 17 (2d10 + 6) dégâts perforants plus 7 (2d6) dégâts de poison.
+
+### Griffe
+*Attaque d’arme au corps à corps :* +11 pour toucher, allonge 1,50 m, une cible. *Touché :* 13 (2d6 + 6) dégâts tranchants.
 
 ### Queue
 *Attaque d’arme au corps à corps :* +11 pour toucher, allonge 4,50 m, une cible. *Touché :* 15 (2d8 + 6) dégâts contondants.
@@ -34,11 +34,11 @@ Le dragon crache des vapeurs toxiques sous forme d’un cône de 18 m. Chaque cr
 
 Le dragon peut entreprendre 3 actions légendaires, à choisir parmi les options ci-après. Une seule option légendaire peut être utilisée à la fois, et uniquement à la fin du tour d’une autre créature. Le dragon récupère les actions légendaires dépensées au début de son tour.
 
-### Attaque de queue
-Le dragon effectue une attaque de Queue.
-
 ### Détection
 Le dragon effectue un test de Sagesse (Perception).
+
+### Attaque de queue
+Le dragon effectue une attaque de Queue.
 
 ### Attaque d’ailes (coûte 2 actions)
 Le dragon bat violemment des ailes. Chaque créature dans un rayon de 3 m du dragon doit réussir un jet de sauvegarde de Dextérité DD 19 sous peine de subir 13 (2d6 + 6) dégâts contondants et d’être jetée à terre. Le dragon peut alors voler à concurrence de la moitié de sa vitesse de vol.

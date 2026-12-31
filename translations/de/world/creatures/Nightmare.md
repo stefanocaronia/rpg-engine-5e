@@ -4,11 +4,11 @@ name: Nachtmahr
 
 ## Merkmale
 
-### Beleuchtung
-Der Nachtmahr spendet im Radius von drei Metern helles Licht und im Radius von weiteren drei Metern dämmriges Licht.
-
 ### Feuerresistenz gewähren
 Der Nachtmahr kann jedem, der ihn reitet, Resistenz gegen Feuerschaden gewähren.
+
+### Beleuchtung
+Der Nachtmahr spendet im Radius von drei Metern helles Licht und im Radius von weiteren drei Metern dämmriges Licht.
 
 ## Aktionen
 

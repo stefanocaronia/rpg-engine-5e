@@ -4,8 +4,8 @@ name: Balor
 
 ## Traits
 
-### Armes magiques
-Les attaques d’arme du balor sont magiques.
+### Spasmes d’agonie
+Quand le balor meurt, il explose. Chaque créature dans un rayon de 9 m effectue un jet de sauvegarde de Dextérité DD 20 et subit 70 (20d6) dégâts de feu en cas d’échec, la moitié en cas de réussite. L’explosion embrase les objets inflammables de la zone qui ne sont portés par personne et détruit les armes du balor.
 
 ### Aura de feu
 Au début de chacun des tours du balor, chaque créature dans un rayon de 1,50 m de lui subit 10 (3d6) dégâts de feu, et les objets inflammables de la zone qui ne sont portés par personne s’embrasent. Une créature qui touche le balor, directement ou avec une attaque de corps à corps alors qu’elle se trouve à 1,50 m ou moins de lui, subit 10 (3d6) dégâts de feu.
@@ -13,8 +13,8 @@ Au début de chacun des tours du balor, chaque créature dans un rayon de 1,50 m
 ### Résistance à la magie
 Le balor est avantagé aux jets de sauvegarde contre les sorts et autres effets magiques.
 
-### Spasmes d’agonie
-Quand le balor meurt, il explose. Chaque créature dans un rayon de 9 m effectue un jet de sauvegarde de Dextérité DD 20 et subit 70 (20d6) dégâts de feu en cas d’échec, la moitié en cas de réussite. L’explosion embrase les objets inflammables de la zone qui ne sont portés par personne et détruit les armes du balor.
+### Armes magiques
+Les attaques d’arme du balor sont magiques.
 
 ## Actions
 

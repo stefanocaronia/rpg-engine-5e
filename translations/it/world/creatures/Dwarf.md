@@ -9,11 +9,11 @@ Un personaggio nano dispone di varie capacità innate, intrinsecamente correlate
 ### Incremento dei punteggi di caratteristica
 Il punteggio di Costituzione di un nano aumenta di 2.
 
-### Allineamento
-La maggior parte dei nani è legale e crede fermamente nei benefici di una società ben ordinata. Molti nani tendono anche al bene, danno grande valore alla correttezza e credono che tutti debbano condividere i benefici concessi da un ordine equo.
-
 ### Età
 I nani maturano allo stesso ritmo degli umani, ma sono considerati giovani fino al raggiungimento dei 50 anni. Vivono in media 350 anni.
+
+### Allineamento
+La maggior parte dei nani è legale e crede fermamente nei benefici di una società ben ordinata. Molti nani tendono anche al bene, danno grande valore alla correttezza e credono che tutti debbano condividere i benefici concessi da un ordine equo.
 
 ### Taglia
 Un nano è alto da 1,2 a 1,5 metri e pesa circa 75 kg. È di taglia Media.

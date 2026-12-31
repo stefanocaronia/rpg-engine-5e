@@ -6,14 +6,14 @@ Un **ragno-fase** è dotato della capacità di entrare e uscire dal Piano Etereo
 
 ## Tratti
 
-### Arrampicatele
-Il ragno ignora le restrizioni di movimento causate dalle ragnatele.
+### Transizione eterea
+Come azione bonus, il ragno può spostarsi magicamente dal Piano Materiale al Piano Etereo o viceversa.
 
 ### Movimenti del ragno
 Il ragno può scalare le superfici difficili, compresi i soffitti (lungo i quali si muove a testa in giù), senza effettuare una prova di caratteristica.
 
-### Transizione eterea
-Come azione bonus, il ragno può spostarsi magicamente dal Piano Materiale al Piano Etereo o viceversa.
+### Arrampicatele
+Il ragno ignora le restrizioni di movimento causate dalle ragnatele.
 
 ## Azioni
 

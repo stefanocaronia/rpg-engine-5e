@@ -4,6 +4,9 @@ name: Drow (Elf)
 
 ## Merkmale
 
+### Feenblut
+Der Drow ist bei Rettungswürfen gegen den Zustand Bezaubert im Vorteil und kann nicht magisch zum Einschlafen gebracht werden.
+
 ### Angeborenes Zauberwirken
 Das Attribut zum Zauberwirken des Drow ist Charisma (Zauberrettungswurf-SG 11). Er kann die folgenden Zauber wirken, ohne Materialkomponenten zu benötigen:
 
@@ -12,9 +15,6 @@ Das Attribut zum Zauberwirken des Drow ist Charisma (Zauberrettungswurf-SG 11). 
 
 ### Empfindlich gegenüber Sonnenlicht
 Im Sonnenlicht ist der Drow bei Angriffswürfen sowie bei Weisheitswürfen (Wahrnehmung), die Sicht erfordern, im Nachteil.
-
-### Feenblut
-Der Drow ist bei Rettungswürfen gegen den Zustand Bezaubert im Vorteil und kann nicht magisch zum Einschlafen gebracht werden.
 
 ## Aktionen
 

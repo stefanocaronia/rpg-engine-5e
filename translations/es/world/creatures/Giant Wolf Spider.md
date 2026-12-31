@@ -4,14 +4,14 @@ name: Tarántula gigante
 
 ## Atributos
 
-### Caminar por Telarañas
-La araña ignora todas las restricciones de movimiento causadas por cualquier tipo de red o telaraña.
+### Trepar cual Arácnido
+La araña puede trepar por superficies difíciles e incluso recorrer techos boca abajo sin tener que realizar pruebas de característica.
 
 ### Sentir a través de Telarañas
 Mientras esté en contacto con una telaraña, la araña sabe la ubicación exacta de cualquier otra criatura que esté en contacto con la misma telaraña.
 
-### Trepar cual Arácnido
-La araña puede trepar por superficies difíciles e incluso recorrer techos boca abajo sin tener que realizar pruebas de característica.
+### Caminar por Telarañas
+La araña ignora todas las restricciones de movimiento causadas por cualquier tipo de red o telaraña.
 
 ## Acciones
 

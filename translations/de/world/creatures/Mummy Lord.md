@@ -36,6 +36,12 @@ Der Mumienfürst zielt auf eine Kreatur im Abstand von bis zu 18 Metern von ihm,
 
 Der Mumienfürst kann drei legendäre Aktionen entsprechend den unten aufgeführten Optionen ausführen. Er kann jeweils nur eine legendäre Aktionsmöglichkeit und nur am Ende des Zugs einer anderen Kreatur ausführen. Der Mumienfürst erhält verbrauchte legendäre Aktionen am Anfang seines Zugs zurück.
 
+### Angriff
+Der Mumienfürst führt einen Angriff mit seiner Verrottenden Faust aus oder setzt sein Fürchterliches Starren ein.
+
+### Blendender Staub
+Der Mumienfürst wird magisch von blendendem Staub und Sand umwirbelt. Jede Kreatur im Abstand von bis zu 1,5 Metern vom Mumienfürsten muss einen SG-16-Konstitutionsrettungswurf bestehen, oder sie ist bis zum Ende ihres nächsten Zugs blind.
+
 ### Lästerliches Wort (kostet 2 Aktionen)
 Der Mumienfürst spricht ein lästerliches Wort. Jede Kreatur im Abstand von bis zu drei Metern vom Mumienfürsten, die kein Untoter ist und das Wort hören kann, muss einen SG-16-Konstitutionsrettungswurf bestehen, oder sie ist bis zum Ende des nächsten Zugs des Mumienfürsten betäubt.
 
@@ -44,9 +50,3 @@ Der Mumienfürst entfesselt magisch negative Energie. Kreaturen im Abstand von b
 
 ### Wirbelwind aus Sand (kostet 2 Aktionen)
 Der Mumienfürst verwandelt sich magisch in einen Wirbelwind aus Sand, bewegt sich bis zu 18 Meter weit und nimmt dann wieder seine normale Gestalt an. In Wirbelwindgestalt ist der Mumienfürst gegen alle Schadensarten immun, und er kann nicht gepackt, versteinert, umgestoßen, festgesetzt oder betäubt werden. Ausrüstung, die der Mumienfürst trägt oder hält, verbleibt in seinem Besitz.
-
-### Angriff
-Der Mumienfürst führt einen Angriff mit seiner Verrottenden Faust aus oder setzt sein Fürchterliches Starren ein.
-
-### Blendender Staub
-Der Mumienfürst wird magisch von blendendem Staub und Sand umwirbelt. Jede Kreatur im Abstand von bis zu 1,5 Metern vom Mumienfürsten muss einen SG-16-Konstitutionsrettungswurf bestehen, oder sie ist bis zum Ende ihres nächsten Zugs blind.

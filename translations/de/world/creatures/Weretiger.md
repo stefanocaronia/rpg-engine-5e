@@ -7,11 +7,11 @@ name: Wertiger
 ### Gestaltwandler
 Der Wertiger kann seine Aktion verwenden, um sich in eine hybride Gestalt aus Tiger und Humanoide oder in einen Tiger zu verwandeln − oder um wieder seine wahre, humanoide Gestalt anzunehmen. Seine Spielwerte sind abgesehen von der Größe in beiden Gestalten gleich. Ausrüstung, die sie trägt oder hält, wird nicht verwandelt. Wenn er stirbt, nimmt er seine wahre Gestalt an.
 
-### Anspringen (nur Tiger- oder hybride Gestalt)
-Wenn der Wertiger sich mindestens 4,5 Meter weit direkt auf eine Kreatur zubewegt und sie dann im gleichen Zug mit einem Klauenangriff trifft, muss das Ziel einen SG-14-Stärkerettungswurf bestehen, oder es wird umgestoßen***.*** Wenn das Ziel liegt, kann der Wertiger als Bonusaktion einen Bissangriff gegen es ausführen.
-
 ### Scharfes Gehör und scharfer Geruchssinn
 Der Wertiger ist bei Weisheitswürfen (Wahrnehmung), die auf Gehör oder Geruchssinn basieren, im Vorteil.
+
+### Anspringen (nur Tiger- oder hybride Gestalt)
+Wenn der Wertiger sich mindestens 4,5 Meter weit direkt auf eine Kreatur zubewegt und sie dann im gleichen Zug mit einem Klauenangriff trifft, muss das Ziel einen SG-14-Stärkerettungswurf bestehen, oder es wird umgestoßen***.*** Wenn das Ziel liegt, kann der Wertiger als Bonusaktion einen Bissangriff gegen es ausführen.
 
 ## Aktionen
 

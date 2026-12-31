@@ -12,14 +12,14 @@ Dein Konstitutionswert steigt um 2.
 ### Alter
 Zwerge werden im gleichen Tempo wie Menschen erwachsen, gelten jedoch als jung, bis sie 50 Jahre alt sind. Sie erreichen im Durchschnitt ein Alter von 350 Jahren.
 
-### Bewegungsrate
-Deine Grundbewegungsrate beträgt 7,5 Meter. Schwere Rüstung beeinträchtigt deine Bewegungsrate nicht.
-
 ### Gesinnung
 Die meisten Zwerge sind rechtschaffen, da sie fest an die Vorteile einer gut durchstrukturierten Gesellschaft glauben. Sie neigen ferner zu einer guten Gesinnung mit starkem Sinn für Gerechtigkeit und der Überzeugung, dass eine gerechte Ordnung jedem zugutekommen sollte.
 
 ### Größe
 Zwerge sind 1,2 bis 1,5 Meter groß und wiegen durchschnittlich 75 Kilogramm. Deine Größenkategorie ist mittelgroß.
+
+### Bewegungsrate
+Deine Grundbewegungsrate beträgt 7,5 Meter. Schwere Rüstung beeinträchtigt deine Bewegungsrate nicht.
 
 ### Dunkelsicht
 Das Leben unter der Erde hat dazu geführt, dass du sowohl in Dunkelheit als auch in dämmrigem Licht eine überlegene Sicht hast. Im Radius von 18 Metern kannst du in dämmrigem Licht wie in hellem Licht sehen, bei Dunkelheit wie in dämmrigem Licht. Allerdings kannst du im Dunkeln keine Farben, sondern nur Graustufen erkennen.

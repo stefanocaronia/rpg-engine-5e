@@ -4,14 +4,14 @@ name: Bartteufel
 
 ## Merkmale
 
+### Teufelssicht
+Die Dunkelsicht des Teufels wird nicht durch magische Dunkelheit beeinträchtigt.
+
 ### Magieresistenz
 Der Teufel ist bei Rettungswürfen gegen Zauber und andere magische Effekte im Vorteil.
 
 ### Standfest
 Der Teufel kann nicht verängstigt werden, solange er eine verbündete Kreatur im Abstand von bis zu neun Metern von ihm sehen kann.
-
-### Teufelssicht
-Die Dunkelsicht des Teufels wird nicht durch magische Dunkelheit beeinträchtigt.
 
 ## Aktionen
 

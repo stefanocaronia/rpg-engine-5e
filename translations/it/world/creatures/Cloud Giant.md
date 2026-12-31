@@ -4,15 +4,15 @@ name: Gigante delle nuvole
 
 ## Tratti
 
+### Olfatto acuto
+Il gigante dispone di vantaggio alle prove di Saggezza (Percezione) basate sull'olfatto.
+
 ### Incantesimi innati
 La caratteristica innata da incantatore del gigante è Carisma. Per sua natura, è in grado di lanciare gli incantesimi indicati di seguito senza aver bisogno di componenti materiali:
 
 - A volontà: *individuazione del magico, luce, nube di nebbia*
 - 3/giorno ciascuno: *caduta morbida, passo velato, telecinesi, volare*
 - 1/giorno ciascuno: *controllare tempo atmosferico, forma gassosa*
-
-### Olfatto acuto
-Il gigante dispone di vantaggio alle prove di Saggezza (Percezione) basate sull'olfatto.
 
 ## Azioni
 

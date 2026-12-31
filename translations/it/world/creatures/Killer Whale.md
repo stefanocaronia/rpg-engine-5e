@@ -4,11 +4,11 @@ name: Orca assassina
 
 ## Tratti
 
-### Apnea
-L'orca può trattenere il respiro per 30 minuti.
-
 ### Senso radar
 L'orca non può usare vista cieca se è assordata.
+
+### Apnea
+L'orca può trattenere il respiro per 30 minuti.
 
 ### Udito acuto
 L'orca dispone di vantaggio alle prove di Saggezza (Percezione) basate sull'udito.

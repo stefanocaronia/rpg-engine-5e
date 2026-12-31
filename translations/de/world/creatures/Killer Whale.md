@@ -4,11 +4,11 @@ name: Killerwal
 
 ## Merkmale
 
-### Atem anhalten
-Der Wal kann 30 Minuten lang den Atem anhalten.
-
 ### Echolot
 Der Wal kann seine Blindsicht nicht verwenden, solange er taub ist.
+
+### Atem anhalten
+Der Wal kann 30 Minuten lang den Atem anhalten.
 
 ### Scharfes Gehör
 Der Wal ist bei Weisheitswürfen (Wahrnehmung), die auf Gehör basieren, im Vorteil.

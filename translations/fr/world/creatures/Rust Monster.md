@@ -4,11 +4,11 @@ name: Oxydeur
 
 ## Traits
 
-### Corrosion du métal
-Toute arme non magique en métal qui touche l’oxydeur lors d’une attaque est aussitôt rongée. Après avoir infligé ses dégâts, l’arme subit un malus permanent et cumulatif de –1 aux jets de dégâts. Si ce malus atteint –5, l’arme est détruite. Les munitions non magiques en métal qui touchent l’oxydeur dans le cadre d’une attaque sont détruites après application des dégâts.
-
 ### Perception du fer
 L’oxydeur perçoit précisément à l’odeur la position de tout métal ferreux dans un rayon de 9 m.
+
+### Corrosion du métal
+Toute arme non magique en métal qui touche l’oxydeur lors d’une attaque est aussitôt rongée. Après avoir infligé ses dégâts, l’arme subit un malus permanent et cumulatif de –1 aux jets de dégâts. Si ce malus atteint –5, l’arme est détruite. Les munitions non magiques en métal qui touchent l’oxydeur dans le cadre d’une attaque sont détruites après application des dégâts.
 
 ## Actions
 

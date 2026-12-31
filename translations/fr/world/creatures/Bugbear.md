@@ -4,11 +4,11 @@ name: Gobelours
 
 ## Traits
 
-### Attaque surprise
-Si le gobelours surprend une créature et la touche avec une attaque lors du premier round de combat, la cible subit 7 (2d6) dégâts supplémentaires.
-
 ### Brutalité
 Lorsque le gobelours touche sa cible avec une arme de corps à corps, il lui inflige un dé supplémentaire de dégâts (inclus dans l’attaque).
+
+### Attaque surprise
+Si le gobelours surprend une créature et la touche avec une attaque lors du premier round de combat, la cible subit 7 (2d6) dégâts supplémentaires.
 
 ## Actions
 

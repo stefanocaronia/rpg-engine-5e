@@ -15,8 +15,8 @@ Der Quasit ist bei Rettungswürfen gegen Zauber und andere magische Effekte im V
 ### Klauen (Biss in Tiergestalt)
 *Nahkampfwaffenangriff:* +4 auf Treffer, Reichweite 1,5 m, ein Ziel. *Treffer:* 5 (1W4+3) Stichschaden, und das Ziel muss einen SG-10-Konstitutionsrettungswurf bestehen, oder es erleidet 5 (2W4) Giftschaden und ist eine Minute lang vergiftet. Das Ziel kann den Rettungswurf am Ende jedes seiner Züge wiederholen und den Effekt bei einem Erfolg beenden.
 
-### Unsichtbarkeit
-Der Quasit wird magisch unsichtbar, bis er angreift, Verängstigen einsetzt, oder bis seine Konzentration endet (wie bei einem Zauber). Ausrüstung, die der Quasit trägt oder hält, ist ebenfalls unsichtbar.
-
 ### Verängstigen (1-mal täglich)
 Eine Kreatur nach Wahl des Quasiten im Abstand von bis zu sechs Metern von ihm muss einen SG-10-Weisheitsrettungswurf bestehen, oder sie ist eine Minute lang verängstigt. Das Ziel kann den Rettungswurf am Ende jedes seiner Züge wiederholen. Wenn der Quasit in Sichtlinie ist, so ist der Rettungswurf im Nachteil. Bei einem Erfolg endet der Effekt.
+
+### Unsichtbarkeit
+Der Quasit wird magisch unsichtbar, bis er angreift, Verängstigen einsetzt, oder bis seine Konzentration endet (wie bei einem Zauber). Ausrüstung, die der Quasit trägt oder hält, ist ebenfalls unsichtbar.

@@ -4,11 +4,11 @@ name: Diable des chaînes
 
 ## Traits
 
-### Résistance à la magie
-Le diable est avantagé aux jets de sauvegarde contre les sorts et autres effets magiques.
-
 ### Vision du diable
 Les ténèbres magiques ne gênent en rien la vision dans le noir du diable.
+
+### Résistance à la magie
+Le diable est avantagé aux jets de sauvegarde contre les sorts et autres effets magiques.
 
 ## Actions
 

@@ -4,12 +4,6 @@ name: Höllenschlundteufel
 
 ## Merkmale
 
-### Angeborenes Zauberwirken
-Das Attribut zum Zauberwirken des Höllenschlundteufels ist Charisma (Zauberrettungswurf-SG 21). Der Höllenschlundteufel kann folgende angeborene Zauber wirken, ohne Materialkomponenten zu benötigen:
-
-- Beliebig oft: *Feuerball*, *Magie entdecken*
-- Je 3-mal täglich: *Feuerwand*, *Monster festhalten*
-
 ### Aura der Furcht
 Jede Kreatur, die dem Höllenschlundteufel feindlich gesinnt ist und ihren Zug im Abstand von bis zu sechs Metern von ihm beginnt, muss einen SG-21-Weisheitsrettungswurf ausführen, sofern der Höllenschlundteufel nicht kampfunfähig ist. Scheitert der Wurf, so ist die Kreatur bis zum Anfang ihres nächsten Zugs verängstigt. Bei einem Erfolg ist die Kreatur 24 Stunden lang gegen die Aura der Furcht des Höllenschlundteufels immun.
 
@@ -18,6 +12,12 @@ Der Höllenschlundteufel ist bei Rettungswürfen gegen Zauber und andere magisch
 
 ### Magische Waffen
 Die Waffenangriffe des Höllenschlundteufels sind magisch.
+
+### Angeborenes Zauberwirken
+Das Attribut zum Zauberwirken des Höllenschlundteufels ist Charisma (Zauberrettungswurf-SG 21). Der Höllenschlundteufel kann folgende angeborene Zauber wirken, ohne Materialkomponenten zu benötigen:
+
+- Beliebig oft: *Feuerball*, *Magie entdecken*
+- Je 3-mal täglich: *Feuerwand*, *Monster festhalten*
 
 ## Aktionen
 
@@ -30,8 +30,8 @@ Der Höllenschlundteufel führt vier Angriffe aus: einen Biss-, einen Klauen-, e
 ### Klauen
 *Nahkampfwaffenangriff:* +14 auf Treffer, Reichweite 3 m, ein Ziel. *Treffer:* 17 (2W8+8) Hiebschaden.
 
-### Schwanz
-*Nahkampfwaffenangriff:* +14 auf Treffer, Reichweite 3 m, ein Ziel. *Treffer:* 24 (3W10+8) Wuchtschaden.
-
 ### Streitkolben
 *Nahkampfwaffenangriff:* +14 auf Treffer, Reichweite 3 m, ein Ziel. *Treffer:* 15 (2W6+8) Wuchtschaden plus 21 (6W6) Feuerschaden.
+
+### Schwanz
+*Nahkampfwaffenangriff:* +14 auf Treffer, Reichweite 3 m, ein Ziel. *Treffer:* 24 (3W10+8) Wuchtschaden.

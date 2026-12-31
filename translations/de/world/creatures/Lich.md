@@ -7,9 +7,6 @@ name: Lich
 ### Legendäre Resistenz (3-mal täglich)
 Wenn der Rettungswurf des Lichs scheitert, kann dieser den Wurf in einen Erfolg verwandeln.
 
-### Resistenz gegen Wandeln
-Der Lich ist bei Rettungswürfen gegen Effekte, die Untote vertreiben, im Vorteil.
-
 ### Wiederbelebung
 Wenn der Lich zerstört wird, jedoch über ein Seelengefäß verfügt, erhält er in 1W10 Tagen einen neuen Körper mit allen Trefferpunkten und wird wieder aktiv. Der neue Körper erscheint im Abstand von bis zu 1,5 Metern vom Seelengefäß.
 
@@ -27,6 +24,9 @@ Der Lich ist ein Zauberwirker der 18. Stufe. Sein Attribut zum Zauberwirken ist 
 - 8. Grad (1 Platz): *Monster beherrschen*, *Wort der Macht: Betäubung*
 - 9. Grad (1 Platz): *Wort der Macht: Tod*
 
+### Resistenz gegen Wandeln
+Der Lich ist bei Rettungswürfen gegen Effekte, die Untote vertreiben, im Vorteil.
+
 ## Aktionen
 
 ### Lähmende Berührung
@@ -36,14 +36,14 @@ Der Lich ist ein Zauberwirker der 18. Stufe. Sein Attribut zum Zauberwirken ist 
 
 Der Lich kann drei legendäre Aktionen entsprechend den unten aufgeführten Optionen ausführen. Er kann jeweils nur eine legendäre Aktionsmöglichkeit und nur am Ende des Zugs einer anderen Kreatur ausführen. Der Lich erhält verbrauchte legendäre Aktionen am Anfang seines Zugs zurück.
 
-### Furchteinflößender Blick (kostet 2 Aktionen)
-Der Lich blickt eine Kreatur im Abstand von bis zu drei Metern von ihm an, die er sehen kann. Das Ziel muss einen SG-18-Weisheitsrettungswurf gegen diese Magie bestehen, oder es ist eine Minute lang verängstigt. Ein verängstigtes Ziel kann den Rettungswurf am Ende jedes seiner Züge wiederholen und den Effekt bei einem Erfolg beenden. Wenn der Rettungswurf erfolgreich ist oder der Effekt endet, ist das Ziel 24 Stunden lang gegen den Blick des Lichs immun.
+### Zaubertrick
+Der Lich wirkt einen Zaubertrick.
 
 ### Lähmende Berührung (kostet 2 Aktionen)
 Der Lich setzt seine Lähmende Berührung ein.
 
+### Furchteinflößender Blick (kostet 2 Aktionen)
+Der Lich blickt eine Kreatur im Abstand von bis zu drei Metern von ihm an, die er sehen kann. Das Ziel muss einen SG-18-Weisheitsrettungswurf gegen diese Magie bestehen, oder es ist eine Minute lang verängstigt. Ein verängstigtes Ziel kann den Rettungswurf am Ende jedes seiner Züge wiederholen und den Effekt bei einem Erfolg beenden. Wenn der Rettungswurf erfolgreich ist oder der Effekt endet, ist das Ziel 24 Stunden lang gegen den Blick des Lichs immun.
+
 ### Lebensunterbrechung (kostet 3 Aktionen)
 Jede Kreatur im Abstand von bis zu sechs Metern vom Lich, die kein Untoter ist, muss einen SG-18-Konstitutionsrettungswurf gegen diese Magie ausführen. Scheitert der Wurf, erleidet sie 21 (6W6) nekrotischen Schaden, anderenfalls die Hälfte.
-
-### Zaubertrick
-Der Lich wirkt einen Zaubertrick.

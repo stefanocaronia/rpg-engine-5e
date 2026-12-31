@@ -4,6 +4,9 @@ name: Vase grise
 
 ## Traits
 
+### Informe
+La vase peut se déplacer dans un espace étroit d’une largeur minimale de 2,5 cm sans même devoir se faufiler.
+
 ### Corrosion du métal
 Toute arme non magique en métal qui touche la vase lors d’une attaque est aussitôt rongée. Après avoir infligé ses dégâts, l’arme subit un malus permanent et cumulatif de –1 aux jets de dégâts. Si ce malus atteint –5, l’arme est détruite. Les munitions non magiques en métal qui touchent la vase dans le cadre d’une attaque sont détruites après application des dégâts.
 
@@ -11,9 +14,6 @@ La vase peut ronger le métal non magique, au rythme de 5 cm d’épaisseur par 
 
 ### Faux-semblant
 Tant que la vase reste immobile, on ne peut la distinguer d’une flaque huileuse ou d’un rocher humide.
-
-### Informe
-La vase peut se déplacer dans un espace étroit d’une largeur minimale de 2,5 cm sans même devoir se faufiler.
 
 ## Actions
 

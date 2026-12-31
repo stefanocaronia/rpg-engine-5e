@@ -9,11 +9,11 @@ Un personaggio halfling possiede vari tratti in comune con tutti i membri della 
 ### Incremento dei punteggi di caratteristica
 Il punteggio di Destrezza di un halfling aumenta di 2.
 
-### Allineamento
-Quasi tutti gli halfling sono legali buoni. Di norma sono creature gentili e di buon cuore, detestano vedere soffrire le altre creature e non sopportano la prepotenza. Sono anche molto ordinati e tradizionalisti e si affidano per ogni necessità alla loro comunità di appartenenza e alle certezze delle antiche tradizioni.
-
 ### Età
 Un halfling raggiunge la maturità a 20 anni e generalmente vive circa fino alla metà del suo secondo secolo.
+
+### Allineamento
+Quasi tutti gli halfling sono legali buoni. Di norma sono creature gentili e di buon cuore, detestano vedere soffrire le altre creature e non sopportano la prepotenza. Sono anche molto ordinati e tradizionalisti e si affidano per ogni necessità alla loro comunità di appartenenza e alle certezze delle antiche tradizioni.
 
 ### Taglia
 Un halfling è alto circa 90 cm e pesa circa 20 kg. È una creatura di taglia Piccola.

@@ -108,11 +108,15 @@ Wenn du mit dieser Klasse eine Stufe aufsteigst, kannst du zudem eine der bekann
 
 Sind bei einer schauerlichen Anrufung Voraussetzungen aufgeführt, musst du diese erfüllen, um sie zu lernen. Du kannst die Anrufung zu dem Zeitpunkt lernen, an dem du die Voraussetzungen erfüllst. Eine Stufenvoraussetzung bezieht sich auf deine Stufe als Hexenmeister.
 
-#### Außerweltlicher Sprung
+#### Qualvoller Strahl
 
-*Voraussetzung: 9. Stufe*
+*Voraussetzung: Zaubertrick* Schauriger Strahl
 
-Du kannst *Springen* beliebig oft wirken, ohne dafür einen Zauberplatz oder Materialkomponenten verbrauchen zu müssen.
+Addiere bei einem Treffer mit *Schauriger Strahl* deinen Charismamodifikator zum Schaden.
+
+#### Schattenrüstung
+
+Du kannst *Magierrüstung* beliebig oft auf dich selbst wirken, ohne dafür einen Zauberplatz oder Materialkomponenten verbrauchen zu müssen.
 
 #### Aufsteigender Schritt
 
@@ -120,9 +124,19 @@ Du kannst *Springen* beliebig oft wirken, ohne dafür einen Zauberplatz oder Mat
 
 Du kannst *Schweben* beliebig oft auf dich selbst wirken, ohne dafür einen Zauberplatz oder Materialkomponenten verbrauchen zu müssen.
 
-#### Auge des Runenwächters
+#### Tiersprache
 
-Du kannst jede Schrift lesen.
+Du kannst *Mit Tieren spreche*n beliebig oft wirken, ohne dafür einen Zauberplatz verbrauchen zu müssen.
+
+#### Verführerischer Einfluss
+
+Du bist in den Fertigkeiten Täuschen und Überzeugen geübt.
+
+#### Verhexendes Flüstern
+
+*Voraussetzung: 7. Stufe*
+
+Du kannst einmal *Zwang* wirken, indem du einen Hexenmeisterzauberplatz verbrauchst. Du kannst dies erst nach einer kurzen oder langen Rast erneut tun.
 
 #### Buch der uralten Geheimnisse
 
@@ -132,21 +146,15 @@ Du kannst jetzt magische Rituale in deinem Buch der Schatten festhalten. Wähle 
 
 Während deiner Abenteuer kannst du deinem Buch der Schatten weitere Ritualzauber hinzufügen. Findest du einen solchen Zauber, kannst du ihn in dein Buch schreiben, falls sein Grad höchstens deiner halben Hexenmeisterstufe entspricht (aufgerundet) und du die entsprechende Zeit dafür verwendest. Pro Zaubergrad dauert die Übertragung zwei Stunden und kostet 50 GM für die dafür benötigten seltenen Tinten.
 
-#### Dieb der fünf Schicksale
+#### Ketten von Carceri
 
-Du kannst einmal *Verderben* wirken, indem du einen Hexenmeisterzauberplatz verbrauchst. Du kannst dies erst nach einer kurzen oder langen Rast erneut tun.
+*Voraussetzung: 15. Stufe, Merkmal: Pakt der Kette*
 
-#### Dürstende Klinge
+Du kannst beliebig oft *Monster festhalten* auf einen Celestischen, Elementar oder Unhold wirken, ohne dafür einen Zauberplatz oder Materialkomponenten verbrauchen zu müssen. Du kannst diese Anrufung bei derselben Kreatur erst nach einer langen Rast erneut verwenden.
 
-*Voraussetzung: 5. Stufe, Merkmal: Pakt der Klinge*
+#### Teufelssicht
 
-Du kannst mit deiner Paktwaffe zweimal anstatt einmal angreifen, wenn du in deinem Zug die Angriffsaktion ausführst.
-
-#### Fleischbildhauer
-
-*Voraussetzung: 7. Stufe*
-
-Du kannst einmal *Verwandlung* wirken, indem du einen Hexenmeisterzauberplatz verbrauchst. Du kannst dies erst nach einer kurzen oder langen Rast erneut tun.
+Du kannst sowohl in magischer als auch nichtmagischer Dunkelheit 36 Meter weit normal sehen.
 
 #### Fürchterliches Wort
 
@@ -154,27 +162,27 @@ Du kannst einmal *Verwandlung* wirken, indem du einen Hexenmeisterzauberplatz ve
 
 Du kannst einmal *Verwirrung* wirken, indem du einen Hexenmeisterzauberplatz verbrauchst. Du kannst dies erst nach einer kurzen oder langen Rast erneut tun.
 
+#### Unheimliche Sicht
+
+Du kannst beliebig oft *Magie entdecken* wirken, ohne dafür einen Zauberplatz verbrauchen zu müssen.
+
+#### Unheimlicher Speer
+
+*Voraussetzung: Zaubertrick* Schauriger Strahl
+
+Die Reichweite von *Schauriger Strahl* erhöht sich auf 90 Meter.
+
+#### Auge des Runenwächters
+
+Du kannst jede Schrift lesen.
+
+#### Unholde Vitalität
+
+Du kannst beliebig oft *Falsches Leben* als Zauber des 1. Grades wirken, ohne dafür einen Zauberplatz oder Materialkomponenten verbrauchen zu müssen.
+
 #### Gedankenblick
 
 Du kannst deine Aktion verwenden, um eine bereitwillige humanoide Kreatur zu berühren und bist zum Ende deines nächsten Zugs ihre Sinne zu nutzen. Solange sich diese Kreatur auf derselben Existenzebene wie du befindet, kannst du in darauffolgenden Zügen deine Aktion verwenden, um die Verbindung aufrechtzuhalten und die Wirkungsdauer bis zum Ende deines nächsten Zugs zu verlängern. Während du die Sinne der anderen Kreatur nutzt, erhältst du alle Vorzüge ihrer Spezialsinne, bist jedoch blind und taub für deine eigene Umgebung.
-
-#### Grabesflüstern
-
-*Voraussetzung: 9. Stufe*
-
-Du kannst *Mit Toten spreche*n beliebig oft wirken, ohne dafür einen Zauberplatz verbrauchen zu müssen.
-
-#### Hexensicht
-
-*Voraussetzung: 15. Stufe*
-
-Du kannst die wahre Gestalt jedes Gestaltwandlers oder jeder Kreatur erkennen, die durch Illusions- oder Verwandlungsmagie verborgen wird, solange sich die Kreatur im Abstand von bis zu neun Metern von dir und in deiner Sichtlinie aufhält.
-
-#### Ketten von Carceri
-
-*Voraussetzung: 15. Stufe, Merkmal: Pakt der Kette*
-
-Du kannst beliebig oft *Monster festhalten* auf einen Celestischen, Elementar oder Unhold wirken, ohne dafür einen Zauberplatz oder Materialkomponenten verbrauchen zu müssen. Du kannst diese Anrufung bei derselben Kreatur erst nach einer langen Rast erneut verwenden.
 
 #### Lebenstrinker
 
@@ -192,69 +200,11 @@ Du kannst *Selbstverkleidung* beliebig oft wirken, ohne dafür einen Zauberplatz
 
 Du kannst *Gestalt verändern* beliebig oft wirken, ohne dafür einen Zauberplatz verbrauchen zu müssen.
 
-#### Mit den Schatten verschmelzen
-
-*Voraussetzung: 5. Stufe*
-
-Wenn du dich in einem Gebiet mit dämmrigem Licht oder Dunkelheit aufhältst, kannst du deine Aktion verwenden, um unsichtbar zu werden, bis du dich bewegst oder eine Aktion oder Reaktion verwendest.
-
-#### Neblige Visionen
-
-Du kannst *Lautloses Trugbild* beliebig oft wirken, ohne dafür einen Zauberplatz oder Materialkomponenten verbrauchen zu müssen.
-
-#### Qualvoller Strahl
-
-*Voraussetzung: Zaubertrick* Schauriger Strahl
-
-Addiere bei einem Treffer mit *Schauriger Strahl* deinen Charismamodifikator zum Schaden.
-
-#### Schattenrüstung
-
-Du kannst *Magierrüstung* beliebig oft auf dich selbst wirken, ohne dafür einen Zauberplatz oder Materialkomponenten verbrauchen zu müssen.
-
-#### Stimme des Kettenmeisters
-
-*Voraussetzung: Merkmal: Pakt der Kette*
-
-Du kannst telepathisch mit deinem Vertrauten kommunizieren und seine Sinne nutzen, solange ihr euch auf derselben Existenzebene befindet. Während du die Sinne deines Vertrauten nutzt, kannst du zudem mit deiner Stimme durch ihn sprechen, selbst wenn dein Vertrauter des Sprechens normalerweise nicht mächtig ist.
-
-#### Teufelssicht
-
-Du kannst sowohl in magischer als auch nichtmagischer Dunkelheit 36 Meter weit normal sehen.
-
-#### Tiersprache
-
-Du kannst *Mit Tieren spreche*n beliebig oft wirken, ohne dafür einen Zauberplatz verbrauchen zu müssen.
-
-#### Unheimliche Sicht
-
-Du kannst beliebig oft *Magie entdecken* wirken, ohne dafür einen Zauberplatz verbrauchen zu müssen.
-
-#### Unheimlicher Speer
-
-*Voraussetzung: Zaubertrick* Schauriger Strahl
-
-Die Reichweite von *Schauriger Strahl* erhöht sich auf 90 Meter.
-
-#### Unholde Vitalität
-
-Du kannst beliebig oft *Falsches Leben* als Zauber des 1. Grades wirken, ohne dafür einen Zauberplatz oder Materialkomponenten verbrauchen zu müssen.
-
 #### Untergebene des Chaos
 
 *Voraussetzung: 9. Stufe*
 
 Du kannst einmal *Elementar beschwören* wirken, indem du einen Hexenmeisterzauberplatz verbrauchst. Du kannst dies erst nach einer kurzen oder langen Rast erneut tun.
-
-#### Verführerischer Einfluss
-
-Du bist in den Fertigkeiten Täuschen und Überzeugen geübt.
-
-#### Verhexendes Flüstern
-
-*Voraussetzung: 7. Stufe*
-
-Du kannst einmal *Zwang* wirken, indem du einen Hexenmeisterzauberplatz verbrauchst. Du kannst dies erst nach einer kurzen oder langen Rast erneut tun.
 
 #### Versumpfen lassen
 
@@ -262,11 +212,33 @@ Du kannst einmal *Zwang* wirken, indem du einen Hexenmeisterzauberplatz verbrauc
 
 Du kannst einmal *Verlangsamen* wirken, indem du einen Hexenmeisterzauberplatz verbrauchst. Du kannst dies erst nach einer kurzen oder langen Rast erneut tun.
 
-#### Visionen von fernen Reichen
+#### Neblige Visionen
 
-*Voraussetzung: 15. Stufe*
+Du kannst *Lautloses Trugbild* beliebig oft wirken, ohne dafür einen Zauberplatz oder Materialkomponenten verbrauchen zu müssen.
 
-Du kannst *Arkanes Auge* beliebig oft wirken, ohne dafür einen Zauberplatz verbrauchen zu müssen.
+#### Mit den Schatten verschmelzen
+
+*Voraussetzung: 5. Stufe*
+
+Wenn du dich in einem Gebiet mit dämmrigem Licht oder Dunkelheit aufhältst, kannst du deine Aktion verwenden, um unsichtbar zu werden, bis du dich bewegst oder eine Aktion oder Reaktion verwendest.
+
+#### Außerweltlicher Sprung
+
+*Voraussetzung: 9. Stufe*
+
+Du kannst *Springen* beliebig oft wirken, ohne dafür einen Zauberplatz oder Materialkomponenten verbrauchen zu müssen.
+
+#### Zurückdrängender Strahl
+
+*Voraussetzung: Zaubertrick* Schauriger Strahl
+
+Wenn du eine Kreatur mit *Schauriger Strahl* triffst, kannst du sie bis zu drei Meter in gerader Linie von dir wegstoßen.
+
+#### Fleischbildhauer
+
+*Voraussetzung: 7. Stufe*
+
+Du kannst einmal *Verwandlung* wirken, indem du einen Hexenmeisterzauberplatz verbrauchst. Du kannst dies erst nach einer kurzen oder langen Rast erneut tun.
 
 #### Zeichen des schlechten Omens
 
@@ -274,11 +246,39 @@ Du kannst *Arkanes Auge* beliebig oft wirken, ohne dafür einen Zauberplatz verb
 
 Du kannst einmal *Fluch* wirken, indem du einen Hexenmeisterzauberplatz verbrauchst. Du kannst dies erst nach einer kurzen oder langen Rast erneut tun.
 
-#### Zurückdrängender Strahl
+#### Dieb der fünf Schicksale
 
-*Voraussetzung: Zaubertrick* Schauriger Strahl
+Du kannst einmal *Verderben* wirken, indem du einen Hexenmeisterzauberplatz verbrauchst. Du kannst dies erst nach einer kurzen oder langen Rast erneut tun.
 
-Wenn du eine Kreatur mit *Schauriger Strahl* triffst, kannst du sie bis zu drei Meter in gerader Linie von dir wegstoßen.
+#### Dürstende Klinge
+
+*Voraussetzung: 5. Stufe, Merkmal: Pakt der Klinge*
+
+Du kannst mit deiner Paktwaffe zweimal anstatt einmal angreifen, wenn du in deinem Zug die Angriffsaktion ausführst.
+
+#### Visionen von fernen Reichen
+
+*Voraussetzung: 15. Stufe*
+
+Du kannst *Arkanes Auge* beliebig oft wirken, ohne dafür einen Zauberplatz verbrauchen zu müssen.
+
+#### Stimme des Kettenmeisters
+
+*Voraussetzung: Merkmal: Pakt der Kette*
+
+Du kannst telepathisch mit deinem Vertrauten kommunizieren und seine Sinne nutzen, solange ihr euch auf derselben Existenzebene befindet. Während du die Sinne deines Vertrauten nutzt, kannst du zudem mit deiner Stimme durch ihn sprechen, selbst wenn dein Vertrauter des Sprechens normalerweise nicht mächtig ist.
+
+#### Grabesflüstern
+
+*Voraussetzung: 9. Stufe*
+
+Du kannst *Mit Toten spreche*n beliebig oft wirken, ohne dafür einen Zauberplatz verbrauchen zu müssen.
+
+#### Hexensicht
+
+*Voraussetzung: 15. Stufe*
+
+Du kannst die wahre Gestalt jedes Gestaltwandlers oder jeder Kreatur erkennen, die durch Illusions- oder Verwandlungsmagie verborgen wird, solange sich die Kreatur im Abstand von bis zu neun Metern von dir und in deiner Sichtlinie aufhält.
 
 ### Segen des Pakts
 

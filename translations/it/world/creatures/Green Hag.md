@@ -7,13 +7,13 @@ name: Megera verde
 ### Anfibio
 La megera può respirare in aria e in acqua.
 
-### Imitare
-La megera può imitare i versi degli animali e le voci degli umanoidi. Una creatura che oda tali suoni riesce a capire che si tratta di imitazioni superando una prova di Saggezza (Intuizione) con CD 14.
-
 ### Incantesimi innati
 La caratteristica innata da incantatore della megera è Carisma (CD del tiro salvezza sull'incantesimo 12). Per sua natura, è in grado di lanciare gli incantesimi indicati di seguito senza aver bisogno di componenti materiali:
 
 - A volontà: *beffa crudele, illusione minore, luci danzanti*
+
+### Imitare
+La megera può imitare i versi degli animali e le voci degli umanoidi. Una creatura che oda tali suoni riesce a capire che si tratta di imitazioni superando una prova di Saggezza (Intuizione) con CD 14.
 
 ## Azioni
 

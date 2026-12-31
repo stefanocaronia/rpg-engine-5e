@@ -4,6 +4,12 @@ name: Señor de las momias
 
 ## Atributos
 
+### Resistencia Mágica
+El señor de las momias tiene ventaja en las tiradas de salvación contra conjuros y otros efectos mágicos.
+
+### Rejuvenecimiento
+Si un señor de las momias es destruido, pero su corazón sigue intacto, obtendrá un cuerpo nuevo al cabo de 24 horas, recuperará todos sus puntos de golpe y volverá a estar activo. El nuevo cuerpo aparecerá a 1,5 m o menos del corazón del señor de las momias.
+
 ### Lanzamiento de Conjuros
 El señor de las momias es un lanzador de conjuros de nivel 10. Su aptitud mágica es la Sabiduría (CD de salvación de conjuros 17, +9 a impactar con ataques de conjuro). Tiene los siguientes conjuros de clérigo preparados:
 
@@ -14,12 +20,6 @@ El señor de las momias es un lanzador de conjuros de nivel 10. Su aptitud mági
 - Nivel 4 (3 espacios): *adivinación*, *guardián de la fe*
 - Nivel 5 (2 espacios): *contagio*, *plaga de insectos*
 - Nivel 6 (1 espacio): *dañar*
-
-### Rejuvenecimiento
-Si un señor de las momias es destruido, pero su corazón sigue intacto, obtendrá un cuerpo nuevo al cabo de 24 horas, recuperará todos sus puntos de golpe y volverá a estar activo. El nuevo cuerpo aparecerá a 1,5 m o menos del corazón del señor de las momias.
-
-### Resistencia Mágica
-El señor de las momias tiene ventaja en las tiradas de salvación contra conjuros y otros efectos mágicos.
 
 ## Acciones
 
@@ -42,11 +42,11 @@ El señor de las momias realiza un ataque con su puño putrefacto o utiliza su m
 ### Polvo cegador
 Un remolino cegador de polvo y arena se agita mágicamente alrededor del señor de las momias. Todas las criaturas situadas a 1,5 m o menos de él deberán superar una tirada de salvación de Constitución con CD 16 o quedarán cegadas hasta el final del siguiente turno de cada criatura.
 
-### Canalizar energía negativa (cuesta 2 acciones)
-El señor de las momias desata mágicamente una descarga de energía negativa. Las criaturas situadas a 18 m o menos de él, incluso las que se hallen tras barreras o doblando esquinas, no podrán recuperar puntos de golpe hasta el final del siguiente turno del señor de las momias.
-
 ### Palabra blasfema (cuesta 2 acciones)
 El señor de las momias pronuncia una palabra blasfema. Todas las criaturas que no sean muertos vivientes situadas a 3 m o menos de él y que puedan oír la locución mágica deberán superar una tirada de salvación de Constitución con CD 16 o quedarán aturdidas hasta el final del siguiente turno del señor de las momias.
+
+### Canalizar energía negativa (cuesta 2 acciones)
+El señor de las momias desata mágicamente una descarga de energía negativa. Las criaturas situadas a 18 m o menos de él, incluso las que se hallen tras barreras o doblando esquinas, no podrán recuperar puntos de golpe hasta el final del siguiente turno del señor de las momias.
 
 ### Torbellino de arena (cuesta 2 acciones)
 El señor de las momias se transforma mágicamente en un torbellino de arena, se desplaza hasta 18 m y vuelve a asumir su forma normal. Mientras se encuentre en forma de torbellino, el señor de las momias será inmune a todo el daño y no podrá ser agarrado, apresado, aturdido, derribado o petrificado. Además, seguirá poseyendo cualquier equipo que llevara o vistiera antes de transformarse.

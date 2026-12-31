@@ -4,15 +4,15 @@ name: Dschinni
 
 ## Merkmale
 
+### Elementarer Untergang
+Wenn der Dschinni stirbt, löst sein Körper sich in eine warme Brise auf, und es bleibt nur die Ausrüstung zurück, die der Dschinni getragen oder gehalten hat.
+
 ### Angeborenes Zauberwirken
 Das Attribut zum angeborenen Zauberwirken des Dschinnis ist Charisma (Zauberrettungswurf-SG 17, +9 auf Treffer mit Zauberangriffen). Der Dschinni kann folgende angeborene Zauber wirken, ohne Materialkomponenten zu benötigen:
 
 - Beliebig oft: *Donnerwoge*, *Gutes und Böses entdecken*, *Magie entdecken*
 - Je 3-mal täglich: *Nahrung und Wasser erschaffen* (kann Wein statt Wasser erschaffen), *Windwandeln*, *Zungen*
 - Je 1-mal täglich: *Ebenenwechsel*, *Elementar beschwören* (nur Luftelementar), *Erschaffung*, *Gasförmige Gestalt*, *Mächtiges Trugbild*, *Unsichtbarkeit*
-
-### Elementarer Untergang
-Wenn der Dschinni stirbt, löst sein Körper sich in eine warme Brise auf, und es bleibt nur die Ausrüstung zurück, die der Dschinni getragen oder gehalten hat.
 
 ## Aktionen
 

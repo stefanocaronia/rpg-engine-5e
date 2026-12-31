@@ -6,11 +6,11 @@ Les **chouettes géantes**, qui se lient souvent aux fées et autres créatures 
 
 ## Traits
 
-### Ouïe et vue aiguisées
-La chouette est avantagée aux tests de Sagesse (Perception) qui font intervenir l’ouïe ou la vue.
-
 ### Repli aérien
 La chouette ne provoque pas d’attaque d’opportunité lorsqu’elle quitte la zone d’allonge d’un ennemi en volant.
+
+### Ouïe et vue aiguisées
+La chouette est avantagée aux tests de Sagesse (Perception) qui font intervenir l’ouïe ou la vue.
 
 ## Actions
 

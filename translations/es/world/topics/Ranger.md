@@ -91,9 +91,9 @@ Puedes elegir otros tipos de terreno predilecto en los niveles 6 y 10.
 
 A nivel 2, adoptas un estilo de combate concreto como tu especialidad. Elige una de las siguientes opciones. No puedes escoger el mismo Estilo de Combate más de una vez, incluso aunque luego puedas elegir de nuevo un Estilo de Combate.
 
-#### Combate con Dos Armas
+#### Tiro con Arco
 
-Cuando estés combatiendo con dos armas, puedes sumar tu modificador por característica al daño del segundo ataque.
+Recibes un bonificador de +2 a las tiradas de ataque con armas a distancia.
 
 #### Defensa
 
@@ -103,9 +103,9 @@ Recibes un bonificador de +1 a la CA cuando lleves puesta cualquier armadura.
 
 Cuando empuñes una única arma cuerpo a cuerpo con una mano, recibes un bonificador de +2 a tus tiradas de daño con esa arma.
 
-#### Tiro con Arco
+#### Combate con Dos Armas
 
-Recibes un bonificador de +2 a las tiradas de ataque con armas a distancia.
+Cuando estés combatiendo con dos armas, puedes sumar tu modificador por característica al daño del segundo ataque.
 
 ### Lanzamiento de Conjuros
 

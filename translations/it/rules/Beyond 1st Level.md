@@ -162,23 +162,23 @@ Tipicamente, le creature del gioco aderiscono a un allineamento che descrive a g
 
 Questi brevi riassunti dei nove allineamenti descrivono il tipico comportamento delle creature dei rispettivi allineamenti. I singoli individui potrebbero distaccarsi notevolmente da quei comportamenti tipici, dal momento che ben pochi riescono a essere sempre perfettamente coerenti con i precetti del loro allineamento.
 
-Le creature **legali buone** (LB) agiranno sicuramente nel modo considerato giusto dalla società. I draghi d'oro, i paladini e la maggior parte dei nani sono creature legali buone.
+**Legale buono.** Le creature legali buone (LB) agiranno sicuramente nel modo considerato giusto dalla società. I draghi d'oro, i paladini e la maggior parte dei nani sono creature legali buone.
 
-I personaggi **neutrali buoni** (NB) fanno del loro meglio per aiutare gli altri in base alle necessità. Molti celestiali, alcuni giganti delle nuvole e la maggior parte degli gnomi sono creature neutrali buone.
+**Neutrale buono.** I personaggi neutrali buoni (NB) fanno del loro meglio per aiutare gli altri in base alle necessità. Molti celestiali, alcuni giganti delle nuvole e la maggior parte degli gnomi sono creature neutrali buone.
 
-Le creature **caotiche buone** (CB) agiscono in base ai dettami della loro coscienza, senza curarsi troppo delle aspettative del prossimo. I draghi di rame, gli unicorni e molti elfi sono creature caotiche buone.
+**Caotico buono.** Le creature caotiche buone (CB) agiscono in base ai dettami della loro coscienza, senza curarsi troppo delle aspettative del prossimo. I draghi di rame, gli unicorni e molti elfi sono creature caotiche buone.
 
-I personaggi **legali neutrali** (LN) agiscono in base a quanto richiesto dalla legge, dalla tradizione o dai codici personali. Molti monaci e alcuni maghi sono legali neutrali.
+**Legale neutrale.** I personaggi legali neutrali (LN) agiscono in base a quanto richiesto dalla legge, dalla tradizione o dai codici personali. Molti monaci e alcuni maghi sono legali neutrali.
 
-I personaggi **neutrali puri** (N) preferiscono tenersi alla larga dalle questioni morali e non si schierano, facendo ciò che sembra loro la cosa migliore di volta in volta. I lucertoloidi, molti druidi e molti umani sono neutrali.
+**Neutrale.** I personaggi neutrali puri (N) preferiscono tenersi alla larga dalle questioni morali e non si schierano, facendo ciò che sembra loro la cosa migliore di volta in volta. I lucertoloidi, molti druidi e molti umani sono neutrali.
 
-Le creature **caotiche neutrali** (CN) si lasciano guidare dai loro capricci e antepongono la loro libertà personale a ogni altra cosa. Molti barbari e ladri, e alcuni bardi, sono caotici neutrali.
+**Caotico neutrale.** Le creature caotiche neutrali (CN) si lasciano guidare dai loro capricci e antepongono la loro libertà personale a ogni altra cosa. Molti barbari e ladri, e alcuni bardi, sono caotici neutrali.
 
-Le creature **legali malvagie** (LM) si impossessano metodicamente di ciò che vogliono, entro i limiti di un codice di tradizioni, di fedeltà o di ordine. I diavoli, i draghi blu e gli hobgoblin sono creature legali malvagie.
+**Legale malvagio.** Le creature legali malvagie (LM) si impossessano metodicamente di ciò che vogliono, entro i limiti di un codice di tradizioni, di fedeltà o di ordine. I diavoli, i draghi blu e gli hobgoblin sono creature legali malvagie.
 
-I personaggi **neutrali malvagi** (NM) fanno tutto ciò che pensano di poter fare senza subire ripercussioni, privi di qualsiasi remora o compassione. Molti drow, alcuni giganti delle nuvole e goblin sono neutrali malvagi.
+**Neutrale malvagio.** I personaggi neutrali malvagi (NM) fanno tutto ciò che pensano di poter fare senza subire ripercussioni, privi di qualsiasi remora o compassione. Molti drow, alcuni giganti delle nuvole e goblin sono neutrali malvagi.
 
-Le creature **caotiche malvagie** (CM) agiscono con violenza arbitraria, spronate dall'avidità, dall'odio o dalla sete di sangue. I demoni, i draghi rossi e gli orchi sono caotici malvagi.
+**Caotico malvagio.** Le creature caotiche malvagie (CM) agiscono con violenza arbitraria, spronate dall'avidità, dall'odio o dalla sete di sangue. I demoni, i draghi rossi e gli orchi sono caotici malvagi.
 
 ### Gli allineamenti nel multiverso
 

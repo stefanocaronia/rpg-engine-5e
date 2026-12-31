@@ -7,11 +7,11 @@ name: Diablotin
 ### Métamorphe
 Le diablotin peut consacrer son action à se métamorphoser en bête sous forme de rat (vitesse 6 m), de corbeau (6 m, vol 18 m) ou d’araignée (6 m, escalade 6 m) ou à reprendre sa forme véritable. Son profil reste le même sous les deux formes, en dehors du changement de vitesse indiqué. Rien de ce qu’il porte n’est transformé. S’il meurt, il reprend sa forme véritable.
 
-### Résistance à la magie
-Le diablotin est avantagé aux jets de sauvegarde contre les sorts et autres effets magiques.
-
 ### Vision du diable
 Les ténèbres magiques ne gênent en rien la vision dans le noir du diablotin.
+
+### Résistance à la magie
+Le diablotin est avantagé aux jets de sauvegarde contre les sorts et autres effets magiques.
 
 ## Actions
 

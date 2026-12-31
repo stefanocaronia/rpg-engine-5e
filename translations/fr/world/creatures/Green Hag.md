@@ -7,13 +7,13 @@ name: Guenaude verte
 ### Amphibie
 La guenaude peut respirer sous l’eau comme à l’air libre.
 
-### Imitation
-La guenaude imite à merveille les bruits des animaux et les voix humanoïdes. Une créature qui entend les sons émis se rend compte qu’il s’agit d’imitations si elle réussit un test de Sagesse (Intuition) DD 14.
-
 ### Sorts innés
 La caractéristique d’incantation des sorts innés de la guenaude est le Charisme (DD de sauvegarde 12). Elle peut spontanément lancer les sorts suivants sans la moindre composante matérielle :
 
 - À volonté : *illusion mineure*, *lumières dansantes*, *moquerie cruelle*
+
+### Imitation
+La guenaude imite à merveille les bruits des animaux et les voix humanoïdes. Une créature qui entend les sons émis se rend compte qu’il s’agit d’imitations si elle réussit un test de Sagesse (Intuition) DD 14.
 
 ## Actions
 

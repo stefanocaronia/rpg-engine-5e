@@ -7,11 +7,11 @@ name: Diablillo
 ### Cambiaformas
 El diablillo puede utilizar su acción para polimorfarse en una forma bestial similar a una rata (velocidad 6 m), un cuervo (6 m, volar 18 m) o una araña (6 m, trepar 6 m), o volver a asumir su auténtica forma. Su perfil es el mismo en todas las formas, excepto por los cambios de velocidad indicados. Cualquier equipo que vista o lleve no se transformará. Si muere, recuperará su verdadera forma.
 
-### Resistencia Mágica
-El diablillo tiene ventaja en las tiradas de salvación contra conjuros y otros efectos mágicos.
-
 ### Vista del Diablo
 La oscuridad mágica no dificulta la visión en la oscuridad del diablillo.
+
+### Resistencia Mágica
+El diablillo tiene ventaja en las tiradas de salvación contra conjuros y otros efectos mágicos.
 
 ## Acciones
 

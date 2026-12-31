@@ -9,11 +9,11 @@ Tu personaje mediano tiene una serie de atributos que comparte con los otros mie
 ### Mejora de Característica
 Tu puntuación de Destreza aumenta en 2.
 
-### Alineamiento
-La mayoría de los medianos son legales buenos. Lo normal es que sean amables y de buen corazón, odien ver sufrir a otros y no toleren la opresión. También son muy ordenados y tradicionales, se apoyan en su comunidad y en la comodidad que les proporcionan las viejas costumbres.
-
 ### Edad
 Los medianos alcanzan la edad adulta a los veinte años y suelen vivir hasta mediados de su segundo siglo.
+
+### Alineamiento
+La mayoría de los medianos son legales buenos. Lo normal es que sean amables y de buen corazón, odien ver sufrir a otros y no toleren la opresión. También son muy ordenados y tradicionales, se apoyan en su comunidad y en la comodidad que les proporcionan las viejas costumbres.
 
 ### Tamaño
 Los medianos miden unos 90 cm de altura y pesan unos 20 kg. Eres de tamaño Pequeño.

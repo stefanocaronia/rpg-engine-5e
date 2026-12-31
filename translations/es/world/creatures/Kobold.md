@@ -4,11 +4,11 @@ name: Kobold
 
 ## Atributos
 
-### Atacar en Manada
-El kobold tiene ventaja en una tirada de ataque contra una criatura si al menos uno de los aliados del kobold se encuentra a 1,5 m o menos de la criatura y no está incapacitado.
-
 ### Sensibilidad a la Luz Solar
 Bajo la luz del sol, el kobold tiene desventaja en las tiradas de ataque y las pruebas de Sabiduría (Percepción) que dependan de la vista.
+
+### Atacar en Manada
+El kobold tiene ventaja en una tirada de ataque contra una criatura si al menos uno de los aliados del kobold se encuentra a 1,5 m o menos de la criatura y no está incapacitado.
 
 ## Acciones
 

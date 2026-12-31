@@ -108,59 +108,35 @@ Inoltre, quando acquisisce un nuovo livello, il warlock può scegliere una delle
 
 Se una supplica occulta prevede dei prerequisiti, il warlock deve soddisfarli per poterla apprendere. Può apprendere quella supplica nel momento in cui ne soddisfa i prerequisiti. Un prerequisito di livello indica il livello nella classe del warlock.
 
-#### Armatura delle ombre
-
-Il warlock può lanciare *armatura magica* su se stesso a volontà senza spendere uno slot incantesimo o componenti materiali.
-
-#### Balzo ultraterreno
-
-*Prerequisito: 9° livello*
-
-Il warlock può lanciare *saltare* su se stesso a volontà senza spendere uno slot incantesimo o componenti materiali.
-
-#### Catene di Carceri
-
-*Prerequisito: 15° livello, privilegio Patto della Catena*
-
-Il warlock può lanciare *blocca mostri* a volontà (bersagliando un celestiale, un immondo o un elementale) senza spendere uno slot incantesimo o componenti materiali. Deve completare un riposo lungo prima che possa usare di nuovo questa supplica sulla stessa creatura.
-
 #### Deflagrazione agonizzante
 
 *Prerequisito: trucchetto* deflagrazione occulta
 
 Quando il warlock lancia deflagrazione occulta, aggiunge il suo modificatore di Carisma ai danni che infligge quando colpisce il bersaglio.
 
-#### Deflagrazione respingente
+#### Armatura delle ombre
 
-*Prerequisito: trucchetto* deflagrazione occulta
+Il warlock può lanciare *armatura magica* su se stesso a volontà senza spendere uno slot incantesimo o componenti materiali.
 
-Quando il warlock colpisce una creatura con *deflagrazione occulta*, può spingere la creatura fino a un massimo di 3 metri per allontanarla da sé in linea retta.
+#### Passo ascendente
 
-#### Fardello mentale
+*Prerequisito: 9° livello*
 
-*Prerequisito: 5° livello*
+Il warlock può lanciare *levitazione* su se stesso a volontà senza spendere uno slot incantesimo o componenti materiali.
 
-Il warlock può lanciare *lentezza* una volta usando uno slot incantesimo da warlock. Non può farlo di nuovo finché non completa un riposo lungo.
+#### Lingue delle bestie
+
+Il warlock può lanciare *parlare con gli animali* a volontà senza spendere uno slot incantesimo.
 
 #### Influenza seducente
 
 Il warlock ottiene competenza nelle abilità Inganno e Persuasione.
 
-#### Ladro dei cinque fati
+#### Sussurri stregati
 
-Il warlock può lanciare *anatema* una volta usando uno slot incantesimo da warlock. Non può farlo di nuovo finché non completa un riposo lungo.
+*Prerequisito: 7° livello*
 
-#### Lama assetata
-
-*Prerequisiti: 5° livello, privilegio Patto della Lama*
-
-Ogni volta che effettua l'azione Attacco nel suo turno, il warlock può attaccare con la sua arma del patto due volte anziché una.
-
-#### Lancia occulta
-
-*Prerequisito: trucchetto* deflagrazione occulta
-
-Quando il warlock lancia *deflagrazione occulta*, la sua gittata è di 90 metri.
+Il warlock può lanciare *compulsione* una volta usando uno slot incantesimo da warlock. Non può farlo di nuovo finché non completa un riposo lungo.
 
 #### Libro degli antichi segreti
 
@@ -170,23 +146,15 @@ Il warlock può ora trascrivere i rituali magici nel suo Libro delle Ombre. Sceg
 
 Nel corso delle sue avventure, il warlock può aggiungere altri incantesimi rituali al suo Libro delle Ombre. Quando trova un incantesimo del genere, può aggiungerlo al libro se il livello dell'incantesimo è pari o inferiore alla metà del suo livello da warlock (arrotondato per eccesso) e se dispone di abbastanza tempo per trascrivere l'incantesimo. Per ogni livello dell'incantesimo, il processo di trascrizione richiede 2 ore e costa 50 mo per gli inchiostri rari richiesti.
 
-#### Lingue delle bestie
+#### Catene di Carceri
 
-Il warlock può lanciare *parlare con gli animali* a volontà senza spendere uno slot incantesimo.
+*Prerequisito: 15° livello, privilegio Patto della Catena*
 
-#### Maestro di mille forme
+Il warlock può lanciare *blocca mostri* a volontà (bersagliando un celestiale, un immondo o un elementale) senza spendere uno slot incantesimo o componenti materiali. Deve completare un riposo lungo prima che possa usare di nuovo questa supplica sulla stessa creatura.
 
-*Prerequisito: 15° livello*
+#### Vista del diavolo
 
-Il warlock può lanciare *alterare se stesso* a volontà, senza spendere uno slot incantesimo.
-
-#### Maschera dei molti volti
-
-Il warlock può lanciare *camuffare se stesso* a volontà senza spendere uno slot incantesimo.
-
-#### Occhi del custode delle rune
-
-Il warlock è in grado di leggere ogni forma di scrittura.
+Il warlock è in grado di vedere normalmente nell'oscurità, sia magica che non, fino a una distanza di 36 metri.
 
 #### Parola temibile
 
@@ -194,29 +162,23 @@ Il warlock è in grado di leggere ogni forma di scrittura.
 
 Il warlock può lanciare *confusione* una volta usando uno slot incantesimo da warlock. Non può farlo di nuovo finché non completa un riposo lungo.
 
-#### Passo ascendente
+#### Vista dell'occulto
 
-*Prerequisito: 9° livello*
+Il warlock può lanciare *individuazione del magico* a volontà, senza spendere uno slot incantesimo.
 
-Il warlock può lanciare *levitazione* su se stesso a volontà senza spendere uno slot incantesimo o componenti materiali.
+#### Lancia occulta
 
-#### Presagio di sventura
+*Prerequisito: trucchetto* deflagrazione occulta
 
-*Prerequisito: 5° livello*
+Quando il warlock lancia *deflagrazione occulta*, la sua gittata è di 90 metri.
 
-Il warlock può lanciare *maledizione* una volta usando uno slot incantesimo da warlock. Non può farlo di nuovo finché non completa un riposo lungo.
+#### Occhi del custode delle rune
 
-#### Scultore della carne
+Il warlock è in grado di leggere ogni forma di scrittura.
 
-*Prerequisito: 7° livello*
+#### Vigore immondo
 
-Il warlock può lanciare *metamorfosi* una volta usando uno slot incantesimo da warlock. Non può farlo di nuovo finché non completa un riposo lungo.
-
-#### Servitori del caos
-
-*Prerequisito: 9° livello*
-
-Il warlock può lanciare *evoca elementale* una volta usando uno slot incantesimo da warlock. Non può farlo di nuovo finché non completa un riposo lungo.
+Il warlock può lanciare *vita falsata* su se stesso a volontà come incantesimo di 1° livello, senza spendere uno slot incantesimo o componenti materiali.
 
 #### Sguardo delle due menti
 
@@ -228,17 +190,31 @@ Il warlock può usare la sua azione per toccare un umanoide consenziente e perce
 
 Quando il warlock colpisce una creatura con la sua arma del patto, quella creatura subisce danni necrotici extra pari al modificatore di Carisma del warlock (minimo 1).
 
-#### Sussurri dalla tomba
+#### Maschera dei molti volti
 
-*Prerequisiti: 9° livello*
+Il warlock può lanciare *camuffare se stesso* a volontà senza spendere uno slot incantesimo.
 
-Il warlock può lanciare *parlare con i morti* a volontà, senza spendere uno slot incantesimo.
+#### Maestro di mille forme
 
-#### Sussurri stregati
+*Prerequisito: 15° livello*
 
-*Prerequisito: 7° livello*
+Il warlock può lanciare *alterare se stesso* a volontà, senza spendere uno slot incantesimo.
 
-Il warlock può lanciare *compulsione* una volta usando uno slot incantesimo da warlock. Non può farlo di nuovo finché non completa un riposo lungo.
+#### Servitori del caos
+
+*Prerequisito: 9° livello*
+
+Il warlock può lanciare *evoca elementale* una volta usando uno slot incantesimo da warlock. Non può farlo di nuovo finché non completa un riposo lungo.
+
+#### Fardello mentale
+
+*Prerequisito: 5° livello*
+
+Il warlock può lanciare *lentezza* una volta usando uno slot incantesimo da warlock. Non può farlo di nuovo finché non completa un riposo lungo.
+
+#### Visioni velate
+
+Il warlock può lanciare *immagine silenziosa* a volontà senza spendere uno slot incantesimo o componenti materiali.
 
 #### Tutt'uno con le ombre
 
@@ -246,9 +222,39 @@ Il warlock può lanciare *compulsione* una volta usando uno slot incantesimo da 
 
 Quando il warlock si trova in un'area di luce fioca o di oscurità, può usare la sua azione per diventare invisibile finché non si muove, effettua un'azione o una reazione.
 
-#### Vigore immondo
+#### Balzo ultraterreno
 
-Il warlock può lanciare *vita falsata* su se stesso a volontà come incantesimo di 1° livello, senza spendere uno slot incantesimo o componenti materiali.
+*Prerequisito: 9° livello*
+
+Il warlock può lanciare *saltare* su se stesso a volontà senza spendere uno slot incantesimo o componenti materiali.
+
+#### Deflagrazione respingente
+
+*Prerequisito: trucchetto* deflagrazione occulta
+
+Quando il warlock colpisce una creatura con *deflagrazione occulta*, può spingere la creatura fino a un massimo di 3 metri per allontanarla da sé in linea retta.
+
+#### Scultore della carne
+
+*Prerequisito: 7° livello*
+
+Il warlock può lanciare *metamorfosi* una volta usando uno slot incantesimo da warlock. Non può farlo di nuovo finché non completa un riposo lungo.
+
+#### Presagio di sventura
+
+*Prerequisito: 5° livello*
+
+Il warlock può lanciare *maledizione* una volta usando uno slot incantesimo da warlock. Non può farlo di nuovo finché non completa un riposo lungo.
+
+#### Ladro dei cinque fati
+
+Il warlock può lanciare *anatema* una volta usando uno slot incantesimo da warlock. Non può farlo di nuovo finché non completa un riposo lungo.
+
+#### Lama assetata
+
+*Prerequisiti: 5° livello, privilegio Patto della Lama*
+
+Ogni volta che effettua l'azione Attacco nel suo turno, il warlock può attaccare con la sua arma del patto due volte anziché una.
 
 #### Visione dei reami lontani
 
@@ -256,29 +262,23 @@ Il warlock può lanciare *vita falsata* su se stesso a volontà come incantesimo
 
 Il warlock può lanciare *occhio arcano* a volontà senza spendere uno slot incantesimo.
 
-#### Visioni velate
+#### Voce del Signore delle Catene
 
-Il warlock può lanciare *immagine silenziosa* a volontà senza spendere uno slot incantesimo o componenti materiali.
+*Prerequisiti: privilegio Patto della Catena*
 
-#### Vista del diavolo
+Il warlock può comunicare telepaticamente con il suo famiglio e percepire il mondo attraverso i sensi di quest'ultimo, purché entrambi si trovino sullo stesso piano di esistenza. Inoltre, finché percepisce il mondo attraverso i sensi del suo famiglio, può anche parlare attraverso di esso con la propria voce, anche se il suo famiglio normalmente non è in grado di parlare.
 
-Il warlock è in grado di vedere normalmente nell'oscurità, sia magica che non, fino a una distanza di 36 metri.
+#### Sussurri dalla tomba
 
-#### Vista dell'occulto
+*Prerequisiti: 9° livello*
 
-Il warlock può lanciare *individuazione del magico* a volontà, senza spendere uno slot incantesimo.
+Il warlock può lanciare *parlare con i morti* a volontà, senza spendere uno slot incantesimo.
 
 #### Vista stregata
 
 *Prerequisiti: 15° livello*
 
 Il warlock è in grado di vedere la vera forma di qualsiasi mutaforma o creatura celata da una magia di illusione o trasmutazione, finché quella creatura si trova entro 9 metri da lui ed entro il suo campo visivo.
-
-#### Voce del Signore delle Catene
-
-*Prerequisiti: privilegio Patto della Catena*
-
-Il warlock può comunicare telepaticamente con il suo famiglio e percepire il mondo attraverso i sensi di quest'ultimo, purché entrambi si trovino sullo stesso piano di esistenza. Inoltre, finché percepisce il mondo attraverso i sensi del suo famiglio, può anche parlare attraverso di esso con la propria voce, anche se il suo famiglio normalmente non è in grado di parlare.
 
 ### Dono del Patto
 

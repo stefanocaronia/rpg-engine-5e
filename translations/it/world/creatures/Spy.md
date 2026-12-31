@@ -6,11 +6,11 @@ Sovrani, nobili, mercanti, maestri di gilda e altri individui facoltosi si servo
 
 ## Tratti
 
-### Attacco furtivo (1/turno)
-La spia infligge 7 (2d6) danni extra quando colpisce un bersaglio con un attacco con un'arma e dispone di vantaggio al tiro per colpire, oppure quando il bersaglio si trova entro 1,5 metri da un alleato della spia (purché quest'ultimo non sia incapacitato e la spia non subisca svantaggio al tiro per colpire).
-
 ### Azione scaltra
 A ogni suo turno, la spia può usare un'azione bonus per effettuare l'azione Scatto, Disimpegno o Nascondersi.
+
+### Attacco furtivo (1/turno)
+La spia infligge 7 (2d6) danni extra quando colpisce un bersaglio con un attacco con un'arma e dispone di vantaggio al tiro per colpire, oppure quando il bersaglio si trova entro 1,5 metri da un alleato della spia (purché quest'ultimo non sia incapacitato e la spia non subisca svantaggio al tiro per colpire).
 
 ## Azioni
 

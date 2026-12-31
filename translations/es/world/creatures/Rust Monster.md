@@ -4,11 +4,11 @@ name: Monstruo corrosivo
 
 ## Atributos
 
-### Corroer Metal
-Cualquier arma no mágica hecha de metal que entre en contacto con el monstruo corrosivo se corroerá. Tras causar daño, el arma sufrirá un penalizador de −1 permanente y acumulativo a las tiradas de daño. Si este penalizador llega a ser de −5, el arma será destruida. Cualquier munición no mágica hecha de metal que impacte al monstruo corrosivo será destruida tras causar su daño.
-
 ### Olfatear Hierro
 Mediante el olfato, el monstruo corrosivo puede identificar con exactitud la ubicación de los metales férricos situados a 9 m o menos de él.
+
+### Corroer Metal
+Cualquier arma no mágica hecha de metal que entre en contacto con el monstruo corrosivo se corroerá. Tras causar daño, el arma sufrirá un penalizador de −1 permanente y acumulativo a las tiradas de daño. Si este penalizador llega a ser de −5, el arma será destruida. Cualquier munición no mágica hecha de metal que impacte al monstruo corrosivo será destruida tras causar su daño.
 
 ## Acciones
 

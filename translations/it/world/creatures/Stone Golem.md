@@ -4,14 +4,14 @@ name: Golem di pietra
 
 ## Tratti
 
-### Armi magiche
-Gli attacchi con arma del golem sono magici.
-
 ### Forma immutabile
 Il golem è immune a qualsiasi incantesimo o effetto che ne altererebbe la forma.
 
 ### Resistenza alla magia
 Il golem dispone di vantaggio ai tiri salvezza contro incantesimi e altri effetti magici.
+
+### Armi magiche
+Gli attacchi con arma del golem sono magici.
 
 ## Azioni
 

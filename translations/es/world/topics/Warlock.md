@@ -108,57 +108,21 @@ Además, cada vez que subas un nivel de esta clase, podrás elegir una de las in
 
 Si una invocación sobrenatural tiene algún requisito previo, deberás cumplirlo para poder aprenderla. No obstante, puedes aprender la invocación a la vez que cumples sus requisitos. Cualquier requisito que haga referencia a un nivel se referirá a tu nivel en esta clase.
 
-#### Armadura de Sombras
-
-Puedes lanzar *armadura de mago* sobre ti mismo a voluntad, sin tener que gastar un espacio de conjuro ni componentes materiales.
-
-#### Cadenas de Carceri
-
-*Requisitos: nivel 15, rasgo Pacto de la Cadena.*
-
-Puedes lanzar *inmovilizar monstruo* a voluntad sobre un celestial, un infernal o un elemental, sin tener que gastar un espacio de conjuro ni componentes materiales. Deberás terminar un descanso largo para poder usar esta invocación contra la misma criatura otra vez.
-
 #### Descarga Agónica
 
 *Requisitos: truco* descarga sobrenatural.
 
 Cuando lanzas *descarga sobrenatural*, sumas tu modificador por Carisma al daño infligido si impactas.
 
-#### Descarga Ahuyentadora
+#### Armadura de Sombras
 
-*Requisitos: truco* descarga sobrenatural.
+Puedes lanzar *armadura de mago* sobre ti mismo a voluntad, sin tener que gastar un espacio de conjuro ni componentes materiales.
 
-Cuando impactes a una criatura con tu *descarga sobrenatural*, puedes empujarla hasta 3 m en dirección contraria a ti en línea recta.
-
-#### Devorador de Vida
-
-*Requisitos: nivel 12, rasgo Pacto del filo.*
-
-Cuando impactes a una criatura con tu arma de pacto, infligirás tanto daño necrótico adicional como tu modificador por Carisma (como mínimo 1).
-
-#### Enfangar la Mente
-
-*Requisitos: nivel 5.*
-
-Puedes lanzar *ralentizar* una vez mediante un espacio de conjuro de brujo. No podrás volver a hacerlo hasta que finalices un descanso largo.
-
-#### Esbirros del Caos
+#### Paso Ascendente
 
 *Requisitos: nivel 9.*
 
-Puedes lanzar *conjurar elemental* una vez mediante un espacio de conjuro de brujo. No podrás volver a hacerlo hasta que finalices un descanso largo.
-
-#### Escultor de la Carne
-
-*Requisitos: nivel 7.*
-
-Puedes lanzar *polimorfar* una vez mediante un espacio de conjuro de brujo. No podrás volver a hacerlo hasta que finalices un descanso largo.
-
-#### Filo Sediento
-
-*Requisitos: nivel 5, rasgo Pacto del Filo.*
-
-Cuando lleves a cabo la acción de atacar durante tu turno, podrás hacer dos ataques con tu arma de pacto en lugar de uno.
+Puedes lanzar *levitar* sobre ti mismo a voluntad, sin tener que gastar un espacio de conjuro ni componentes materiales.
 
 #### Habla Bestial
 
@@ -168,15 +132,11 @@ Puedes lanzar *hablar con los animales* a voluntad, sin tener que gastar un espa
 
 Obtienes competencia en las habilidades Engaño y Persuasión.
 
-#### Ladrón de los Cinco Destinos
+#### Susurros Embrujados
 
-Puedes lanzar *perdición* una vez mediante un espacio de conjuro de brujo. No podrás volver a hacerlo hasta que finalices un descanso largo.
+*Requisitos: nivel 7.*
 
-#### Lanza Sobrenatural
-
-*Requisitos: truco* descarga sobrenatural.
-
-Cuando lanzas *descarga sobrenatural*, su alcance es de 90 m.
+Puedes lanzar *compulsión* una vez mediante un espacio de conjuro de brujo. No podrás volver a hacerlo hasta que finalices un descanso largo.
 
 #### Libro de Secretos Ancestrales
 
@@ -186,29 +146,15 @@ Ahora puedes anotar rituales mágicos en tu Libro de las Sombras. Escoge dos con
 
 Podrás añadir a tu Libro de las Sombras otros conjuros rituales que encuentres durante tus aventuras. Cuando halles un conjuro de este tipo, serás capaz de incorporarlo al libro si su nivel es igual o inferior a la mitad de tu nivel de brujo (redondeando hacia arriba) y dispones del tiempo necesario para transcribir el conjuro. Por cada nivel del conjuro, el proceso de transcripción requiere 2 horas y cuesta 50 po. El coste se debe a las tintas inusuales que son necesarias para anotarlo.
 
-#### Maestro de las Formas Innumerables
+#### Cadenas de Carceri
 
-*Requisitos: nivel 15.*
+*Requisitos: nivel 15, rasgo Pacto de la Cadena.*
 
-Puedes lanzar *alterar el propio aspecto* a voluntad, sin tener que gastar un espacio de conjuro.
+Puedes lanzar *inmovilizar monstruo* a voluntad sobre un celestial, un infernal o un elemental, sin tener que gastar un espacio de conjuro ni componentes materiales. Deberás terminar un descanso largo para poder usar esta invocación contra la misma criatura otra vez.
 
-#### Marca del Mal Augurio
+#### Vista del Diablo
 
-*Requisitos: nivel 5.*
-
-Puedes lanzar *imponer maldición* una vez mediante un espacio de conjuro de brujo. No podrás volver a hacerlo hasta que finalices un descanso largo.
-
-#### Máscara de los Mil Rostros
-
-Puedes lanzar *disfrazarse* a voluntad, sin tener que gastar un espacio de conjuro.
-
-#### Mirada de las Dos Mentes
-
-Puedes usar tu acción para tocar a un humanoide voluntario y percibir el mundo a través de sus sentidos hasta el final de tu siguiente turno. Mientras la criatura permanezca en el mismo plano de existencia que tú, podrás utilizar tu acción en cada uno de los turnos posteriores para mantener esta conexión y alargar la duración de este efecto hasta el final de tu siguiente turno. Cuando percibas el mundo a través de los sentidos de la otra criatura, ganas los beneficios de cualquier sentido especial que esta tenga, pero estarás cegado y ensordecido en tu propio entorno.
-
-#### Ojos del Guardián de las Runas
-
-Puedes leer cualquier escrito.
+Puedes ver en la oscuridad, tanto mágica como no mágica, hasta una distancia de 36 m.
 
 #### Palabra Aterradora
 
@@ -216,29 +162,59 @@ Puedes leer cualquier escrito.
 
 Puedes lanzar *confusión* una vez mediante un espacio de conjuro de brujo. No podrás volver a hacerlo hasta que finalices un descanso largo.
 
-#### Paso Ascendente
+#### Visión Sobrenatural
+
+Puedes lanzar *detectar magia* a voluntad, sin tener que gastar un espacio de conjuro.
+
+#### Lanza Sobrenatural
+
+*Requisitos: truco* descarga sobrenatural.
+
+Cuando lanzas *descarga sobrenatural*, su alcance es de 90 m.
+
+#### Ojos del Guardián de las Runas
+
+Puedes leer cualquier escrito.
+
+#### Vigor Infernal
+
+Puedes lanzar *falsa vida* sobre ti mismo a voluntad como un conjuro de nivel 1, sin tener que gastar un espacio de conjuro ni componentes materiales.
+
+#### Mirada de las Dos Mentes
+
+Puedes usar tu acción para tocar a un humanoide voluntario y percibir el mundo a través de sus sentidos hasta el final de tu siguiente turno. Mientras la criatura permanezca en el mismo plano de existencia que tú, podrás utilizar tu acción en cada uno de los turnos posteriores para mantener esta conexión y alargar la duración de este efecto hasta el final de tu siguiente turno. Cuando percibas el mundo a través de los sentidos de la otra criatura, ganas los beneficios de cualquier sentido especial que esta tenga, pero estarás cegado y ensordecido en tu propio entorno.
+
+#### Devorador de Vida
+
+*Requisitos: nivel 12, rasgo Pacto del filo.*
+
+Cuando impactes a una criatura con tu arma de pacto, infligirás tanto daño necrótico adicional como tu modificador por Carisma (como mínimo 1).
+
+#### Máscara de los Mil Rostros
+
+Puedes lanzar *disfrazarse* a voluntad, sin tener que gastar un espacio de conjuro.
+
+#### Maestro de las Formas Innumerables
+
+*Requisitos: nivel 15.*
+
+Puedes lanzar *alterar el propio aspecto* a voluntad, sin tener que gastar un espacio de conjuro.
+
+#### Esbirros del Caos
 
 *Requisitos: nivel 9.*
 
-Puedes lanzar *levitar* sobre ti mismo a voluntad, sin tener que gastar un espacio de conjuro ni componentes materiales.
+Puedes lanzar *conjurar elemental* una vez mediante un espacio de conjuro de brujo. No podrás volver a hacerlo hasta que finalices un descanso largo.
 
-#### Salto Sobrenatural
+#### Enfangar la Mente
 
-*Requisitos: nivel 9.*
+*Requisitos: nivel 5.*
 
-Puedes lanzar *salto* sobre ti mismo a voluntad, sin tener que gastar un espacio de conjuro ni componentes materiales.
+Puedes lanzar *ralentizar* una vez mediante un espacio de conjuro de brujo. No podrás volver a hacerlo hasta que finalices un descanso largo.
 
-#### Susurros del Sepulcro
+#### Visiones Brumosas
 
-*Requisitos: nivel 9.*
-
-Puedes lanzar *hablar con los muertos* a voluntad, sin tener que gastar un espacio de conjuro.
-
-#### Susurros Embrujados
-
-*Requisitos: nivel 7.*
-
-Puedes lanzar *compulsión* una vez mediante un espacio de conjuro de brujo. No podrás volver a hacerlo hasta que finalices un descanso largo.
+Puedes lanzar *imagen silenciosa* a voluntad, sin tener que gastar un espacio de conjuro ni componentes materiales.
 
 #### Uno con las Sombras
 
@@ -246,23 +222,39 @@ Puedes lanzar *compulsión* una vez mediante un espacio de conjuro de brujo. No 
 
 Cuando estás en una zona de luz tenue u oscuridad, puedes usar tu acción para volverte invisible hasta que te muevas o realices una acción o una reacción.
 
-#### Vigor Infernal
+#### Salto Sobrenatural
 
-Puedes lanzar *falsa vida* sobre ti mismo a voluntad como un conjuro de nivel 1, sin tener que gastar un espacio de conjuro ni componentes materiales.
+*Requisitos: nivel 9.*
 
-#### Visión Bruja
+Puedes lanzar *salto* sobre ti mismo a voluntad, sin tener que gastar un espacio de conjuro ni componentes materiales.
 
-*Requisitos: nivel 15.*
+#### Descarga Ahuyentadora
 
-Puedes contemplar la verdadera forma de cualquier cambiaformas o criatura oculta tras un efecto mágico de ilusionismo o transmutación, siempre y cuando se encuentre a 9 m o menos de ti y en tu línea de visión.
+*Requisitos: truco* descarga sobrenatural.
 
-#### Visión Sobrenatural
+Cuando impactes a una criatura con tu *descarga sobrenatural*, puedes empujarla hasta 3 m en dirección contraria a ti en línea recta.
 
-Puedes lanzar *detectar magia* a voluntad, sin tener que gastar un espacio de conjuro.
+#### Escultor de la Carne
 
-#### Visiones Brumosas
+*Requisitos: nivel 7.*
 
-Puedes lanzar *imagen silenciosa* a voluntad, sin tener que gastar un espacio de conjuro ni componentes materiales.
+Puedes lanzar *polimorfar* una vez mediante un espacio de conjuro de brujo. No podrás volver a hacerlo hasta que finalices un descanso largo.
+
+#### Marca del Mal Augurio
+
+*Requisitos: nivel 5.*
+
+Puedes lanzar *imponer maldición* una vez mediante un espacio de conjuro de brujo. No podrás volver a hacerlo hasta que finalices un descanso largo.
+
+#### Ladrón de los Cinco Destinos
+
+Puedes lanzar *perdición* una vez mediante un espacio de conjuro de brujo. No podrás volver a hacerlo hasta que finalices un descanso largo.
+
+#### Filo Sediento
+
+*Requisitos: nivel 5, rasgo Pacto del Filo.*
+
+Cuando lleves a cabo la acción de atacar durante tu turno, podrás hacer dos ataques con tu arma de pacto en lugar de uno.
 
 #### Visiones de Reinos Remotos
 
@@ -270,15 +262,23 @@ Puedes lanzar *imagen silenciosa* a voluntad, sin tener que gastar un espacio de
 
 Puedes lanzar *ojo arcano* a voluntad, sin tener que gastar un espacio de conjuro.
 
-#### Vista del Diablo
-
-Puedes ver en la oscuridad, tanto mágica como no mágica, hasta una distancia de 36 m.
-
 #### Voz del Amo de la Cadena
 
 *Requisitos: rasgo Pacto de la Cadena.*
 
 Puedes comunicarte telepáticamente con tu familiar y percibir el mundo a través de sus sentidos siempre que los dos estéis en el mismo plano de existencia. Además, mientras percibas el mundo por medio de los sentidos de tu familiar, también podrás hablar a través de él con tu propia voz, incluso aunque tu familiar sea incapaz normalmente de hablar.
+
+#### Susurros del Sepulcro
+
+*Requisitos: nivel 9.*
+
+Puedes lanzar *hablar con los muertos* a voluntad, sin tener que gastar un espacio de conjuro.
+
+#### Visión Bruja
+
+*Requisitos: nivel 15.*
+
+Puedes contemplar la verdadera forma de cualquier cambiaformas o criatura oculta tras un efecto mágico de ilusionismo o transmutación, siempre y cuando se encuentre a 9 m o menos de ti y en tu línea de visión.
 
 ### Beneficio del Pacto
 

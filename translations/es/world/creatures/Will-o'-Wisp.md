@@ -10,11 +10,11 @@ Como acción adicional, el fuego fatuo puede hacer objetivo a una criatura que p
 ### Efímero
 El fuego fatuo no puede vestir o llevar nada.
 
-### Iluminación Variable
-El fuego fatuo emite luz brillante en un radio de 1,5 a 6 m y luz tenue en un número adicional de metros igual al radio elegido. Puede alterar el radio como acción adicional.
-
 ### Movimiento Incorpóreo
 El fuego fatuo puede moverse a través de otras criaturas y objetos como si fueran terreno difícil. Recibe 5 (1d10) de daño de fuerza si acaba su turno dentro de un objeto.
+
+### Iluminación Variable
+El fuego fatuo emite luz brillante en un radio de 1,5 a 6 m y luz tenue en un número adicional de metros igual al radio elegido. Puede alterar el radio como acción adicional.
 
 ## Acciones
 

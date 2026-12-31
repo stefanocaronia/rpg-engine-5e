@@ -12,11 +12,11 @@ Wenn der Zentaur sich mindestens neun Meter weit in gerader Linie auf ein Ziel z
 ### Mehrfachangriff
 Zentauren führen zwei Angriffe aus: entweder einen mit dem Spieß und einen mit den Hufen oder zwei mit dem Langbogen.
 
-### Hufe
-*Nahkampfwaffenangriff:* +6 auf Treffer, Reichweite 1,5 m, ein Ziel. *Treffer:* 11 (2W6+4) Wuchtschaden.
-
 ### Pike
 *Nahkampfwaffenangriff:* +6 auf Treffer, Reichweite 3 m, ein Ziel. *Treffer:* 9 (1W10+4) Stichschaden.
+
+### Hufe
+*Nahkampfwaffenangriff:* +6 auf Treffer, Reichweite 1,5 m, ein Ziel. *Treffer:* 11 (2W6+4) Wuchtschaden.
 
 ### Langbogen
 *Fernkampfwaffenangriff:* +4 auf Treffer, Reichweite 45/180 m, ein Ziel. *Treffer:* 6 (1W8+2) Stichschaden.

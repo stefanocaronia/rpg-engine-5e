@@ -10,11 +10,11 @@ Con un'azione bonus, il fuoco fatuo può prendere di mira una creatura nel suo c
 ### Effimero
 Il fuoco fatuo non può indossare o trasportare niente.
 
-### Illuminazione variabile
-Il fuoco fatuo proietta luce intensa in un raggio da 1,5 a 6 metri e luce fioca per un numero aggiuntivo di metri pari al raggio scelto. Il fuoco fatuo può alterare il raggio con un'azione bonus.
-
 ### Movimento incorporeo
 Il fuoco fatuo è in grado di attraversare oggetti e creature come se si trattasse di terreno difficile. Subisce 5 (1d10) danni da forza se termina il proprio turno all'interno di un oggetto.
+
+### Illuminazione variabile
+Il fuoco fatuo proietta luce intensa in un raggio da 1,5 a 6 metri e luce fioca per un numero aggiuntivo di metri pari al raggio scelto. Il fuoco fatuo può alterare il raggio con un'azione bonus.
 
 ## Azioni
 

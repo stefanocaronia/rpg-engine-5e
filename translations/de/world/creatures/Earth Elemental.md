@@ -4,11 +4,11 @@ name: Erdelementar
 
 ## Merkmale
 
-### Belagerungsmonster
-Der Elementar fügt Gegenständen und Gebäuden doppelten Schaden zu.
-
 ### Erdgleiten
 Der Elementar kann sich durch nichtmagisches, unbearbeitetes Erd- und Steinmaterial graben. Dabei beeinträchtigt er das Material nicht, durch das er sich bewegt.
+
+### Belagerungsmonster
+Der Elementar fügt Gegenständen und Gebäuden doppelten Schaden zu.
 
 ## Aktionen
 

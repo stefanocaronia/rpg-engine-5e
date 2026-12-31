@@ -15,8 +15,8 @@ Il quasit dispone di vantaggio ai tiri salvezza contro incantesimi e altri effet
 ### Artigli (morso in forma bestiale)
 *Attacco con arma da mischia:* +4 al tiro per colpire, portata 1,5 m, un bersaglio. *Colpito:* 5 (1d4 + 3) danni perforanti e il bersaglio deve superare un tiro salvezza su Costituzione con CD 10, altrimenti subisce 5 (2d4) danni da veleno e diventa avvelenato per 1 minuto. Il bersaglio può ripetere il tiro salvezza alla fine di ogni suo turno e, se lo supera, l'effetto svanisce.
 
-### Invisibilità
-Il quasit diventa magicamente invisibile finché non attacca, non usa Spaventare o finché non perde la concentrazione (come se si concentrasse su un incantesimo). Gli oggetti che il quasit indossa o trasporta diventano invisibili insieme a lui.
-
 ### Spaventare (1/giorno)
 Una creatura a scelta del quasit e situata entro 6 metri da lui deve superare un tiro salvezza su Saggezza con CD 10, altrimenti è spaventata per 1 minuto. Il bersaglio può ripetere il tiro salvezza alla fine di ogni suo turno, subendo svantaggio se il quasit si trova entro il suo campo visivo: se il bersaglio lo supera, l'effetto svanisce.
+
+### Invisibilità
+Il quasit diventa magicamente invisibile finché non attacca, non usa Spaventare o finché non perde la concentrazione (come se si concentrasse su un incantesimo). Gli oggetti che il quasit indossa o trasporta diventano invisibili insieme a lui.

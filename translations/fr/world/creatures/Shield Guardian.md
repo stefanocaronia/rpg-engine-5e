@@ -11,7 +11,7 @@ Le garde animé est magiquement lié à une amulette. Tant que le garde et son a
 Le garde animé récupère 10 points de vie au début de son tour s’il lui reste au moins 1 point de vie.
 
 ### Stockage de sort
-. Un incantateur qui porte l’amulette du garde animé peut stocker un sort du 4e niveau ou inférieur dans l’artificiel. Pour ce faire, le porteur doit lancer le sort sur le garde. Le sort n’a aucun effet immédiat, mais il est stocké dans le garde. Lorsque le porteur de l’amulette le lui ordonne ou qu’une situation prédéterminée par l’incantateur se présente, le garde animé lance le sort stocké selon les critères définis par l’incantateur, sans la moindre composante. Quand le sort est ainsi lancé ou qu’un nouveau sort est stocké, celui qui était préalablement stocké ne l’est plus.
+Un incantateur qui porte l’amulette du garde animé peut stocker un sort du 4e niveau ou inférieur dans l’artificiel. Pour ce faire, le porteur doit lancer le sort sur le garde. Le sort n’a aucun effet immédiat, mais il est stocké dans le garde. Lorsque le porteur de l’amulette le lui ordonne ou qu’une situation prédéterminée par l’incantateur se présente, le garde animé lance le sort stocké selon les critères définis par l’incantateur, sans la moindre composante. Quand le sort est ainsi lancé ou qu’un nouveau sort est stocké, celui qui était préalablement stocké ne l’est plus.
 
 ## Actions
 

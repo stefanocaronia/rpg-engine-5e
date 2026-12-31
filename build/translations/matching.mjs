@@ -3,7 +3,7 @@ import { englishFeatures, englishTextFeatures, localTextFeatures, merged, simila
 import { code, english, language, localWords } from "./source.mjs";
 
 /**
- * Each English page matched to its translated section: by hand, as the table kept it; by place, as races, classes and lists are found; else by fingerprint,
+ * Each English page matched to its translated section: by hand, or by a fingerprint it was sure of, as the table kept it; by place, as races, classes and lists are found; else by fingerprint,
  * the most alike first, each section to one page. A match is uncertain when another section is almost as alike.
  */
 export function matched(pages, all, kept)
@@ -22,6 +22,18 @@ export function matched(pages, all, kept)
             }
 
             result.set(page.path, { section: found, by: "hand", none: hand.none });
+            taken.add(found);
+        }
+    }
+
+    // A match a run was sure of stays, though the English page or the words its fingerprint is made of have changed since; but where two
+    // sections share a name on a page, which one it was is told by the fingerprint again.
+    for (const page of pages.filter((one) => kept[one.path]?.by === "fingerprint" && kept[one.path].uncertain === undefined)) {
+        const { [code]: name, page: number } = kept[page.path];
+        const [found, twin] = all.filter((one) => one.kind === page.kind && one.page === number && one.name === name && !taken.has(one));
+
+        if (found !== undefined && twin === undefined) {
+            result.set(page.path, { section: found, by: "fingerprint" });
             taken.add(found);
         }
     }

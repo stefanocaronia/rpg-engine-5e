@@ -6,22 +6,22 @@ name: Gladiator
 
 ## Merkmale
 
-### Rohling
-Eine Nahkampfwaffe bewirkt einen zusätzlichen Würfel ihres Schadens, wenn der Gladiator damit trifft (im Angriff enthalten).
-
 ### Tapferkeit
 Der Gladiator ist bei Rettungswürfen gegen den Zustand Verängstigt im Vorteil.
+
+### Rohling
+Eine Nahkampfwaffe bewirkt einen zusätzlichen Würfel ihres Schadens, wenn der Gladiator damit trifft (im Angriff enthalten).
 
 ## Aktionen
 
 ### Mehrfachangriff
 Der Gladiator führt drei Nahkampfangriffe oder zwei Fernkampfangriffe aus.
 
-### Schildstoß
-*Nahkampfwaffenangriff:* +7 auf Treffer, Reichweite 1,5 m, eine Kreatur. *Treffer:* 9 (2W4+4) Wuchtschaden. Wenn das Ziel eine höchstens mittelgroße Kreatur ist, muss es einen SG-15-Stärkerettungswurf bestehen, oder es wird umgestoßen.
-
 ### Speer
 *Nah- oder Fernkampfwaffenangriff:* +7 auf Treffer, Reichweite 1,5 m und Reichweite 6/18 m, ein Ziel. *Treffer:* 11 (2W6+4) Stichschaden oder 13 (2W8+4) Stichschaden bei zweihändiger Führung und Nahkampfangriff.
+
+### Schildstoß
+*Nahkampfwaffenangriff:* +7 auf Treffer, Reichweite 1,5 m, eine Kreatur. *Treffer:* 9 (2W4+4) Wuchtschaden. Wenn das Ziel eine höchstens mittelgroße Kreatur ist, muss es einen SG-15-Stärkerettungswurf bestehen, oder es wird umgestoßen.
 
 ## Reaktionen
 

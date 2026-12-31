@@ -6,11 +6,11 @@ Herrscher, Adelige, Kaufleute, Gildenmeister und andere reiche Personen setzen *
 
 ## Merkmale
 
-### Hinterhältiger Angriff (1-mal pro Zug)
-Der Spion bewirkt zusätzlich 7 (2W6) Schaden, wenn er ein Ziel mit einem Waffenangriff trifft und beim Angriffswurf im Vorteil ist, oder wenn das Ziel sich im Abstand von bis zu 1,5 Metern von einem Verbündeten des Spions befindet, der nicht kampfunfähig ist, und der Spion beim Angriffswurf nicht im Nachteil ist.
-
 ### Raffinierte Aktion
 Der Spion kann in jedem seiner Züge die Rückzugs-, Spurt- oder die Verstecken-Aktion als Bonusaktion ausführen.
+
+### Hinterhältiger Angriff (1-mal pro Zug)
+Der Spion bewirkt zusätzlich 7 (2W6) Schaden, wenn er ein Ziel mit einem Waffenangriff trifft und beim Angriffswurf im Vorteil ist, oder wenn das Ziel sich im Abstand von bis zu 1,5 Metern von einem Verbündeten des Spions befindet, der nicht kampfunfähig ist, und der Spion beim Angriffswurf nicht im Nachteil ist.
 
 ## Aktionen
 

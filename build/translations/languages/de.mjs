@@ -28,6 +28,24 @@ export default {
     // The errors of the SRD that change a rule, against the English SRD: in a file written, its wrong text, every time, and the right one.
     errata: [
         {
+            file: "world/creatures/Unicorn.md",
+            wrong: "### Hufe\nDas Einhorn",
+            right: "### Hufe (legendäre Aktion)\nDas Einhorn",
+            why: "the legendary action has the title of the action above, where the English page tells them apart",
+        },
+        {
+            file: "world/topics/Sorcerer.md",
+            wrong: "\n## Ursprung der Zauberei\n",
+            right: "\n## Ursprünge der Zauberei\n",
+            why: "the part on the origins has the title of the feature that chooses one; in English it is the plural",
+        },
+        {
+            file: "world/topics/Fighter.md",
+            wrong: "\n## Kampfarchetypen\n",
+            right: "\n## Die Kampfarchetypen\n",
+            why: "the part on the archetypes has the title of the feature that chooses one, both in the plural",
+        },
+        {
             file: "world/creatures/Sea Hag.md",
             wrong: "SG-20-Intelligenzwurf (Nachforschungen)",
             right: "SG-16-Intelligenzwurf (Nachforschungen)",
@@ -39,13 +57,35 @@ export default {
             right: "Die Kreatur ist bei Geschicklichkeitsrettungswürfen im Nachteil.",
             why: "restrained: disadvantage on Dexterity saving throws only in English, as in the French and Spanish SRDs; Strength is the paralyzed creature's",
         },
+        {
+            file: "rules/Combat.md",
+            wrong: "**Zu Boden fallen** verbraucht",
+            right: "Zu Boden fallen verbraucht",
+            why: "a term in bold within its paragraph in English, no title of a part as the opening of a paragraph is",
+        },
     ],
+    // The terms the English chapter opens a paragraph with, which this SRD writes after its first words, with the title we open the paragraph with: a paragraph's
+    // bold opening is the title rules finds it by.
+    openings: {
+        "Adventuring.md": {
+            "hellem Licht": "Helles Licht",
+        },
+    },
     // Where each rules chapter is in the PDF: from the heading that opens it, on its page, to the one that opens what follows, and the sections it takes
     // from elsewhere; a chapter title the SRD lacks is ours, from the chapters of the German Player's Handbook.
     chapters: {
         "Races.md": { from: ["Völker", 2], to: ["Elf", 2] },
         "Beyond 1st Level.md": { from: ["Nach der 1. Stufe", 58], to: ["Hintergründe", 62] },
-        "Equipment.md": { from: ["Ausrüstung", 65], to: ["Talente", 80] },
+        "Equipment.md": {
+            from: ["Ausrüstung", 65],
+            to: ["Talente", 80],
+            // The table of the armor, which the SRD sets after the one of donning and doffing, under the armor, and that of the weapons, which it sets after the
+            // silvered ones, under the special ones, as in English.
+            move: [
+                { from: ["Rüstung", 67], before: ["Rüstungen an- und ablegen", 67] },
+                { from: ["Waffen", 69], before: ["Improvisierte Waffen", 69] },
+            ],
+        },
         "Using Ability Scores.md": { from: ["Attributswerte verwenden", 81], to: ["Zeit", 90] },
         "Adventuring.md": { title: "Abenteuer", from: ["Zeit", 90], to: ["Der Kampfablauf", 97] },
         "Combat.md": { title: "Kampf", from: ["Der Kampfablauf", 97], to: ["Zauberwirken", 109] },
@@ -61,10 +101,19 @@ export default {
             to: ["Monster (A)", 292],
             with: [{ from: ["Halbdrachen-Vorlage", 350], to: ["Halbroter Drachenveteran", 350] }],
             // The sidebar the SRD sets among the senses is a section after them in English, as its headings' levels follow.
-            move: { from: ["Übung mit Rüstungen, Waffen und Werkzeugen", 287], before: ["Sprachen", 288] },
+            move: [{ from: ["Übung mit Rüstungen, Waffen und Werkzeugen", 287], before: ["Sprachen", 288] }],
         },
         "Conditions.md": { from: ["Anhang PH-A: Zustände", 402], to: ["Anhang PH-B: Pantheons in Geschichte und Fantasy-Welten", 404] },
-        "Fantasy-Historical Pantheons.md": { from: ["Anhang PH-B: Pantheons in Geschichte und Fantasy-Welten", 404], to: ["Anhang PH-C: Die Ebenen der Existenz", 407] },
+        "Fantasy-Historical Pantheons.md": {
+            from: ["Anhang PH-B: Pantheons in Geschichte und Fantasy-Welten", 404],
+            to: ["Anhang PH-C: Die Ebenen der Existenz", 407],
+            // The tables of the deities, which the SRD sets together at the end, each under its pantheon, as in English.
+            move: [
+                { from: ["Ägyptische Götter", 405], before: ["Das griechische Pantheon", 404] },
+                { from: ["Griechische Gottheiten", 405], before: ["Das keltische Pantheon", 404] },
+                { from: ["Keltische Götter", 406], before: ["Das nordische Pantheon", 404] },
+            ],
+        },
         "The Planes of Existence.md": { from: ["Anhang PH-C: Die Ebenen der Existenz", 407], to: ["Anhang MM-A: Sonstige Kreaturen", 410] },
         "Nonplayer Characters.md": { from: ["Anhang MM-B: Nicht-Spieler-Charaktere", 441], to: ["Adeliger", 441] },
     },

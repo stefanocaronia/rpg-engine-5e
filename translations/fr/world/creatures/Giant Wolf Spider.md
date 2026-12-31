@@ -6,14 +6,14 @@ Plus petite qu’une araignée géante, l’**araignée-loup géante** chasse en
 
 ## Traits
 
-### Marche dans les toiles
-L’araignée n’est pas soumise aux contraintes de déplacement imposées par les toiles.
-
 ### Pattes d’araignée
 L’araignée peut parcourir les parois les plus difficiles à escalader, y compris les plafonds, sans passer par un test de caractéristique.
 
 ### Perception sur les toiles
 Tant qu’elle reste au contact d’une toile, l’araignée connaît la position exacte de toute autre créature en contact avec la même toile.
+
+### Marche dans les toiles
+L’araignée n’est pas soumise aux contraintes de déplacement imposées par les toiles.
 
 ## Actions
 

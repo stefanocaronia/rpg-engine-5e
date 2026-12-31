@@ -41,11 +41,11 @@ Der Vampir hat folgende Makel:
 ### Mehrfachangriff (nur in Vampirgestalt)
 Der Vampir führt zwei Angriffe aus, von denen nur einer ein Bissangriff sein kann.
 
-### Biss (nur in Fledermaus- oder Vampirgestalt)
-*Nahkampfwaffenangriff:* +9 auf Treffer, Reichweite 1,5 m, eine bereitwillige oder vom Vampir gepackte oder kampfunfähige oder festgesetzte Kreatur. *Treffer:* 7 (1W6+4) Stichschaden plus 10 (3W6) nekrotischer Schaden. Das Trefferpunktemaximum des Ziels wird um den Betrag des erlittenen nekrotischen Schadens verringert, und der Vampir erhält Trefferpunkte in Höhe dieses Betrags. Das Trefferpunktemaximum bleibt verringert, bis das Ziel eine lange Rast beendet. Wenn das Trefferpunktemaximum durch diesen Effekt auf 0 sinkt, stirbt das Ziel. Ein Humanoide, der auf diese Art stirbt und dann in der Erde begraben wird, erhebt sich in der folgenden Nacht als Vampirbrut unter der Kontrolle des Vampirs.
-
 ### Waffenloser Angriff (nur in Vampirgestalt)
 *Nahkampfwaffenangriff:* +9 auf Treffer, Reichweite 1,5 m, eine Kreatur. *Treffer:* 8 (1W8+4) Wuchtschaden. Anstatt Schaden zu bewirken, kann der Vampir das Ziel packen (Rettungswurf-SG 18).
+
+### Biss (nur in Fledermaus- oder Vampirgestalt)
+*Nahkampfwaffenangriff:* +9 auf Treffer, Reichweite 1,5 m, eine bereitwillige oder vom Vampir gepackte oder kampfunfähige oder festgesetzte Kreatur. *Treffer:* 7 (1W6+4) Stichschaden plus 10 (3W6) nekrotischer Schaden. Das Trefferpunktemaximum des Ziels wird um den Betrag des erlittenen nekrotischen Schadens verringert, und der Vampir erhält Trefferpunkte in Höhe dieses Betrags. Das Trefferpunktemaximum bleibt verringert, bis das Ziel eine lange Rast beendet. Wenn das Trefferpunktemaximum durch diesen Effekt auf 0 sinkt, stirbt das Ziel. Ein Humanoide, der auf diese Art stirbt und dann in der Erde begraben wird, erhebt sich in der folgenden Nacht als Vampirbrut unter der Kontrolle des Vampirs.
 
 ### Bezaubern
 Der Vampir zielt auf einen Humanoiden im Abstand von bis zu neun Metern von ihm, den er sehen kann. Wenn das Ziel den Vampir sehen kann, muss es einen SG-17-Weisheitsrettungswurf gegen diese Magie bestehen, oder es ist vom Vampir bezaubert. Das bezauberte Ziel betrachtet den Vampir als vertrauenswürdigen Freund, den es beschützt und auf dessen Rat es hört. Obwohl das Ziel nicht vom Vampir kontrolliert wird, steht es dessen Forderungen und Aktionen so entgegenkommend wie möglich gegenüber und ist ein bereitwilliges Ziel für den Bissangriff des Vampirs.
@@ -59,11 +59,11 @@ Der Vampir ruft magisch 2W4 Schwärme von Fledermäusen oder Ratten herbei, sofe
 
 Der Vampir kann drei legendäre Aktionen entsprechend den unten aufgeführten Optionen ausführen. Er kann jeweils nur eine legendäre Aktionsmöglichkeit und nur am Ende des Zugs einer anderen Kreatur ausführen. Der Vampir erhält verbrauchte legendäre Aktionen am Anfang seines Zugs zurück.
 
-### Biss (kostet 2 Aktionen)
-Der Vampir führt einen Bissangriff aus.
-
 ### Bewegung
 Der Vampir nutzt seine Bewegungsrate, ohne Gelegenheitsangriffe zu provozieren.
 
 ### Waffenloser Angriff
 Der Vampir führt einen waffenlosen Angriff aus.
+
+### Biss (kostet 2 Aktionen)
+Der Vampir führt einen Bissangriff aus.

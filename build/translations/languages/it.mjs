@@ -53,6 +53,18 @@ export default {
     // The errors of the SRD that change a rule or name the wrong thing, against the English SRD: in a file written, its wrong text, every time, and the right one.
     errata: [
         {
+            file: "world/creatures/Unicorn.md",
+            wrong: "### Zoccoli\nL'unicorno",
+            right: "### Zoccoli (azione leggendaria)\nL'unicorno",
+            why: "the legendary action has the title of the action above, where the English page tells them apart",
+        },
+        {
+            file: "world/topics/Sorcerer.md",
+            wrong: "\n## Origine Stregonesca\n",
+            right: "\n## Origini Stregonesche\n",
+            why: "the part on the origins has the title of the feature that chooses one; in English it is the plural",
+        },
+        {
             file: "world/creatures/Dragonborn.md",
             wrong: "(TS Conoscenza)",
             right: "(TS Costituzione)",
@@ -83,6 +95,42 @@ export default {
             why: "to control the orb: a DC 15 Charisma check in English, as the Italian's next sentence says (Se la prova viene superata)",
         },
     ],
+    // The terms the English chapter opens a paragraph with, which this SRD writes after its first words, with the title we open the paragraph with: a paragraph's
+    // bold opening is the title rules finds it by.
+    openings: {
+        "Beyond 1st Level.md": {
+            "legali buone": "Legale buono",
+            "neutrali buoni": "Neutrale buono",
+            "caotiche buone": "Caotico buono",
+            "legali neutrali": "Legale neutrale",
+            "neutrali puri": "Neutrale",
+            "caotiche neutrali": "Caotico neutrale",
+            "legali malvagie": "Legale malvagio",
+            "neutrali malvagi": "Neutrale malvagio",
+            "caotiche malvagie": "Caotico malvagio",
+        },
+        "Adventuring.md": {
+            "luce intensa": "Luce intensa",
+            "luce fioca": "Luce fioca",
+            oscurità: "Oscurità",
+        },
+        "Monsters.md": {
+            aberrazioni: "Aberrazioni",
+            bestie: "Bestie",
+            celestiali: "Celestiali",
+            costrutti: "Costrutti",
+            draghi: "Draghi",
+            elementali: "Elementali",
+            folletti: "Folletti",
+            giganti: "Giganti",
+            immondi: "Immondi",
+            melme: "Melme",
+            mostruosità: "Mostruosità",
+            "non morti": "Non morti",
+            umanoidi: "Umanoidi",
+            vegetali: "Vegetali",
+        },
+    },
     // Where each rules chapter is in the PDF: from the heading that opens it, on its page, to the one that opens what follows, and the sections it takes
     // from elsewhere; a chapter title the SRD lacks is ours.
     chapters: {
@@ -104,10 +152,19 @@ export default {
             to: ["Mostri (A)", 300],
             with: [{ from: ["Archetipo del Mezzodrago", 303], to: ["Mezzodrago rosso veterano", 303] }],
             // The sidebar the SRD sets among the senses is a section after them in English, as its headings' levels follow.
-            move: { from: ["Competenze in armi, armature e strumenti", 295], before: ["Linguaggi", 296] },
+            move: [{ from: ["Competenze in armi, armature e strumenti", 295], before: ["Linguaggi", 296] }],
         },
         "Conditions.md": { from: ["Appendice A del Manuale del Giocatore: Condizioni", 406], to: ["Appendice B del Manuale del Giocatore: Pantheon fantasy-storici", 408] },
-        "Fantasy-Historical Pantheons.md": { from: ["Appendice B del Manuale del Giocatore: Pantheon fantasy-storici", 408], to: ["Appendice C del Manuale del Giocatore: I piani di esistenza", 411] },
+        "Fantasy-Historical Pantheons.md": {
+            from: ["Appendice B del Manuale del Giocatore: Pantheon fantasy-storici", 408],
+            to: ["Appendice C del Manuale del Giocatore: I piani di esistenza", 411],
+            // The tables of the deities, which the SRD sets together at the end, each under its pantheon, as in English.
+            move: [
+                { from: ["Divinità celtiche", 409], before: ["Pantheon greco", 408] },
+                { from: ["Divinità greche", 409], before: ["Pantheon egizio", 408] },
+                { from: ["Divinità egizie", 410], before: ["Pantheon norreno", 408] },
+            ],
+        },
         "The Planes of Existence.md": { from: ["Appendice C del Manuale del Giocatore: I piani di esistenza", 411], to: ["Appendice MM-A: Creature varie", 414] },
         "Nonplayer Characters.md": { from: ["Appendice MM-B: Personaggi non giocanti", 444], to: ["Accolito", 444] },
     },

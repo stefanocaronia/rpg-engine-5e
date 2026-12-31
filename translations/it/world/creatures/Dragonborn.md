@@ -9,11 +9,11 @@ Il retaggio draconico si manifesta in una varietà di caratteristiche che il per
 ### Incremento dei punteggi di caratteristica
 Il punteggio di Forza di un dragonide aumenta di 2 e quello di Carisma aumenta di 1.
 
-### Allineamento
-I dragonidi tendono agli estremi e scelgono coscientemente da che parte stare nella guerra cosmica tra il bene e il male. La maggior parte dei dragonidi è buona, ma quelli che si schierano con il male possono rivelarsi tremendamente malvagi.
-
 ### Età
 I giovani dragonidi crescono velocemente. Camminano già poche ore dopo la schiusa dell'uovo, a 3 anni raggiungono le dimensioni e lo sviluppo di un bambino umano di 10 anni e a 15 anni raggiungono la maturità. Vivono all'incirca fino a 80 anni.
+
+### Allineamento
+I dragonidi tendono agli estremi e scelgono coscientemente da che parte stare nella guerra cosmica tra il bene e il male. La maggior parte dei dragonidi è buona, ma quelli che si schierano con il male possono rivelarsi tremendamente malvagi.
 
 ### Taglia
 I dragonidi sono più alti e pesanti degli umani: hanno un'altezza superiore a 1,8 metri e un peso medio di 125 kg. Un dragonide è una creatura di taglia Media.

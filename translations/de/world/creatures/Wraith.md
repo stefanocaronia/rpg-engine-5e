@@ -4,11 +4,11 @@ name: Todesalb
 
 ## Merkmale
 
-### Empfindlich gegenüber Sonnenlicht
-Im Sonnenlicht ist der Todesalb bei Angriffswürfen sowie bei Weisheitswürfen (Wahrnehmung), die Sicht erfordern, im Nachteil.
-
 ### Körperlose Bewegung
 Der Todesalb kann sich durch andere Kreaturen und Gegenstände bewegen, als wären sie schwieriges Gelände. Er erleidet 5 (1W10) Energieschaden, wenn er seinen Zug in einem Gegenstand beendet.
+
+### Empfindlich gegenüber Sonnenlicht
+Im Sonnenlicht ist der Todesalb bei Angriffswürfen sowie bei Weisheitswürfen (Wahrnehmung), die Sicht erfordern, im Nachteil.
 
 ## Aktionen
 

@@ -7,6 +7,9 @@ name: Solar
 ### Armes angéliques
 Les attaques d’arme du solar sont magiques. Lorsque le solar touche sa cible avec une arme, celle-ci inflige 6d8 dégâts radiants supplémentaires (inclus dans l’attaque).
 
+### Vigilance divine
+Le solar reconnaît un mensonge quand il en entend un.
+
 ### Sorts innés
 La caractéristique d’incantation des sorts innés du solar est le Charisme (DD de sauvegarde 25). Il peut spontanément lancer les sorts suivants sans la moindre composante matérielle :
 
@@ -16,9 +19,6 @@ La caractéristique d’incantation des sorts innés du solar est le Charisme (D
 
 ### Résistance à la magie
 Le solar est avantagé aux jets de sauvegarde contre les sorts et autres effets magiques.
-
-### Vigilance divine
-Le solar reconnaît un mensonge quand il en entend un.
 
 ## Actions
 
@@ -31,11 +31,11 @@ Le solar effectue deux attaques d’Épée à deux mains.
 ### Arc long tueur
 *Attaque d’arme à distance :* +13 pour toucher, portée 45/180 m, une cible. *Touché :* 15 (2d8 + 6) dégâts perforants plus 27 (6d8) dégâts radiants. Si la cible est une créature dotée de 100 points de vie ou moins, elle doit réussir un jet de sauvegarde de Constitution DD 15 sous peine de mourir.
 
-### Contact curatif (4/jour)
-Le solar touche physiquement une autre créature. La cible récupère magiquement 40 (8d8 + 4) points de vie et elle est libérée des maux suivants : cécité, maladies, malédictions, poisons et surdité.
-
 ### Épée volante
 Le solar lâche son épée à deux mains qui vient flotter magiquement en un espace inoccupé dans un rayon de 1,50 m de lui. S’il voit l’épée, le solar peut lui ordonner mentalement par une action bonus de voler sur un maximum de 15 m et d’effectuer une attaque contre une cible ou de revenir dans ses mains. Si l’épée volante est ciblée par un effet, on considère que le solar l’a en main. L’épée volante tombe si le solar meurt.
+
+### Contact curatif (4/jour)
+Le solar touche physiquement une autre créature. La cible récupère magiquement 40 (8d8 + 4) points de vie et elle est libérée des maux suivants : cécité, maladies, malédictions, poisons et surdité.
 
 ## Actions légendaires
 

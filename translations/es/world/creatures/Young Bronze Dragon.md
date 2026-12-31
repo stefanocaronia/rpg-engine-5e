@@ -12,11 +12,11 @@ El dragón puede respirar tanto dentro como fuera del agua.
 ### Ataque múltiple
 El dragón realiza tres ataques: uno de mordisco y dos con sus garras.
 
-### Garra
-*Ataque con arma cuerpo a cuerpo:* +8 a impactar, alcance 1,5 m, un objetivo. *Impacto:* 12 (2d6 + 5) de daño cortante.
-
 ### Mordisco
 *Ataque con arma cuerpo a cuerpo:* +8 a impactar, alcance 3 m, un objetivo. *Impacto:* 16 (2d10 + 5) de daño perforante.
+
+### Garra
+*Ataque con arma cuerpo a cuerpo:* +8 a impactar, alcance 1,5 m, un objetivo. *Impacto:* 12 (2d6 + 5) de daño cortante.
 
 ### Ataques de aliento (recarga 5–6)
 El dragón usa uno de los siguientes ataques de aliento:

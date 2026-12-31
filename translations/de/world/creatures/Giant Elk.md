@@ -11,8 +11,8 @@ Wenn der Elch sich mindestens sechs Meter weit direkt auf ein Ziel zubewegt und 
 
 ## Aktionen
 
-### Hufe
-*Nahkampfwaffenangriff:* +6 auf Treffer, Reichweite 1,5 m, eine liegende Kreatur. *Treffer:* 22 (4W8+4) Wuchtschaden.
-
 ### Rammbock
 *Nahkampfwaffenangriff:* +6 auf Treffer, Reichweite 3 m, ein Ziel. *Treffer:* 11 (2W6+4) Wuchtschaden.
+
+### Hufe
+*Nahkampfwaffenangriff:* +6 auf Treffer, Reichweite 1,5 m, eine liegende Kreatur. *Treffer:* 22 (4W8+4) Wuchtschaden.

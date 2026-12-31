@@ -6,14 +6,14 @@ L’**araignée de phase** a la faculté magique de se réfugier dans le Plan É
 
 ## Traits
 
-### Marche dans les toiles
-L’araignée n’est pas soumise aux contraintes de déplacement imposées par les toiles.
+### Saut éthéré
+Par une action bonus, l’araignée peut passer magiquement du Plan Matériel au Plan Éthéré, ou inversement.
 
 ### Pattes d’araignée
 L’araignée peut parcourir les parois les plus difficiles à escalader, y compris les plafonds, sans passer par un test de caractéristique.
 
-### Saut éthéré
-Par une action bonus, l’araignée peut passer magiquement du Plan Matériel au Plan Éthéré, ou inversement.
+### Marche dans les toiles
+L’araignée n’est pas soumise aux contraintes de déplacement imposées par les toiles.
 
 ## Actions
 

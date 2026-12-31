@@ -18,8 +18,8 @@ El glabrezu tiene ventaja en las tiradas de salvación contra conjuros y otros e
 ### Ataque múltiple
 El glabrezu realiza cuatro ataques: dos con sus tenazas y dos con sus puñetazos. Como alternativa, puede hacer dos ataques con sus tenazas y lanzar un conjuro.
 
-### Puñetazo
-*Ataque con arma cuerpo a cuerpo:* +9 a impactar, alcance 1,5 m, un objetivo. *Impacto:* 7 (2d4 + 2) de daño contundente.
-
 ### Tenaza
 *Ataque con arma cuerpo a cuerpo:* +9 a impactar, alcance 3 m, un objetivo. *Impacto:* 16 (2d10 + 5) de daño contundente. Si el objetivo es una criatura Mediana o más pequeña, quedará agarrada (CD 15 para escapar). El glabrezu tiene dos tenazas y cada una puede agarrar a un único objetivo.
+
+### Puñetazo
+*Ataque con arma cuerpo a cuerpo:* +9 a impactar, alcance 1,5 m, un objetivo. *Impacto:* 7 (2d4 + 2) de daño contundente.

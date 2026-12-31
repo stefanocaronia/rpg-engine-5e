@@ -26,8 +26,8 @@ Der Vampir hat folgende Makel:
 ### Mehrfachangriff
 Der Vampir führt zwei Angriffe aus, von denen nur einer ein Bissangriff sein kann.
 
-### Biss
-*Nahkampfwaffenangriff:* +6 auf Treffer, Reichweite 1,5 m, eine bereitwillige oder vom Vampir gepackte oder kampfunfähige oder festgesetzte Kreatur. *Treffer:* 6 (1W6+3) Stichschaden plus 7 (2W6) nekrotischer Schaden. Das Trefferpunktemaximum des Ziels wird um den Betrag des erlittenen nekrotischen Schadens verringert, und der Vampir erhält Trefferpunkte in Höhe dieses Betrags. Das Trefferpunktemaximum bleibt verringert, bis das Ziel eine lange Rast beendet. Wenn das Trefferpunktemaximum durch diesen Effekt auf 0 sinkt, stirbt das Ziel.
-
 ### Klauen
 *Nahkampfwaffenangriff:* +6 auf Treffer, Reichweite 1,5 m, eine Kreatur. *Treffer:* 8 (2W4+3) Hiebschaden. Anstatt Schaden zu bewirken, kann der Vampir das Ziel packen (Rettungswurf-SG 13).
+
+### Biss
+*Nahkampfwaffenangriff:* +6 auf Treffer, Reichweite 1,5 m, eine bereitwillige oder vom Vampir gepackte oder kampfunfähige oder festgesetzte Kreatur. *Treffer:* 6 (1W6+3) Stichschaden plus 7 (2W6) nekrotischer Schaden. Das Trefferpunktemaximum des Ziels wird um den Betrag des erlittenen nekrotischen Schadens verringert, und der Vampir erhält Trefferpunkte in Höhe dieses Betrags. Das Trefferpunktemaximum bleibt verringert, bis das Ziel eine lange Rast beendet. Wenn das Trefferpunktemaximum durch diesen Effekt auf 0 sinkt, stirbt das Ziel.

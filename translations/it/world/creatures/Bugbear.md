@@ -4,11 +4,11 @@ name: Bugbear
 
 ## Tratti
 
-### Attacco a sorpresa
-Se il bugbear sorprende una creatura e la colpisce con un attacco durante il primo round di combattimento, il bersaglio subisce 7 (2d6) danni extra dall'attacco.
-
 ### Bruto
 Quando il bugbear colpisce con un'arma da mischia, l'attacco infligge un dado extra del tipo di danno dell'arma (già incluso nell'attacco).
+
+### Attacco a sorpresa
+Se il bugbear sorprende una creatura e la colpisce con un attacco durante il primo round di combattimento, il bersaglio subisce 7 (2d6) danni extra dall'attacco.
 
 ## Azioni
 

@@ -4,11 +4,11 @@ name: Orca
 
 ## Atributos
 
-### Aguantar la Respiración
-La orca puede aguantar la respiración durante 30 minutos.
-
 ### Ecolocalización
 La orca perderá su visión ciega si está ensordecida.
+
+### Aguantar la Respiración
+La orca puede aguantar la respiración durante 30 minutos.
 
 ### Oído Agudo
 La orca tiene ventaja en las pruebas de Sabiduría (Percepción) que dependan del oído.

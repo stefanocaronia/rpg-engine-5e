@@ -100,11 +100,11 @@ Dans une zone à **visibilité nulle**, comme dans les ténèbres, un brouillard
 
 La présence ou l’absence de source de lumière dans l’environnement engendre trois catégories d’éclairage : lumière vive, lumière faible et ténèbres.
 
-Une **lumière vive** permet à la plupart des créatures de voir normalement. Un ciel chargé suffit à produire une lumière vive, de même que les torches, lanternes, flammes et autres sources de lumière, du moins dans un certain rayon.
+**Lumière vive.** Une lumière vive permet à la plupart des créatures de voir normalement. Un ciel chargé suffit à produire une lumière vive, de même que les torches, lanternes, flammes et autres sources de lumière, du moins dans un certain rayon.
 
-Une **lumière faible**, ou pénombre, produit une zone à visibilité réduite. Une zone de lumière faible est généralement en lisière d’une source de lumière vive, comme une torche, et des ténèbres environnantes. La douce lueur du crépuscule et de l’aube compte aussi comme lumière faible. De même, une pleine lune brillante peut baigner le paysage de lumière faible.
+**Lumière faible.** Une lumière faible, ou pénombre, produit une zone à visibilité réduite. Une zone de lumière faible est généralement en lisière d’une source de lumière vive, comme une torche, et des ténèbres environnantes. La douce lueur du crépuscule et de l’aube compte aussi comme lumière faible. De même, une pleine lune brillante peut baigner le paysage de lumière faible.
 
-Les **ténèbres** créent une zone à visibilité nulle. En extérieur et de nuit, les personnages sont exposés aux ténèbres (même avec du clair de lune), comme c’est le cas au fond du donjon ou de souterrains non éclairés, ou dans une zone de ténèbres magiques.
+**Ténèbres.** Les ténèbres créent une zone à visibilité nulle. En extérieur et de nuit, les personnages sont exposés aux ténèbres (même avec du clair de lune), comme c’est le cas au fond du donjon ou de souterrains non éclairés, ou dans une zone de ténèbres magiques.
 
 #### Vision aveugle
 

@@ -4,20 +4,20 @@ name: Lehmgolem
 
 ## Merkmale
 
+### Säureabsorption
+Der Golem erleidet keinen Schaden durch Säure, sondern gewinnt Trefferpunkte in Höhe des Säureschadens zurück.
+
 ### Berserker
 Wenn der Golem seinen Zug mit höchstens 60 Trefferpunkten beginnt, würfle mit einem W6. Bei einer 6 gerät der Golem in Kampfrausch. Im Kampfrausch greift der Golem die Kreatur an, die ihm am nächsten ist und die er sehen kann. Befindet sich keine Kreatur in Angriffsreichweite, greift der Golem ein Objekt an, vorzugsweise eines, das kleiner ist als er selbst. Der Kampfrausch hält an, bis der Golem zerstört wird oder alle Trefferpunkte zurückgewinnt.
+
+### Unveränderliche Form
+Der Golem ist gegen alle Zauber und Effekte, die seine Gestalt ändern würden, immun.
 
 ### Magieresistenz
 Der Golem ist bei Rettungswürfen gegen Zauber und andere magische Effekte im Vorteil.
 
 ### Magische Waffen
 Die Waffenangriffe des Golems sind magisch.
-
-### Säureabsorption
-Der Golem erleidet keinen Schaden durch Säure, sondern gewinnt Trefferpunkte in Höhe des Säureschadens zurück.
-
-### Unveränderliche Form
-Der Golem ist gegen alle Zauber und Effekte, die seine Gestalt ändern würden, immun.
 
 ## Aktionen
 

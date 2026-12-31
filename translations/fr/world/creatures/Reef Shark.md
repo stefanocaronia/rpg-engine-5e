@@ -6,11 +6,11 @@ Plus petit que le requin géant et le requin-chasseur, le **requin de récif** s
 
 ## Traits
 
-### Respiration aquatique
-Le requin ne peut respirer que sous l’eau.
-
 ### Tactique de meute
 Quand au moins un de ses alliés non neutralisés se situe dans un rayon de 1,50 m de la créature qu’il cible, le requin est avantagé au jet d’attaque correspondant.
+
+### Respiration aquatique
+Le requin ne peut respirer que sous l’eau.
 
 ## Actions
 

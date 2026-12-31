@@ -7,11 +7,11 @@ name: Ombra
 ### Amorfo
 L'ombra può muoversi attraverso uno spazio stretto fino a 2,5 centimetri senza doversi stringere.
 
-### Debolezza al sole
-Quando è esposta alla luce del sole, l'ombra subisce svantaggio ai tiri per colpire, alle prove di caratteristica e ai tiri salvezza.
-
 ### Furtività d'ombra
 Quando si trova in condizioni di luce fioca o oscurità, l'ombra può nascondersi come azione bonus.
+
+### Debolezza al sole
+Quando è esposta alla luce del sole, l'ombra subisce svantaggio ai tiri per colpire, alle prove di caratteristica e ai tiri salvezza.
 
 ## Azioni
 

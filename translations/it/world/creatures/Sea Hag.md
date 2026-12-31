@@ -17,10 +17,10 @@ A meno che il bersaglio non sia sorpreso o la rivelazione della vera forma della
 ### Artigli
 *Attacco con arma da mischia:* +5 al tiro per colpire, portata 1,5 m, un bersaglio. *Colpito:* 10 (2d6 + 3) danni taglienti.
 
+### Sguardo mortale
+La megera prende di mira una creatura spaventata visibile entro un raggio di 9 metri. Se il bersaglio può vedere la megera, deve superare un tiro salvezza su Saggezza con CD 11 contro questa magia, altrimenti scende a 0 punti ferita.
+
 ### Aspetto illusorio
 La megera avvolge se stessa e tutto ciò che indossa o trasporta in un'illusione magica che la fa apparire come un creatura brutta, di taglia e di forma umanoide simile alla sua. L'illusione termina se la megera usa un'azione bonus per terminarla o se muore.
 
 I cambiamenti apportati da questo effetto non passano il vaglio di un'ispezione fisica. Per esempio, la megera potrebbe apparire priva di artigli, ma chiunque toccasse la sua mano sentirebbe che è artigliata. Sotto ogni altro aspetto, una creatura deve usare un'azione per ispezionare l'illusione e superare una prova di Intelligenza (Indagare) con CD 16 per capire che la megera è camuffata.
-
-### Sguardo mortale
-La megera prende di mira una creatura spaventata visibile entro un raggio di 9 metri. Se il bersaglio può vedere la megera, deve superare un tiro salvezza su Saggezza con CD 11 contro questa magia, altrimenti scende a 0 punti ferita.

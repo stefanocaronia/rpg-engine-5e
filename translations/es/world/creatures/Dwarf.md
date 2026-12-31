@@ -9,11 +9,11 @@ Tu personaje enano tiene una serie de características innatas, que son una part
 ### Mejora de Característica
 Tu puntuación de Constitución aumenta en 2.
 
-### Alineamiento
-La mayoría de los enanos son legales, pues creen firmemente en las ventajas de una sociedad bien estructurada. Además, tienden a ser buenos, ya que poseen un fuerte sentido del juego limpio y creen que todos merecen compartir los frutos de un orden justo.
-
 ### Edad
 Los enanos alcanzan la madurez a la misma edad que los humanos, pero se les considera jóvenes hasta los cincuenta años. Viven, de media, unos trescientos cincuenta años.
+
+### Alineamiento
+La mayoría de los enanos son legales, pues creen firmemente en las ventajas de una sociedad bien estructurada. Además, tienden a ser buenos, ya que poseen un fuerte sentido del juego limpio y creen que todos merecen compartir los frutos de un orden justo.
 
 ### Tamaño
 Los enanos miden entre 1,2 y 1,5 m de altura y pesan unos 75 kg de media. Eres de tamaño Mediano.

@@ -16,13 +16,69 @@ export default {
     // The sections of a rules chapter the SRD lacks: none, its Apéndice MJ-A has every condition.
     ourSections: {},
     // The errors of the SRD that change a rule, against the English SRD: in a file written, its wrong text, every time, and the right one.
-    errata: [],
+    errata: [
+        {
+            file: "world/creatures/Unicorn.md",
+            wrong: "### Cascos\nEl unicornio",
+            right: "### Cascos (acción legendaria)\nEl unicornio",
+            why: "the legendary action has the title of the action above, where the English page tells them apart",
+        },
+    ],
+    // The terms the English chapter opens a paragraph with, which this SRD writes after its first words, with the title we open the paragraph with: a paragraph's
+    // bold opening is the title rules finds it by.
+    openings: {
+        "Beyond 1st Level.md": {
+            "legales buenas": "Legal bueno",
+            "neutrales buenas": "Neutral bueno",
+            "caóticos buenos": "Caótico bueno",
+            "legales neutrales": "Legal neutral",
+            "caóticas neutrales": "Caótico neutral",
+            "legales malvados": "Legal malvado",
+            "caóticas malvadas": "Caótico malvado",
+        },
+        "Adventuring.md": {
+            "luz brillante": "Luz brillante",
+            "luz tenue": "Luz tenue",
+            oscuridad: "Oscuridad",
+        },
+        "Spellcasting.md": {
+            abjuración: "Abjuración",
+            adivinación: "Adivinación",
+            conjuración: "Conjuración",
+            encantamiento: "Encantamiento",
+            evocación: "Evocación",
+            ilusionismo: "Ilusionismo",
+            nigromancia: "Nigromancia",
+            transmutación: "Transmutación",
+        },
+        "Monsters.md": {
+            aberraciones: "Aberraciones",
+            autómatas: "Autómatas",
+            bestias: "Bestias",
+            celestiales: "Celestiales",
+            cienos: "Cienos",
+            dragones: "Dragones",
+            elementales: "Elementales",
+            feéricos: "Feéricos",
+            gigantes: "Gigantes",
+            humanoides: "Humanoides",
+            infernales: "Infernales",
+            monstruosidades: "Monstruosidades",
+            "muertos vivientes": "Muertos vivientes",
+            plantas: "Plantas",
+        },
+    },
     // Where each rules chapter is in the PDF: from the heading that opens it, on its page, to the one that opens what follows, and the sections it takes
     // from elsewhere; a chapter title the SRD lacks is ours, from the chapters of the Spanish Player's Handbook.
     chapters: {
         "Races.md": { from: ["Razas", 2], to: ["Elfo", 2] },
         "Beyond 1st Level.md": { from: ["Más allá del nivel 1", 56], to: ["Trasfondos", 60] },
-        "Equipment.md": { from: ["Equipo", 63], to: ["Dotes", 78] },
+        "Equipment.md": {
+            from: ["Equipo", 63],
+            to: ["Dotes", 78],
+            // The table of the weapons, which the SRD sets after the improvised ones, under the special ones, as in English.
+            move: [{ from: ["Armas", 67], before: ["Armas improvisadas", 67] }],
+        },
         "Using Ability Scores.md": { from: ["Uso de las puntuaciones de característica", 79], to: ["Tiempo", 88] },
         "Adventuring.md": { title: "Aventuras", from: ["Tiempo", 88], to: ["Estructura de un combate", 95] },
         "Combat.md": { title: "Combate", from: ["Estructura de un combate", 95], to: ["Lanzamiento de conjuros", 106] },
@@ -38,10 +94,19 @@ export default {
             to: ["Monstruos (A)", 282],
             with: [{ from: ["Plantilla de semidragón", 380], to: ["Semidragón rojo veterano", 380] }],
             // The sidebar the SRD sets among the senses is a section after them in English, as its headings' levels follow.
-            move: { from: ["Competencias con armadura, armas y herramientas", 278], before: ["Idiomas", 278] },
+            move: [{ from: ["Competencias con armadura, armas y herramientas", 278], before: ["Idiomas", 278] }],
         },
         "Conditions.md": { from: ["Apéndice MJ-A: Estados", 389], to: ["Apéndice MJ-B: Panteones histórico-fantásticos", 391] },
-        "Fantasy-Historical Pantheons.md": { from: ["Apéndice MJ-B: Panteones histórico-fantásticos", 391], to: ["Apéndice MJ-C: Los planos de existencia", 394] },
+        "Fantasy-Historical Pantheons.md": {
+            from: ["Apéndice MJ-B: Panteones histórico-fantásticos", 391],
+            to: ["Apéndice MJ-C: Los planos de existencia", 394],
+            // The tables of the deities, which the SRD sets together at the end, each under its pantheon, as in English.
+            move: [
+                { from: ["Deidades celtas", 391], before: ["El panteón griego", 391] },
+                { from: ["Deidades griegas", 392], before: ["El panteón egipcio", 391] },
+                { from: ["Deidades egipcias", 392], before: ["El panteón nórdico", 391] },
+            ],
+        },
         "The Planes of Existence.md": { from: ["Apéndice MJ-C: Los planos de existencia", 394], to: ["Apéndice MM-A: Criaturas diversas", 397] },
         "Nonplayer Characters.md": { from: ["Apéndice MM-B: Personajes no jugadores", 428], to: ["Acólito", 428] },
     },

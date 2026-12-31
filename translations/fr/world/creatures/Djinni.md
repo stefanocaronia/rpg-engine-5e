@@ -4,15 +4,15 @@ name: Djinn
 
 ## Traits
 
+### Trépas élémentaire
+Si le djinn meurt, son corps se désintègre en douce brise pour ne laisser dans son sillage que l’équipement qu’il portait.
+
 ### Sorts innés
 La caractéristique d’incantation des sorts innés du djinn est le Charisme (DD de sauvegarde des sorts 17, +9 pour toucher avec ses attaques de sort). Il peut spontanément lancer les sorts suivants sans la moindre composante matérielle :
 
 - À volonté : *détection de la magie*, *détection du mal et du bien*, *vague tonnante*
 - 3/jour chacun : *création de nourriture et d’eau* (peut produire du vin plutôt que de l’eau), *don des langues*, *vent divin*
 - 1/jour chacun : *changement de plan*, *création*, *forme gazeuse*, *image majeure*, *invisibilité*, *invocation d’élémentaire* (élémentaire de l’air uniquement)
-
-### Trépas élémentaire
-Si le djinn meurt, son corps se désintègre en douce brise pour ne laisser dans son sillage que l’équipement qu’il portait.
 
 ## Actions
 

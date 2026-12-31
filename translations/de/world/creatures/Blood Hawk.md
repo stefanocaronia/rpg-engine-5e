@@ -6,11 +6,11 @@ Der **Blutfalke** wurde nach seinem tiefroten Gefieder und seiner aggressiven Na
 
 ## Merkmale
 
-### Rudeltaktik
-Der Falke ist bei Angriffswürfen gegen eine Kreatur im Vorteil, wenn sich mindestens einer seiner Verbündeten, der nicht kampfunfähig ist, im Abstand von bis zu 1,5 Metern von der Kreatur befindet.
-
 ### Scharfe Sicht
 Der Falke ist bei Weisheitswürfen (Wahrnehmung), die auf Sicht basieren, im Vorteil.
+
+### Rudeltaktik
+Der Falke ist bei Angriffswürfen gegen eine Kreatur im Vorteil, wenn sich mindestens einer seiner Verbündeten, der nicht kampfunfähig ist, im Abstand von bis zu 1,5 Metern von der Kreatur befindet.
 
 ## Aktionen
 

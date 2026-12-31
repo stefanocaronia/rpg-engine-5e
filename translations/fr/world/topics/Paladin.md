@@ -80,10 +80,6 @@ Cette aptitude est sans effet sur les morts-vivants et les artificiels.
 
 Au niveau 2, vous décidez de vous spécialiser dans un style de combat particulier. Choisissez l’une des options suivantes. Vous ne pouvez pas opter plus d’une fois pour un même Style de combat, si vous avez de nouveau la possibilité d’en choisir un.
 
-#### Armes à deux mains
-
-Lorsque vous obtenez un 1 ou un 2 sur un dé de dégâts d’une attaque effectuée avec une arme de corps à corps que vous tenez à deux mains, vous pouvez relancer ce dé, auquel cas c’est le nouveau jet qui s’applique. Pour que vous puissiez recevoir ce bénéfice, l’arme doit afficher la propriété « deux mains » ou « polyvalente ».
-
 #### Défense
 
 Tant que vous portez une armure, vous recevez un bonus de +1 en CA.
@@ -91,6 +87,10 @@ Tant que vous portez une armure, vous recevez un bonus de +1 en CA.
 #### Duel
 
 Lorsque vous maniez une arme de corps à corps dans une main et aucune autre arme, vous recevez un bonus de +2 aux jets de dégâts de cette arme.
+
+#### Armes à deux mains
+
+Lorsque vous obtenez un 1 ou un 2 sur un dé de dégâts d’une attaque effectuée avec une arme de corps à corps que vous tenez à deux mains, vous pouvez relancer ce dé, auquel cas c’est le nouveau jet qui s’applique. Pour que vous puissiez recevoir ce bénéfice, l’arme doit afficher la propriété « deux mains » ou « polyvalente ».
 
 #### Protection
 

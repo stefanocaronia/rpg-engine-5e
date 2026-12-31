@@ -6,11 +6,11 @@ name: Rieseneule
 
 ## Merkmale
 
-### Scharfes Gehör und scharfer Geruchssinn
-Die Eule ist bei Weisheitswürfen (Wahrnehmung), die auf Gehör oder Sicht basieren, im Vorteil.
-
 ### Vorbeifliegen
 Die Eule provoziert keine Gelegenheitsangriffe, wenn sie die Reichweite eines Feindes verlässt.
+
+### Scharfes Gehör und scharfer Geruchssinn
+Die Eule ist bei Weisheitswürfen (Wahrnehmung), die auf Gehör oder Sicht basieren, im Vorteil.
 
 ## Aktionen
 

@@ -4,11 +4,11 @@ name: Wasserelementar
 
 ## Merkmale
 
-### Einfrieren
-Wenn der Elementar Kälteschaden erleidet, gefriert er teilweise. Seine Bewegungsrate ist bis zum Ende seines nächsten Zugs um sechs Meter verringert.
-
 ### Wassergestalt
 Der Elementar kann in den Bereich einer feindlich gesinnten Kreatur eindringen und dort stoppen. Er kann sich durch einen engen Bereich mit einer Breite von nur 2,5 Zentimetern bewegen, ohne sich quetschen zu müssen.
+
+### Einfrieren
+Wenn der Elementar Kälteschaden erleidet, gefriert er teilweise. Seine Bewegungsrate ist bis zum Ende seines nächsten Zugs um sechs Meter verringert.
 
 ## Aktionen
 

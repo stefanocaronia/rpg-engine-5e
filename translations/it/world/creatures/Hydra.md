@@ -14,11 +14,11 @@ Ogni volta che l'idra subisce 25 o più danni in un singolo turno, una delle tes
 
 Alla fine del suo turno, due teste ricrescono per ogni testa morta dal suo ultimo turno, a meno che nel corso di tale periodo non abbia subito danni da fuoco. L'idra recupera 10 punti ferita per ogni testa ricresciuta in questo modo.
 
-### Sempre all'erta
-Mentre l'idra dorme, almeno una delle sue teste rimane vigile.
-
 ### Teste reattive
 Per ogni testa che l'idra possiede oltre la prima, riceve una reazione extra che può essere usata soltanto per gli attacchi di opportunità.
+
+### Sempre all'erta
+Mentre l'idra dorme, almeno una delle sue teste rimane vigile.
 
 ## Azioni
 

@@ -4,11 +4,11 @@ name: Unsichtbarer Pirscher
 
 ## Merkmale
 
-### Einwandfreier Fährtenleser
-Der Beschwörer weist dem Pirscher eine Beute zu. Der Pirscher kennt die Richtung und Entfernung zu seiner Beute, solange die beiden sich auf der gleichen Existenzebene befinden. Der Pirscher weiß auch, wo sich sein Beschwörer befindet.
-
 ### Unsichtbarkeit
 Der Pirscher ist unsichtbar.
+
+### Einwandfreier Fährtenleser
+Der Beschwörer weist dem Pirscher eine Beute zu. Der Pirscher kennt die Richtung und Entfernung zu seiner Beute, solange die beiden sich auf der gleichen Existenzebene befinden. Der Pirscher weiß auch, wo sich sein Beschwörer befindet.
 
 ## Aktionen
 

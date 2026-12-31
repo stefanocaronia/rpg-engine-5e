@@ -16,11 +16,11 @@ Das Attribut zum angeborenen Zauberwirken der Lamia ist Charisma (Zauberrettungs
 ### Mehrfachangriff
 Die Lamia führt zwei Angriffe aus: einen Klauenangriff und einen mit ihrem Dolch, oder Vergiftende Berührung.
 
-### Dolch
-*Nahkampfwaffenangriff:* +5 auf Treffer, Reichweite 1,5 m, ein Ziel. *Treffer:* 5 (1W4+3) Stichschaden.
-
 ### Klauen
 *Nahkampfwaffenangriff:* +5 auf Treffer, Reichweite 1,5 m, ein Ziel. *Treffer:* 14 (2W10+3) Hiebschaden.
+
+### Dolch
+*Nahkampfwaffenangriff:* +5 auf Treffer, Reichweite 1,5 m, ein Ziel. *Treffer:* 5 (1W4+3) Stichschaden.
 
 ### Vergiftende Berührung
 *Nahkampf-Zauberangriff:* +5 auf Treffer, Reichweite 1,5 m, eine Kreatur. *Treffer:* Das Ziel ist eine Stunde lang magisch verflucht. Bis der Fluch endet, ist das Ziel bei Weisheitsrettungswürfen und allen Attributswürfen im Nachteil.

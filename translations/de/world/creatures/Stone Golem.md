@@ -4,14 +4,14 @@ name: Steingolem
 
 ## Merkmale
 
+### Unveränderliche Form
+Der Golem ist gegen alle Zauber und Effekte, die seine Gestalt ändern würden, immun.
+
 ### Magieresistenz
 Der Golem ist bei Rettungswürfen gegen Zauber und andere magische Effekte im Vorteil.
 
 ### Magische Waffen
 Die Waffenangriffe des Golems sind magisch.
-
-### Unveränderliche Form
-Der Golem ist gegen alle Zauber und Effekte, die seine Gestalt ändern würden, immun.
 
 ## Aktionen
 

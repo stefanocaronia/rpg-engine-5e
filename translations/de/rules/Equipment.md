@@ -88,23 +88,6 @@ Trägst du schwere Rüstung, darfst du deinen Geschicklichkeitsmodifikator nicht
 
 ***Ritterrüstung:*** Eine Ritterrüstung besteht aus geformten, ineinandergreifenden Metallplatten, die den ganzen Körper bedecken. Zur Ritterrüstung gehören Handschuhe, schwere Lederstiefel, ein Helm mit Visier und eine dicke Wattierung unter der Rüstung. Schnallen und Riemen verteilen das Gewicht über den Körper.
 
-### Rüstungen an- und ablegen
-
-Wie lange es dauert, eine Rüstung an- und abzulegen, hängt von der Rüstungskategorie ab.
-
-***Anlegen:*** Dies ist die Zeit, die zum Anlegen der Rüstung benötigt wird. Du profitierst erst von der RK der Rüstung, nachdem du die notwendige Zeit mit dem vollständigen Anlegen der Rüstung verbracht hast.
-
-***Ablegen:*** Dies ist die Zeit, die zum Ablegen der Rüstung benötigt wird. Wenn dir jemand hilft, brauchst du nur halb so lange.
-
-**Rüstung an- und ablegen**
-
-| Kategorie | Anlegen | Ablegen |
-|---|---|---|
-| Leichte Rüstung | 1 Minute | 1 Minute |
-| Mittelschwere Rüstung | 5 Minuten | 1 Minute |
-| Schwere Rüstung | 10 Minuten | 5 Minuten |
-| Schild | 1 Aktion | 1 Aktion |
-
 **Rüstung**
 
 | Rüstung | Kosten | Rüstungsklasse (RK) | Stärke | Heimlichkeit | Gewicht |
@@ -126,6 +109,23 @@ Wie lange es dauert, eine Rüstung an- und abzulegen, hängt von der Rüstungska
 | Ritterrüstung | 1.500 GM | 18 | STR 15 | Nachteil | 32,5 kg |
 | *Schild* | | | | | |
 | Schild | 10 GM | +2 | − | − | 3 kg |
+
+### Rüstungen an- und ablegen
+
+Wie lange es dauert, eine Rüstung an- und abzulegen, hängt von der Rüstungskategorie ab.
+
+***Anlegen:*** Dies ist die Zeit, die zum Anlegen der Rüstung benötigt wird. Du profitierst erst von der RK der Rüstung, nachdem du die notwendige Zeit mit dem vollständigen Anlegen der Rüstung verbracht hast.
+
+***Ablegen:*** Dies ist die Zeit, die zum Ablegen der Rüstung benötigt wird. Wenn dir jemand hilft, brauchst du nur halb so lange.
+
+**Rüstung an- und ablegen**
+
+| Kategorie | Anlegen | Ablegen |
+|---|---|---|
+| Leichte Rüstung | 1 Minute | 1 Minute |
+| Mittelschwere Rüstung | 5 Minuten | 1 Minute |
+| Schwere Rüstung | 10 Minuten | 5 Minuten |
+| Schild | 1 Aktion | 1 Aktion |
 
 ## Waffen
 
@@ -177,18 +177,6 @@ Hier werden Waffen mit besonderen Regeln beschrieben.
 
 Wenn du eine Aktion, Bonusaktion oder Reaktion verwendest, um mit einem Netz anzugreifen, kannst du nur einen Angriff ausführen, egal, wie viele Angriffe du normalerweise ausführen könntest.
 
-#### Improvisierte Waffen
-
-Manchmal haben die Charaktere ihre Waffen nicht zur Hand, sodass sie improvisieren müssen. Eine improvisierte Waffe ist ein Gegenstand, der mit einer oder zwei Händen geführt werden kann: eine zerbrochene Flasche, ein Tischbein, eine Pfanne, ein Wagenrad oder ein toter Goblin.
-
-Eine improvisierte Waffe ist einer richtigen Waffe häufig sehr ähnlich und kann als solche behandelt werden. Ein Tischbein ähnelt zum Beispiel einem Knüppel. Der SL kann entscheiden, dass ein Charakter, der im Umgang mit einer Waffe geübt ist, einen ähnlichen Gegenstand verwenden und seinen Übungsbonus addieren darf.
-
-Andere Gegenstände verursachen 1W4 Schaden (der SL bestimmt die zum Gegenstand passende Schadensart). Wenn ein Charakter einen Nahkampfangriff mit einer Fernkampfwaffe ausführt oder eine Nahkampfwaffe wirft, die nicht die Eigenschaft „Wurfwaffe“ besitzt, verursacht die Waffe ebenfalls 1W4 Schaden. Eine improvisierte Wurfwaffe hat eine Grundreichweite von sechs Metern und eine Maximalreichweite von 18 Metern.
-
-#### Versilberte Waffen
-
-Manche Monster, die gegen nichtmagische Waffen immun oder resistent sind, sind anfällig für versilberte Waffen. Vorsichtige Abenteurer investieren daher einige Münzen, um ihre Waffen versilbern zu lassen. Es kostet 100 GM, eine einzelne Waffe oder zehn Geschosse versilbern zu lassen. Diese Kosten enthalten nicht nur den Preis für das notwendige Silber, sondern auch für die Zeit und Expertise, die erforderlich sind, um eine Waffe zu versilbern, ohne ihre Wirksamkeit zu beeinträchtigen.
-
 **Waffen**
 
 | Name | Kosten | Schaden | Gewicht | Eigenschaften |
@@ -234,6 +222,18 @@ Manche Monster, die gegen nichtmagische Waffen immun oder resistent sind, sind a
 | Blasrohr | 10 GM | 1 Stich | 0,5 kg | Geschosse (Reichweite 7,5/30), laden |
 | Langbogen | 50 GM | 1W8 Stich | 1 kg | Geschosse (Reichweite 45/180), schwer, zweihändig |
 | Netz | 1 GM | − | 1,5 kg | Besonders, Wurfwaffe (Reichweite 1,5/4,5) |
+
+#### Improvisierte Waffen
+
+Manchmal haben die Charaktere ihre Waffen nicht zur Hand, sodass sie improvisieren müssen. Eine improvisierte Waffe ist ein Gegenstand, der mit einer oder zwei Händen geführt werden kann: eine zerbrochene Flasche, ein Tischbein, eine Pfanne, ein Wagenrad oder ein toter Goblin.
+
+Eine improvisierte Waffe ist einer richtigen Waffe häufig sehr ähnlich und kann als solche behandelt werden. Ein Tischbein ähnelt zum Beispiel einem Knüppel. Der SL kann entscheiden, dass ein Charakter, der im Umgang mit einer Waffe geübt ist, einen ähnlichen Gegenstand verwenden und seinen Übungsbonus addieren darf.
+
+Andere Gegenstände verursachen 1W4 Schaden (der SL bestimmt die zum Gegenstand passende Schadensart). Wenn ein Charakter einen Nahkampfangriff mit einer Fernkampfwaffe ausführt oder eine Nahkampfwaffe wirft, die nicht die Eigenschaft „Wurfwaffe“ besitzt, verursacht die Waffe ebenfalls 1W4 Schaden. Eine improvisierte Wurfwaffe hat eine Grundreichweite von sechs Metern und eine Maximalreichweite von 18 Metern.
+
+#### Versilberte Waffen
+
+Manche Monster, die gegen nichtmagische Waffen immun oder resistent sind, sind anfällig für versilberte Waffen. Vorsichtige Abenteurer investieren daher einige Münzen, um ihre Waffen versilbern zu lassen. Es kostet 100 GM, eine einzelne Waffe oder zehn Geschosse versilbern zu lassen. Diese Kosten enthalten nicht nur den Preis für das notwendige Silber, sondern auch für die Zeit und Expertise, die erforderlich sind, um eine Waffe zu versilbern, ohne ihre Wirksamkeit zu beeinträchtigen.
 
 ## Abenteurerausrüstung
 

@@ -4,14 +4,14 @@ name: Torve
 
 ## Traits
 
-### Camouflage dans la rocaille
-Le torve est avantagé aux tests de Dextérité (Discrétion) visant à se cacher en terrain rocheux.
+### Sens diminués
+Le torve ne peut recourir à la vision aveugle s’il est à la fois assourdi et privé d’odorat.
 
 ### Odorat et ouïe aiguisés
 Le torve est avantagé aux tests de Sagesse (Perception) qui font intervenir l’ouïe ou l’odorat.
 
-### Sens diminués
-Le torve ne peut recourir à la vision aveugle s’il est à la fois assourdi et privé d’odorat.
+### Camouflage dans la rocaille
+Le torve est avantagé aux tests de Dextérité (Discrétion) visant à se cacher en terrain rocheux.
 
 ## Actions
 

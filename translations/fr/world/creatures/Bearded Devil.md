@@ -4,14 +4,14 @@ name: Diable barbu
 
 ## Traits
 
-### Inébranlable
-Le diable ne peut pas être effrayé tant qu’il voit une créature alliée dans un rayon de 9 m.
+### Vision du diable
+Les ténèbres magiques ne gênent en rien la vision dans le noir du diable.
 
 ### Résistance à la magie
 Le diable est avantagé aux jets de sauvegarde contre les sorts et autres effets magiques.
 
-### Vision du diable
-Les ténèbres magiques ne gênent en rien la vision dans le noir du diable.
+### Inébranlable
+Le diable ne peut pas être effrayé tant qu’il voit une créature alliée dans un rayon de 9 m.
 
 ## Actions
 

@@ -68,6 +68,10 @@ Du wählst einen bestimmten Kampfstil als Spezialisierung. Entscheide dich für 
 
 Du erhältst einen Bonus von +2 auf alle Angriffswürfe mit Fernkampfwaffen.
 
+#### Verteidigung
+
+Solange du eine Rüstung trägst, erhältst du einen Bonus von +1 auf deine RK.
+
 #### Duellieren
 
 Kämpfst du mit einer einhändig geführten Nahkampfwaffe und keiner weiteren Waffe in deiner Zweithand, erhältst du einen Bonus von +2 auf die Schadenswürfe mit dieser Waffe.
@@ -79,10 +83,6 @@ Wenn du beim Angriff mit einer zweihändigen Nahkampfwaffe beim Schadenswurf ein
 #### Leibwache
 
 Führt eine Kreatur einen Angriff auf ein Ziel im Umkreis von bis zu 1,5 Metern von dir aus, das nicht du selbst bist, kannst du deine Reaktion dazu verwenden, dem Angreifer bei seinem Angriffswurf einen Nachteil zu verleihen. Du musst dafür einen Schild tragen.
-
-#### Verteidigung
-
-Solange du eine Rüstung trägst, erhältst du einen Bonus von +1 auf deine RK.
 
 #### Zwei-Waffen-Kampf
 
@@ -118,6 +118,6 @@ Ab der 9. Stufe kannst du einen misslungenen Rettungswurf wiederholen. Wenn du d
 
 Du kannst dieses Merkmal ab der 13. Stufe zweimal und ab der 17. Stufe dreimal zwischen einer langen Rast verwenden.
 
-## Kampfarchetypen
+## Die Kampfarchetypen
 
 Unterschiedliche Kämpfer wählen verschiedene Herangehensweisen, um ihre Kampfkunst zu perfektionieren. Der Kampfarchetyp, für den du dich entscheidest, spiegelt deine Herangehensweise wider.

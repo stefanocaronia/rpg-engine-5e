@@ -132,15 +132,21 @@ Au niveau 3, vous apprenez à façonner les sorts que vous lancez. Vous choisiss
 
 Vous ne pouvez appliquer qu’une option de métamagie à l’incantation d’un sort, sauf si cette option précise le contraire.
 
-#### Sort accéléré
+#### Sort prévenant
 
-Lorsque vous lancez un sort dont le temps d’incantation est égal à 1 action, vous pouvez dépenser 2 points de sorcellerie pour réduire son temps d’incantation à 1 action bonus pour la présente incantation.
+Lorsque vous lancez un sort qui contraint d’autres créatures à effectuer un jet de sauvegarde, vous pouvez protéger certaines de ces créatures des pleins effets du sort. À cette fin, vous dépensez 1 point de sorcellerie et désignez des créatures dont le nombre n’excède pas votre modificateur de Charisme (minimum d’une créature). Toute créature ainsi désignée réussit automatiquement son jet de sauvegarde contre ce sort.
 
 #### Sort ample
 
 Lorsque vous lancez un sort dont la portée est supérieure ou égale à 1,50 m, vous pouvez dépenser 1 point de sorcellerie pour doubler la portée du sort.
 
 Si vous lancez un sort dont la portée est « contact » et dépensez 1 point de sorcellerie, sa portée devient 9 m.
+
+#### Sort renforcé
+
+Quand vous déterminez aléatoirement les dégâts d’un sort, vous pouvez dépenser 1 point de sorcellerie afin de relancer un nombre de dés de dégâts égal à votre modificateur de Charisme (minimum d’un dé). Vous devez garder les nouveaux jets.
+
+Vous pouvez recourir à Sort renforcé même si vous avez déjà utilisé une autre option de métamagie durant l’incantation du sort.
 
 #### Sort étendu
 
@@ -150,25 +156,19 @@ Lorsque vous lancez un sort dont la durée est supérieure ou égale à 1 minute
 
 Lorsque vous lancez un sort qui contraint une créature à effectuer un jet de sauvegarde pour résister à ses effets, vous pouvez dépenser 3 points de sorcellerie pour imposer le désavantage à une cible du sort lors de son premier jet de sauvegarde contre ce sort.
 
+#### Sort accéléré
+
+Lorsque vous lancez un sort dont le temps d’incantation est égal à 1 action, vous pouvez dépenser 2 points de sorcellerie pour réduire son temps d’incantation à 1 action bonus pour la présente incantation.
+
+#### Sort subtil
+
+Lorsque vous lancez un sort, vous pouvez dépenser 1 point de sorcellerie pour le lancer sans composantes verbales ni somatiques.
+
 #### Sort jumeau
 
 Lorsque vous lancez un sort qui ne cible qu’une créature et dont la portée n’est pas « personnelle », vous pouvez dépenser un nombre de points de sorcellerie égal au niveau du sort pour qu’il cible une deuxième créature à portée (1 point de sorcellerie si c’est un sort mineur).
 
 Pour être éligible, un sort ne doit pas pouvoir cibler plus d’une créature au niveau auquel il est lancé. Les sorts *projectile magique* et *rayon ardent* ne sont par exemple pas éligibles, contrairement à *rayon de givre*.
-
-#### Sort prévenant
-
-Lorsque vous lancez un sort qui contraint d’autres créatures à effectuer un jet de sauvegarde, vous pouvez protéger certaines de ces créatures des pleins effets du sort. À cette fin, vous dépensez 1 point de sorcellerie et désignez des créatures dont le nombre n’excède pas votre modificateur de Charisme (minimum d’une créature). Toute créature ainsi désignée réussit automatiquement son jet de sauvegarde contre ce sort.
-
-#### Sort renforcé
-
-Quand vous déterminez aléatoirement les dégâts d’un sort, vous pouvez dépenser 1 point de sorcellerie afin de relancer un nombre de dés de dégâts égal à votre modificateur de Charisme (minimum d’un dé). Vous devez garder les nouveaux jets.
-
-Vous pouvez recourir à Sort renforcé même si vous avez déjà utilisé une autre option de métamagie durant l’incantation du sort.
-
-#### Sort subtil
-
-Lorsque vous lancez un sort, vous pouvez dépenser 1 point de sorcellerie pour le lancer sans composantes verbales ni somatiques.
 
 ### Amélioration de caractéristique
 

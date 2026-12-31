@@ -4,11 +4,11 @@ name: Horriflamme (destrier noir)
 
 ## Traits
 
-### Illumination
-L’horriflamme émet une lumière vive sur un rayon de 3 m et une lumière faible sur 3 m de plus.
-
 ### Protection contre les flammes
 L’horriflamme peut octroyer la résistance aux dégâts de feu à quiconque la chevauche.
+
+### Illumination
+L’horriflamme émet une lumière vive sur un rayon de 3 m et une lumière faible sur 3 m de plus.
 
 ## Actions
 

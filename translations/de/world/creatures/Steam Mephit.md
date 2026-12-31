@@ -4,11 +4,11 @@ name: Dampf-Mephit
 
 ## Merkmale
 
-### Angeborenes Zauberwirken (1-mal täglich)
-Der Mephit kann den angeborenen Zauber *Verschwimmen* wirken, ohne Materialkomponenten zu benötigen. Sein Attribut zum angeborenen Zauberwirken ist Charisma.
-
 ### Todesexplosion
 Wenn der Mephit stirbt, vergeht er in einer Dampfwolke. Jede Kreatur im Abstand von bis zu 1,5 Metern vom Mephit muss einen SG-10-Geschicklichkeitsrettungswurf bestehen, oder sie erleidet 4 (1W8) Feuerschaden.
+
+### Angeborenes Zauberwirken (1-mal täglich)
+Der Mephit kann den angeborenen Zauber *Verschwimmen* wirken, ohne Materialkomponenten zu benötigen. Sein Attribut zum angeborenen Zauberwirken ist Charisma.
 
 ## Aktionen
 

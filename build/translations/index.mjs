@@ -1,6 +1,6 @@
 // Writes the text of the 5e's pages and rules chapters in a language into translations/<code>, from the official translation of the SRD 5.1 in it (CC BY
 // 4.0): node build/translations/index.mjs <code> <srd51-code.jsonl>, from lines.py; languages/<code>.mjs says where the parts of that PDF are and the words it
-// writes them with. Each page of world/ gets translations/<code>/world/<folder>/<its file>: its name, the SRD's, and its text, as the English page has it;
+// writes them with. Each page of world/ gets translations/<code>/world/<folder>/<its file>: its name, the SRD's, and its text, its sections in the English order;
 // each chapter of rules/ gets translations/<code>/rules/<its file>. A translated SRD sorts its lists by its own names, so a page is matched to its section by
 // what it holds (D-542): a spell by its header, a creature by its stat block, an item by its table row or type line; races, classes and chapters by their
 // place. matches/<code>.json keeps every match, with those fixed by hand ("by": "hand"), which a run keeps, and those a run is not sure of ("uncertain"),
@@ -10,8 +10,9 @@ import { join } from "node:path";
 import { pageText } from "../pages.mjs";
 import { chapterMatch } from "./chapters.mjs";
 import { matched, ordered } from "./matching.mjs";
+import { inEnglishOrder } from "./order.mjs";
 import { allSections } from "./sections/index.mjs";
-import { code, english, language, system } from "./source.mjs";
+import { code, english, language, localWords, system } from "./source.mjs";
 import { pageTranslation } from "./texts.mjs";
 
 const target = join(system, "translations", code);
@@ -28,7 +29,7 @@ report(english, written);
 function writeTranslations(pages, matches, sections)
 {
     rmSync(target, { recursive: true, force: true });
-    const written = [];
+    const texts = [];
 
     for (const page of pages) {
         const match = page.kind === "chapter" ? chapterMatch(page, sections) : matches.get(page.path);
@@ -38,17 +39,21 @@ function writeTranslations(pages, matches, sections)
         }
 
         const { name, body: text } = page.kind === "chapter" ? { name: undefined, body: match.body } : pageTranslation(page, match.section, sections, matches);
-        const body = corrected(page.path, text);
-        const path = join(target, page.path);
-        mkdirSync(join(path, ".."), { recursive: true });
-        // A name the SRD gives two pages, as the German Anhänger der Gesundheit, is ours for one of them, as its text names it.
-        const renamed = language.renames?.[page.path]?.name ?? name;
-        const aliases = language.aliases?.[page.path];
-        writeFileSync(path, name === undefined ? `${body}\n` : pageText({ name: renamed, ...(aliases === undefined ? {} : { aliases }) }, body));
-        written.push(page.path);
+        texts.push({ path: page.path, kind: page.kind, name, english: page.body, translated: corrected(page.path, text) });
     }
 
-    return written;
+    const inOrder = inEnglishOrder(texts.filter((text) => text.kind !== "chapter"), localWords);
+
+    for (const { path: file, name, translated: body } of [...inOrder, ...texts.filter((text) => text.kind === "chapter")]) {
+        const path = join(target, file);
+        mkdirSync(join(path, ".."), { recursive: true });
+        // A name the SRD gives two pages, as the German Anhänger der Gesundheit, is ours for one of them, as its text names it.
+        const renamed = language.renames?.[file]?.name ?? name;
+        const aliases = language.aliases?.[file];
+        writeFileSync(path, name === undefined ? `${body}\n` : pageText({ name: renamed, ...(aliases === undefined ? {} : { aliases }) }, body));
+    }
+
+    return texts.map((text) => text.path);
 }
 
 /** Our own pages, as gear.mjs's ourGear: each its name and line in this language from ourPages of languages/<code>.mjs, with its aliases. */
@@ -68,7 +73,8 @@ function writeOurPages()
 /** A file's text with the errata of the SRD corrected; an erratum whose wrong text is not there throws, as the PDF or the build changed. */
 function corrected(path, text)
 {
-    let result = text;
+    // The full stop of a title that the PDF sets after its bold, as the French golems' Absorption, opens no paragraph.
+    let result = text.replace(/^\. /gm, "");
 
     for (const erratum of language.errata.filter((one) => one.file === path)) {
         if (!result.includes(erratum.wrong)) {

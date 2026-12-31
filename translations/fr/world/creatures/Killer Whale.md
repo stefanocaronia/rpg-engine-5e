@@ -4,11 +4,11 @@ name: Épaulard
 
 ## Traits
 
-### Apnée
-L’épaulard peut retenir son souffle pendant 30 minutes.
-
 ### Écholocalisation
 L’épaulard ne peut pas recourir à sa vision aveugle quand il est assourdi.
+
+### Apnée
+L’épaulard peut retenir son souffle pendant 30 minutes.
 
 ### Ouïe aiguisée
 L’épaulard est avantagé aux tests de Sagesse (Perception) qui font intervenir l’ouïe.

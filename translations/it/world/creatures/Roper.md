@@ -7,11 +7,11 @@ name: Fustigatore
 ### Falso aspetto
 Finché il fustigatore rimane immobile, non è possibile distinguerlo da una normale formazione rocciosa, come una stalagmite.
 
-### Movimenti del ragno
-Il fustigatore può arrampicarsi su superfici difficili, compresi i soffitti (lungo i quali si muove a testa in giù), senza effettuare una prova di caratteristica.
-
 ### Tentacoli afferranti
 Il fustigatore può avere al massimo sei tentacoli contemporaneamente. Ogni tentacolo può essere attaccato (CA 20; 10 punti ferita; immunità ai danni psichici e da veleno). La distruzione di un tentacolo non infligge danni al fustigatore, che può impiegare un tentacolo sostitutivo nel suo turno successivo. Un tentacolo può anche essere spezzato se una creatura effettua un'azione e supera una prova di Forza con CD 15 contro di esso.
+
+### Movimenti del ragno
+Il fustigatore può arrampicarsi su superfici difficili, compresi i soffitti (lungo i quali si muove a testa in giù), senza effettuare una prova di caratteristica.
 
 ## Azioni
 

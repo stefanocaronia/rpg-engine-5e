@@ -4,11 +4,11 @@ name: Kettenteufel
 
 ## Merkmale
 
-### Magieresistenz
-Der Teufel ist bei Rettungswürfen gegen Zauber und andere magische Effekte im Vorteil.
-
 ### Teufelssicht
 Die Dunkelsicht des Teufels wird nicht durch magische Dunkelheit beeinträchtigt.
+
+### Magieresistenz
+Der Teufel ist bei Rettungswürfen gegen Zauber und andere magische Effekte im Vorteil.
 
 ## Aktionen
 

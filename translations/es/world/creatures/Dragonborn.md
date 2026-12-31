@@ -9,11 +9,11 @@ Tu herencia dracónica se manifiesta a través de una serie de atributos que com
 ### Mejora de Característica
 Tu puntuación de Fuerza aumenta en 2 y tu puntuación de Carisma aumenta en 1.
 
-### Alineamiento
-Los dracónidos tienden hacia los extremos, por lo que deciden de forma consciente a qué bando servir en la guerra cósmica entre el bien y el mal. La mayoría son buenos, pero aquellos que se alían con el mal pueden ser villanos terribles.
-
 ### Edad
 Los dracónidos crecen con celeridad. Pueden caminar horas después de salir del huevo y alcanzan el tamaño y desarrollo intelectual de un niño humano de diez años al llegar a los tres. Ya son adultos con quince años y viven hasta los ochenta.
+
+### Alineamiento
+Los dracónidos tienden hacia los extremos, por lo que deciden de forma consciente a qué bando servir en la guerra cósmica entre el bien y el mal. La mayoría son buenos, pero aquellos que se alían con el mal pueden ser villanos terribles.
 
 ### Tamaño
 Los dracónidos son más altos y más pesados que los humanos. Sobrepasan los 1,8 m de altura y pesan de media casi 125 kg. Eres de tamaño Mediano.

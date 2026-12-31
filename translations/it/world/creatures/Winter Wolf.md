@@ -6,14 +6,14 @@ Il **lupo invernale**, una creatura che infesta i territori artici, è grande qu
 
 ## Tratti
 
-### Mimetismo sulla neve
-Il lupo dispone di vantaggio alle prove di Destrezza (Furtività) effettuate per nascondersi nei terreni innevati.
+### Udito e olfatto acuti
+Il lupo dispone di vantaggio alle prove di Saggezza (Percezione) basate sull'olfatto o sull'udito.
 
 ### Tattiche del branco
 Il lupo dispone di vantaggio nel tiro per colpire contro una creatura se almeno uno degli alleati dell'animale si trova entro 1,5 metri dalla creatura e non è incapacitato.
 
-### Udito e olfatto acuti
-Il lupo dispone di vantaggio alle prove di Saggezza (Percezione) basate sull'olfatto o sull'udito.
+### Mimetismo sulla neve
+Il lupo dispone di vantaggio alle prove di Destrezza (Furtività) effettuate per nascondersi nei terreni innevati.
 
 ## Azioni
 

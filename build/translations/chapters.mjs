@@ -24,7 +24,7 @@ export function chapterMatch(page, sections)
         return blocks.slice(start, end);
     };
 
-    let body = withOurSections(moved([...range(spec), ...(spec.with ?? []).flatMap(range)], spec.move), language.ourSections[file] ?? []);
+    let body = withOurSections((spec.move ?? []).reduce(moved, [...range(spec), ...(spec.with ?? []).flatMap(range)]), language.ourSections[file] ?? []);
 
     if (spec.without === "magic items") {
         const inItems = new Set(sections.filter((one) => one.kind === "magic item").flatMap((one) => [...one.header, ...one.body]));
@@ -44,7 +44,7 @@ export function chapterMatch(page, sections)
     const headings = shaped.filter((block) => block.kind === "heading");
     const aligned = leveled(headings, headingLevels(page.body), 1);
     headings[0].level = 1;
-    return { section: { name: headings[0].text, page: body[0].page, id: `${headings[0].text} (p. ${body[0].page})` }, by: "place", body: markdown(shaped), aligned, ours: spec.title };
+    return { section: { name: headings[0].text, page: body[0].page, id: `${headings[0].text} (p. ${body[0].page})` }, by: "place", body: opened(markdown(shaped), language.openings[file] ?? {}, file), aligned, ours: spec.title };
 }
 
 /**
@@ -69,14 +69,37 @@ function withOurSections(body, ours)
     return result;
 }
 
-/** A chapter's blocks with a section moved, from its heading to the next heading, before another heading; as they are without one. */
+/**
+ * A chapter's text with a title in bold for each paragraph that has its term after its first words: "La **luce fioca** crea…" is "**Luce fioca.** La luce
+ * fioca crea…", as the English "**Dim light** creates…" opens with its own.
+ */
+function opened(text, openings, file)
+{
+    return Object.entries(openings).reduce((result, [term, title]) => {
+        const paragraphs = result.split("\n\n");
+        const found = paragraphs.flatMap((paragraph, index) => {
+            const at = paragraph.indexOf(`**${term}**`);
+            return at > 0 && at <= 20 && /^\p{L}/u.test(paragraph) ? [index] : [];
+        });
+
+        if (found.length !== 1) {
+            throw new Error(`The opening "${term}" of ${file} is in ${found.length} paragraphs, not one: fix it in the openings of languages/${code}.mjs.`);
+        }
+
+        paragraphs[found[0]] = `**${title}.** ${paragraphs[found[0]].replace(`**${term}**`, term)}`;
+        return paragraphs.join("\n\n");
+    }, text);
+}
+
+/** A chapter's blocks with a section moved, from its heading, or a table's caption, to the next heading, before another heading. */
 function moved(body, move)
 {
-    if (move === undefined) {
-        return body;
+    const at = (heading) => body.findIndex((block) => block.kind === "heading" && block.text === heading[0] && block.page === heading[1]);
+
+    if (at(move.from) === -1 || at(move.before) === -1) {
+        throw new Error(`No heading "${move.from[0]}" on p. ${move.from[1]}, or "${move.before[0]}" on p. ${move.before[1]}, in the ${language.name} SRD: fix the chapter's move in languages/${code}.mjs.`);
     }
 
-    const at = (heading) => body.findIndex((block) => block.kind === "heading" && block.text === heading[0] && block.page === heading[1]);
     const start = at(move.from);
     const end = body.findIndex((block, index) => index > start && block.kind === "heading");
     const part = body.slice(start, end);

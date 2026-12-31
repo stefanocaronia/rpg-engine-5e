@@ -4,11 +4,11 @@ name: Azer
 
 ## Tratti
 
-### Armi surriscaldate
-Quando l'azer colpisce con un'arma da mischia in metallo, infligge 3 (1d6) danni da fuoco extra (già inclusi nell'attacco).
-
 ### Corpo surriscaldato
 Una creatura che tocchi l'azer o lo colpisca con un attacco in mischia mentre si trova a 1,5 metri da esso subisce 5 (1d10) danni da fuoco.
+
+### Armi surriscaldate
+Quando l'azer colpisce con un'arma da mischia in metallo, infligge 3 (1d6) danni da fuoco extra (già inclusi nell'attacco).
 
 ### Illuminazione
 L'azer emana luce intensa in un raggio di 3 metri e luce fioca per ulteriori 3 metri.

@@ -18,8 +18,8 @@ Si el hombre jabalí recibe 14 de daño o menos y eso reduciría sus puntos de g
 ### Ataque múltiple (solo en forma humanoide o híbrida)
 El hombre jabalí realiza dos ataques. Solo uno de ellos puede ser con los colmillos.
 
-### Colmillos (solo en forma de jabalí o híbrida)
-*Ataque con arma cuerpo a cuerpo:* +5 a impactar, alcance 1,5 m, un objetivo. *Impacto:* 10 (2d6 + 3) de daño cortante. Si el objetivo es un humanoide, deberá superar una tirada de salvación de Constitución con CD 12 o sufrirá la maldición de la licantropía de los hombres jabalí.
-
 ### Maza a dos manos (solo en forma humanoide o híbrida)
 *Ataque con arma cuerpo a cuerpo:* +5 a impactar, alcance 1,5 m, un objetivo. *Impacto:* 10 (2d6 + 3) de daño contundente.
+
+### Colmillos (solo en forma de jabalí o híbrida)
+*Ataque con arma cuerpo a cuerpo:* +5 a impactar, alcance 1,5 m, un objetivo. *Impacto:* 10 (2d6 + 3) de daño cortante. Si el objetivo es un humanoide, deberá superar una tirada de salvación de Constitución con CD 12 o sufrirá la maldición de la licantropía de los hombres jabalí.

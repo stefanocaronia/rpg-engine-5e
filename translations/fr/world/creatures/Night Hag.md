@@ -4,14 +4,14 @@ name: Guenaude nocturne (tormante)
 
 ## Traits
 
-### Résistance à la magie
-La guenaude est avantagée aux jets de sauvegarde contre les sorts et autres effets magiques.
-
 ### Sorts innés
 La caractéristique d’incantation des sorts innés de la guenaude est le Charisme (DD de sauvegarde des sorts 14, +6 pour toucher avec ses attaques de sort). Elle peut spontanément lancer les sorts suivants sans la moindre composante matérielle :
 
 - À volonté : *détection de la magie*, *projectile magique*
 - 2/jour chacun : *changement de plan* (soi-même uniquement), *rayon affaiblissant*, *sommeil*
+
+### Résistance à la magie
+La guenaude est avantagée aux jets de sauvegarde contre les sorts et autres effets magiques.
 
 ## Actions
 

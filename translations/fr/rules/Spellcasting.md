@@ -200,23 +200,23 @@ Les prestigieux établissements de magie regroupent les sorts en huit catégorie
 
 Les écoles de magie facilitent la description des sorts : elles n’ont pas de règles propres, mais d’autres règles s’y réfèrent.
 
-Les sorts d’**abjuration** assurent souvent un rôle de protection, même si certains s’avèrent plus offensifs. Ils produisent des barrières magiques, annulent les effets délétères, punissent les intrus ou bannissent les créatures issues d’autres plans d’existence.
+**Abjuration.** Les sorts d’abjuration assurent souvent un rôle de protection, même si certains s’avèrent plus offensifs. Ils produisent des barrières magiques, annulent les effets délétères, punissent les intrus ou bannissent les créatures issues d’autres plans d’existence.
 
-Les sorts de **divination** révèlent des détails, que ce soit des secrets du passé, des aperçus de l’avenir, l’emplacement de ce qui se cache, le vrai visage des illusions ou des visions de sites et individus lointains.
+**Divination.** Les sorts de divination révèlent des détails, que ce soit des secrets du passé, des aperçus de l’avenir, l’emplacement de ce qui se cache, le vrai visage des illusions ou des visions de sites et individus lointains.
 
-Les sorts d’**enchantement** affectent l’esprit d’autrui, en influençant leur comportement, parfois même en le contrôlant. Ces sorts persuadent l’ennemi que l’incantateur est leur ami, forcent autrui à entreprendre certaines tâches et peuvent même contrôler une créature comme une marionnette.
+**Enchantement.** Les sorts d’enchantement affectent l’esprit d’autrui, en influençant leur comportement, parfois même en le contrôlant. Ces sorts persuadent l’ennemi que l’incantateur est leur ami, forcent autrui à entreprendre certaines tâches et peuvent même contrôler une créature comme une marionnette.
 
-Les sorts d’**évocation** manipulent les énergies magiques pour produire l’effet désiré. Certains font surgir les flammes ou la foudre. D’autres canalisent des énergies positives pour soigner les blessures.
+**Évocation.** Les sorts d’évocation manipulent les énergies magiques pour produire l’effet désiré. Certains font surgir les flammes ou la foudre. D’autres canalisent des énergies positives pour soigner les blessures.
 
-Les sorts d’**illusion** abusent les sens et l’esprit d’autrui. Ils donnent l’impression de voir ce qui n’est pas là, occultent ce qui est bien là, abusent l’ouïe de sons fantômes et la mémoire de souvenirs imaginaires. Certaines illusions produisent des images visibles de tous, mais les plus insidieuses s’implantent directement dans l’esprit.
+**Illusion.** Les sorts d’illusion abusent les sens et l’esprit d’autrui. Ils donnent l’impression de voir ce qui n’est pas là, occultent ce qui est bien là, abusent l’ouïe de sons fantômes et la mémoire de souvenirs imaginaires. Certaines illusions produisent des images visibles de tous, mais les plus insidieuses s’implantent directement dans l’esprit.
 
-Les sorts d’**invocation** permettent de transporter des objets et créatures d’un endroit à un autre. Certains convoquent des créatures ou objets aux côtés de l’incantateur, d’autres permettent à ce dernier de se téléporter ailleurs. Certaines invocations créent des objets ou effets à partir de rien.
+**Invocation.** Les sorts d’invocation permettent de transporter des objets et créatures d’un endroit à un autre. Certains convoquent des créatures ou objets aux côtés de l’incantateur, d’autres permettent à ce dernier de se téléporter ailleurs. Certaines invocations créent des objets ou effets à partir de rien.
 
-Les sorts de **nécromancie** manipulent les énergies de la vie et de la mort. Ces sorts octroient un surplus d’énergie vitale, vampirisent le fluide de vie d’autrui, créent des morts-vivants ou ramènent les morts à la vie.
+**Nécromancie.** Les sorts de nécromancie manipulent les énergies de la vie et de la mort. Ces sorts octroient un surplus d’énergie vitale, vampirisent le fluide de vie d’autrui, créent des morts-vivants ou ramènent les morts à la vie.
 
 La création de morts-vivants par le biais de sorts de nécromancie comme *animation des morts* n’a rien de vertueux ; seuls les incantateurs maléfiques s’adonnent régulièrement à une telle magie.
 
-Les sorts de **transmutation** altèrent les propriétés des créatures, des objets et de l’environnement. Ils peuvent transformer un ennemi en créature inoffensive, renforcer un allié, déplacer un objet sur commande ou améliorer les talents curatifs d’une créature pour accélérer la guérison.
+**Transmutation.** Les sorts de transmutation altèrent les propriétés des créatures, des objets et de l’environnement. Ils peuvent transformer un ennemi en créature inoffensive, renforcer un allié, déplacer un objet sur commande ou améliorer les talents curatifs d’une créature pour accélérer la guérison.
 
 ### Combiner les effets magiques
 

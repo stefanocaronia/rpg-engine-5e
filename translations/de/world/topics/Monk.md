@@ -87,13 +87,13 @@ Einige deiner Ki-Merkmale erfordern, dass das Ziel einen Rettungswurf ausführt,
 
 **Ki-Rettungswurf-SG** = 8 + dein Übungsbonus + dein Weisheitsmodifikator
 
-#### Geduldige Verteidigung
-
-Du kannst in deinem Zug einen Ki-Punkt verbrauchen, um in deinem Zug die Ausweichaktion als Bonusaktion auszuführen.
-
 #### Schlaghagel
 
 Du kannst unmittelbar nach deiner Angriffsaktion in deinem Zug einen Ki-Punkt verbrauchen, um als Bonusaktion zwei waffenlose Angriffe auszuführen.
+
+#### Geduldige Verteidigung
+
+Du kannst in deinem Zug einen Ki-Punkt verbrauchen, um in deinem Zug die Ausweichaktion als Bonusaktion auszuführen.
 
 #### Windschritt
 

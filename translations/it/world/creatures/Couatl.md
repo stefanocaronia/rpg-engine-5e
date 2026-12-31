@@ -4,15 +4,15 @@ name: Couatl
 
 ## Tratti
 
-### Armi magiche
-Gli attacchi con arma del couatl sono magici.
-
 ### Incantesimi innati
 La caratteristica da incantatore del couatl è Carisma (CD del tiro salvezza sull'incantesimo 14). Il couatl può lanciare i seguenti incantesimi innati, che richiedono solo componenti verbali:
 
 - A volontà: *individuazione dei pensieri, individuazione del bene e del male, individuazione del magico*
 - 3/giorno ciascuno: *benedizione, creare cibo e acqua, cura ferite, protezione dai veleni, ristorare inferiore, santuario, scudo*
 - 1/giorno ciascuno: *ristorare superiore, scrutare, sogno*
+
+### Armi magiche
+Gli attacchi con arma del couatl sono magici.
 
 ### Mente schermata
 Il couatl è immune agli scrutamenti e a qualsiasi effetto che possa percepire le sue emozioni, leggere i suoi pensieri o individuare la sua posizione.

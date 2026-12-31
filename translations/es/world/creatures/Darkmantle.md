@@ -4,11 +4,11 @@ name: Mantoscuro
 
 ## Atributos
 
-### Apariencia Falsa
-Mientras el mantoscuro permanezca inmóvil, no se le podrá distinguir de una formación rocosa típica de una cueva, como una estalactita o estalagmita.
-
 ### Ecolocalización
 El mantoscuro perderá su visión ciega si está ensordecido.
+
+### Apariencia Falsa
+Mientras el mantoscuro permanezca inmóvil, no se le podrá distinguir de una formación rocosa típica de una cueva, como una estalactita o estalagmita.
 
 ## Acciones
 

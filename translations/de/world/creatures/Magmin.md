@@ -4,11 +4,11 @@ name: Magmin
 
 ## Merkmale
 
-### Entflammte Beleuchtung
-Als Bonusaktion kann der Magmin sich selbst in Flammen aufgehen lassen oder aber seine Flammen löschen. Brennend spendet der Magmin im Radius von drei Metern helles Licht und im Radius von weiteren drei Metern dämmriges Licht.
-
 ### Todesexplosion
 Wenn der Magmin stirbt, explodiert er mit einem Ausbruch von Feuer und Magma. Jede Kreatur im Abstand von bis zu drei Metern von ihm muss einen SG-11-Geschicklichkeitsrettungswurf ausführen. Scheitert der Wurf, erleidet sie 7 (2W6) Feuerschaden, anderenfalls die Hälfte. Brennbare Objekte in dem Bereich, die nicht getragen oder gehalten werden, fangen Feuer.
+
+### Entflammte Beleuchtung
+Als Bonusaktion kann der Magmin sich selbst in Flammen aufgehen lassen oder aber seine Flammen löschen. Brennend spendet der Magmin im Radius von drei Metern helles Licht und im Radius von weiteren drei Metern dämmriges Licht.
 
 ## Aktionen
 

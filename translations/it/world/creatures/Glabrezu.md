@@ -18,8 +18,8 @@ Il glabrezu dispone di vantaggio ai tiri salvezza contro incantesimi e altri eff
 ### Multiattacco
 Il glabrezu effettua quattro attacchi: due con le tenaglie e due con i pugni. In alternativa, effettua due attacchi con le tenaglie e lancia un incantesimo.
 
-### Pugno
-*Attacco con arma da mischia:* +9 al tiro per colpire, portata 1,5 m, un bersaglio. *Colpito:* 7 (2d4 + 2) danni contundenti.
-
 ### Tenaglia
 *Attacco con arma da mischia:* +9 al tiro per colpire, portata 3 m, un bersaglio. *Colpito:* 16 (2d10 + 5) danni contundenti. Se il bersaglio è una creatura di taglia Media o inferiore, viene afferrato (CD 15 per sfuggire). Il glabrezu ha due tenaglie, ognuna delle quali può afferrare solo un bersaglio.
+
+### Pugno
+*Attacco con arma da mischia:* +9 al tiro per colpire, portata 1,5 m, un bersaglio. *Colpito:* 7 (2d4 + 2) danni contundenti.

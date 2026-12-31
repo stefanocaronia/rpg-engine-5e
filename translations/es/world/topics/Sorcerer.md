@@ -134,10 +134,6 @@ A nivel 3, obtienes la capacidad de distorsionar tus conjuros para adaptarlos a 
 
 Solo puedes usar una opción de Metamagia en un conjuro cuando lo lanzas, a menos que se especifique otra cosa.
 
-#### Conjuro Acelerado
-
-Cuando lanzas un conjuro con un tiempo de lanzamiento de 1 acción, puedes gastar 2 puntos de hechicería para hacer que el tiempo de lanzamiento sea solo de 1 acción adicional a efectos de este lanzamiento.
-
 #### Conjuro Cuidadoso
 
 Cuando lanzas un conjuro que obliga a otras criaturas a realizar una tirada de salvación, puedes proteger a algunas de esas criaturas de la fuerza completa del conjuro. Para ello, debes gastar 1 punto de hechicería y escoger, como mucho, tantas criaturas como tu modificador por Carisma (mínimo de una criatura). Las criaturas elegidas superarán automáticamente sus tiradas de salvación contra el conjuro.
@@ -148,29 +144,33 @@ Cuando lanzas un conjuro que tenga como mínimo un alcance de 1,5 m, puedes gast
 
 Cuando lanzas un conjuro que tenga un alcance de toque, puedes gastar 1 punto de hechicería para hacer que su alcance sea de 9 m.
 
-#### Conjuro Extendido
-
-Cuando lanzas un conjuro que tenga una duración de al menos 1 minuto, puedes gastar 1 punto de hechicería para duplicar su duración, hasta un máximo de 24 horas.
-
-#### Conjuro Gemelo
-
-Cuando lanzas un conjuro que tiene como objetivo a una sola criatura y no posee un alcance de lanzador, puedes gastar tantos puntos de hechicería como el nivel del conjuro para hacer objetivo del mismo conjuro a una segunda criatura dentro del alcance (1 punto de hechicería si el conjuro es un truco).
-
-Para que un conjuro pueda beneficiarse de esta opción, este debe ser incapaz de hacer objetivo a más de una criatura al nivel al que lo lanzas. Por ejemplo, *proyectil mágico* y *rayo abrasador* no cumplen esta condición, pero *rayo de escarcha* sí lo hace.
-
-#### Conjuro Intensificado
-
-Cuando lanzas un conjuro que obliga a al menos una criatura a hacer una tirada de salvación para resistir sus efectos, puedes gastar 3 puntos de hechicería para que uno de los objetivos del conjuro tenga desventaja en la primera tirada de salvación que realice contra el conjuro.
-
 #### Conjuro Potenciado
 
 Cuando tiras el daño de un conjuro, puedes gastar 1 punto de hechicería para repetir la tirada de, como mucho, tantos dados de daño como tu modificador por Carisma (mínimo de un dado). Deberás usar los nuevos resultados.
 
 Puedes usar Conjuro Potenciado aunque ya hayas empleado una opción diferente de Metamagia durante el lanzamiento del conjuro.
 
+#### Conjuro Extendido
+
+Cuando lanzas un conjuro que tenga una duración de al menos 1 minuto, puedes gastar 1 punto de hechicería para duplicar su duración, hasta un máximo de 24 horas.
+
+#### Conjuro Intensificado
+
+Cuando lanzas un conjuro que obliga a al menos una criatura a hacer una tirada de salvación para resistir sus efectos, puedes gastar 3 puntos de hechicería para que uno de los objetivos del conjuro tenga desventaja en la primera tirada de salvación que realice contra el conjuro.
+
+#### Conjuro Acelerado
+
+Cuando lanzas un conjuro con un tiempo de lanzamiento de 1 acción, puedes gastar 2 puntos de hechicería para hacer que el tiempo de lanzamiento sea solo de 1 acción adicional a efectos de este lanzamiento.
+
 #### Conjuro Sutil
 
 Cuando lanzas un conjuro, puedes gastar 1 punto de hechicería para lanzarlo sin componentes somáticos ni verbales.
+
+#### Conjuro Gemelo
+
+Cuando lanzas un conjuro que tiene como objetivo a una sola criatura y no posee un alcance de lanzador, puedes gastar tantos puntos de hechicería como el nivel del conjuro para hacer objetivo del mismo conjuro a una segunda criatura dentro del alcance (1 punto de hechicería si el conjuro es un truco).
+
+Para que un conjuro pueda beneficiarse de esta opción, este debe ser incapaz de hacer objetivo a más de una criatura al nivel al que lo lanzas. Por ejemplo, *proyectil mágico* y *rayo abrasador* no cumplen esta condición, pero *rayo de escarcha* sí lo hace.
 
 ### Mejora de Característica
 

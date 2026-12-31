@@ -17,10 +17,10 @@ Salvo que el objetivo sea sorprendido o la saga revele su auténtica forma súbi
 ### Garras
 *Ataque con arma cuerpo a cuerpo:* +5 a impactar, alcance 1,5 m, un objetivo. *Impacto:* 10 (2d6 + 3) de daño cortante.
 
+### Mirada mortal
+La saga hace objetivo a una criatura asustada que pueda ver a 9 m o menos de ella. Si el objetivo puede ver a la saga, deberá superar una tirada de salvación de Sabiduría con CD 11 contra este efecto mágico o sus puntos de golpe se reducirán a 0.
+
 ### Apariencia ilusoria
 La saga se cubre a sí misma y a todo lo que esté llevando o vistiendo con una ilusión mágica que la hace parecer cualquier otra criatura con forma humanoide y apariencia horrible de más o menos su mismo tamaño. Este efecto terminará si la saga muere o utiliza una acción adicional para ponerle fin.
 
 Los cambios realizados por este efecto pueden descubrirse mediante una inspección física. Así, aunque la saga puede aparentar no poseer garras, alguien que toque su mano se dará cuenta de que estas existen. Una criatura que desee inspeccionar visualmente a la saga deberá utilizar una acción para realizar una prueba de Inteligencia (Investigación) con CD 16. Si la supera, se dará cuenta del disfraz de la saga.
-
-### Mirada mortal
-La saga hace objetivo a una criatura asustada que pueda ver a 9 m o menos de ella. Si el objetivo puede ver a la saga, deberá superar una tirada de salvación de Sabiduría con CD 11 contra este efecto mágico o sus puntos de golpe se reducirán a 0.

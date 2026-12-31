@@ -6,14 +6,14 @@ Las **arañas de fase** poseen la capacidad de desvanecerse en el Plano Etéreo 
 
 ## Atributos
 
-### Caminar por Telarañas
-La araña ignora todas las restricciones de movimiento causadas por cualquier tipo de red o telaraña.
-
 ### Excursión Etérea
 Como acción adicional, la araña es capaz de pasar mágicamente del Plano Material al Plano Etéreo, o viceversa.
 
 ### Trepar cual Arácnido
 La araña puede trepar por superficies difíciles e incluso recorrer techos boca abajo sin tener que realizar pruebas de característica.
+
+### Caminar por Telarañas
+La araña ignora todas las restricciones de movimiento causadas por cualquier tipo de red o telaraña.
 
 ## Acciones
 

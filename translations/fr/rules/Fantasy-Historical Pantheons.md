@@ -8,22 +8,6 @@ On dit qu’une étincelle de sauvagerie sommeille en chacun : une corde qui vib
 
 Les dieux celtes sont aussi souvent honorés par les druides que les clercs, en raison de leur lien intime avec les forces de la nature révérées par les premiers.
 
-## Le panthéon grec
-
-Les dieux de l’Olympe se font connaître par la douce caresse des vagues sur la plage et le fracas du tonnerre parmi les sommets brumeux. Les bois infestés de sangliers et les coteaux d’oliviers desséchés sont autant de témoignages de leur passage. Le moindre aspect de la nature évoque leur présence, mais ils ont aussi su se faire une place dans le cœur des humains.
-
-## Le panthéon égyptien
-
-Ces dieux constituent une jeune dynastie issue d’une antique famille divine, héritiers des maîtres du cosmos et garants des préceptes de Maât, entité fondamentale de la vérité, de la justice, de la loi et de l’ordre, qui place chaque dieu, chaque pharaon mortel et chaque homme et femme du commun à la place logique et légitime qui lui revient dans l’univers.
-
-Le panthéon égyptien se démarque par ses trois divinités associées à la mort, chacune d’un alignement différent. Anubis, dieu loyal neutre de l’au-delà, juge les âmes des défunts. Seth, dieu chaotique mauvais du meurtre, est surtout connu pour avoir tué son frère Osiris. Et Nephthys, déesse chaotique bonne, incarne le deuil.
-
-## Le panthéon nordique
-
-Où les terres plongent dans les fjords glacés depuis les coteaux enneigés, où les drakkars accostent les plages de tout leur long, où les glaciers affluent chaque automne pour se retrancher chaque printemps ; tel est le pays des Vikings, patrie du panthéon nordique. Le climat impitoyable se traduit par une existence rude et violente. Si les guerriers de cette terre ont dû s’adapter à ces conditions rugueuses pour survivre, les exigences de l’environnement ne les ont pas pervertis outre mesure. Au vu des pillages incessants que nécessitait ce mode de vie, il est presque étonnant que ces mortels n’aient pas davantage mal tourné. Leurs pouvoirs reflètent le besoin d’autorité et d’action de ce peuple martial. Ils perçoivent donc le divin dans chaque courbe d’une rivière, l’entendent dans le fracas du tonnerre et l’écho retentissant des glaciers, et le hument dans la fumée de la maison longue ardente.
-
-Le panthéon nordique compte deux familles principales, les Ases (divinités de la guerre et de la destinée) et les Vanes (dieux de la fertilité et de prospérité). Jadis ennemies, ces deux maisons sont désormais proches alliées contre leurs ennemis communs, les géants (notamment les dieux Surtur et Thrym).
-
 **Divinités celtes**
 
 | Divinité | Alignement | Domaines suggérés | Symbole |
@@ -42,6 +26,10 @@ Le panthéon nordique compte deux familles principales, les Ases (divinités de 
 | Nuada, dieu de la guerre et des combattants | N | Guerre | Main argentée sur fond noir |
 | Oghma, dieu du verbe et de la plume | NB | Savoir | Parchemin déroulé |
 | Silvanus, dieu de la nature et des forêts | N | Nature | Chêne estival |
+
+## Le panthéon grec
+
+Les dieux de l’Olympe se font connaître par la douce caresse des vagues sur la plage et le fracas du tonnerre parmi les sommets brumeux. Les bois infestés de sangliers et les coteaux d’oliviers desséchés sont autant de témoignages de leur passage. Le moindre aspect de la nature évoque leur présence, mais ils ont aussi su se faire une place dans le cœur des humains.
 
 **Divinités grecques**
 
@@ -67,6 +55,12 @@ Le panthéon nordique compte deux familles principales, les Ases (divinités de 
 | Poséidon, dieu des mers et des séismes | CN | Tempête | Trident |
 | Tyché, déesse de la bonne fortune | N | Ruse | Pentagramme rouge |
 
+## Le panthéon égyptien
+
+Ces dieux constituent une jeune dynastie issue d’une antique famille divine, héritiers des maîtres du cosmos et garants des préceptes de Maât, entité fondamentale de la vérité, de la justice, de la loi et de l’ordre, qui place chaque dieu, chaque pharaon mortel et chaque homme et femme du commun à la place logique et légitime qui lui revient dans l’univers.
+
+Le panthéon égyptien se démarque par ses trois divinités associées à la mort, chacune d’un alignement différent. Anubis, dieu loyal neutre de l’au-delà, juge les âmes des défunts. Seth, dieu chaotique mauvais du meurtre, est surtout connu pour avoir tué son frère Osiris. Et Nephthys, déesse chaotique bonne, incarne le deuil.
+
 **Divinités égyptiennes**
 
 | Divinité | Alignement | Domaines suggérés | Symbole |
@@ -85,6 +79,12 @@ Le panthéon nordique compte deux familles principales, les Ases (divinités de 
 | Seth, dieu des ténèbres et des tempêtes du désert | CM | Mort, Ruse, Tempête | Cobra lové |
 | Sobek, dieu de l’eau et des crocodiles | LM | Nature, Tempête | Tête de crocodile pourvue de cornes et de plumes |
 | Thoth, dieu du savoir et de la sapience | N | Savoir | Ibis |
+
+## Le panthéon nordique
+
+Où les terres plongent dans les fjords glacés depuis les coteaux enneigés, où les drakkars accostent les plages de tout leur long, où les glaciers affluent chaque automne pour se retrancher chaque printemps ; tel est le pays des Vikings, patrie du panthéon nordique. Le climat impitoyable se traduit par une existence rude et violente. Si les guerriers de cette terre ont dû s’adapter à ces conditions rugueuses pour survivre, les exigences de l’environnement ne les ont pas pervertis outre mesure. Au vu des pillages incessants que nécessitait ce mode de vie, il est presque étonnant que ces mortels n’aient pas davantage mal tourné. Leurs pouvoirs reflètent le besoin d’autorité et d’action de ce peuple martial. Ils perçoivent donc le divin dans chaque courbe d’une rivière, l’entendent dans le fracas du tonnerre et l’écho retentissant des glaciers, et le hument dans la fumée de la maison longue ardente.
+
+Le panthéon nordique compte deux familles principales, les Ases (divinités de la guerre et de la destinée) et les Vanes (dieux de la fertilité et de prospérité). Jadis ennemies, ces deux maisons sont désormais proches alliées contre leurs ennemis communs, les géants (notamment les dieux Surtur et Thrym).
 
 **Divinités nordiques**
 

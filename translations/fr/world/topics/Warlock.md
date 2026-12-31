@@ -108,55 +108,35 @@ Par ailleurs, lorsque vous gagnez un niveau dans cette classe, vous pouvez chois
 
 Si une manifestation occulte a des prérequis, vous devez les remplir pour l’apprendre. Vous pouvez apprendre une manifestation dès l’instant où vous remplissez ses prérequis. Un prérequis de niveau fait référence à votre niveau dans cette classe.
 
-#### Armure d’ombres
-
-Vous pouvez lancer *armure du mage* sur vous-même à volonté, sans dépenser d’emplacement de sort ni de composantes matérielles.
-
-#### Avachissement
-
-*Prérequis : niveau 5*
-
-Vous pouvez lancer *lenteur* une fois en dépensant un emplacement de sort d’occultiste. Vous devez terminer un repos long avant de pouvoir le relancer ainsi.
-
-#### Buveuse de vie
-
-*Prérequis : niveau 12, aptitude Pacte de la lame*
-
-Lorsque vous touchez une créature avec votre arme de pacte, cette créature subit des dégâts nécrotiques supplémentaires égaux à votre modificateur de Charisme (minimum 1).
-
-#### Chaînes des Carcères
-
-*Prérequis : niveau 15, aptitude Pacte de la chaîne*
-
-Vous pouvez lancer *immobilisation de monstre* à volonté si la cible est un céleste, un fiélon ou un élémentaire, sans dépenser d’emplacement de sort ni de composantes matérielles. Vous devez terminer un repos long avant de pouvoir réutiliser cette manifestation sur une même créature.
-
 #### Décharge déchirante
 
 *Prérequis : sort mineur* décharge occulte
 
 Quand vous lancez *décharge occulte*, vous ajoutez votre modificateur de Charisme aux dégâts qu’elle inflige quand elle touche.
 
-#### Décharge répulsive
+#### Armure d’ombres
 
-*Prérequis : sort mineur* décharge occulte
+Vous pouvez lancer *armure du mage* sur vous-même à volonté, sans dépenser d’emplacement de sort ni de composantes matérielles.
 
-Quand vous touchez une créature avec *décharge occulte*, vous pouvez la repousser en ligne droite d’un maximum de 3 m.
+#### Pas aérien
 
-#### Lame assoiffée
+*Prérequis : niveau 9*
 
-*Prérequis : niveau 5, aptitude Pacte de la lame*
-
-Vous pouvez attaquer deux fois au lieu d’une avec votre arme de pacte lorsque vous entreprenez l’action Attaquer à votre tour.
-
-#### Lance occulte
-
-*Prérequis : sort mineur* décharge occulte
-
-Lorsque vous lancez *décharge occulte*, sa portée est de 90 m.
+Vous pouvez lancer *lévitation* sur vous-même à volonté, sans dépenser d’emplacement de sort ni de composantes matérielles.
 
 #### Langage animal
 
 Vous pouvez lancer *communication avec les animaux* à volonté, sans dépenser d’emplacement de sort.
+
+#### Présence captivante
+
+Vous recevez la maîtrise des compétences Persuasion et Tromperie.
+
+#### Murmures impérieux
+
+*Prérequis : niveau 7*
+
+Vous pouvez lancer compulsion une fois sans dépenser d’emplacement de sort d’occultiste. Vous devez terminer un repos long avant de pouvoir le relancer ainsi.
 
 #### Livre des secrets anciens
 
@@ -166,21 +146,15 @@ Vous pouvez désormais inscrire des rituels magiques dans votre Codex des Ombres
 
 Au fil de vos aventures, vous pouvez ajouter d’autres sorts de rituel à votre Codex des Ombres. Lorsque vous trouvez un tel sort, vous pouvez l’ajouter au livre à condition que le niveau du sort soit inférieur ou égal à la moitié de votre niveau d’occultiste (arrondi au supérieur) et que vous preniez le temps de retranscrire ce sort. Cette opération nécessite 2 heures et 50 po par niveau du sort en raison des encres rares nécessaires à sa recopie.
 
-#### Maître des formes
+#### Chaînes des Carcères
 
-*Prérequis : niveau 15*
+*Prérequis : niveau 15, aptitude Pacte de la chaîne*
 
-Vous pouvez lancer *modification d’apparence* à volonté, sans dépenser d’emplacement de sort.
+Vous pouvez lancer *immobilisation de monstre* à volonté si la cible est un céleste, un fiélon ou un élémentaire, sans dépenser d’emplacement de sort ni de composantes matérielles. Vous devez terminer un repos long avant de pouvoir réutiliser cette manifestation sur une même créature.
 
-#### Maître des ombres
+#### Vision du diable
 
-*Prérequis : niveau 5*
-
-Quand vous vous trouvez dans une zone de lumière faible ou de ténèbres, vous pouvez consacrer votre action à devenir invisible jusqu’à ce que vous vous déplaciez, entrepreniez une action ou jouiez votre réaction.
-
-#### Mille visages
-
-Vous pouvez lancer *déguisement* à volonté, sans dépenser d’emplacement de sort.
+Vous voyez normalement dans les ténèbres magiques et ordinaires, dans un rayon de 36 m.
 
 #### Mot d’effroi
 
@@ -188,41 +162,65 @@ Vous pouvez lancer *déguisement* à volonté, sans dépenser d’emplacement de
 
 Vous pouvez lancer *confusion* une fois en dépensant un emplacement de sort d’occultiste. Vous devez terminer un repos long avant de pouvoir le relancer ainsi.
 
-#### Murmures de la tombe
+#### Vision occulte
 
-*Prérequis : niveau 9*
+Vous pouvez lancer *détection de la magie* à volonté, sans dépenser d’emplacement de sort.
 
-Vous pouvez lancer *communication avec les morts* à volonté, sans dépenser d’emplacement de sort.
+#### Lance occulte
 
-#### Murmures impérieux
+*Prérequis : sort mineur* décharge occulte
 
-*Prérequis : niveau 7*
-
-Vous pouvez lancer compulsion une fois sans dépenser d’emplacement de sort d’occultiste. Vous devez terminer un repos long avant de pouvoir le relancer ainsi.
+Lorsque vous lancez *décharge occulte*, sa portée est de 90 m.
 
 #### Œil du gardien des runes
 
 Vous pouvez lire tous les écrits.
 
-#### Pas aérien
+#### Vigueur fiélonne
 
-*Prérequis : niveau 9*
-
-Vous pouvez lancer *lévitation* sur vous-même à volonté, sans dépenser d’emplacement de sort ni de composantes matérielles.
+Vous pouvez lancer *simulacre de vie* sur vous-même à volonté en tant que sort du 1er niveau, sans dépenser d’emplacement de sort ni de composantes matérielles.
 
 #### Perception transférée
 
 Vous pouvez consacrer votre action à entrer en contact avec un humanoïde consentant afin de percevoir à travers ses sens jusqu’à la fin de votre tour suivant. Lors des tours suivants et tant que cette créature se trouve sur le même plan d’existence que vous, vous pouvez consacrer votre action à maintenir cette connexion sensorielle, ce qui prolonge la durée de l’effet jusqu’à la fin de votre tour suivant. Tout en percevant à travers les sens de l’autre créature, vous bénéficiez de tous les sens spéciaux qu’elle possède et vous êtes aveuglé et assourdi vis-à-vis de votre propre environnement.
 
-#### Présence captivante
+#### Buveuse de vie
 
-Vous recevez la maîtrise des compétences Persuasion et Tromperie.
+*Prérequis : niveau 12, aptitude Pacte de la lame*
 
-#### Royaumes lointains
+Lorsque vous touchez une créature avec votre arme de pacte, cette créature subit des dégâts nécrotiques supplémentaires égaux à votre modificateur de Charisme (minimum 1).
+
+#### Mille visages
+
+Vous pouvez lancer *déguisement* à volonté, sans dépenser d’emplacement de sort.
+
+#### Maître des formes
 
 *Prérequis : niveau 15*
 
-Vous pouvez lancer *œil du mage* à volonté, sans dépenser d’emplacement de sort.
+Vous pouvez lancer *modification d’apparence* à volonté, sans dépenser d’emplacement de sort.
+
+#### Sbires du chaos
+
+*Prérequis : niveau 9*
+
+Vous pouvez lancer *invocation d’élémentaire* une fois en dépensant un emplacement de sort d’occultiste. Vous devez terminer un repos long avant de pouvoir le relancer ainsi.
+
+#### Avachissement
+
+*Prérequis : niveau 5*
+
+Vous pouvez lancer *lenteur* une fois en dépensant un emplacement de sort d’occultiste. Vous devez terminer un repos long avant de pouvoir le relancer ainsi.
+
+#### Visions embrumées
+
+Vous pouvez lancer *image silencieuse* à volonté, sans dépenser d’emplacement de sort ni de composantes matérielles.
+
+#### Maître des ombres
+
+*Prérequis : niveau 5*
+
+Quand vous vous trouvez dans une zone de lumière faible ou de ténèbres, vous pouvez consacrer votre action à devenir invisible jusqu’à ce que vous vous déplaciez, entrepreniez une action ou jouiez votre réaction.
 
 #### Saut d’outre-monde
 
@@ -230,11 +228,11 @@ Vous pouvez lancer *œil du mage* à volonté, sans dépenser d’emplacement de
 
 Vous pouvez lancer *saut* sur vous-même à volonté, sans dépenser d’emplaceme.
 
-#### Sbires du chaos
+#### Décharge répulsive
 
-*Prérequis : niveau 9*
+*Prérequis : sort mineur* décharge occulte
 
-Vous pouvez lancer *invocation d’élémentaire* une fois en dépensant un emplacement de sort d’occultiste. Vous devez terminer un repos long avant de pouvoir le relancer ainsi.
+Quand vous touchez une créature avec *décharge occulte*, vous pouvez la repousser en ligne droite d’un maximum de 3 m.
 
 #### Sculpteur de chair
 
@@ -248,27 +246,21 @@ Vous pouvez lancer *métamorphose* une fois en dépensant un emplacement de sort
 
 Vous pouvez lancer malédiction une fois en dépensant un emplacement de sort d’occultiste. Vous devez terminer un repos long avant de pouvoir le relancer ainsi.
 
-#### Vigueur fiélonne
+#### Voleur des cinq destinées
 
-Vous pouvez lancer *simulacre de vie* sur vous-même à volonté en tant que sort du 1er niveau, sans dépenser d’emplacement de sort ni de composantes matérielles.
+Vous pouvez lancer *imprécation* une fois en dépensant un emplacement de sort d’occultiste. Vous devez terminer un repos long avant de pouvoir le relancer ainsi.
 
-#### Vision du diable
+#### Lame assoiffée
 
-Vous voyez normalement dans les ténèbres magiques et ordinaires, dans un rayon de 36 m.
+*Prérequis : niveau 5, aptitude Pacte de la lame*
 
-#### Vision occulte
+Vous pouvez attaquer deux fois au lieu d’une avec votre arme de pacte lorsque vous entreprenez l’action Attaquer à votre tour.
 
-Vous pouvez lancer *détection de la magie* à volonté, sans dépenser d’emplacement de sort.
-
-#### Vision sorcière
+#### Royaumes lointains
 
 *Prérequis : niveau 15*
 
-Vous discernez la forme véritable des métamorphes ou des créatures dissimulées derrière une magie d’illusion ou de transmutation dans un rayon de 9 m, à condition qu’ils soient dans votre champ de vision.
-
-#### Visions embrumées
-
-Vous pouvez lancer *image silencieuse* à volonté, sans dépenser d’emplacement de sort ni de composantes matérielles.
+Vous pouvez lancer *œil du mage* à volonté, sans dépenser d’emplacement de sort.
 
 #### Voix du maître des chaînes
 
@@ -276,9 +268,17 @@ Vous pouvez lancer *image silencieuse* à volonté, sans dépenser d’emplaceme
 
 Vous pouvez communiquer par télépathie avec votre familier et percevoir à travers ses sens à condition de vous trouver sur le même plan d’existence. De plus, tout en percevant à travers les sens de votre familier, vous pouvez parler à voix haute par la bouche de celui-ci, même si votre familier est normalement incapable de parler.
 
-#### Voleur des cinq destinées
+#### Murmures de la tombe
 
-Vous pouvez lancer *imprécation* une fois en dépensant un emplacement de sort d’occultiste. Vous devez terminer un repos long avant de pouvoir le relancer ainsi.
+*Prérequis : niveau 9*
+
+Vous pouvez lancer *communication avec les morts* à volonté, sans dépenser d’emplacement de sort.
+
+#### Vision sorcière
+
+*Prérequis : niveau 15*
+
+Vous discernez la forme véritable des métamorphes ou des créatures dissimulées derrière une magie d’illusion ou de transmutation dans un rayon de 9 m, à condition qu’ils soient dans votre champ de vision.
 
 ### Pacte
 

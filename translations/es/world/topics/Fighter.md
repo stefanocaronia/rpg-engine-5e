@@ -64,13 +64,9 @@ Además del que obtengas por tu trasfondo, empiezas con el siguiente equipo:
 
 Adoptas un estilo de combate concreto como tu especialidad. Elige una de las siguientes opciones. No puedes escoger el mismo Estilo de Combate más de una vez, incluso aunque luego puedas elegir de nuevo un Estilo de Combate.
 
-#### Combate con Armas a Dos Manos
+#### Tiro con Arco
 
-Si sacas un 1 o un 2 en alguno de los dados de daño de un ataque hecho con un arma cuerpo a cuerpo que empuñes con las dos manos, puedes volver a tirar el dado en cuestión. Debes usar el nuevo resultado, incluso aunque este sea un 1 o un 2. Para obtener este beneficio, el arma debe poseer la propiedad “versátil” o “a dos manos”.
-
-#### Combate con Dos Armas
-
-Cuando estés combatiendo con dos armas, puedes sumar tu modificador por característica al daño del segundo ataque.
+Recibes un bonificador de +2 a las tiradas de ataque con armas a distancia.
 
 #### Defensa
 
@@ -80,13 +76,17 @@ Recibes un bonificador de +1 a la CA cuando lleves puesta cualquier armadura.
 
 Cuando empuñes una única arma cuerpo a cuerpo con una mano, recibes un bonificador de +2 a tus tiradas de daño con esa arma.
 
+#### Combate con Armas a Dos Manos
+
+Si sacas un 1 o un 2 en alguno de los dados de daño de un ataque hecho con un arma cuerpo a cuerpo que empuñes con las dos manos, puedes volver a tirar el dado en cuestión. Debes usar el nuevo resultado, incluso aunque este sea un 1 o un 2. Para obtener este beneficio, el arma debe poseer la propiedad “versátil” o “a dos manos”.
+
 #### Protección
 
 Cuando una criatura que puedas ver ataque a un objetivo que esté a 1,5 m o menos de ti y no seas tú mismo, puedes utilizar tu reacción para dar desventaja a la tirada de ataque. Debes estar embrazando un escudo.
 
-#### Tiro con Arco
+#### Combate con Dos Armas
 
-Recibes un bonificador de +2 a las tiradas de ataque con armas a distancia.
+Cuando estés combatiendo con dos armas, puedes sumar tu modificador por característica al daño del segundo ataque.
 
 ### Tomar Aliento
 

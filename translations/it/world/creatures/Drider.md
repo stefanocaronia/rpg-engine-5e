@@ -4,8 +4,8 @@ name: Drider
 
 ## Tratti
 
-### Arrampicatele
-Il drider ignora le restrizioni di movimento causate dalle ragnatele.
+### Retaggio fatato
+Il drider dispone di vantaggio ai tiri salvezza contro la condizione di affascinato e non può essere addormentato tramite la magia.
 
 ### Incantesimi innati
 La caratteristica innata da incantatore del drider è Saggezza (CD del tiro salvezza sull'incantesimo 13). Per sua natura, il drider è in grado di lanciare gli incantesimi indicati di seguito senza aver bisogno di componenti materiali:
@@ -16,11 +16,11 @@ La caratteristica innata da incantatore del drider è Saggezza (CD del tiro salv
 ### Movimenti del ragno
 Il drider può scalare le superfici difficili, inclusi i soffitti, lungo i quali si muove a testa in giù, senza effettuare una prova di caratteristica.
 
-### Retaggio fatato
-Il drider dispone di vantaggio ai tiri salvezza contro la condizione di affascinato e non può essere addormentato tramite la magia.
-
 ### Sensibilità al sole
 Finché è esposto alla luce del sole, il drider subisce svantaggio ai tiri per colpire, oltre che alle prove di Saggezza (Percezione) basate sulla vista.
+
+### Arrampicatele
+Il drider ignora le restrizioni di movimento causate dalle ragnatele.
 
 ## Azioni
 

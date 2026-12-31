@@ -7,9 +7,6 @@ name: Hydre
 ### Apnée
 L’hydre peut retenir son souffle pendant 1 heure.
 
-### Sommeil léger
-Quand l’hydre dort, elle a toujours au moins une tête en éveil.
-
 ### Têtes multiples
 L’hydre est dotée de cinq têtes. Tant qu’elle dispose de plus d’une tête, elle est avantagée aux jets de sauvegarde contre les états assourdi, aveuglé, charmé, effrayé, étourdi et inconscient.
 
@@ -19,6 +16,9 @@ Chaque fois que l’hydre subit au moins 25 dégâts dans un même tour, l’une
 
 ### Têtes réactives
 Chaque tête dont est dotée l’hydre au-delà de la première lui octroie une réaction supplémentaire qu’elle ne peut jouer que pour effectuer une attaque d’opportunité.
+
+### Sommeil léger
+Quand l’hydre dort, elle a toujours au moins une tête en éveil.
 
 ## Actions
 

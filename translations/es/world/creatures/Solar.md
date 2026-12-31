@@ -7,15 +7,15 @@ name: Solar
 ### Armas Angelicales
 Los ataques con arma del solar son mágicos. Cuando el solar impacta con cualquier arma, esta inflige 6d8 de daño radiante adicional (ya incluido en el ataque).
 
+### Percepción Divina
+El solar reconoce cualquier mentira que escuche.
+
 ### Lanzamiento de Conjuros Innato
 La aptitud mágica del planetar es el Carisma (CD de salvación de conjuros 25). Puede lanzar de forma innata los siguientes conjuros, sin necesidad de componentes materiales:
 
 - A voluntad: *detectar el bien y el mal*, *invisibilidad* (solo lanzador)
 - 3/día cada uno: *barrera de cuchillas*, *disipar el bien y el mal*, *resurrección*
 - 1/día cada uno: *comunión*, *controlar el clima*
-
-### Percepción Divina
-El solar reconoce cualquier mentira que escuche.
 
 ### Resistencia Mágica
 El solar tiene ventaja en las tiradas de salvación contra conjuros y otros efectos mágicos.

@@ -34,11 +34,11 @@ Der Drache atmet giftiges Gas in einem Kegel von 18 Metern aus. Jede Kreatur in 
 
 Der Drache kann drei legendäre Aktionen entsprechend den unten aufgeführten Optionen ausführen. Er kann jeweils nur eine legendäre Aktionsmöglichkeit und nur am Ende des Zugs einer anderen Kreatur ausführen. Der Drache erhält verbrauchte legendäre Aktionen am Anfang seines Zugs zurück.
 
-### Flügelangriff (kostet 2 Aktionen)
-Der Drache schlägt mit den Flügeln. Jede Kreatur im Abstand von bis zu drei Metern vom Drachen muss einen SG-19-Geschicklichkeitsrettungswurf bestehen, oder sie erleidet 13 (2W6+6) Wuchtschaden und wird umgestoßen. Der Drache kann dann bis zur Hälfte seiner Flugbewegungsrate fliegend zurücklegen.
-
 ### Entdecken
 Der Drache führt einen Weisheitswurf (Wahrnehmung) aus.
 
 ### Schwanzangriff
 Der Drache führt einen Schwanzangriff aus.
+
+### Flügelangriff (kostet 2 Aktionen)
+Der Drache schlägt mit den Flügeln. Jede Kreatur im Abstand von bis zu drei Metern vom Drachen muss einen SG-19-Geschicklichkeitsrettungswurf bestehen, oder sie erleidet 13 (2W6+6) Wuchtschaden und wird umgestoßen. Der Drache kann dann bis zur Hälfte seiner Flugbewegungsrate fliegend zurücklegen.

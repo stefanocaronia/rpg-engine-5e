@@ -9,11 +9,11 @@ Un mezzorco possiede alcuni tratti che derivano dal suo retaggio orchesco.
 ### Incremento dei punteggi di caratteristica
 Il punteggio di Forza di un mezzorco aumenta di 2 e quello di Costituzione di 1.
 
-### Allineamento
-I mezzorchi tendono per natura al caos, un retaggio della loro metà orchesca, e difficilmente tendono al bene. I mezzorchi cresciuti fra gli orchi e disposti a vivere in mezzo a loro sono solitamente malvagi.
-
 ### Età
 I mezzorchi maturano un po' più velocemente degli umani, raggiungendo l'età adulta attorno ai 14 anni. Invecchiano più velocemente e raramente vivono più a lungo di 75 anni.
+
+### Allineamento
+I mezzorchi tendono per natura al caos, un retaggio della loro metà orchesca, e difficilmente tendono al bene. I mezzorchi cresciuti fra gli orchi e disposti a vivere in mezzo a loro sono solitamente malvagi.
 
 ### Taglia
 I mezzorchi sono leggermente più grandi e robusti degli umani: la loro altezza varia da 1,8 metri a ben oltre 2 metri. Un mezzorco è una creatura di taglia Media.

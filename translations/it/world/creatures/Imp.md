@@ -7,11 +7,11 @@ name: Imp
 ### Mutaforma
 L'imp può usare la sua azione per assumere la forma bestiale di un topo (velocità 6 m), un corvo (6 m, volare 18 m), un ragno (6 m, scalare 6 m) o riassumere la sua vera forma. Le sue statistiche restano le stesse in ogni forma, a eccezione dei cambiamenti di velocità menzionati. Ogni oggetto che indossa o trasporta non viene trasformato. Se muore, torna alla sua forma naturale.
 
-### Resistenza alla magia
-L'imp dispone di vantaggio ai tiri salvezza contro incantesimi e altri effetti magici.
-
 ### Vista del diavolo
 L'oscurità magica non ostacola la scurovisione dell'imp.
+
+### Resistenza alla magia
+L'imp dispone di vantaggio ai tiri salvezza contro incantesimi e altri effetti magici.
 
 ## Azioni
 

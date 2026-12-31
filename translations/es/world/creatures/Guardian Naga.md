@@ -4,6 +4,9 @@ name: Naga guardiana
 
 ## Atributos
 
+### Rejuvenecimiento
+Si muere, la naga volverá a la vida tras 1d6 días y recuperará todos sus puntos de golpe. Solo un conjuro *deseo* puede evitar que este atributo tenga efecto.
+
 ### Lanzamiento de Conjuros
 La naga es una lanzadora de conjuros de nivel 11. Su aptitud mágica es la Sabiduría (CD de salvación de conjuros 16, +8 a impactar con ataques de conjuro) y solo necesita componentes verbales para lanzar sus conjuros. Tiene los siguientes conjuros de clérigo preparados:
 
@@ -14,9 +17,6 @@ La naga es una lanzadora de conjuros de nivel 11. Su aptitud mágica es la Sabid
 - Nivel 4 (3 espacios): *destierro*, *libertad de movimiento*
 - Nivel 5 (2 espacios): *geas*, *golpe flamígero*
 - Nivel 6 (1 espacio): *visión veraz*
-
-### Rejuvenecimiento
-Si muere, la naga volverá a la vida tras 1d6 días y recuperará todos sus puntos de golpe. Solo un conjuro *deseo* puede evitar que este atributo tenga efecto.
 
 ## Acciones
 

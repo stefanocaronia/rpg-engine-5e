@@ -4,9 +4,6 @@ name: Couatl
 
 ## Merkmale
 
-### Abgeschirmter Geist
-Der Couatl ist gegen Ausspähung und alle Effekte immun, die seine Emotionen spüren, seine Gedanken lesen oder seinen Standort offenbaren würden.
-
 ### Angeborenes Zauberwirken
 Das Attribut zum Zauberwirken des Couatls ist Charisma (Zauberrettungswurf-SG 14). Er kann folgende angeborene Zauber wirken, wobei er nur verbale Komponenten braucht:
 
@@ -16,6 +13,9 @@ Das Attribut zum Zauberwirken des Couatls ist Charisma (Zauberrettungswurf-SG 14
 
 ### Magische Waffen
 Die Waffenangriffe des Couatls sind magisch.
+
+### Abgeschirmter Geist
+Der Couatl ist gegen Ausspähung und alle Effekte immun, die seine Emotionen spüren, seine Gedanken lesen oder seinen Standort offenbaren würden.
 
 ## Aktionen
 

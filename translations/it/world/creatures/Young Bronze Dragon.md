@@ -12,11 +12,11 @@ Il drago può respirare in aria e in acqua.
 ### Multiattacco
 Il drago effettua tre attacchi: uno con il morso e due con gli artigli.
 
-### Artiglio
-*Attacco con arma da mischia:* +8 al tiro per colpire, portata 1,5 m, un bersaglio. *Colpito:* 12 (2d6 + 5) danni taglienti.
-
 ### Morso
 *Attacco con arma da mischia:* +8 al tiro per colpire, portata 3 m, un bersaglio. *Colpito:* 16 (2d10 + 5) danni perforanti.
+
+### Artiglio
+*Attacco con arma da mischia:* +8 al tiro per colpire, portata 1,5 m, un bersaglio. *Colpito:* 12 (2d6 + 5) danni taglienti.
 
 ### Soffi (ricarica 5–6)
 Il drago usa uno dei seguenti soffi.

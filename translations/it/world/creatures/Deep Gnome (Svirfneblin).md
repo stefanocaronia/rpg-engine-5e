@@ -4,6 +4,9 @@ name: Gnomo delle profondità (svirfneblin)
 
 ## Tratti
 
+### Mimetizzazione rocciosa
+Lo gnomo dispone di vantaggio alle prove di Destrezza (Furtività) effettuate per nascondersi nei terreni rocciosi.
+
 ### Astuzia gnomesca
 Lo gnomo dispone di vantaggio ai tiri salvezza su Intelligenza, Saggezza e Carisma contro la magia.
 
@@ -12,9 +15,6 @@ La caratteristica innata da incantatore dello gnomo è Intelligenza (CD del tiro
 
 - A volontà: *anti-individuazione* (solo se stesso)
 - 1/giorno ciascuno: *camuffare se stesso, cecità/sordità, sfocatura*
-
-### Mimetizzazione rocciosa
-Lo gnomo dispone di vantaggio alle prove di Destrezza (Furtività) effettuate per nascondersi nei terreni rocciosi.
 
 ## Azioni
 

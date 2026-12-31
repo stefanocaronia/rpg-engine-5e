@@ -6,11 +6,11 @@ Dirigeants, nobles, marchands, maîtres de guilde et autres individus fortunés 
 
 ## Traits
 
-### Attaque sournoise (1/tour)
-L’espion inflige 7 (2d6) dégâts supplémentaires lorsqu’il touche une cible avec une attaque d’arme alors qu’il avait l’avantage au jet d’attaque, ou lorsque sa cible se trouve dans un rayon de 1,50 m d’un allié non neutralisé de l’espion et qu’il n’était lui-même pas désavantagé au jet d’attaque.
-
 ### Ruse
 À chacun de ses tours, l’espion peut entreprendre l’action Foncer, Se cacher ou Se désengager par une action bonus.
+
+### Attaque sournoise (1/tour)
+L’espion inflige 7 (2d6) dégâts supplémentaires lorsqu’il touche une cible avec une attaque d’arme alors qu’il avait l’avantage au jet d’attaque, ou lorsque sa cible se trouve dans un rayon de 1,50 m d’un allié non neutralisé de l’espion et qu’il n’était lui-même pas désavantagé au jet d’attaque.
 
 ## Actions
 

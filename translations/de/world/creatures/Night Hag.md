@@ -18,11 +18,11 @@ Die Vettel ist bei Rettungswürfen gegen Zauber und andere magische Effekte im V
 ### Klauen (nur Vettel-Gestalt)
 *Nahkampfwaffenangriff:* +7 auf Treffer, Reichweite 1,5 m, ein Ziel. *Treffer:* 13 (2W8+4) Hiebschaden.
 
-### Albtraumspuk (1-mal täglich)
-Von der Ätherebene aus berührt die Vettel magisch einen schlafenden Humanoiden auf der materiellen Ebene. Der Zauber *Schutz vor Gut und Böse*, der auf das Ziel gewirkt wurde, verhindert diesen Kontakt ebenso wie ein *Schutzkreis*. Solange der Kontakt fortbesteht, hat das Ziel grässliche Visionen. Wenn diese Visionen mindestens eine Stunde lang anhalten, hat das Ziel durch seine Rast keine Vorzüge, und sein Trefferpunktemaximum ist um 5 (1W10) verringert. Verringert dieser Effekt das Trefferpunktemaximum des Ziels auf 0, so stirbt das Ziel, und sofern es böser Gesinnung war, ist seine Seele im *Seelenbeutel* der Vettel gefangen. Das Trefferpunktemaximum des Ziels bleibt verringert, bis der Zauber *Vollständige Genesung* oder ähnliche Magie auf das Ziel gewirkt wird.
+### Gestalt ändern
+Die Vettel verwandelt sich magisch in einen höchstens mittelgroßen weiblichen Humanoiden oder zurück in ihre wahre Gestalt. Ihre Spielwerte sind in jeder Gestalt gleich. Ausrüstung, die sie trägt oder hält, wird nicht verwandelt. Wenn sie stirbt, nimmt sie wieder ihre wahre Gestalt an.
 
 ### Ätherische Gestalten
 Die Vettel begibt sich von der materiellen Ebene aus magisch auf die Ätherebene oder umgekehrt. Sie muss dazu einen *Herzstein* besitzen.
 
-### Gestalt ändern
-Die Vettel verwandelt sich magisch in einen höchstens mittelgroßen weiblichen Humanoiden oder zurück in ihre wahre Gestalt. Ihre Spielwerte sind in jeder Gestalt gleich. Ausrüstung, die sie trägt oder hält, wird nicht verwandelt. Wenn sie stirbt, nimmt sie wieder ihre wahre Gestalt an.
+### Albtraumspuk (1-mal täglich)
+Von der Ätherebene aus berührt die Vettel magisch einen schlafenden Humanoiden auf der materiellen Ebene. Der Zauber *Schutz vor Gut und Böse*, der auf das Ziel gewirkt wurde, verhindert diesen Kontakt ebenso wie ein *Schutzkreis*. Solange der Kontakt fortbesteht, hat das Ziel grässliche Visionen. Wenn diese Visionen mindestens eine Stunde lang anhalten, hat das Ziel durch seine Rast keine Vorzüge, und sein Trefferpunktemaximum ist um 5 (1W10) verringert. Verringert dieser Effekt das Trefferpunktemaximum des Ziels auf 0, so stirbt das Ziel, und sofern es böser Gesinnung war, ist seine Seele im *Seelenbeutel* der Vettel gefangen. Das Trefferpunktemaximum des Ziels bleibt verringert, bis der Zauber *Vollständige Genesung* oder ähnliche Magie auf das Ziel gewirkt wird.

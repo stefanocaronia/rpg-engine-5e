@@ -91,9 +91,9 @@ Il ranger sceglie altri tipi di terreno prescelto al 6° e al 10° livello.
 
 Al 2° livello, un ranger adotta uno stile di combattimento in cui specializzarsi scegliendo una tra le opzioni seguenti. Non è consentito scegliere uno stile di combattimento più di una volta, anche se in seguito il ranger ha diritto a scegliere di nuovo.
 
-#### Combattere con Due Armi
+#### Tiro
 
-Quando il ranger combatte con due armi, può aggiungere il suo modificatore di caratteristica ai danni del secondo attacco.
+Il ranger ottiene un bonus di +2 ai tiri per colpire che effettua con le armi a distanza.
 
 #### Difesa
 
@@ -103,9 +103,9 @@ Finché indossa un'armatura, il ranger ottiene un bonus di +1 alla CA.
 
 Quando il ranger impugna un'arma da mischia in una mano e non impugna altre armi, ottiene un bonus di +2 ai tiri per i danni di quell'arma.
 
-#### Tiro
+#### Combattere con Due Armi
 
-Il ranger ottiene un bonus di +2 ai tiri per colpire che effettua con le armi a distanza.
+Quando il ranger combatte con due armi, può aggiungere il suo modificatore di caratteristica ai danni del secondo attacco.
 
 ### Incantesimi
 

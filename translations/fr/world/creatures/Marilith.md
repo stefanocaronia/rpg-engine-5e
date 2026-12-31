@@ -4,14 +4,14 @@ name: Marilith
 
 ## Traits
 
+### Résistance à la magie
+La marilith est avantagée aux jets de sauvegarde contre les sorts et autres effets magiques.
+
 ### Armes magiques
 Les attaques d’arme de la marilith sont magiques.
 
 ### Réactivité
 La marilith peut jouer une réaction à chaque tour d’un combat.
-
-### Résistance à la magie
-La marilith est avantagée aux jets de sauvegarde contre les sorts et autres effets magiques.
 
 ## Actions
 

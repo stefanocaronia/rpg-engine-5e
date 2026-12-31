@@ -7,11 +7,11 @@ name: Doppelganger
 ### Cambiaformas
 El doppelganger puede usar su acción para polimorfarse en un humanoide Mediano o Pequeño que haya visto antes, o volver a asumir su auténtica forma. Su perfil, salvo por el tamaño, es el mismo en todas las formas. Cualquier equipo que vista o lleve no se transformará. Si muere, recuperará su verdadera forma.
 
-### Ataque por Sorpresa
-Si el doppelganger sorprende a una criatura y la impacta con un ataque durante el primer asalto del combate, ese ataque causa 10 (3d6) de daño adicional.
-
 ### Emboscador
 Durante el primer asalto de un combate, el doppelganger tiene ventaja en las tiradas de ataque contra cualquier criatura a la que haya sorprendido.
+
+### Ataque por Sorpresa
+Si el doppelganger sorprende a una criatura y la impacta con un ataque durante el primer asalto del combate, ese ataque causa 10 (3d6) de daño adicional.
 
 ## Acciones
 

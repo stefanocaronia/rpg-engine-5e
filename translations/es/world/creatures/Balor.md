@@ -4,8 +4,8 @@ name: Balor
 
 ## Atributos
 
-### Armas Mágicas
-Los ataques con arma del balor son mágicos.
+### Últimos Estertores
+Cuando el balor muere, explota y todas las criaturas a 9 m o menos él deberán hacer una tirada de salvación de Destreza con CD 20; sufrirán 70 (20d6) de daño de fuego si la fallan o la mitad del daño si la superan. La explosión prenderá los objetos inflamables situados en el área que no lleve o vista nadie y destruirá las armas del balor.
 
 ### Aura de Fuego
 Al principio de cada uno de los turnos del balor, todas las criaturas que estén a 1,5 m o menos de él recibirán 10 (3d6) de daño de fuego y los objetos inflamables dentro del aura que no lleve o vista nadie comenzarán a arder. Una criatura que toque al balor o le impacte con un ataque cuerpo a cuerpo estando a 1,5 m o menos de él sufrirá 10 (3d6) de daño de fuego.
@@ -13,8 +13,8 @@ Al principio de cada uno de los turnos del balor, todas las criaturas que estén
 ### Resistencia Mágica
 El balor tiene ventaja en las tiradas de salvación contra conjuros y otros efectos mágicos.
 
-### Últimos Estertores
-Cuando el balor muere, explota y todas las criaturas a 9 m o menos él deberán hacer una tirada de salvación de Destreza con CD 20; sufrirán 70 (20d6) de daño de fuego si la fallan o la mitad del daño si la superan. La explosión prenderá los objetos inflamables situados en el área que no lleve o vista nadie y destruirá las armas del balor.
+### Armas Mágicas
+Los ataques con arma del balor son mágicos.
 
 ## Acciones
 

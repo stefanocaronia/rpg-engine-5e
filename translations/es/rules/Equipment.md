@@ -181,14 +181,6 @@ A continuación se describen las armas que poseen reglas especiales.
 
 Cuando utilices una acción, una acción adicional o una reacción para atacar con una red, solo podrás realizar un ataque, incluso aunque normalmente pudieras hacer más de uno.
 
-#### Armas improvisadas
-
-A veces, los personajes no portarán sus armas y se verán obligados a atacar con cualquier cosa que tengan a mano. Un arma improvisada es cualquier objeto que puedas sujetar con una o las dos manos, como una botella rota, la pata de una mesa, una sartén, la rueda de una carreta o un goblin muerto.
-
-Con frecuencia, las armas improvisadas se parecen tanto a las armas de verdad que pueden tratarse como tales. Por ejemplo, la pata de una mesa es muy similar a un garrote. A discreción de tu GM, un personaje competente con un arma puede usar un objeto similar como si fuera dicha arma y, así, utilizar su bonificador por competencia.
-
-Los objetos que no se parecen a ningún arma hacen 1d4 de daño (tu GM elige el tipo de daño más apropiado para el objeto). Si un personaje usa un arma a distancia como arma cuerpo a cuerpo o lanza un arma que no sea arrojadiza, también causará 1d4 de daño. Si se arroja un arma improvisada, tendrá un alcance normal de 6 m y un alcance largo de 18 m.
-
 **Armas**
 
 | Nombre | Precio | Daño | Peso | Propiedades |
@@ -234,6 +226,14 @@ Los objetos que no se parecen a ningún arma hacen 1d4 de daño (tu GM elige el 
 | Ballesta pesada | 50 po | 1d10 perforante | 9 kg | A dos manos, munición (alcance 30/120), pesada, recarga |
 | Cerbatana | 10 po | 1 perforante | 0,5 kg | Munición (alcance 7,5/30), recarga |
 | Red | 1 po | — | 1,5 kg | Arrojadiza (alcance 1,5/4,5), especial |
+
+#### Armas improvisadas
+
+A veces, los personajes no portarán sus armas y se verán obligados a atacar con cualquier cosa que tengan a mano. Un arma improvisada es cualquier objeto que puedas sujetar con una o las dos manos, como una botella rota, la pata de una mesa, una sartén, la rueda de una carreta o un goblin muerto.
+
+Con frecuencia, las armas improvisadas se parecen tanto a las armas de verdad que pueden tratarse como tales. Por ejemplo, la pata de una mesa es muy similar a un garrote. A discreción de tu GM, un personaje competente con un arma puede usar un objeto similar como si fuera dicha arma y, así, utilizar su bonificador por competencia.
+
+Los objetos que no se parecen a ningún arma hacen 1d4 de daño (tu GM elige el tipo de daño más apropiado para el objeto). Si un personaje usa un arma a distancia como arma cuerpo a cuerpo o lanza un arma que no sea arrojadiza, también causará 1d4 de daño. Si se arroja un arma improvisada, tendrá un alcance normal de 6 m y un alcance largo de 18 m.
 
 ## Equipo de aventureros
 

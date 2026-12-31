@@ -12,9 +12,6 @@ Dein Stärkewert steigt um 2 und dein Charismawert um 1.
 ### Alter
 Junge Drachenblütige wachsen schnell. Wenige Stunden nach dem Schlüpfen können sie bereits laufen, mit drei Jahren sehen sie aus wie ein zehnjähriges menschliches Kind, und sie gelten mit etwa 15 als erwachsen. Sie werden um die 80 Jahre alt.
 
-### Bewegungsrate
-Deine Grundbewegungsrate beträgt neun Meter.
-
 ### Gesinnung
 Drachenblütige neigen zu Extremen und treffen im kosmischen Krieg zwischen Gut und Böse eine bewusste Wahl für die eine oder andere Seite. Die meisten Drachenblütigen sind gut, aber jene, die sich auf die Seite des Bösen stellen, können schreckliche Übeltäter sein.
 
@@ -35,6 +32,9 @@ Drachenblütige sind mit ihren über 1,8 Metern und etwa 125 Kilogramm weit grö
 | Schwarz | Säure | 1,5 m x 9 m, Linie (Ges.-RW) |
 | Silber | Kälte | 4,5 m, Kegel (Kon.-RW) |
 | Weiß | Kälte | 4,5 m, Kegel (Kon.-RW) |
+
+### Bewegungsrate
+Deine Grundbewegungsrate beträgt neun Meter.
 
 ### Drakonische Abstammung
 Deine Vorfahren waren Drachen. Wähle eine Drachenart aus der Tabelle „Drakonische Abstammung“ aus. Deine Odemwaffe und deine Schadensresistenz werden von der ausgewählten Drachenart bestimmt.

@@ -87,6 +87,10 @@ Alcuni privilegi del ki di un monaco richiedono al bersaglio di effettuare un ti
 
 **CD del tiro salvezza del Ki** = 8 + il bonus di competenza + il modificatore di Saggezza
 
+#### Raffica di Colpi
+
+Subito dopo avere effettuato l'azione Attacco nel suo turno, il monaco può spendere 1 punto ki per sferrare due colpi senz'armi come azione bonus.
+
 #### Difesa Paziente
 
 Un monaco può spendere 1 punto ki per effettuare l'azione Schivata come azione bonus nel suo turno.
@@ -94,10 +98,6 @@ Un monaco può spendere 1 punto ki per effettuare l'azione Schivata come azione 
 #### Passo del Vento
 
 Un monaco può spendere 1 punto ki per effettuare l'azione Disimpegno o Scatto come azione bonus nel suo turno; inoltre, la sua distanza di salto raddoppia per quel turno.
-
-#### Raffica di Colpi
-
-Subito dopo avere effettuato l'azione Attacco nel suo turno, il monaco può spendere 1 punto ki per sferrare due colpi senz'armi come azione bonus.
 
 ### Movimento Senza Armatura
 

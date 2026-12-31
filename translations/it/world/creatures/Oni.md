@@ -4,14 +4,14 @@ name: Oni
 
 ## Tratti
 
-### Armi magiche
-Gli attacchi con arma dell'oni sono magici.
-
 ### Incantesimi innati
 La caratteristica innata da incantatore dell'oni è Carisma (CD del tiro salvezza sull'incantesimo 13). Per sua natura, è in grado di lanciare gli incantesimi indicati di seguito senza aver bisogno di componenti materiali:
 
 - A volontà: *invisibilità, oscurità*
 - 1/giorno ciascuno: *charme su persone, cono di freddo, forma gassosa, sonno*
+
+### Armi magiche
+Gli attacchi con arma dell'oni sono magici.
 
 ### Rigenerazione
 L'oni recupera 10 punti ferita all'inizio del suo turno, se ha almeno 1 punto ferita.

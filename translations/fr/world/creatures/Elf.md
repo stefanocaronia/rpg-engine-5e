@@ -21,7 +21,7 @@ Les elfes mesurent entre 1,50 m et 1,80 m, avec une carrure plutôt fine. Vous �
 ### Vitesse
 Votre vitesse de base au sol est de 9 m.
 
-### Vision ans le noir
+### Vision dans le noir
 Habitué aux forêts vespérales et au ciel nocturne, vous disposez d’une vision supérieure dans l’obscurité et la pénombre. Dans un rayon de 18 m, vous voyez en conditions de lumière faible comme si la lumière était vive, et dans les ténèbres comme sous une lumière faible. Vous ne discernez pas les couleurs dans les ténèbres, mais percevez des nuances de gris.
 
 ### Sens aiguisés

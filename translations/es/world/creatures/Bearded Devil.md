@@ -4,14 +4,14 @@ name: Diablo barbado
 
 ## Atributos
 
+### Vista del Diablo
+La oscuridad mágica no dificulta la visión en la oscuridad del diablo.
+
 ### Resistencia Mágica
 El diablo tiene ventaja en las tiradas de salvación contra conjuros y otros efectos mágicos.
 
 ### Resuelto
 El diablo no podrá ser asustado mientras sea capaz de ver a una criatura aliada a 9 m o menos de él.
-
-### Vista del Diablo
-La oscuridad mágica no dificulta la visión en la oscuridad del diablo.
 
 ## Acciones
 

@@ -4,14 +4,14 @@ name: Xorn
 
 ## Tratti
 
+### Scivolare nella terra
+Lo xorn può scavare attraverso la terra e la pietra non magiche e non lavorate senza disturbare il materiale attraverso cui si muove.
+
 ### Mimetizzazione rocciosa
 Lo xorn dispone di vantaggio alle prove di Destrezza (Furtività) effettuate per nascondersi nei terreni rocciosi.
 
 ### Percezione dei tesori
 Lo xorn può individuare, tramite l'olfatto, l'ubicazione precisa di metalli e pietre preziose, come monete o gemme, entro 18 metri da lui.
-
-### Scivolare nella terra
-Lo xorn può scavare attraverso la terra e la pietra non magiche e non lavorate senza disturbare il materiale attraverso cui si muove.
 
 ## Azioni
 

@@ -7,11 +7,11 @@ name: Lacero
 ### Apariencia Falsa
 Mientras el lacero permanezca inmóvil, no se le podrá distinguir de una formación rocosa normal y corriente de una cueva, como una estalagmita.
 
-### Trepar cual Arácnido
-El lacero puede trepar por superficies difíciles e incluso recorrer techos boca abajo sin tener que realizar pruebas de característica.
-
 ### Zarcillos Prensiles
 El lacero puede tener hasta seis zarcillos al mismo tiempo. Pueden ser atacados y cada uno de ellos tiene una CA de 20, 10 puntos de golpe e inmunidad al daño psíquico y de veneno. Destruir un zarcillo no inflige daño al lacero, que puede crear otro que lo reemplace durante su siguiente turno. Una criatura puede romper un zarcillo si utiliza una acción y supera una prueba de Fuerza con CD 15.
+
+### Trepar cual Arácnido
+El lacero puede trepar por superficies difíciles e incluso recorrer techos boca abajo sin tener que realizar pruebas de característica.
 
 ## Acciones
 

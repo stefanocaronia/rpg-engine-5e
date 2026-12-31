@@ -7,15 +7,15 @@ name: Planetar
 ### Armas Angelicales
 Los ataques con arma del planetar son mágicos. Cuando el planetar impacta con cualquier arma, esta inflige 5d8 de daño radiante adicional (ya incluido en el ataque).
 
+### Percepción Divina
+El planetar reconoce cualquier mentira que escuche.
+
 ### Lanzamiento de Conjuros Innato
 La aptitud mágica del planetar es el Carisma (CD de salvación de conjuros 20). Puede lanzar de forma innata los siguientes conjuros, sin necesidad de componentes materiales:
 
 - A voluntad: *detectar el bien y el mal*, *invisibilidad* (solo lanzador)
 - 3/día cada uno: *alzar a los muertos*, *barrera de cuchillas*, *disipar el bien y el mal*, *golpe flamígero*
 - 1/día cada uno: *comunión*, *controlar el clima*, *plaga de insectos*
-
-### Percepción Divina
-El planetar reconoce cualquier mentira que escuche.
 
 ### Resistencia Mágica
 El planetar tiene ventaja en las tiradas de salvación contra conjuros y otros efectos mágicos.

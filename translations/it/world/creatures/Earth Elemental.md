@@ -4,11 +4,11 @@ name: Elementale della terra
 
 ## Tratti
 
-### Mostro da assedio
-L'elementale infligge danni doppi agli oggetti e alle strutture.
-
 ### Scivolare nella terra
 L'elementale può scavare attraverso la terra e la pietra non magiche e non lavorate. Quando lo fa, l'elementale non disturba il materiale attraverso cui si muove.
+
+### Mostro da assedio
+L'elementale infligge danni doppi agli oggetti e alle strutture.
 
 ## Azioni
 

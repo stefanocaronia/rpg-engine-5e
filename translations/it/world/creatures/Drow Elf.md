@@ -4,14 +4,14 @@ name: Elfo drow
 
 ## Tratti
 
+### Retaggio fatato
+Il drow dispone di vantaggio ai tiri salvezza contro la condizione di affascinato e non può essere addormentato tramite la magia.
+
 ### Incantesimi innati
 La caratteristica da incantatore del drow è Carisma (CD del tiro salvezza sull'incantesimo 11). Per sua natura, è in grado di lanciare gli incantesimi indicati di seguito senza aver bisogno di componenti materiali:
 
 - A volontà: *luci danzanti*
 - 1/giorno ciascuno: *luminescenza, oscurità*
-
-### Retaggio fatato
-Il drow dispone di vantaggio ai tiri salvezza contro la condizione di affascinato e non può essere addormentato tramite la magia.
 
 ### Sensibilità al sole
 Mentre è alla luce del sole, il drow ha uno svantaggio nei tiri per colpire, così come nelle prove di Saggezza (Percezione) che si basano sulla vista.

@@ -4,6 +4,12 @@ name: Liche
 
 ## Atributos
 
+### Resistencia Legendaria (3/día)
+El liche puede elegir tener éxito en una tirada de salvación que haya fallado.
+
+### Rejuvenecimiento
+Si posee una filacteria y es destruido, el liche obtendrá un cuerpo nuevo al cabo de 1d10 días, recuperará todos sus puntos de golpe y volverá a estar activo. El nuevo cuerpo aparecerá a 1,5 m o menos de la filacteria.
+
 ### Lanzamiento de Conjuros
 El liche es un lanzador de conjuros de nivel 18. Su aptitud mágica es la Inteligencia (CD de salvación de conjuros 20, +12 a impactar con ataques de conjuro). Tiene los siguientes conjuros de mago preparados:
 
@@ -18,14 +24,8 @@ El liche es un lanzador de conjuros de nivel 18. Su aptitud mágica es la Inteli
 - Nivel 8 (1 espacio): *dominar monstruo*, *palabra de poder: aturdir*
 - Nivel 9 (1 espacio): *palabra de poder: matar*
 
-### Rejuvenecimiento
-Si posee una filacteria y es destruido, el liche obtendrá un cuerpo nuevo al cabo de 1d10 días, recuperará todos sus puntos de golpe y volverá a estar activo. El nuevo cuerpo aparecerá a 1,5 m o menos de la filacteria.
-
 ### Resistencia a Expulsión
 El liche tiene ventaja en las tiradas de salvación contra cualquier efecto que expulse muertos vivientes.
-
-### Resistencia Legendaria (3/día)
-El liche puede elegir tener éxito en una tirada de salvación que haya fallado.
 
 ## Acciones
 
@@ -39,11 +39,11 @@ El liche puede realizar 3 acciones legendarias de entre las opciones presentadas
 ### Truco
 El liche lanza un truco.
 
-### Mirada aterradora (cuesta 2 acciones)
-El liche fija su mirada en una criatura que pueda ver a 3 m o menos de él. El objetivo deberá superar una tirada de salvación de Sabiduría con CD 18 contra este efecto mágico o quedará asustado durante 1 minuto. El objetivo asustado puede repetir la tirada de salvación al final de cada uno de sus turnos y, si tiene éxito, se librará del efecto. Si un objetivo tiene éxito en la tirada de salvación o el efecto termina para él, será inmune a la mirada del liche durante las siguientes 24 horas.
-
 ### Toque paralizante (cuesta 2 acciones)
 El liche utiliza su toque paralizante.
+
+### Mirada aterradora (cuesta 2 acciones)
+El liche fija su mirada en una criatura que pueda ver a 3 m o menos de él. El objetivo deberá superar una tirada de salvación de Sabiduría con CD 18 contra este efecto mágico o quedará asustado durante 1 minuto. El objetivo asustado puede repetir la tirada de salvación al final de cada uno de sus turnos y, si tiene éxito, se librará del efecto. Si un objetivo tiene éxito en la tirada de salvación o el efecto termina para él, será inmune a la mirada del liche durante las siguientes 24 horas.
 
 ### Perturbar vida (cuesta 3 acciones)
 Todas las criaturas que no sean muertos vivientes que estén a 6 m o menos del liche deberán realizar una tirada de salvación de Constitución con CD 18 contra este efecto mágico; sufrirán 21 (6d6) de daño necrótico si la fallan o la mitad del daño si la superan.

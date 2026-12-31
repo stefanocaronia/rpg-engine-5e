@@ -9,11 +9,11 @@ Es difícil generalizar en lo que a la humanidad respecta, pero tu personaje hum
 ### Mejora de Característica
 Todas tus puntuaciones de característica aumentan en 1.
 
-### Alineamiento
-Los humanos no tienen tendencia a ningún alineamiento en particular. Entre ellos puede encontrarse tanto lo mejor como lo peor de cada casa.
-
 ### Edad
 Los humanos alcanzan la madurez poco antes de los veinte años y viven menos de un siglo.
+
+### Alineamiento
+Los humanos no tienen tendencia a ningún alineamiento en particular. Entre ellos puede encontrarse tanto lo mejor como lo peor de cada casa.
 
 ### Tamaño
 La altura y complexión de los humanos varían enormemente de un individuo a otro. Los hay que apenas alcanzan los 1,5 m de altura y quienes superan los 1,8 m. Independientemente de cuál sea tu altura concreta, tu tamaño es Mediano.

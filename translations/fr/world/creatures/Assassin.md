@@ -9,11 +9,11 @@ Experts ès poison, les **assassins** sont des meurtriers sans scrupules qui off
 ### Assassinat
 Lors de son premier tour d’un combat, l’assassin est avantagé aux jets d’attaque contre toute créature qui n’a pas encore joué le moindre tour. Toute attaque réussie par l’assassin contre une cible surprise est un coup critique.
 
-### Attaque sournoise
-Une fois par tour, l’assassin inflige 14 (4d6) dégâts supplémentaires lorsqu’il touche une cible avec une attaque d’arme alors qu’il avait l’avantage au jet d’attaque, ou lorsque sa cible se trouve dans un rayon de 1,50 m d’un allié non neutralisé de l’assassin et qu’il n’était lui-même pas désavantagé au jet d’attaque.
-
 ### Esquive totale
 Si l’assassin est soumis à un effet qui lui permet d’effectuer un jet de sauvegarde de Dextérité pour réduire les dégâts de moitié, il ne subit en fait aucun dégât en cas de sauvegarde réussie, et seulement la moitié en cas d’échec.
+
+### Attaque sournoise
+Une fois par tour, l’assassin inflige 14 (4d6) dégâts supplémentaires lorsqu’il touche une cible avec une attaque d’arme alors qu’il avait l’avantage au jet d’attaque, ou lorsque sa cible se trouve dans un rayon de 1,50 m d’un allié non neutralisé de l’assassin et qu’il n’était lui-même pas désavantagé au jet d’attaque.
 
 ## Actions
 

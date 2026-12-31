@@ -4,11 +4,11 @@ name: Armatura animata
 
 ## Tratti
 
-### Falso aspetto
-Finché l'armatura rimane immobile, non è distinguibile da un'armatura normale.
-
 ### Suscettibilità all'anti-magia
 L'armatura è incapacitata finché si trova nell'area di un *campo anti-magia*. Se bersagliata da un incantesimo *dissolvi magie*, l'armatura deve superare un tiro salvezza su Costituzione contro la CD del tiro salvezza sull'incantesimo di chi lo lancia, altrimenti è priva di sensi per 1 minuto.
+
+### Falso aspetto
+Finché l'armatura rimane immobile, non è distinguibile da un'armatura normale.
 
 ## Azioni
 

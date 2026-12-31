@@ -4,14 +4,11 @@ name: Liche
 
 ## Traits
 
-### Reconstitution
-À condition de disposer d’un phylactère, une liche détruite acquiert un nouveau corps en 1d10 jours, ce qui lui permet de récupérer tous ses points de vie et de reprendre ses activités. Le nouveau corps se présente dans un rayon de 1,50 m du phylactère.
-
-### Résistance au renvoi
-La liche est avantagée aux jets de sauvegarde contre tout effet de renvoi des morts-vivants.
-
 ### Résistance légendaire (3/jour)
 Si la liche rate un jet de sauvegarde, elle peut décider de le réussir tout de même.
+
+### Reconstitution
+À condition de disposer d’un phylactère, une liche détruite acquiert un nouveau corps en 1d10 jours, ce qui lui permet de récupérer tous ses points de vie et de reprendre ses activités. Le nouveau corps se présente dans un rayon de 1,50 m du phylactère.
 
 ### Sorts
 La liche est une incantatrice de niveau 18. Sa caractéristique d’incantation est l’Intelligence (DD de sauvegarde 20, +12 pour toucher avec ses attaques de sort). La liche a préparé les sorts de magicien suivants :
@@ -26,6 +23,9 @@ La liche est une incantatrice de niveau 18. Sa caractéristique d’incantation 
 - 7e niveau (1 emplacement) : *changement de plan*, *doigt de mort*
 - 8e niveau (1 emplacement) : *domination de monstre*, *mot de pouvoir étourdissant*
 - 9e niveau (1 emplacement) : *mot de pouvoir mortel*
+
+### Résistance au renvoi
+La liche est avantagée aux jets de sauvegarde contre tout effet de renvoi des morts-vivants.
 
 ## Actions
 
