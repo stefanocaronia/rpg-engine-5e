@@ -1,6 +1,7 @@
 ---
 category: wondrous item
 rarity: very rare
+contains: []
 image: "[[mirror-mirror.svg]]"
 ---
 

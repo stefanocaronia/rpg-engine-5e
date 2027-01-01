@@ -124,7 +124,7 @@ describe("the 5e system", () => {
         expect(fields("Disguise Kit")).toEqual({ category: "tool", cost: "25 gp", weight: "3 lb" });
         expect(page("Thieves' Tools")?.body).toContain("a set of lock picks");
         expect(fields("Exotic Saddle")).toEqual({ category: "saddle", cost: "60 gp", weight: "40 lb" });
-        expect(fields("Galley")).toEqual({ category: "waterborne vehicle", cost: "30,000 gp", speed: "6 km/h" });
+        expect(fields("Galley")).toEqual({ category: "waterborne vehicle", cost: "30,000 gp", speed: "6 km/h", contains: [] });
     });
 
     it("keeps the 240 magic items of the SRD 5.1, with their type line as fields and the SRD's text alone, without ours (pp. 206–253, D-170)", async () => {

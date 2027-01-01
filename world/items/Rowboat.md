@@ -2,6 +2,7 @@
 category: waterborne vehicle
 cost: 50 gp
 speed: 2.25 km/h
+contains: []
 image: "[[wood-canoe.svg]]"
 ---
 

@@ -1,6 +1,7 @@
 ---
 category: wondrous item
 rarity: legendary
+contains: []
 image: "[[round-bottom-flask.svg]]"
 ---
 

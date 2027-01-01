@@ -2,6 +2,7 @@
 category: waterborne vehicle
 cost: "3,000 gp"
 speed: 1.5 km/h
+contains: []
 image: "[[small-fishing-sailboat.svg]]"
 ---
 

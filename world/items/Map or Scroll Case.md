@@ -3,6 +3,7 @@ aliases: ["Case, map or scroll"]
 category: adventuring gear
 cost: 1 gp
 weight: 1 lb
+contains: []
 image: "[[tied-scroll.svg]]"
 ---
 

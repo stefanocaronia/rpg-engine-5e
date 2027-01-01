@@ -156,4 +156,13 @@ describe("what a container holds by weight (LIM-3)", () => {
         await ok("write", "Faretra di Bran", "--type", "item", "--set", "item=[[Quiver]]", "--add", "contains=[[Arrows]] 20");
         expect(await refused("write", "Faretra di Bran", "--add", "contains=[[Arrows]] 1")).toContain("Faretra di Bran holds 1 lb, 0 free");
     });
+
+    it("takes the saddlebags, whose measure the SRD does not give (p. 72), as a container of one's own, and the efficient quiver at its 2 lb (p. 220)", async () => {
+        await character("Bran", "Human", "[[Fighter]] 1");
+        expect(await ok("write", "Bisacce di Bran", "--type", "item", "--set", "item=[[Saddlebags]]", "--in", "Bran")).not.toContain("nothing of its own");
+        await ok("write", "Bisacce di Bran", "--add", "contains=[[Chain Mail]]");
+        await ok("write", "Faretra elfica", "--type", "item", "--set", "item=[[Efficient Quiver]]", "--add", "contains=[[Arrows]] 60");
+        expect(await ok("show", "Faretra elfica")).toContain("2 lb");
+        expect(await ok("validate")).not.toMatch(/Bisacce|Faretra/);
+    });
 });

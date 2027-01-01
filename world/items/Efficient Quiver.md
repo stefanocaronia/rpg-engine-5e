@@ -1,6 +1,8 @@
 ---
 category: wondrous item
 rarity: uncommon
+weight: 2 lb
+extradimensional: true
 image: "[[quiver.svg]]"
 ---
 

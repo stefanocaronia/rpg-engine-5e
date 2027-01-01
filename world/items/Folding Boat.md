@@ -1,6 +1,7 @@
 ---
 category: wondrous item
 rarity: rare
+contains: []
 image: "[[canoe.svg]]"
 ---
 
