@@ -284,17 +284,18 @@ describe("rolls from the sheet (DAT-8)", () => {
         expect(await refused("roll", "1d20+athletics", "--who", "Bruno")).toBe(
             "There is no page named Bruno, nor a copy of that name in the open scene, to take athletics from: give who as the name of a character, or the number in the notation.",
         );
-        const subtraction = await refused("roll", "1d20+athletics-1", "--who", "Ettore");
-        expect(subtraction).toMatch(
-            /^Ettore has no athletics-1\. Its numbers: str-mod \+2, dex-mod -1, .*, passive-perception 13, passive-insight 15, passive-investigation 10, long-jump 14 ft, high-jump 5 ft, push-drag 420 lb, hold-breath 3m, walking 25 ft, ac 18, caster-level 3, cantrips-known 3, spell-save-dc 13, spell-attack \+5, max-prepared 6, armor-class 16, armor-class-bonus \+2, attack \+4\. Give one of them, or the number, such as 1d20\+2\./,
+        const unknown = await refused("roll", "1d20+acrobazia-1", "--who", "Ettore");
+        expect(unknown).toMatch(
+            /^Ettore has no acrobazia-1\. Its numbers: str-mod \+2, dex-mod -1, .*, passive-perception 13, passive-insight 15, passive-investigation 10, long-jump 14 ft, high-jump 5 ft, push-drag 420 lb, hold-breath 3m, walking 25 ft, ac 18, caster-level 3, cantrips-known 3, spell-save-dc 13, spell-attack \+5, max-prepared 6, armor-class 16, armor-class-bonus \+2, attack \+4\. Give one of them, or the number, such as 1d20\+2\./,
         );
-        expect(subtraction).toContain("To subtract, put spaces around the minus, such as 1d20+athletics - 1.");
+        expect(unknown).toContain("To subtract, put spaces around the minus, such as 1d20+acrobazia - 1.");
         expect(await refused("roll", "1d20+sleight of hand", "--who", "Ettore")).toContain("A name of several words is written with hyphens, such as sleight-of-hand.");
-        expect(await refused("roll", "1d20+str", "--who", "Ettore")).toBe(
-            "str 14 is a score: the system 5e works out str-mod +2 from it, which is what a roll adds, such as 1d20+str-mod. Nothing rolled.",
-        );
         expect(await refused("roll", "1d20+umore", "--who", "Ettore")).toBe('umore on Ettore is "sereno", not a whole number: give the number in the notation.');
         expect(campaign.log()).toHaveLength(logged);
+        // A score the sheet shows with its modifier beside it gives the modifier.
+        expect(await ok("roll", "1d20+str", "--who", "Ettore")).toContain("(str-mod +2)");
+        // A number stuck to a name the sheet has is taken away from it.
+        expect(await ok("roll", "1d20+athletics-1", "--who", "Ettore")).toContain("- 1 (athletics +2)");
         expect(await ok("roll", "1d20+3", "--who", "la guardia", "--check", "Attacco", "--no-hidden")).toMatch(/^\S+ la guardia, Attacco: 1d20\+3 = 7 \[4\] \+ 3$/);
         expect(await ok("roll", "d20+2d6", "--who", "Ettore", "--check", "Colpo")).toContain("d20+2d6 = 12 [4] + [4, 4]");
     });

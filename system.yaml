@@ -338,10 +338,10 @@ burning:
   Lamp: {lasts: 6h, spends: Oil}
   Hooded Lantern: {lasts: 6h, spends: Oil}
   Bullseye Lantern: {lasts: 6h, spends: Oil}
-# What the pages one is attuned to and one's feats give, added up as effects are (D-449): a page, of the system or the campaign, writes its bonus fields
+# What the pages one is attuned to, one's feats and subclasses give, added up as effects are (D-449): a page, of the system or the campaign, writes its bonus fields
 # as numbers, such as bonus-ac: 1 on a Ring of Protection, or bonus-speed: 10 on a feat; an ability score it sets rises to it, as str: 19 on Gauntlets of
 # Ogre Power (p. 223), and stays when higher.
-bonus-lists: [attuned, feats]
+bonus-lists: [attuned, feats, subclasses]
 # Attunement (p. 206): at most three magic items at once, each one whose attunement asks for it; who may attune, as by a paladin, the master checks (D-435);
 # their bonuses count while worn or held, in equipped too (D-456).
 bonds:
@@ -390,8 +390,14 @@ keeping: {counter: hp, conditions: [Incapacitated, Paralyzed, Petrified, Stunned
 combat: {track: hp, in-words: [unhurt, hurt, bloodied, down], inactive: [Incapacitated, Paralyzed, Petrified, Stunned, Unconscious]}
 # Down at 0 hit points (p. 98); the death saves, what they do and how the dashboard draws them, are the 5e's code (src/dying.ts, src/page.tsx, D-448, D-516).
 # An effect that gives hp with its maximum is a form, as a beast's with Wild Shape or Polymorph: it holds the beast's hit points and armor class, ends at 0, and
-# what goes past comes off the character's own hit points (DIE-8).
-down: {at: hp 0, forms: carry}
+# what goes past comes off the character's own hit points (DIE-8). Given by the creature alone, it takes from its page what Wild Shape does (Druid, Wild Shape):
+# the beast's statistics, never Intelligence, Wisdom and Charisma, which Polymorph's effect gives beside it; and of its skills and saving throws, those whose
+# bonus is higher than the druid's own (DIE-9). Its attacks and traits stay on its page.
+down:
+  at: hp 0
+  forms:
+    takes: [hp, ac, str, dex, con, size, speed, fly, swim, climb, burrow, damage-resistances, damage-immunities, damage-vulnerabilities, condition-immunities, darkvision, blindsight, tremorsense, truesight]
+    best: [skills, saves]
 # Its widgets, as an extension's (D-511, D-514), drawn by its page module (src/page.tsx): on each of the party at 0 hit points the word of their state and
 # their death saves, with the line of the heart; the card a death save is asked in, and the card the hit dice of a rest are spent in.
 icons:

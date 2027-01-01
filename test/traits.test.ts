@@ -96,6 +96,14 @@ describe("the spells, cantrips and invocations a class knows at most (pp. 12, 36
         expect(await refused("write", "Zek", "--add", "spells=[[Charm Person]]")).toContain("Zek would have 11 in spells, more than 10");
     });
 
+    it("counts the cantrip the Circle of the Land gives a druid on top of the class's (p. 21), and no more", async () => {
+        await character("Elvira", "Human", "[[Druid]] 4");
+        await ok("write", "Elvira", "--set", "subclasses=[[Circle of the Land]]", "--set", "spells=[[Druidcraft]], [[Guidance]], [[Produce Flame]], [[Resistance]]");
+        expect(await ok("validate")).not.toContain("more cantrips");
+        await campaign.run("write", "Elvira", "--add", "spells=[[Shillelagh]]");
+        expect(await ok("validate")).toContain("Elvira knows more cantrips");
+    });
+
     it("tells the master of a cleric with more cantrips than its table gives", async () => {
         await character("Elara", "Human", "[[Cleric]] 1");
         await ok("write", "Elara", "--set", "spells=[[Sacred Flame]], [[Light]], [[Guidance]]");

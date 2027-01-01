@@ -11,6 +11,18 @@ export const personalityStyle = `
     row-gap: 8px;
 }
 
+/* With the reader's text so large, the grid under the name, not beside it: rem is the text they chose. */
+@container (width < 14rem) {
+    .row.alignment {
+        grid-template-columns: minmax(0, 1fr);
+        grid-template-areas: "label" "name" "grid" "text";
+    }
+
+    .alignment-grid {
+        justify-self: start;
+    }
+}
+
 .row.alignment > .label {
     grid-area: label;
 }
