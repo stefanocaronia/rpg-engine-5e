@@ -83,8 +83,8 @@ fields:
   burrowing: graven
   long-jump: verspringen
   high-jump: hoogspringen
-  push-drag: duwen en slepen (lb)
-  hold-breath: adem inhouden (minuten)
+  push-drag: duwen en slepen
+  hold-breath: adem inhouden
   lifestyle: levensstijl
   legendary-actions: legendarische acties
   legendary-resistance: legendarische weerstand

@@ -83,8 +83,8 @@ fields:
   burrowing: Grävning
   long-jump: Längdhopp
   high-jump: Höjdhopp
-  push-drag: Skjuta och dra (lb)
-  hold-breath: Hålla andan (minuter)
+  push-drag: Skjuta och dra
+  hold-breath: Hålla andan
   lifestyle: livsstil
   legendary-actions: legendariska handlingar
   legendary-resistance: legendariskt motstånd

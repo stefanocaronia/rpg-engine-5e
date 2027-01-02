@@ -83,8 +83,8 @@ fields:
   burrowing: Graben
   long-jump: Weitsprung
   high-jump: Hochsprung
-  push-drag: Schieben und Ziehen (Pfund)
-  hold-breath: Luft anhalten (Minuten)
+  push-drag: Schieben und Ziehen
+  hold-breath: Luft anhalten
   lifestyle: Lebensstil
   legendary-actions: Legendäre Aktionen
   legendary-resistance: Legendäre Resistenz

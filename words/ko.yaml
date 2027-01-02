@@ -83,8 +83,8 @@ fields:
   burrowing: 굴착
   long-jump: 멀리뛰기
   high-jump: 높이뛰기
-  push-drag: 밀기·끌기 (lb)
-  hold-breath: 숨 참기 (분)
+  push-drag: 밀기·끌기
+  hold-breath: 숨 참기
   lifestyle: 생활 수준
   legendary-actions: 전설 행동
   legendary-resistance: 전설 저항

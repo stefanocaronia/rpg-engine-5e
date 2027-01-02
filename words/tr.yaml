@@ -83,8 +83,8 @@ fields:
   burrowing: Kazma
   long-jump: Uzun atlama
   high-jump: Yüksek atlama
-  push-drag: İtme ve sürükleme (lb)
-  hold-breath: Nefesi tutma (dakika)
+  push-drag: İtme ve sürükleme
+  hold-breath: Nefesi tutma
   lifestyle: yaşam tarzı
   legendary-actions: efsanevi eylemler
   legendary-resistance: efsanevi direnç

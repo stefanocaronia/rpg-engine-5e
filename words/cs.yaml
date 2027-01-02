@@ -83,8 +83,8 @@ fields:
   burrowing: hrabání
   long-jump: Skok do dálky
   high-jump: Skok do výšky
-  push-drag: Tlačení a tažení (lb)
-  hold-breath: Zadržení dechu (minuty)
+  push-drag: Tlačení a tažení
+  hold-breath: Zadržení dechu
   lifestyle: životní úroveň
   legendary-actions: legendární akce
   legendary-resistance: legendární odolnost

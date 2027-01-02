@@ -83,8 +83,8 @@ fields:
   burrowing: Gravning
   long-jump: Længdespring
   high-jump: Højdespring
-  push-drag: Skubbe og trække (lb)
-  hold-breath: Holde vejret (minutter)
+  push-drag: Skubbe og trække
+  hold-breath: Holde vejret
   lifestyle: Livsstil
   legendary-actions: Legendariske handlinger
   legendary-resistance: Legendarisk modstand

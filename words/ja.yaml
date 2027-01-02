@@ -83,8 +83,8 @@ fields:
   burrowing: 穴掘り
   long-jump: 幅跳び
   high-jump: 高跳び
-  push-drag: 押す・引く(ポンド)
-  hold-breath: 息止め(分)
+  push-drag: 押す・引く
+  hold-breath: 息止め
   lifestyle: 生活水準
   legendary-actions: 伝説的アクション
   legendary-resistance: 伝説的抵抗

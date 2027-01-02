@@ -1,9 +1,10 @@
 // The 5e's words in the campaign's language (D-403, D-495): the verbs of its sheet as the dashboard is given them, cast and prepare, in every language of its
 // words, and its conditions in Italian, which count as their English names.
-import { readdirSync } from "node:fs";
+import { readdirSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 import type { TestCampaign } from "rpg-engine/testing";
 import { afterEach, beforeEach, describe, expect, it } from "vitest";
+import { parse } from "yaml";
 import { commandsOf, fifthEdition, repository } from "./support.ts";
 
 let campaign: TestCampaign;
@@ -40,6 +41,23 @@ function namesOf(text: string): string[]
 {
     return [...text.matchAll(/\{(\w+)\}/g)].map((found) => found[1]).sort();
 }
+
+describe("the 5e's names of the sheet", () => {
+    beforeEach(async () => {
+        campaign = await fifthEdition();
+    });
+
+    it("leave the unit to the value, which the page writes with its own: no name of a length, a weight or a time has one in brackets", () => {
+        const { fields } = parse(readFileSync(join(repository, "system.yaml"), "utf8")) as { fields: Record<string, unknown>; };
+        const measured = Object.keys(fields).filter((field) => ["length", "weight", "duration"].includes(String(fields[field])));
+        const named = readdirSync(join(repository, "words")).flatMap((file) => {
+            const words = parse(readFileSync(join(repository, "words", file), "utf8")) as { fields?: Record<string, string>; };
+            return measured.filter((field) => /[(（]/.test(words.fields?.[field] ?? "")).map((field) => `${file}: ${words.fields?.[field]}`);
+        });
+        expect(measured).toContain("push-drag");
+        expect(named).toEqual([]);
+    });
+});
 
 describe("the 5e's verbs", () => {
     beforeEach(async () => {

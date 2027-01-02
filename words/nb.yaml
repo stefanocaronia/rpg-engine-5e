@@ -83,8 +83,8 @@ fields:
   burrowing: graving
   long-jump: lengdehopp
   high-jump: høydehopp
-  push-drag: skyve og dra (lb)
-  hold-breath: holde pusten (minutter)
+  push-drag: skyve og dra
+  hold-breath: holde pusten
   lifestyle: livsstil
   legendary-actions: legendariske handlinger
   legendary-resistance: legendarisk motstand

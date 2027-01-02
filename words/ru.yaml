@@ -83,8 +83,8 @@ fields:
   burrowing: Копание
   long-jump: Прыжок в длину
   high-jump: Прыжок в высоту
-  push-drag: Толкание и перетаскивание (фунты)
-  hold-breath: Задержка дыхания (минуты)
+  push-drag: Толкание и перетаскивание
+  hold-breath: Задержка дыхания
   lifestyle: образ жизни
   legendary-actions: легендарные действия
   legendary-resistance: легендарное сопротивление

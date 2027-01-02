@@ -83,8 +83,8 @@ fields:
   burrowing: Kaivautuminen
   long-jump: Pituushyppy
   high-jump: Korkeushyppy
-  push-drag: Työntö ja veto (lb)
-  hold-breath: Henkenpidätys (min)
+  push-drag: Työntö ja veto
+  hold-breath: Henkenpidätys
   lifestyle: elämäntyyli
   legendary-actions: legendaariset toiminnot
   legendary-resistance: legendaarinen vastustus
